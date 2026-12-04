@@ -1,0 +1,194 @@
+##### super  /home/ple/ple/runs/verify-gated-engineer-20261204-162710
+note: model_api openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
+rubric and checks-judge tasks are judged by moonshotai/kimi-k3.1-pro at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+attempt 1: 5 task(s), 5 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261204-162710/attempt1/harbor.log (tail -f it to follow)
+
+### verify-gated-engineer-20261204-162710  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=moonshotai/kimi-k3.1-pro  mean=0.06012
+wind-diaphragm-shear                 score=0.000 ok                              115.2 min  in= 5,011,863 out=  162,528  ~$0.510
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 17 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+    [pipeline] recon: done (806 chars)
+    [pipeline] recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+    [pipeline] recon+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 30s
+    [pipeline] recon+1: done (806 chars)
+    [pipeline] deliverables: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']
+    [pipeline] build: start, 49 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 30s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] build: done (3079 chars)
+    [pipeline] build: incomplete (these deliverables do not exist yet or are empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.z
+    [pipeline] build+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] build+1: done (91 chars)
+    [pipeline] write-now: start, 16 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] write-now: done (4711 chars)
+    [pipeline] write-now: incomplete (these deliverables do not exist yet or are empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submissi
+    [pipeline] write-now+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] write-now+1: done (4231 chars)
+    [pipeline] verify0: start, 5 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] verify0: done (86 chars)
+    [pipeline] verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+    [pipeline] verify0+1: same conversation, 4 min
+    [pipeline] verify0+1: done (2791 chars)
+    [pipeline] checks: 4 FAIL
+    [pipeline] defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip | `checks.py` 
+    [pipeline] fix0: start, 3 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 30s
+    [pipeline] fix0: done (3624 chars)
+    [pipeline] fix0: incomplete (these deliverables do not exist yet or are empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zi
+    [pipeline] fix0+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] fix0+1: done (130 chars)
+    [pipeline] verification: not passed
+    [pipeline] gate: ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip', "[HARD] checks
+    [pipeline] gate-fix: start, 5 min
+    [pipeline] gate-fix: done (3126 chars)
+mv-conveyance-study                  score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+frame-extension-method               score=0.301 ok                               94.5 min  in= 2,860,483 out=  111,575  ~$0.298
+cut: write error: Broken pipe
+-- mv-conveyance-study metrics:
+{"combined_score": 0.0, "valid": 0.0, "exec_status": "ERR_NO_SUBMISSION"}
+-- wind-diaphragm-shear metrics:
+{"combined_score": 0.0, "valid": 0.0, "exec_status": "ERR_NO_SUBMISSION"}
+##### ultra  /home/ple/ple/runs/verify-gated-engineer-20261204-162900
+rubric and checks-judge tasks are judged by moonshotai/kimi-k3.1-pro at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+another kit run is building in /home/ple/.cache/plebench/verify-gated-engineer; waiting for it to finish
+attempt 1: 5 task(s), 5 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261204-162900/attempt1/harbor.log (tail -f it to follow)
+
+### verify-gated-engineer-20261204-162900  model=openai-compatible/nvidia/nemotron-3-ultra-550b-a55b  judge=moonshotai/kimi-k3.1-pro  mean=0.0
+wind-diaphragm-shear                 score=0.000 evaluator: InfraError             0.0 min  in=         0 out=        0  ~$0.000
+mv-conveyance-study                  score=0.000 ok                              115.8 min  in= 7,566,788 out=   49,680  ~$0.699
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 17 min
+    [pipeline] recon: done (0 chars)
+    [pipeline] recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+    [pipeline] recon+1: same conversation, 4 min
+    [pipeline] recon+1: done (9099 chars)
+    [pipeline] deliverables: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']
+    [pipeline] facts: start, 13 min
+    [pipeline] facts: done (0 chars)
+    [pipeline] facts: incomplete (/tmp/ple_work/facts.json), resuming
+    [pipeline] facts+1: same conversation, 4 min
+    [pipeline] facts+1: done (0 chars)
+    [pipeline] package:conveyance_study.xlsx: start, 18 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:conveyance_study.xlsx: done (0 chars)
+    [pipeline] package:conveyance_study.xlsx: incomplete (the file /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx does not e
+    [pipeline] package:conveyance_study.xlsx+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:conveyance_study.xlsx+1: done (0 chars)
+    [pipeline] package:conveyance_study_report.md: start, 15 min
+    [pipeline] package:conveyance_study_report.md: done (0 chars)
+    [pipeline] package:conveyance_study_report.md: incomplete (the file /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md 
+    [pipeline] package:conveyance_study_report.md+1: same conversation, 4 min
+    [pipeline] package:conveyance_study_report.md+1: done (0 chars)
+    [pipeline] packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+    [pipeline] verify0: start, 10 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] verify0: done (0 chars)
+    [pipeline] verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+    [pipeline] verify0+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 15s
+    [pipeline] verify0+1: done (0 chars)
+    [pipeline] checks: no checks.py
+    [pipeline] defects0:
+    [pipeline] verification: not passed
+    [pipeline] gate: ["[MISSING] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Items' has a header bu
+    [pipeline] gate-fix: start, 27 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] gate-fix: done (0 chars)
+frame-extension-method               score=0.000 evaluator: InfraError             0.0 min  in=         0 out=        0  ~$0.000
+lv-cable-sizing                      score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+fire-test-validation-memo            score=0.000 grader failed: APIStatusError:   50.7 min  in= 2,241,183 out=   87,444  ~$0.233
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 17 min
+    [pipeline] recon: done (78 chars)
+    [pipeline] recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+    [pipeline] recon+1: same conversation, 4 min
+    [pipeline] recon+1: done (8605 chars)
+    [pipeline] deliverables: ['/app/files/Projects/CFDME-2025-041_Ocotillo_WUI/output/Validation_Memo_E119_Companion_20251010.docx']
+    [pipeline] build: start, 51 min
+    [pipeline] build: done (3260 chars)
+    [pipeline] verify0: start, 22 min
+    [pipeline] verify0: done (4 chars)
+-- mv-conveyance-study metrics:
+{"combined_score": 0.0, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.0, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.0, "register_wrong_rows": 0, "register_rows_filed": 0, "bond_rate": 0.0, "valid": 1, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.0}
+##### ultra2  /home/ple/ple/runs/verify-gated-engineer-20261204-174210
+note: model_api openai-compatible/nvidia/nemotron-3-ultra-550b-a55b is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
+building verify-gated-engineer ...
+attempt 1: 2 task(s), 2 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261204-174210/attempt1/harbor.log (tail -f it to follow)
+
+### verify-gated-engineer-20261204-174210  model=openai-compatible/nvidia/nemotron-3-ultra-550b-a55b  judge=moonshotai/kimi-k3.1-pro  mean=0.1032
+frame-extension-method               score=0.206 ok                               84.9 min  in= 2,304,920 out=   36,175  ~$0.220
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 17 min
+    [pipeline] recon: done (166 chars)
+    [pipeline] recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+    [pipeline] recon+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 15s
+    [pipeline] recon+1: done (5699 chars)
+    [pipeline] deliverables: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv', '/filesystem/field_eng__constructability_4d__blind/output/
+    [pipeline] register: ['/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
+    [pipeline] register: start, 12 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] register: done (0 chars)
+    [pipeline] facts: start, 10 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] facts: done (0 chars)
+    [pipeline] facts: incomplete (/tmp/ple_work/facts.json), resuming
+    [pipeline] facts+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] facts+1: done (98 chars)
+    [pipeline] package:construction_sequence.csv: start, 5 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:construction_sequence.csv: done (0 chars)
+    [pipeline] package:stability_check.csv: start, 5 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:stability_check.csv: done (0 chars)
+    [pipeline] package:occupancy_report.csv: start, 5 min
+    [pipeline] package:occupancy_report.csv: done (0 chars)
+    [pipeline] package:temporary_works.json: start, 6 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 5s
+    [pipeline] package:temporary_works.json: done (0 chars)
+    [pipeline] package:method_note.md: start, 7 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:method_note.md: done (0 chars)
+    [pipeline] verify0: start, 11 min
+    [pipeline] verify0: done (0 chars)
+    [pipeline] verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+    [pipeline] verify0+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] verify0+1: done (0 chars)
+    [pipeline] checks: 0 FAIL
+    [pipeline] defects0:
+    [pipeline] verification: not passed
+wind-diaphragm-shear                 score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+
+1 measured task(s): mean score 0.206, mean cost ~$0.220/task at gpt-oss-120b prices
