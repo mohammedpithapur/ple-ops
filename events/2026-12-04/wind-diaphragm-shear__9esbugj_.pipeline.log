@@ -38,3 +38,7 @@
 21:09:29 checks: no checks.py
 21:09:30 defects0: [FORMAT] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip!constraint_register.xlsx could not be read: BadZipFile: File is not a zip file
 21:09:30 fix0: start, 8 min
+21:16:07 fix0: done (0 chars)
+21:16:08 verification: not passed
+21:16:09 gate: ["[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip lacks required entry 'lateral_schedule.xlsx'; it holds: ['constraint_register.xlsx']", "[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip lacks required entry 'diaphragm_plan.dxf'; it holds: ['constraint_register.xlsx']", '[FORMAT] /fil
+21:16:09 gate-fix: start, 21 min

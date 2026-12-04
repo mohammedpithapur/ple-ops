@@ -18,3 +18,8 @@
 20:56:20 package:conveyance_study_report.md+1: done (88 chars)
 20:56:20 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 20:56:21 package:conveyance_study.xlsx: start, 20 min
+21:14:29 package:conveyance_study.xlsx: done (3575 chars)
+21:14:30 package:conveyance_study.xlsx: incomplete (the file /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx is still the empty starting file: fill it with the real content), resuming
+21:14:30 package:conveyance_study.xlsx+1: same conversation, 4 min
+21:18:33 package:conveyance_study.xlsx+1: done (2281 chars)
+21:18:35 verify0: start, 11 min
