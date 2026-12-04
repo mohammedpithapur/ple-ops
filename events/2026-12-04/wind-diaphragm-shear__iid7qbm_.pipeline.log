@@ -53,3 +53,7 @@
 21:43:35 write-now: done (2616 chars)
 21:43:37 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
 21:43:37 write-now+1: same conversation, 4 min
+21:47:23 write-now+1: done (161 chars)
+21:47:23 verification: not passed
+21:47:25 gate: ["[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip lacks required entry 'calculations.pdf'; it holds: ['constraint_register.xlsx', 'design_basis.md', 'diaphragm_plan.dxf', 'lateral_schedule.xlsx']", '[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx is still the empty starting fi
+21:47:25 gate-fix: start, 13 min
