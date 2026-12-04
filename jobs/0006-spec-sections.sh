@@ -1,10 +1,10 @@
 # timeout: 300
 # Submittal/deliverable sections of every dev task instruction (instructions only; never truth files).
-F=$(find ~ -name instruction.md -not -path '*/runs/*' -not -path '*/.cache/*' 2>/dev/null | sort -u)
+F=$(find ~ -name instruction.md -not -path '*/runs/*' -not -path '*/uv/tools/*' 2>/dev/null | sort -u)
 echo "count: $(echo "$F" | grep -c .)"; echo "$F" | head -40
 OUT=~/ple-watch/specs; mkdir -p $OUT
 for f in $F; do
-  t=$(basename $(dirname $f)); python3 - "$f" > "$OUT/$t.md" <<'PY'
+  t=$(basename $(dirname $f)); [ -e "$OUT/$t.md" ] && [ "$(wc -l < $OUT/$t.md)" -gt 3 ] && continue; python3 - "$f" > "$OUT/$t.md" <<'PY'
 import re, sys
 s = open(sys.argv[1], encoding="utf-8", errors="replace").read()
 lines = s.splitlines()
