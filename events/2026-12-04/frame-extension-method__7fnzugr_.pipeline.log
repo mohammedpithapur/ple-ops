@@ -35,3 +35,5 @@
 21:14:34 checks: 7 FAIL
 21:14:34 defects0: Independent verification is complete and the submission does **not** pass. `/tmp/ple_work/checks.py` was written, run against `output/submission.zip` with every number recomputed from the source corpus, and exited with code 1: **588 PASS, 26 FAIL**. Since this step prohibits changing project files, I report the defects below for remediation. |  | Numbered defects: |  | 1. **[HARD]** `tem
 21:14:35 fix0: start, 16 min
+21:20:51 fix0: done (1904 chars)
+21:20:53 verify1: start, 8 min
