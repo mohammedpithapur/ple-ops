@@ -58,7 +58,7 @@ def analyse(transcript, pipeline, outputs, idle_min):
     recent_calls = []; first_write = None; phase_turns = 0
     for i, line in enumerate(turns):
         label = (re.search(r"\[([^\]]+)\]", line) or [None, ""])[1]
-        survey = label.split(":")[0] in ("recon", "register", "facts")  # reading is their job
+        survey = label.split(":")[0] == "recon"  # the read-only survey step
         if not survey:
             phase_turns += 1
         if "(empty turn)" in line:
