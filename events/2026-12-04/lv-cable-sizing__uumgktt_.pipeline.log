@@ -61,3 +61,4 @@
 23:38:50 verification: not passed
 23:38:51 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!wire_schedule.csv has a header but no data rows', "[FORMAT] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'front_sheet' lacks column(s) ['unit', 'source_document', 'clause']", "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xls
 23:38:52 gate-fix: start, 10 min
+23:46:34 gate-fix: done (2707 chars)
