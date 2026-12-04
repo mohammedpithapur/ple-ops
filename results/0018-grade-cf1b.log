@@ -1,0 +1,68 @@
+##### /home/ple/ple/runs/verify-gated-engineer-20261204-200452
+### verify-gated-engineer-20261204-200452  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.061212
+wind-diaphragm-shear                 score=0.000 ok                              113.3 min  in=12,527,189 out=  487,728  ~$1.303
+mv-conveyance-study                  score=0.057 ok                              111.1 min  in=16,402,072 out=  529,012  ~$1.667
+frame-extension-method               score=0.249 ok                              107.0 min  in=14,033,773 out=  518,160  ~$1.450
+lv-cable-sizing                      score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+fire-test-validation-memo            score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+-- fire-test-validation-memo__pyCH6fc: no metrics yet
+-- frame-extension-method__7FNZUGr: no metrics yet
+-- lv-cable-sizing__UUmGktT: no metrics yet
+-- mv-conveyance-study__eHQMc8r:
+{"combined_score": 0.0046448475686570925, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.14794000000000002, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.07692307692307693, "register_wrong_rows": 0, "register_rows_filed": 20, "bond_rate": 0.013321656053632343, "valid": 1, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.0046448475686570925}
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/mv-conveyance-study__eHQMc8r//verifier/reward.delivered.txt <==
+0.0046448475686570925
+
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/mv-conveyance-study__eHQMc8r//verifier/reward.txt <==
+0.057059492231906025
+
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/mv-conveyance-study__eHQMc8r//verifier/test-stdout.txt <==
+{"exec_status": "ok", "valid": 1, "combined_score": 0.0046448475686570925}
+-- wind-diaphragm-shear__iiD7QBM:
+{"status": "ok", "parse_ok": false, "combined_score": 0.0, "split": "heldout", "bound": 171415.15, "exec_status": "ok", "valid": 0.0, "adapter_validity_basis": "Client contract omits valid; execution status, parse_ok and finite combined_score checked", "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.0}
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/wind-diaphragm-shear__iiD7QBM//verifier/reward.delivered.txt <==
+0
+
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/wind-diaphragm-shear__iiD7QBM//verifier/reward.txt <==
+0
+
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/wind-diaphragm-shear__iiD7QBM//verifier/test-stdout.txt <==
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+##### /home/ple/ple/runs/verify-gated-engineer-20261204-174210
+### verify-gated-engineer-20261204-174210  model=openai-compatible/nvidia/nemotron-3-ultra-550b-a55b  judge=moonshotai/kimi-k3.1-pro  mean=0.1032
+frame-extension-method               score=0.206 ok                               84.9 min  in= 2,304,920 out=   36,175  ~$0.220
+wind-diaphragm-shear                 score=0.000 ok                              115.2 min  in= 4,615,152 out=   37,018  ~$0.429
+-- frame-extension-method__EzUVpYE: no metrics yet
+-- wind-diaphragm-shear__gGpLGqA:
+{"combined_score": 0.0, "valid": 0.0, "exec_status": "ERR_NO_SUBMISSION"}
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-174210/attempt1/jobs/dev/wind-diaphragm-shear__gGpLGqA//verifier/reward.delivered.txt <==
+0.0
+
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-174210/attempt1/jobs/dev/wind-diaphragm-shear__gGpLGqA//verifier/reward.txt <==
+0
+
+==> /home/ple/ple/runs/verify-gated-engineer-20261204-174210/attempt1/jobs/dev/wind-diaphragm-shear__gGpLGqA//verifier/test-stdout.txt <==
