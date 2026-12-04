@@ -1,0 +1,32 @@
++ cd /home/ple
++ '[' -d ple-watch/.git ']'
+++ git -C /home/ple/ple-ops remote get-url origin
++ GIT_SSH_COMMAND='ssh -i /home/ple/.ssh/ple_ops -o StrictHostKeyChecking=accept-new'
++ git clone -q git@github.com:mohammedpithapur/ple-ops.git ple-watch
++ cd /home/ple/ple-watch
++ git config user.name ple-watch
++ git config user.email ple-watch@localhost
++ git config core.sshCommand 'ssh -i /home/ple/.ssh/ple_ops -o StrictHostKeyChecking=accept-new'
++ git pull -q --rebase origin main
++ python3 /home/ple/ple-ops/watch.py --self-test
+["READING-PARALYSIS: 22 reads since the last write", "NO WRITE YET after 22 turns", "LOOP: same call x12 in last 12: read_file: {\"p\":1}", "RATE-LIMITED recently", "STALL: no new turn for 12 min"]
+ok
++ sudo -n true
++ sudo tee /etc/systemd/system/ple-watch.service
++ sudo systemctl daemon-reload
++ sudo systemctl enable --now ple-watch
+Created symlink /etc/systemd/system/multi-user.target.wants/ple-watch.service → /etc/systemd/system/ple-watch.service.
++ sleep 20
++ systemctl --no-pager status ple-watch
++ head -8
+● ple-watch.service - PLE event watcher
+     Loaded: loaded (/etc/systemd/system/ple-watch.service; enabled; preset: enabled)
+     Active: active (running) since Fri 2026-12-04 19:36:59 UTC; 20s ago
+   Main PID: 1911601 (python3)
+      Tasks: 1 (limit: 35474)
+     Memory: 5.9M (peak: 17.1M)
+        CPU: 435ms
+     CGroup: /system.slice/ple-watch.service
++ docker ps --format '{{.Names}} {{.RunningFor}}'
++ grep env-main
+wind-diaphragm-shear__ggplgqa__env-main-1 2 hours ago
