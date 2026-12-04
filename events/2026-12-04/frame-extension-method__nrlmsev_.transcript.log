@@ -21,3 +21,11 @@
 19:58:34 [recon] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
 20:01:18 [register] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.md\" | head -20"}
 20:01:32 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"}
+20:03:17 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md"}
+20:03:32 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"}
+20:03:48 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_451.md"}
+20:04:03 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_703.md"}
+20:04:17 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_250.md"}
+20:04:33 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_34.md"}
+20:05:19 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_1408.md"}
+20:06:19 [register] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/catalogue/"}

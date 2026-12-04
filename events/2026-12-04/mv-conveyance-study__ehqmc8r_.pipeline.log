@@ -1,0 +1,5 @@
+20:05:18 tools: drawkit installed
+20:05:18 contract: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip'] includes {'/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip': ['conveyance_study_report.md', 'conveyance_study.xlsx']}
+20:05:19 skeleton: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md (title)', '/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx (sheets)']
+20:05:20 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+20:05:20 recon: start, 17 min
