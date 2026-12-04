@@ -7,3 +7,9 @@
 20:01:05 deliverables: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv', '/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv', '/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json', '/filesystem/field_eng__constructability_4d__blind/output
 20:01:05 register: ['/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
 20:01:05 register: start, 12 min
+20:12:40 register: done (0 chars)
+20:12:40 register: incomplete (the register file(s) /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv do not exist yet), resuming
+20:12:40 register+1: same conversation, 4 min
+20:17:08 register+1: done (1680 chars)
+20:17:09 packed 1 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+20:17:09 facts: start, 9 min

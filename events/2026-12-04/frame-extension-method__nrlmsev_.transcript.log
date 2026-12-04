@@ -33,3 +33,8 @@
 20:09:37 [register] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/programme/"}
 20:10:24 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/precedence_index.csv"}
 20:10:40 [register] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/model/"}
+20:14:54 [register] CALLS bash: {"command": "mkdir -p /filesystem/field_eng__constructability_4d__blind/output"}
+20:15:35 [register] CALLS write_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv", "content": "requirement,document,clause,value,unit,items_bound\nProgramme completion deadline,TWP-09_temporary_works_procedure.md,3.3,250,days,All zone-lifts\nActivity durations fixed to issued values,TWP-09_temporary_works_procedure.md,3.2,per activity_list.csv,days,All activities\nFinish_day equals start
+20:16:07 [register] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
+20:16:22 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
+20:17:11 [facts] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.md\" -o -name \"*.csv\" -o -name \"*.json\" | head -50"}
