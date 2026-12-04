@@ -17,3 +17,7 @@
 19:49:59 [recon] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/model/"}
 19:51:41 [recon] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"}
 19:54:36 [recon] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+19:57:48 [recon] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv | head -30"}
+19:58:34 [recon] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+20:01:18 [register] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.md\" | head -20"}
+20:01:32 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"}
