@@ -1,0 +1,27 @@
+pandas: 43 errors in 19 trajectories
+sympy: 0 errors in 0 trajectories
+fpdf: 0 errors in 0 trajectories
+formulas: 0 errors in 0 trajectories
+scipy: 11 errors in 3 trajectories
+numpy: 0 errors in 0 trajectories
+trajectories total: 68
+--- other import errors (top 10)
+     43 No module named 'pandas'
+     39 No module named 'PIL'
+     19 No module named 'pdfplumber'
+     16 No module named 'ifcopenshell'
+     12 No module named 'ezdxf'
+     11 No module named 'scipy'
+     10 No module named 'cv2'
+      6 No module named 'matplotlib'
+      4 No module named 'png'
+      4 No module named 'PyPDF2'
+--- AttributeError / API misuse (top 8)
+     57 AttributeError: 'Text' object has no attribute 'text'
+     10 AttributeError: Invalid DXF attribute 
+      8 AttributeError: 'Layer' object has no attribute 'name'. Did you mean: 'rename'?
+      6 AttributeError: entity instance of type 'IFC4.IfcExtrudedAreaSolid' has no attribute 'ProfileDef'
+      6 AttributeError: 'NoneType' object has no attribute 'Representations'
+      4 AttributeError: entity instance of type 'IFC4.IfcRelContainedInSpatialStructure' has no attribute 'Relatin
+      4 AttributeError: entity instance of type 'IFC4.IfcPropertySet' has no attribute 'ObjectType'
+      4 AttributeError: entity instance of type 'IFC4.IfcAxis2Placement3D' has no attribute 'RelativePlacement'
