@@ -7,3 +7,6 @@
 20:12:45 register: done (0 chars)
 20:12:46 packed 1 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 20:12:46 facts: start, 10 min
+20:21:40 facts: done (0 chars)
+20:21:41 facts: incomplete (/tmp/ple_work/facts.json), resuming
+20:21:41 facts+1: same conversation, 4 min

@@ -3,3 +3,12 @@
 20:05:19 skeleton: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json (empty)', '/filesystem/field_eng__co
 20:05:19 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 20:05:20 recon: start, 17 min
+20:20:23 recon: done (66 chars)
+20:20:23 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+20:20:23 recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+20:20:24 recon+1: same conversation, 4 min
+20:21:11 recon+1: done (8091 chars)
+20:21:11 deliverables: ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']
+20:21:12 skeleton: []
+20:21:12 register: ['/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
+20:21:12 register: start, 16 min
