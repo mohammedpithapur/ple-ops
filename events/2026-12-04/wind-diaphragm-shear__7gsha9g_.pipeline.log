@@ -1,0 +1,5 @@
+19:51:22 tools: drawkit installed
+19:51:22 contract: ['/filesystem/output/submission.zip'] includes {'/filesystem/output/submission.zip': ['lateral_schedule.xlsx', 'diaphragm_plan.dxf', 'constraint_register.xlsx', 'calculations.pdf', 'design_basis.md']}
+19:51:24 skeleton: ['/filesystem/output/lateral_schedule.xlsx (sheets)', '/filesystem/output/diaphragm_plan.dxf (empty drawing)', '/filesystem/output/constraint_register.xlsx (sheets)', '/filesystem/output/design_basis.md (title)']
+19:51:24 packed 4 file(s) into /filesystem/output/submission.zip
+19:51:24 recon: start, 17 min

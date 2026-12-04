@@ -1,0 +1,5 @@
+19:51:21 tools: drawkit installed
+19:51:22 contract: ['/filesystem/output/submission.zip'] includes {'/filesystem/output/submission.zip': ['construction_sequence.csv', 'stability_check.csv', 'occupancy_report.csv', 'temporary_works.json', 'constraint_register.csv', 'method_note.md']}
+19:51:22 skeleton: ['/filesystem/output/construction_sequence.csv (header)', '/filesystem/output/stability_check.csv (header)', '/filesystem/output/occupancy_report.csv (header)', '/filesystem/output/temporary_works.json (empty)', '/filesystem/output/constraint_register.csv (header)', '/filesystem/output/method_note.md (title)']
+19:51:23 packed 6 file(s) into /filesystem/output/submission.zip
+19:51:23 recon: start, 17 min

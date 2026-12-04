@@ -1,0 +1,5 @@
+19:51:21 tools: drawkit installed
+19:51:22 contract: ['/filesystem/output/submission.zip'] includes {'/filesystem/output/submission.zip': ['conveyance_study_report.md', 'conveyance_study.xlsx']}
+19:51:23 skeleton: ['/filesystem/output/conveyance_study_report.md (title)', '/filesystem/output/conveyance_study.xlsx (sheets)']
+19:51:24 packed 2 file(s) into /filesystem/output/submission.zip
+19:51:24 recon: start, 17 min
