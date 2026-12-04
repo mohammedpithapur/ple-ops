@@ -50,3 +50,6 @@
 21:31:09 scribe:lateral_schedule.xlsx+1: same conversation, 4 min
 21:35:50 scribe:lateral_schedule.xlsx+1: done (0 chars)
 21:35:51 write-now: start, 10 min
+21:43:35 write-now: done (2616 chars)
+21:43:37 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+21:43:37 write-now+1: same conversation, 4 min
