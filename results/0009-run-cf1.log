@@ -1,0 +1,38 @@
++ git -C /home/ple/ple-harness pull -q
++ git -C /home/ple/ple-harness log --oneline -1
+a3e1626 Contract first: compile the deliverables from the instruction by code, write a starting file for each (template, sheets, headers) and pack the zip before the first model call; untouched starting files count as missing everywhere and are flagged by the gate
++ cd /home/ple/ple-harness
++ /home/ple/ple-harness/.venv/bin/python -m pytest -q tests
++ tail -2
+/home/ple/ple-ops/jobs/0009-run-cf1.sh: line 5: /home/ple/ple-harness/.venv/bin/python: No such file or directory
++ MIN_INTERVAL=12
++ bash /home/ple/ple-harness/dev/make_dev_entry.sh /home/ple/ple-dev-cf '' pipeline 7200
+DEV-ENTRY-READY at /home/ple/ple-dev-cf (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 7200)
++ grep -E 'PLE_BUDGET|MIN_INTERVAL|model_api' /home/ple/ple-dev-cf/submission.yaml
+model_api: openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b
+  MODEL_MIN_INTERVAL_SEC: "12"
+  PLE_BUDGET_SEC: "7200"
++ tmux ls
+ple: 1 windows (created Thu Dec  3 18:06:07 2026)
+ultra: 1 windows (created Fri Dec  4 16:26:01 2026)
++ docker network prune -f
+++ docker network ls -q
+++ wc -l
++ echo 'networks: 8'
+networks: 8
++ tmux kill-session -t cf1
++ tmux new-session -d -s cf1 'cd ~/ple && source ~/.local/bin/env && uv run python eval/run.py ~/ple-dev-cf --env-file ~/secrets/local.env --trials 3 --tasks wind-diaphragm-shear,mv-conveyance-study,frame-extension-method,lv-cable-sizing,fire-test-validation-memo > ~/cf1.log 2>&1'
++ sleep 120
++ tail -5 /home/ple/cf1.log
++ cut -c1-200
+note: model_api openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+attempt 1: 5 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261204-195054/attempt1/harbor.log (tail -f it to follow)
++ grep env-main
++ docker ps --format '{{.Names}} {{.RunningFor}}'
+frame-extension-method__nnvljja__env-main-1 18 seconds ago
+wind-diaphragm-shear__7gsha9g__env-main-1 18 seconds ago
+mv-conveyance-study__ea9uyy6__env-main-1 18 seconds ago
+frame-extension-method__nrlmsev__env-main-1 10 minutes ago
+wind-diaphragm-shear__9esbugj__env-main-1 10 minutes ago
