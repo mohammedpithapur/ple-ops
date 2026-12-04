@@ -1,0 +1,29 @@
+count: 13
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/emergency-spillway-check/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/emergency-spillway-check/tests/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/fire-test-validation-memo/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/fire-test-validation-memo/tests/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/foundation-strategy/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/heat-rejection-life-cycle-cost/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/lv-cable-sizing/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/mv-conveyance-study/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/wind-diaphragm-shear/instruction.md
+/home/ple/.cache/uv/archive-v0/M1nkOfhtxaVoukF3/harbor/cli/template-adapter/task-template/instruction.md
+/home/ple/.cache/uv/archive-v0/M1nkOfhtxaVoukF3/harbor/cli/template-task/instruction.md
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+data-hall-mep-routing.md
+emergency-spillway-check.md
+fire-test-validation-memo.md
+foundation-strategy.md
+frame-extension-method.md
+heat-rejection-life-cycle-cost.md
+lv-cable-sizing.md
+mv-conveyance-study.md
+task-template.md
+template-task.md
+tests.md
+wind-diaphragm-shear.md
+120K	specs
