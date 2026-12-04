@@ -55,33 +55,37 @@ def kind_of(call):
 def analyse(transcript, pipeline, outputs, idle_min):
     turns = [l for l in transcript.splitlines() if l.strip()]
     kinds = Counter(); flags = []; streak = 0; worst = 0; empties = 0; max_empty = 0
-    recent_calls = []; first_write = None
+    recent_calls = []; first_write = None; phase_turns = 0
     for i, line in enumerate(turns):
+        label = (re.search(r"\[([^\]]+)\]", line) or [None, ""])[1]
+        survey = label.split(":")[0] in ("recon", "register", "facts")  # reading is their job
+        if not survey:
+            phase_turns += 1
         if "(empty turn)" in line:
             empties += 1; max_empty = max(max_empty, empties)
         else:
             empties = 0
         for call in re.findall(r"CALLS (.*?)(?= \|\| |$)", line):
             k = kind_of(call); kinds[k] += 1
-            recent_calls.append(call[:160])
+            recent_calls.append(call)
             if k == "write":
                 streak = 0
                 if first_write is None:
                     first_write = i + 1
-            elif k == "read":
+            elif k == "read" and not survey:
                 streak += 1; worst = max(worst, streak)
     if streak >= 20:
         flags.append(f"READING-PARALYSIS: {streak} reads since the last write")
     elif worst >= 30:
         flags.append(f"long read streak earlier ({worst})")
-    if first_write is None and len(turns) >= 15:
-        flags.append(f"NO WRITE YET after {len(turns)} turns")
+    if first_write is None and phase_turns >= 15:
+        flags.append(f"NO WRITE YET after {phase_turns} turns outside recon")
     if max_empty >= 3:
         flags.append(f"EMPTY TURNS: {max_empty} in a row")
     tail = recent_calls[-12:]
     rep = Counter(tail).most_common(1)
     if rep and rep[0][1] >= 3:
-        flags.append(f"LOOP: same call x{rep[0][1]} in last 12: {rep[0][0][:100]}")
+        flags.append(f"LOOP: identical call x{rep[0][1]} in last 12: {rep[0][0][-140:]}")
     errs = [l for l in pipeline.splitlines() if re.search(r"error|fail|429|timed out|timeout|defect|missing|gate", l, re.I)]
     if any("429" in l for l in errs[-10:]):
         flags.append("RATE-LIMITED recently")
