@@ -1,0 +1,24 @@
+top keys: ['schema_version', 'session_id', 'agent', 'steps', 'notes', 'final_metrics'] steps: 475
+sources: {'user': 1, 'agent': 474}
+agent steps (has_text, has_calls, has_reasoning): {(False, True, False): 473, (True, False, False): 1}
+--- super still running?
+ple: 1 windows (created Thu Dec  3 18:06:07 2026)
+super: 1 windows (created Fri Dec  4 16:25:41 2026)
+ultra: 1 windows (created Fri Dec  4 16:26:01 2026)
+ultra2: 1 windows (created Fri Dec  4 17:42:08 2026)
+rubric and checks-judge tasks are judged by moonshotai/kimi-k3.1-pro at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+attempt 1: 5 task(s), 5 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261204-162710/attempt1/harbor.log (tail -f it to follow)
+Inspect results by running `harbor view 
+/home/ple/ple/runs/verify-gated-engineer-20261204-162710/attempt1/jobs`
+Share results by running `harbor upload 
+/home/ple/ple/runs/verify-gated-engineer-20261204-162710/attempt1/jobs/dev`
+
+fire-test-validation-memo__7zslnhf__verifier__trial-main-1 22 minutes ago
+fire-test-validation-memo__7zslnhf__verifier__trial-harbor-docker-egress-control-sidecar-1
+fire-test-validation-memo__b9vfiu7__verifier__trial-main-1 25 minutes ago
+fire-test-validation-memo__b9vfiu7__verifier__trial-harbor-docker-egress-control-sidecar-1
+plebench-serve-d363aed68822 2 hours ago
+plebench-egress-d363aed68822 2 hours ago
+wind-diaphragm-shear__ggplgqa__env-main-1 2 hours ago
+wind-diaphragm-shear__ggplgqa__env-harbor-docker-egress-control-sidecar-1 2 hours ago
