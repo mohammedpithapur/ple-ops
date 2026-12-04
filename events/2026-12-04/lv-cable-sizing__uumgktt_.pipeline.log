@@ -29,3 +29,8 @@
 22:48:56 scribe:wire_schedule.csv+1: same conversation, 4 min
 22:53:37 scribe:wire_schedule.csv+1: done (0 chars)
 22:53:38 package:E-621_wire_schedule.dxf: start, 3 min
+22:56:50 package:E-621_wire_schedule.dxf: done (4257 chars)
+22:56:51 package:E-621_wire_schedule.dxf: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf is still the empty starting file: fill it with the real content), resuming
+22:56:51 package:E-621_wire_schedule.dxf+1: same conversation, 4 min
+23:00:47 package:E-621_wire_schedule.dxf+1: done (3865 chars)
+23:00:47 package:calc_book.xlsx: start, 2 min
