@@ -1,0 +1,66 @@
+grep: /home/ple/cf1.log: binary file matches
+##### cf1 
+grep: /home/ple/cf1.log: binary file matches
+-- *__*: no metrics yet
+##### ultra /home/ple/ple/runs/verify-gated-engineer-20261204-162900
+
+artifacts: 4 task(s) in /home/ple/ple/runs/verify-gated-engineer-20261204-162900/artifacts
+artifacts/: 4 of 29 dev tasks usable, 1 empty, 24 missing
+commit them with the harness, though lv-cable-sizing would count 0 on the server (see above): git -C /home/ple/ple-dev-strong add -A && git -C /home/ple/ple-dev-strong commit -m 'dev artifacts'
+
+### verify-gated-engineer-20261204-162900  model=openai-compatible/nvidia/nemotron-3-ultra-550b-a55b  judge=moonshotai/kimi-k3.1-pro  mean=0.03294
+wind-diaphragm-shear                 score=0.000 ok                              113.6 min  in= 5,147,284 out=   63,555  ~$0.486
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 17 min
+    [pipeline] recon: done (13717 chars)
+    [pipeline] deliverables: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']
+    [pipeline] register: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx']
+    [pipeline] register: start, 15 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] register: done (0 chars)
+    [pipeline] packed 1 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+    [pipeline] facts: start, 10 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 5s
+    [pipeline] facts: done (0 chars)
+    [pipeline] facts: incomplete (/tmp/ple_work/facts.json), resuming
+    [pipeline] facts+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 5s
+    [pipeline] facts+1: done (0 chars)
+    [pipeline] package:lateral_schedule.xlsx: start, 6 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:lateral_schedule.xlsx: done (0 chars)
+    [pipeline] package:lateral_schedule.xlsx: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx does no
+    [pipeline] package:lateral_schedule.xlsx+1: same conversation, 4 min
+    [pipeline] package:lateral_schedule.xlsx+1: done (0 chars)
+    [pipeline] package:diaphragm_plan.dxf: start, 5 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:diaphragm_plan.dxf: done (0 chars)
+    [pipeline] package:diaphragm_plan.dxf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf does not exis
+    [pipeline] package:diaphragm_plan.dxf+1: same conversation, 4 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 5s
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:diaphragm_plan.dxf+1: done (0 chars)
+    [pipeline] package:calculations.pdf: start, 3 min
+    model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+    [pipeline] package:calculations.pdf: done (0 chars)
+    [pipeline] package:calculations.pdf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf does not exist ye
+    [pipeline] package:calculations.pdf+1: same conversation, 4 min
+    [pipeline] package:calculations.pdf+1: done (0 chars)
+cut: write error: Broken pipe
+-- fire-test-validation-memo__ByqicnU: no metrics yet
+-- frame-extension-method__VTFGwwi: no metrics yet
+-- lv-cable-sizing__YYiv5RJ: no metrics yet
+-- mv-conveyance-study__88ifxoM:
+{"combined_score": 0.0, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.0, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.0, "register_wrong_rows": 0, "register_rows_filed": 0, "bond_rate": 0.0, "valid": 1, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.0}
+-- wind-diaphragm-shear__QUPDRtY: no metrics yet
+##### old runs list
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/
+/home/ple/ple/runs/verify-gated-engineer-20261204-162900/
+/home/ple/ple/runs/verify-gated-engineer-20261204-195054/
+/home/ple/ple/runs/verify-gated-engineer-20261204-174210/
+/home/ple/ple/runs/verify-gated-engineer-20261204-162710/
+/home/ple/ple/runs/verify-gated-engineer-20261204-105723/
+/home/ple/ple/runs/verify-gated-engineer-20261204-085304/
+/home/ple/ple/runs/verify-gated-engineer-20261204-072857/
+tail: cannot open '/home/ple/plan.log' for reading: No such file or directory
