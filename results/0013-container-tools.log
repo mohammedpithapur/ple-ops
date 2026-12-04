@@ -1,0 +1,23 @@
+container: wind-diaphragm-shear__iid7qbm__env-main-1
+/usr/local/bin/python3
+/usr/bin/pdftotext
+Python 3.12.16
+openpyxl 3.1.5
+pandas MISSING
+numpy 2.2.6
+scipy 1.15.3
+ezdxf 1.4.4
+ifcopenshell 0.8.5
+reportlab 5.0.1
+fpdf MISSING
+matplotlib 3.11.2
+docx 1.2.0
+pdfplumber 0.11.10
+pycel 1.0b30
+formulas MISSING
+shapely 2.1.2
+sympy MISSING
+1
+sh: 10: free: not found
+8589934592
+400000 100000
