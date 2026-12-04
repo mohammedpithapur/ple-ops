@@ -1,0 +1,31 @@
+ 20:23:15 up 1 day,  2:54,  2 users,  load average: 0.79, 0.91, 0.97
+4
+               total        used        free      shared  buff/cache   available
+Mem:           32087        2233         492           6       29829       29854
+/dev/root       247G   57G  191G  23% /
+plebench-serve-bc4cff04a893 cpu=3.98% mem=49.66MiB / 4GiB
+plebench-serve-24710909dd21 cpu=3.19% mem=50.02MiB / 4GiB
+plebench-serve-3c62f6f77ac8 cpu=2.95% mem=51.11MiB / 4GiB
+plebench-egress-24710909dd21 cpu=1.07% mem=21.25MiB / 256MiB
+plebench-egress-bc4cff04a893 cpu=1.28% mem=21.9MiB / 256MiB
+plebench-egress-3c62f6f77ac8 cpu=1.43% mem=21.23MiB / 256MiB
+wind-diaphragm-shear__iid7qbm__env-main-1 cpu=0.00% mem=3.668MiB / 8GiB
+frame-extension-method__7fnzugr__env-main-1 cpu=0.00% mem=1.02MiB / 8GiB
+mv-conveyance-study__ehqmc8r__env-main-1 cpu=0.00% mem=2.555MiB / 8GiB
+frame-extension-method__7fnzugr__env-harbor-docker-egress-control-sidecar-1 cpu=4.60% mem=15.54MiB / 31.34GiB
+wind-diaphragm-shear__iid7qbm__env-harbor-docker-egress-control-sidecar-1 cpu=4.54% mem=15.38MiB / 31.34GiB
+mv-conveyance-study__ehqmc8r__env-harbor-docker-egress-control-sidecar-1 cpu=4.41% mem=17.93MiB / 31.34GiB
+plebench-serve-1dd9c3d7f37a cpu=0.00% mem=49.84MiB / 4GiB
+plebench-egress-1dd9c3d7f37a cpu=0.00% mem=21MiB / 256MiB
+plebench-serve-6f804bc9ee7a cpu=0.00% mem=49.82MiB / 4GiB
+plebench-egress-6f804bc9ee7a cpu=0.00% mem=21.01MiB / 256MiB
+frame-extension-method__nrlmsev__env-main-1 cpu=0.00% mem=2.445MiB / 8GiB
+frame-extension-method__nrlmsev__env-harbor-docker-egress-control-sidecar-1 cpu=4.26% mem=15.59MiB / 31.34GiB
+wind-diaphragm-shear__9esbugj__env-main-1 cpu=0.00% mem=2.793MiB / 8GiB
+wind-diaphragm-shear__9esbugj__env-harbor-docker-egress-control-sidecar-1 cpu=4.39% mem=15.59MiB / 31.34GiB
+0.75 0.90 0.96 1/601 2174673
+0.79 0.90 0.96 1/601 2175662
+0.75 0.89 0.96 2/617 2176669
+0.78 0.89 0.96 2/601 2177564
+0.74 0.88 0.95 1/601 2178578
+0.63 0.85 0.94 1/601 2179514
