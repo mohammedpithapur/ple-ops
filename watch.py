@@ -134,7 +134,7 @@ def main():
             fh.write(body)
         with open(os.path.join(evdir, "snapshots.jsonl"), "a") as fh:
             fh.write(json.dumps({"t": stamp, "tasks": {k: {x: v[x] for x in ("turns", "kinds", "first_write_turn", "read_streak", "flags", "phase")} for k, v in summary.items()}}) + "\n")
-        sh(f"cd {REPO} && git pull -q --rebase origin main; git add events status/live.md && git commit -q -m 'watch {stamp}' && (git push -q origin HEAD:main || (git pull -q --rebase origin main && git push -q origin HEAD:main))", 120)
+        sh(f"cd {REPO} && git pull -q --rebase --autostash origin main; git add events specs status/live.md && git commit -q -m 'watch {stamp}' && (git push -q origin HEAD:main || (git pull -q --rebase --autostash origin main && git push -q origin HEAD:main))", 120)
         time.sleep(PERIOD)
 
 if __name__ == "__main__":
