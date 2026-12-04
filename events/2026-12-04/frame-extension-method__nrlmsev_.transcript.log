@@ -58,3 +58,10 @@
 20:32:01 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"}
 20:32:46 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"}
 20:33:01 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/grid_schedule.csv"}
+20:33:46 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/column_schedule.csv"}
+20:34:01 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
+20:35:50 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_grid_options.csv"}
+20:36:02 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_catalogue.csv"}
+20:36:18 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv"}
+20:36:32 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv"}
+20:37:17 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv"}

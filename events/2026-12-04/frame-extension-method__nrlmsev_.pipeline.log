@@ -18,3 +18,6 @@
 20:25:02 facts+1: same conversation, 4 min
 20:29:43 facts+1: done (123 chars)
 20:29:44 package:construction_sequence.csv: start, 4 min
+20:33:33 package:construction_sequence.csv: done (0 chars)
+20:33:34 package:construction_sequence.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv does not exist yet), resuming
+20:33:34 package:construction_sequence.csv+1: same conversation, 4 min
