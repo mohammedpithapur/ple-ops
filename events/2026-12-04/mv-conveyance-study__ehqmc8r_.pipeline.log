@@ -26,3 +26,8 @@
 21:27:08 verify0: done (4099 chars)
 21:27:09 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 21:27:09 verify0+1: same conversation, 4 min
+21:30:38 verify0+1: done (4 chars)
+21:30:39 checks: 0 FAIL
+21:30:41 defects0: PASS
+21:30:41 verification: PASS
+21:30:41 optimise: start, 18 min

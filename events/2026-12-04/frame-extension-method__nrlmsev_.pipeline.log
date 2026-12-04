@@ -55,3 +55,7 @@
 21:28:22 fix0: skipped, no time
 21:28:25 fix0: incomplete (these deliverables do not exist yet or are empty: /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv, /filesystem/field_eng__constructability_4d__blind/output/stability), resuming
 21:28:26 fix0+1: start, 4 min
+21:32:38 fix0+1: done (0 chars)
+21:32:38 verification: not passed
+21:32:39 gate: ['[MISSING] deliverable not found or empty: /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv', '[MISSING] deliverable not found or empty: /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv', '[MISSING] deliverable not found or empty: /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv', '[MISSING] deliverab
+21:32:39 gate-fix: start, 4 min
