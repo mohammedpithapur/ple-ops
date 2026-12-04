@@ -8,3 +8,6 @@
 22:08:30 skeleton: []
 22:08:30 register: ['/filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx']
 22:08:30 register: start, 16 min
+22:22:39 register: done (4239 chars)
+22:22:40 register: incomplete (the register file(s) /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+22:22:40 register+1: same conversation, 4 min
