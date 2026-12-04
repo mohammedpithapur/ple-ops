@@ -90,3 +90,9 @@
 20:51:09 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
 20:52:37 [package:temporary_works.json+1] CALLS read_file: {"path": "/tmp/ple_work/notes.md"}
 20:53:22 [package:temporary_works.json+1] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/"}
+20:54:07 [package:temporary_works.json+1] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/output/"}
+20:54:22 [package:temporary_works.json+1] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"}
+20:56:37 [package:method_note.md+1] CALLS read_file: {"path": "/tmp/ple_work/notes.md"}
+20:56:52 [package:method_note.md+1] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/output/"}
+20:57:08 [package:method_note.md+1] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"} || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && unzip -l submission.zip"}
+20:57:30 [package:method_note.md+1] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.csv\" -o -name \"*.md\" -o -name \"*.json\" | head -60"}
