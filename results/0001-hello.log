@@ -1,0 +1,16 @@
+Fri Dec  4 19:17:57 UTC 2026
+ 19:17:57 up 1 day,  1:49,  2 users,  load average: 0.35, 0.64, 0.69
+--- tmux
+ple: 1 windows (created Thu Dec  3 18:06:07 2026)
+super: 1 windows (created Fri Dec  4 16:25:41 2026)
+ultra: 1 windows (created Fri Dec  4 16:26:01 2026)
+ultra2: 1 windows (created Fri Dec  4 17:42:08 2026)
+--- task containers
+wind-diaphragm-shear__ggplgqa__env-main-1  2 hours ago
+--- harness repo
+dc0d488 Docker network pools: prune before each queued run; script to enlarge the pools
+/home/ple/ple-dev: model_api: openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b   MODEL_MIN_INTERVAL_SEC: "15"   PLE_BUDGET_SEC: "7200" 
+/home/ple/ple-dev-strong: model_api: openai-compatible/nvidia/nemotron-3-ultra-550b-a55b   MODEL_MIN_INTERVAL_SEC: "15"   PLE_BUDGET_SEC: "7200" 
+--- judge
+JUDGE_MODEL=nvidia/nemotron-3-ultra-550b-a55b
+--- docker networks: 8
