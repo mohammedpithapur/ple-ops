@@ -1,0 +1,12 @@
+2026-12-04T19:24:31Z
+ 19:24:31 up 1 day,  1:55,  2 users,  load average: 0.50, 0.66, 0.69
+--- tmux
+ple: 1 windows (created Thu Dec  3 18:06:07 2026)
+super: 1 windows (created Fri Dec  4 16:25:41 2026)
+ultra: 1 windows (created Fri Dec  4 16:26:01 2026)
+ultra2: 1 windows (created Fri Dec  4 17:42:08 2026)
+--- task containers: 1
+--- keep awake until: 1796430152
+               total        used        free      shared  buff/cache   available
+Mem:              31           1           1           0          28          29
+/dev/root       247G   56G  192G  23% /
