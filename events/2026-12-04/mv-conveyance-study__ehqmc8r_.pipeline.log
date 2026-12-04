@@ -33,3 +33,7 @@
 21:30:41 optimise: start, 18 min
 21:46:37 optimise: done (3235 chars)
 21:46:39 verify0: start, 5 min
+21:51:23 verify0: done (2359 chars)
+21:51:25 checks: 0 FAIL
+21:51:26 defects0: # Final Summary |  | ## Status | **No complete submission.zip was written this step.** The build script `/tmp/ple_work/build2.py` crashed before reaching the workbook/zip write, so `output/submission.zip` was not regenerated (an older placeholder may still exist from a prior state). Score risk: 0 if the run ends now. |  | ## Root cause (one-line bug) | In `build_takeoff()` the C05 tray/c
+21:51:26 fix0: start, 5 min
