@@ -34,3 +34,7 @@
 21:05:27 verify0: done (0 chars)
 21:05:27 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 21:05:27 verify0+1: same conversation, 4 min
+21:09:29 verify0+1: done (0 chars)
+21:09:29 checks: no checks.py
+21:09:30 defects0: [FORMAT] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip!constraint_register.xlsx could not be read: BadZipFile: File is not a zip file
+21:09:30 fix0: start, 8 min
