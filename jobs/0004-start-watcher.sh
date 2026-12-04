@@ -22,5 +22,4 @@ UNIT
 else
   tmux kill-session -t watch 2>/dev/null; tmux new -d -s watch "python3 ~/ple-ops/watch.py"; sleep 20; tmux ls
 fi
-echo "$(date -d '+8 hours' +%s)" > ~/ple-ops/KEEP_AWAKE_UNTIL
 docker ps --format '{{.Names}} {{.RunningFor}}' | grep env-main
