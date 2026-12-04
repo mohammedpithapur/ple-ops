@@ -57,3 +57,7 @@
 23:34:41 write-now: done (3429 chars)
 23:34:43 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/electrical__lv_cable_sizing), resuming
 23:34:43 write-now+1: same conversation, 4 min
+23:38:49 write-now+1: done (2481 chars)
+23:38:50 verification: not passed
+23:38:51 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!wire_schedule.csv has a header but no data rows', "[FORMAT] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'front_sheet' lacks column(s) ['unit', 'source_document', 'clause']", "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xls
+23:38:52 gate-fix: start, 10 min
