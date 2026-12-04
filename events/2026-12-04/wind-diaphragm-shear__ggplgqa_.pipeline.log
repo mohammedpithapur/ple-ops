@@ -1,0 +1,54 @@
+17:42:29 tools: drawkit installed
+17:42:29 recon: start, 17 min
+17:59:57 recon: done (9858 chars)
+17:59:57 deliverables: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']
+17:59:58 register: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx']
+17:59:58 register: start, 14 min
+18:13:12 register: done (0 chars)
+18:13:12 register: incomplete (the register file(s) /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx do not exist yet), resuming
+18:13:13 register+1: same conversation, 4 min
+18:17:12 register+1: done (0 chars)
+18:17:12 facts: start, 9 min
+18:24:31 facts: done (0 chars)
+18:24:31 facts: incomplete (/tmp/ple_work/facts.json), resuming
+18:24:32 facts+1: same conversation, 4 min
+18:29:19 facts+1: done (0 chars)
+18:29:20 package:lateral_schedule.xlsx: start, 6 min
+18:34:25 package:lateral_schedule.xlsx: done (0 chars)
+18:34:26 package:lateral_schedule.xlsx: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx does not exist yet), resuming
+18:34:26 package:lateral_schedule.xlsx+1: same conversation, 4 min
+18:38:31 package:lateral_schedule.xlsx+1: done (0 chars)
+18:38:31 package:diaphragm_plan.dxf: start, 5 min
+18:42:47 package:diaphragm_plan.dxf: done (0 chars)
+18:42:48 package:diaphragm_plan.dxf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf does not exist yet), resuming
+18:42:48 package:diaphragm_plan.dxf+1: same conversation, 4 min
+18:47:04 package:diaphragm_plan.dxf+1: done (0 chars)
+18:47:05 package:calculations.pdf: start, 3 min
+18:50:28 package:calculations.pdf: done (0 chars)
+18:50:29 package:calculations.pdf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf does not exist yet), resuming
+18:50:29 package:calculations.pdf+1: same conversation, 4 min
+18:54:37 package:calculations.pdf+1: done (0 chars)
+18:54:37 package:design_basis.md: skipped, no time
+18:54:38 package:design_basis.md: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md does not exist yet), resuming
+18:54:38 package:design_basis.md+1: start, 4 min
+18:58:42 package:design_basis.md+1: done (0 chars)
+18:58:43 write-now: start, 15 min
+19:12:02 write-now: done (0 chars)
+19:12:03 write-now: incomplete (these deliverables do not exist yet or are empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip (write its member files lateral_schedule.xlsx, diaphragm_), resuming
+19:12:03 write-now+1: same conversation, 4 min
+19:16:21 write-now+1: done (0 chars)
+19:16:22 verify0: start, 5 min
+19:21:03 verify0: done (0 chars)
+19:21:04 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+19:21:04 verify0+1: same conversation, 4 min
+19:25:07 verify0+1: done (0 chars)
+19:25:08 checks: no checks.py
+19:25:08 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+19:25:08 fix0: start, 3 min
+19:28:05 fix0: done (0 chars)
+19:28:06 fix0: incomplete (these deliverables do not exist yet or are empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip (write its member files lateral_schedule.xlsx, diaphragm_), resuming
+19:28:06 fix0+1: same conversation, 4 min
+19:32:47 fix0+1: done (0 chars)
+19:32:48 verification: not passed
+19:32:48 gate: ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']
+19:32:48 gate-fix: start, 5 min

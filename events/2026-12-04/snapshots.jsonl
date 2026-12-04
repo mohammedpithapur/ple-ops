@@ -1,0 +1,1 @@
+{"t": "2026-12-04T19:37Z", "tasks": {"wind-diaphragm-shear__ggplgqa_": {"turns": 174, "kinds": {"read": 49, "run": 114, "write": 12}, "first_write_turn": 42, "read_streak": 1, "flags": ["LOOP: same call x4 in last 12: bash: {\"command\": \"cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && pyth"], "phase": "19:32:48 gate-fix: start, 5 min"}}}
