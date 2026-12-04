@@ -28,3 +28,10 @@
 20:41:53 package:stability_check.csv+1: same conversation, 4 min
 20:46:07 package:stability_check.csv+1: done (0 chars)
 20:46:08 package:occupancy_report.csv: start, 2 min
+20:48:23 package:occupancy_report.csv: done (0 chars)
+20:48:23 package:occupancy_report.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv does not exist yet), resuming
+20:48:24 package:occupancy_report.csv+1: same conversation, 4 min
+20:52:23 package:occupancy_report.csv+1: done (0 chars)
+20:52:24 package:temporary_works.json: skipped, no time
+20:52:24 package:temporary_works.json: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json does not exist yet), resuming
+20:52:25 package:temporary_works.json+1: start, 4 min

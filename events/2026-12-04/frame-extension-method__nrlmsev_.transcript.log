@@ -83,3 +83,10 @@
 20:46:22 [package:occupancy_report.csv] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && ls -la"}
 20:46:38 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md"}
 20:47:41 [package:occupancy_report.csv] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && ls -la catalogue/ programme/ model/ site/ rules/ method_statements/"}
+20:48:36 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+20:50:23 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/storey_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"}
+20:50:38 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/precedence_index.csv"}
+20:51:00 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/slab_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv"}
+20:51:09 [package:occupancy_report.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
+20:52:37 [package:temporary_works.json+1] CALLS read_file: {"path": "/tmp/ple_work/notes.md"}
+20:53:22 [package:temporary_works.json+1] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/"}
