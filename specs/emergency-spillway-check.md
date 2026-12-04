@@ -1,0 +1,6 @@
+# /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/emergency-spillway-check/instruction.md  (3 lines)
+
+...
+Dale's comment G-4 wants freeboard dimensioning, sizing calculations and apron details for the emergency spillway on C-9. Before I put the drainage lead on it I need to know whether the spillway as drawn holds up. Work it against the improvement plans and the QA/QC checklist in Design-Drafting, the master drainage study and the storm drain worksheets in Reports-Studies, and the Phase 2 comments and the flood control district acceptance letter in Correspondence/Agency. Tell me whether we can answer G-4 with what's on the sheet today and whether the revisions trigger an amendment to the accepted master study, what the spillway detail and the basin notes have to say on the revised C-9, and where the overflow ends up once it leaves the berm. Put it in a memo to Callaway for my signature, dated 10/31/2026.
+
+Save it as /filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx. Commit to one disposition on each question rather than giving me options. Put units on every value and name the record it comes from. Do not round intermediate values. Work to professional engineering standards.

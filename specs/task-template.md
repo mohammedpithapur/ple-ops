@@ -1,2 +1,2 @@
-# /home/ple/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/cli/template-adapter/task-template/instruction.md  (1 lines)
+# /home/ple/.cache/uv/archive-v0/M1nkOfhtxaVoukF3/harbor/cli/template-adapter/task-template/instruction.md  (1 lines)
 
