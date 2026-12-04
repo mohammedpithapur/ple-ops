@@ -43,7 +43,9 @@ def kind_of(call):
     if any(w in n for w in ("bash", "shell", "exec", "run", "python", "command")):
         if WRITE_SHELL.search(a):
             return "write"
-        if READ_SHELL.search(a) and "python" not in a[:40]:
+        if re.search(r"python3?\s+-c|<<|pdfplumber|openpyxl\.load|read_csv|print\(", a):
+            return "read"  # inline analysis that writes nothing
+        if READ_SHELL.search(a):
             return "read"
         return "run"
     if any(w in n for w in READ_NAMES):
@@ -103,7 +105,7 @@ def main():
             t = task_name(name)
             pipe = sh(f"docker exec {name} sh -c 'tail -c 200000 {WORK}/pipeline.log 2>/dev/null'")
             tran = sh(f"docker exec {name} sh -c 'tail -c {CAP} {WORK}/transcript.log 2>/dev/null'")
-            outs = sh(f"docker exec {name} sh -c 'for d in /output /filesystem/output /app/output; do [ -d $d ] && find $d -maxdepth 3 -type f -printf \"%s %p\\n\"; done 2>/dev/null | head -40'")
+            outs = sh(f"docker exec {name} sh -c 'for d in /output /app/output /filesystem/*/output; do [ -d $d ] && find $d -maxdepth 3 -type f -printf \"%s %p\\n\"; done 2>/dev/null | head -40'")
             for suffix, body in (("pipeline.log", pipe), ("transcript.log", tran)):
                 with open(os.path.join(evdir, f"{t}.{suffix}"), "w") as fh:
                     fh.write(body[-CAP:])
