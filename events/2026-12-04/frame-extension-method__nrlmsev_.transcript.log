@@ -65,3 +65,14 @@
 20:36:18 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv"}
 20:36:32 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv"}
 20:37:17 [package:construction_sequence.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv"}
+20:39:05 [package:stability_check.csv] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.md\" | head -20"}
+20:39:17 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"}
+20:39:33 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md"}
+20:39:48 [package:stability_check.csv] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f \\( -name \"*.csv\" -o -name \"*.json\" -o -name \"*.ifc\" \\) | head -50"}
+20:40:04 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"}
+20:40:17 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+20:40:33 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+20:40:48 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/storey_schedule.csv"}
+20:41:02 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"}
+20:42:03 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"}
+20:42:18 [package:stability_check.csv] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
