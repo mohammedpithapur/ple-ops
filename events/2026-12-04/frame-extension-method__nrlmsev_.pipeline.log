@@ -13,3 +13,6 @@
 20:17:08 register+1: done (1680 chars)
 20:17:09 packed 1 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 20:17:09 facts: start, 9 min
+20:25:01 facts: done (123 chars)
+20:25:02 facts: incomplete (/tmp/ple_work/facts.json), resuming
+20:25:02 facts+1: same conversation, 4 min

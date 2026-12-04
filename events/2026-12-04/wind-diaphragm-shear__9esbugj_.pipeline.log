@@ -10,3 +10,5 @@
 20:21:40 facts: done (0 chars)
 20:21:41 facts: incomplete (/tmp/ple_work/facts.json), resuming
 20:21:41 facts+1: same conversation, 4 min
+20:25:40 facts+1: done (0 chars)
+20:25:41 package:lateral_schedule.xlsx: start, 6 min
