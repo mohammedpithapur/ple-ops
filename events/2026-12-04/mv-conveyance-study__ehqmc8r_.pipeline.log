@@ -23,3 +23,6 @@
 21:14:30 package:conveyance_study.xlsx+1: same conversation, 4 min
 21:18:33 package:conveyance_study.xlsx+1: done (2281 chars)
 21:18:35 verify0: start, 11 min
+21:27:08 verify0: done (4099 chars)
+21:27:09 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+21:27:09 verify0+1: same conversation, 4 min

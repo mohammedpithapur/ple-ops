@@ -37,3 +37,8 @@
 21:14:35 fix0: start, 16 min
 21:20:51 fix0: done (1904 chars)
 21:20:53 verify1: start, 8 min
+21:25:20 verify1: done (4 chars)
+21:25:21 checks: 0 FAIL
+21:25:22 defects1: PASS
+21:25:22 verification: PASS
+21:25:22 optimise: start, 21 min
