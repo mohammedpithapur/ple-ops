@@ -1,0 +1,3 @@
+19:41:32 [recon] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f | head -50"}
+19:41:43 [recon] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md"}
+19:41:59 [recon] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_parameters.csv"}
