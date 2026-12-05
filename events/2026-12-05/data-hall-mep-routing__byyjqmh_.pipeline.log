@@ -9,3 +9,6 @@
 08:59:01 build: done (3986 chars)
 08:59:09 best: 0 defect(s) after round0, snapshot kept
 08:59:09 verify0: start, 18 min
+09:14:38 verify0: done (2278 chars)
+09:14:39 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+09:14:39 verify0+1: same conversation, 4 min
