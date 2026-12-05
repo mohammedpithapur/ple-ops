@@ -5,3 +5,9 @@
 21:35:12 skeleton: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv
 21:35:12 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 21:35:13 recon: start, 26 min
+21:56:31 recon: done (18963 chars)
+21:56:31 deliverables: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']
+21:56:32 skeleton: []
+21:56:33 register: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv']
+21:59:00 reqscan: REQSCAN 600 candidates kept of 3436 found in 50 documents; 1 flagged superseded
+21:59:01 register: start, 24 min

@@ -59,3 +59,7 @@
 21:52:48 checks: 1 FAIL
 21:52:51 defects2: I did not complete my independent re-check run before the time limit, but I reviewed all governing documents and the existing deliverables thoroughly. Here is my final summary. |  | ## Deliverable state |  | All six required files exist, both loose in `output/` and as root members of `output/submission.zip` (zip rebuilt after the last register change and byte-identical to loose files): |
 21:52:51 fix2: start, 11 min
+21:58:29 fix2: done (2073 chars)
+21:58:34 verification: not passed
+21:58:38 gate: ['[HARD] checks.py: FAILS: []']
+21:58:38 gate-fix: start, 47 min
