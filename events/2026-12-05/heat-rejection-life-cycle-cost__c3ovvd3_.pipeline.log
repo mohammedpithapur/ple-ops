@@ -20,3 +20,6 @@
 22:11:08 register+1: done (1301 chars)
 22:11:09 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 22:11:10 checks-first: start, 12 min
+22:20:59 checks-first: done (3307 chars)
+22:21:00 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+22:21:00 checks-first+1: same conversation, 4 min

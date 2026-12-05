@@ -11,3 +11,7 @@
 21:56:33 register: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv']
 21:59:00 reqscan: REQSCAN 600 candidates kept of 3436 found in 50 documents; 1 flagged superseded
 21:59:01 register: start, 24 min
+22:20:49 register: done (209 chars)
+22:20:50 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+22:20:51 register: incomplete (600 of 600 candidates in /tmp/ple_work/candidates.json have no decision in /tmp/ple_work/decisions.json yet (e.g. C0001 C0002 C0003 C0004 C0005 C0006 C0007 C0008 C0009 C0010 C0011 C0012 C0013 C0014 C0), resuming
+22:20:51 register+1: same conversation, 4 min
