@@ -40,3 +40,9 @@
 08:59:37 package:calculations.pdf: skipped, no time
 08:59:38 package:calculations.pdf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf does not exist yet), resuming
 08:59:38 package:calculations.pdf+1: start, 4 min
+09:03:14 package:calculations.pdf+1: done (2154 chars)
+09:03:14 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+09:03:15 package:design_basis.md: skipped, no time
+09:03:15 package:design_basis.md: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+09:03:15 package:design_basis.md+1: start, 4 min
+09:05:55 package:design_basis.md+1: done (2097 chars)
