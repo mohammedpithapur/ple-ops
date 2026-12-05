@@ -21,3 +21,5 @@
 06:10:08 checks: 1 FAIL
 06:10:11 defects0: I have confirmed the defects. Here is my final verdict. |  | 1. [HARD] `output/submission.zip` → `conveyance_study.xlsx` → **Alternatives**: the `recommended` column (col 22) contains **no values at all** (every row reads `None`). RFP requires exactly one `Y` per item. Found: zero `Y` flags across all 34 rows; expected exactly one `Y` per item (C01–C07). Source: task.md Alternatives spec
 06:10:12 fix0: start, 19 min
+06:26:49 fix0: done (76 chars)
+06:26:51 verify1: start, 6 min
