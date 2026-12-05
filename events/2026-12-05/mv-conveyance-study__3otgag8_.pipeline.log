@@ -14,3 +14,10 @@
 05:03:09 package:conveyance_study_report.md: start, 59 min
 05:50:26 package:conveyance_study_report.md: done (1958 chars)
 05:50:28 verify0: start, 20 min
+06:08:33 verify0: done (2631 chars)
+06:08:34 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+06:08:34 verify0+1: same conversation, 4 min
+06:10:06 verify0+1: done (2671 chars)
+06:10:08 checks: 1 FAIL
+06:10:11 defects0: I have confirmed the defects. Here is my final verdict. |  | 1. [HARD] `output/submission.zip` → `conveyance_study.xlsx` → **Alternatives**: the `recommended` column (col 22) contains **no values at all** (every row reads `None`). RFP requires exactly one `Y` per item. Found: zero `Y` flags across all 34 rows; expected exactly one `Y` per item (C01–C07). Source: task.md Alternatives spec
+06:10:12 fix0: start, 19 min
