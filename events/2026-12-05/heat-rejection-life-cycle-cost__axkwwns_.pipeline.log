@@ -14,3 +14,8 @@
 07:38:55 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
 07:43:45 reqscan: REQSCAN 600 candidates kept of 8089 found in 42 documents; 5 flagged superseded
 07:43:46 register: start, 18 min
+07:59:45 register: done (5941 chars)
+07:59:46 register: incomplete (600 of 600 candidates in /tmp/ple_work/candidates.json have no decision in /tmp/ple_work/decisions.json yet (e.g. C0001 C0002 C0003 C0004 C0005 C0006 C0007 C0008 C0009 C0010 C0011 C0012 C0013 C0014 C0), resuming
+07:59:46 register+1: same conversation, 4 min
+08:03:37 register+1: done (260 chars)
+08:03:38 checks-first: start, 12 min
