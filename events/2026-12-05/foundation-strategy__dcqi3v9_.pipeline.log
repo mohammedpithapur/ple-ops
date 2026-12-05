@@ -41,3 +41,7 @@
 20:36:31 package:design_basis.md: done (160 chars)
 20:36:53 best: 3 defect(s) after round0, snapshot kept
 20:36:55 verify0: start, 18 min
+20:52:20 verify0: done (2456 chars)
+20:52:24 checks: 1 FAIL
+20:52:46 defects0: ## Summary — Final Deliverable Status |  | ### What was delivered |  | `/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip` — exists on disk, containing exactly six members at the archive root: |  | 1. `foundation_geometry.json` — Revit BIM parameter file (per `owner/AV-CR-2604_BIM_parameter_standard.md`) | 2. `ground_improvement_plan.json` — ground-improvement p
+20:52:46 fix0: start, 17 min
