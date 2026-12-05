@@ -14,3 +14,8 @@
 04:56:31 register: done (2224 chars)
 04:56:31 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 04:56:32 facts: start, 16 min
+05:10:29 facts: done (6177 chars)
+05:10:29 facts: incomplete (/tmp/ple_work/facts.json), resuming
+05:10:30 facts+1: same conversation, 4 min
+05:13:27 facts+1: done (2702 chars)
+05:13:28 package:CT_SCHEDULE_P.dxf: start, 6 min

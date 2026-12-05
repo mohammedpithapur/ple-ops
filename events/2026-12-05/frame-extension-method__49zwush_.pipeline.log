@@ -11,3 +11,9 @@
 05:01:18 register: done (4484 chars)
 05:01:18 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 05:01:19 facts: start, 15 min
+05:13:55 facts: done (2055 chars)
+05:13:55 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+05:13:56 facts: incomplete (/tmp/ple_work/facts.json), resuming
+05:13:56 facts+1: same conversation, 4 min
+05:14:23 facts+1: done (2041 chars)
+05:14:23 package:construction_sequence.csv: start, 4 min
