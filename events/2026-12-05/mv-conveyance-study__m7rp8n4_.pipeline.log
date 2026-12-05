@@ -14,3 +14,8 @@
 07:54:51 register: done (2148 chars)
 07:54:51 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 07:54:52 checks-first: start, 12 min
+08:04:40 checks-first: done (2317 chars)
+08:04:40 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+08:04:40 checks-first+1: same conversation, 4 min
+08:08:27 checks-first+1: done (238 chars)
+08:08:27 facts: start, 13 min
