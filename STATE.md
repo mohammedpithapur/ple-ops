@@ -70,3 +70,9 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - 11:55Z TONIGHT: chain3 = all29 (29 dev tasks, 9 at once, 3h cap) after full2 (~14:30Z), then Kimi 9. Code: +watchdog (PLE_WATCHDOG, 6e?) + margin flag ba26a39. ETA all29 ~02:30Z Dec 6 (8 am IST). Report ~/all29_report.txt. Not built tonight (council list): clash check (data-hall's own checks already detect clashes; fixing is the gap), traceability gate, poka-yoke.
 - 12:25Z added for all29: PLE_TRACE (gate), PLE_POKAYOKE (cbdb102 + log). After Kimi: regrep x3 register-only on mv/lv/wind (noise + offline voting test). Morning: count 'watchdog:' 'pokayoke:' 'traceability' 'THIN MARGIN' in all29 logs/transcripts to judge each mechanism; FMEA from failure types.
 - 15:00Z full2 graded mean 0.194 (full1 0.128), 8/9 scored, G=0 all. Keys: 6 in pool (user added 3). all29 spent 3 h downloading 30,530 files + building 20 new task images; tasks not started yet; disk 79% -> job 0066 prunes old build cache. ETA all29 ~04:00Z Dec 6. Event log + writeup updated.
+- 15:20Z full2 ANALYSIS (grader outputs on our submissions):
+  * p is capped by REGISTER RECALL: lv satisfies 19 families/item but only 5 'engineered' (registered); recall_hard lv 0.36, mv 0.08 (36 hard ids missing), foundation 0.55, wind 0.45; precision now ~1.0 everywhere (fix worked; we are now too strict/too few).
+  * Near-miss G: frame fails only F03 shoring 0.13, F06 scaffold 0.0, F07 platform 0.58 (rest 1.0); foundation fails F02,F05,F09,F12 per pad.
+  * wind: nearly all G/F checks fail in every scenario incl G12_DXF, G13_PDF -> systemic deliverable-content mismatch, not engineering.
+  * Most long tasks hit the 3h cap (~173 min).
+  NEXT: (1) post-build register completion (register everything the calcs check; keep precision guard), (2) hard-first fix on near-miss families, (3) read wind grader conventions for DXF/PDF/G checks (conventions only), (4) 6h test.
