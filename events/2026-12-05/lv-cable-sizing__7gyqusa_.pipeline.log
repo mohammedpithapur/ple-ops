@@ -33,3 +33,8 @@
 08:24:52 facts+1: same conversation, 4 min
 08:28:42 facts+1: done (1988 chars)
 08:28:43 package:wire_schedule.csv: start, 10 min
+08:36:45 package:wire_schedule.csv: done (3261 chars)
+08:36:46 package:E-621_wire_schedule.dxf: start, 2 min
+08:39:09 package:E-621_wire_schedule.dxf: done (3029 chars)
+08:39:09 package:E-621_wire_schedule.dxf: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf is still the empty starting file: fill it with the real content), resuming
+08:39:10 package:E-621_wire_schedule.dxf+1: same conversation, 4 min
