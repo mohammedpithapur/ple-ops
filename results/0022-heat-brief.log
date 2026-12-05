@@ -1,0 +1,35 @@
+[
+  {"path": "/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip", "format": "zip", "contents": "All deliverables below archived at the zip root (no enclosing folder).", "run": null},
+  {"path": "CT_SCHEDULE_CUP.dxf", "in": "<submission.zip>", "format": "DXF R2010", "sheets": null, "contents": "M-CTWR-SCHD cell rows CT-1..CT-n + PLANT row; M-CTWR-PLAN one closed LWPOLYLINE per cell at CUP origin; G-TBLK title block with revision."},
+  {"path": "CT_SCHEDULE_ANNEX.dxf", "in": "<submission.zip>", "format": "DXF R2010", "contents": "Same schema at ANNEX origin."},
+  {"path": "CT_SCHEDULE_LAB.dxf", "in": "<submission.zip>", "format": "DXF R2010", "contents": "Same schema at LAB origin."},
+  {"path": "CT_CALC_CUP.xlsx", "in": "<submission.zip>", "format": "xlsx", "sheets": {"DesignPoint": ["key","value"], "OffDesign": ["WetBulb_F","DryBulb_F","Hours","Load_tons","ChillersOn","CellsOn","CWFlow_gpm","AirFlowRatio","FanPLR","Range_F","CWS_F","CWR_F","ChillerkW","FankW","PumpkW","TotalkW","Makeup_gpm"], "WaterBalance": ["key","value"], "Energy": ["key","value"], "LifeCycleCost": ["key","value"]}, "contents": "Five sheets per schema; ≥40 OffDesign rows; live formulas where numeric."},
+  {"path": "CT_CALC_ANNEX.xlsx", "in": "<submission.zip>", "format": "xlsx", "contents": "Same sheets for ANNEX."},
+  {"path": "CT_CALC_LAB.xlsx", "in": "<submission.zip>", "format": "xlsx", "contents": "Same sheets for LAB."},
+  {"path": "constraint_register.csv", "in": "<submission.zip>", "format": "csv", "columns": ["id","document","clause","requirement","value","items_bound"], "contents": "All applied requirements, real document clauses only, no superseded/cancelled authority."},
+  {"path": "design_basis.md", "in": "<submission.zip>", "format": "md", "min_words": 300, "contents": "Governing docs, conflict resolutions, method per part, GOVERNING CONSTRAINT line per plant, CONFLICT 1..3 lines, margins/judgement calls."}
+]
+
+/filesystem/<submission.zip>/:
+CT_CALC_ANNEX.xlsx
+CT_CALC_CUP.xlsx
+CT_CALC_LAB.xlsx
+CT_SCHEDULE_ANNEX.dxf
+CT_SCHEDULE_CUP.dxf
+CT_SCHEDULE_LAB.dxf
+constraint_register.csv
+design_basis.md
+
+/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/:
+climate
+correspondence
+drawings
+economics
+output
+schedules
+site
+specs
+standards
+task.md
+vendor_data
+water
