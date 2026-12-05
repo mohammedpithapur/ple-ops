@@ -29,3 +29,6 @@
 22:46:37 facts+1: same conversation, 4 min
 22:50:42 facts+1: done (7702 chars)
 22:50:43 package:flush_plan.csv: start, 4 min
+22:54:51 package:flush_plan.csv: done (198 chars)
+22:54:52 package:flush_plan.csv: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv is still the empty starting file: fill it with the real content), resuming
+22:54:52 package:flush_plan.csv+1: same conversation, 4 min
