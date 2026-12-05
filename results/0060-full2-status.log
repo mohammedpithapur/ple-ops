@@ -1,0 +1,22 @@
+DEV-ENTRY-READY at /home/ple/ple-dev-probe-scan (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T09:04:54Z probe scan start
+2026-12-05T10:02:12Z probe scan graded
+2026-12-05T11:38:46Z probe base re-graded
+data-hall-mep-routing__ByyjQMh running | "valid": 1.0 
+emergency-spillway-check__8vGg9HF running | 
+fire-test-validation-memo__3VvvTVj running | 
+foundation-strategy__8rCWyGj running | 
+frame-extension-method__tDnKj76 running | 
+heat-rejection-life-cycle-cost__AxkwWNS 0.17857100000000001 | "valid": 1.0 "hard_pass_rate": 0.0 
+lv-cable-sizing__7gyQusA running | 
+mv-conveyance-study__M7RP8N4 0.10860174308450173 | "mean_p": 0.28158 "hard_pass_rate": 0.0 "valid": 1 
+wind-diaphragm-shear__ekS9Pay 0.074603174603174588 | "recall_hard": 0.45454545454545453 "precision": 1.0 "mean_p": 0.1865079365079365 "valid": 1.0 
+##### base
+mv-conveyance-study: artifacts/mv-conveyance-study/files/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip <- ['conveyance_study.xlsx[register sheet]']
+foundation-strategy: artifacts/foundation-strategy/files/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip <- ['constraint_register.xlsx']
+lv-cable-sizing: artifacts/lv-cable-sizing/files/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip <- ['constraint_register.xlsx']
+mv-conveyance-study                  score=0.126 ok                                0.1 min  in=         0 out=        0  ~$0.000
+lv-cable-sizing                      score=0.121 ok                                0.1 min  in=         0 out=        0  ~$0.000
+foundation-strategy                  score=0.000 ok                                0.1 min  in=         0 out=        0  ~$0.000
+== mv-conveyance-study__x64ij7d
+"combined_score": 0.021963226785364352 "mean_p": 0.32556 "register_recall_hard": 0.1282051282051282 "register_wrong_rows": 0 "register_rows_filed": 7 
