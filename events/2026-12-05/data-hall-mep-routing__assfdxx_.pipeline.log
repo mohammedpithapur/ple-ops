@@ -23,3 +23,7 @@
 01:33:04 fix1: start, 22 min
 01:52:26 fix1: done (4412 chars)
 01:52:29 verify2: start, 7 min
+01:58:24 verify2: done (3476 chars)
+01:58:29 checks: 4 FAIL
+01:58:31 defects2: # Final Summary — Verification Step |  | ## What was delivered |  | | Deliverable | Path | Status | | |---|---|---| | | IFC4 builder script | `/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py` | Present, rewritten, self-contained (ifcopenshell 0.8.4 + numpy only), baked-in literals, no PNG/network reads at runtime, deterministic, ~0.7 s runtime, compiles cleanly | |
+01:58:31 fix2: start, 11 min
