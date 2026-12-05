@@ -14,3 +14,9 @@
 22:33:20 register: done (1857 chars)
 22:33:22 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
 22:33:24 checks-first: start, 12 min
+22:43:14 checks-first: done (3138 chars)
+22:43:19 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+22:43:19 checks-first+1: same conversation, 4 min
+22:44:56 checks-first: 49 FAIL on the skeleton, lenient: []
+22:44:56 checks-first+1: done (729 chars)
+22:44:57 facts: start, 12 min
