@@ -1,42 +1,44 @@
-# Live tasks — 2026-12-05T10:17Z
+# Live tasks — 2026-12-05T10:23Z
 
 3 task container(s) running. Finished since watcher start: mv-conveyance-study__wrofdd9_ @04:18, heat-rejection-life-cycle-cost__rkgz2x4_ @04:18, wind-diaphragm-shear__ul4crp8_ @04:18, frame-extension-method__sbzahvq_ @04:18, lv-cable-sizing__4ildq8t_ @04:18, data-hall-mep-routing__gcdj33w_ @04:18, emergency-spillway-check__3mtj7ql_ @04:39, fire-test-validation-memo__97s2q3e_ @04:54, wind-diaphragm-shear__rydue3c_ @06:37, mv-conveyance-study__3otgag8_ @07:02, data-hall-mep-routing__eucad5v_ @07:02, lv-cable-sizing__noqszh6_ @07:07, frame-extension-method__49zwush_ @07:12, heat-rejection-life-cycle-cost__cpswy9v_ @07:12, foundation-strategy__samfrpu_ @07:12, emergency-spillway-check__fncevva_ @07:33, mv-conveyance-study__uzeuedk_ @07:59, lv-cable-sizing__hip5zu9_ @07:59, foundation-strategy__3j7qvks_ @08:04, mv-conveyance-study__fzo954j_ @08:40, lv-cable-sizing__btgu7ap_ @08:45, foundation-strategy__axt2gyi_ @09:00, mv-conveyance-study__cmfvxeb_ @09:05, frame-extension-method__tdnkj76_ @09:31, lv-cable-sizing__rdmdfqj_ @09:47, foundation-strategy__8djim4o_ @09:57, mv-conveyance-study__mihtg5k_ @09:57, wind-diaphragm-shear__eks9pay_ @10:02, lv-cable-sizing__7gyqusa_ @10:07, mv-conveyance-study__m7rp8n4_ @10:07, heat-rejection-life-cycle-cost__axkwwns_ @10:07, data-hall-mep-routing__byyjqmh_ @10:07
 
-### emergency-spillway-check__8vgg9hf_  (9 minutes ago)
-- phase: 10:15:54 build: start, 101 min
-- turns 37, calls {'read': 31, 'write': 8, 'run': 8}, first write at turn 3, reads since write 8
+### emergency-spillway-check__8vgg9hf_  (14 minutes ago)
+- phase: 10:22:00 verify0: start, 42 min
+- turns 56, calls {'read': 39, 'write': 17, 'run': 14}, first write at turn 3, reads since write 5
 - outputs: none
 - recent errors:
+  - `10:22:00 best: 0 defect(s) after round0, snapshot kept`
 - last turns:
-  - `10:16:11 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nfrom docx import Document\nd = Document('/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx')\nfor i,p in enumerate(d.paragraphs):\n    if p.text.strip():\n        print(f'[{i}] {p.text}')\n\" > memo_`
-  - `10:16:18 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nfrom docx import Document\nd = Document('/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx')\nfor ti,t in enumerate(d.tables):\n    print(f'===== TABLE {ti} ({len(t.rows)}x{len(t.columns)}) =====')\n`
-  - `10:16:39 [build] CALLS bash: {"command": "cd /tmp/ple_work && grep -n -i \"spillway\\|freeboard\\|apron\\|Parcel E\\|Windmill\\|2,858\\|2,857\\|2,859\\|2,853\\|0.60\\|0.71\\|1.29\\|6.40\\|7.12\\|8.02\\|weir\\|D50\\|articulated\" improvement_plans.txt | head -60", "timeout_sec": 3`
-  - `10:16:46 [build] SAYS: C-9 and MDS values confirmed. Now let me verify the FCD letter, County comment letter G-4 text, QA/QC items, and tracker contents. || CALLS bash: {"command": "cd /tmp/ple_work && cat fcd_letter.txt", "timeout_sec": 30} || CALLS bash: {"command": "cd /tmp/pl`
-  - `10:16:49 [build] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '40,110p' ph3_first_review.txt", "timeout_sec": 30} || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/Design-Drafting/Phase 3/DSR_Ph3_QAQC_C`
-  - `10:17:48 [build] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '815,970p' improvement_plans.txt", "timeout_sec": 30} || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/Correspondence/DSR_Ph3_Resubmittal_T`
+  - `10:22:24 [verify0] SAYS: pdftotext works and confirms the C-9 values. Let me read the full C-9 sheet content (storage summary, spillway detail, basin notes, overflow destination). || CALLS bash: {"command": "cd /tmp/ple_work && sed -n '815,967p' c9_plan.txt"}`
+  - `10:22:32 [verify0] SAYS: C-9 values confirmed from the actual PDF. Now the Master Drainage Study text — Table 4-1 Rev 1, Appendix D routing values, and §7.3 amendments. || CALLS bash: {"command": "cd /tmp/ple_work && pdftotext -layout \"/filesystem/Reports-Studies/DSR_Master_Drai`
+  - `10:22:40 [verify0] SAYS: MDS confirmed. Let me view the Appendix D routing table and §7.3 in full context. || CALLS bash: {"command": "cd /tmp/ple_work && sed -n '495,572p' mds.txt && echo \"===== 7.3 =====\" && sed -n '400,430p' mds.txt && echo \"===== Table 4-1 =====\" && sed -`
+  - `10:22:46 [verify0] SAYS: MDS fully confirmed. Now the CCRFCD acceptance letter, County comment letter G-4, QA/QC checklist, resubmittal tracker, and the conflicting preliminary calc. || CALLS bash: {"command": "cd /tmp/ple_work && pdftotext -layout \"/filesystem/Correspondence/Ag`
+  - `10:22:48 [verify0] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1,90p' g4.txt"}`
+  - `10:22:55 [verify0] SAYS: County letter confirmed. Now the QA/QC checklist, resubmittal tracker, and the conflicting preliminary calc. || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/Design-Drafting/Phase 3/D`
 
-### fire-test-validation-memo__3vvvtvj_  (17 minutes ago)
+### fire-test-validation-memo__3vvvtvj_  (22 minutes ago)
 - phase: 10:06:34 register: start, 42 min
-- turns 50, calls {'write': 18, 'read': 42, 'run': 7}, first write at turn 1, reads since write 1
-- outputs: none
+- turns 64, calls {'write': 23, 'read': 50, 'run': 8}, first write at turn 1, reads since write 0
+- outputs: 13162 /app/output/CFDME-2025-041_constraint_register.csv
 - recent errors:
 - last turns:
-  - `10:14:33 [register] CALLS bash: {"command": "cd /app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Validation && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work'); from plekit import read_text\nt=read_text('RedButte_E119_test_report_20250924.pdf')\nimport re\nfor kw in [`
-  - `10:14:53 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nc=json.load(open('candidates.json'))\nprint(type(c), len(c))\nprint(json.dumps(c[0], indent=1)[:600])\nprint(json.dumps(c[-1], indent=1)[:600])\nfrom collections import Counter\nprint(Cou`
-  - `10:15:19 [register] SAYS: Structure is clear. Let me see the distinct clauses per governing document so my candidate→row mapping is exact: || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nc=json.load(open('candidates.json'))\nscope=[\n'files/Firm/QA/CFD`
-  - `10:15:41 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nc=json.load(open('candidates.json'))\nvp=[x for x in c if x['doc'].endswith('CFDME_Validation_Procedure_rev2.pdf')]\nfor x in vp: print(x['id'],'|',x['where'],'|',x['text'][:160])\n\""}`
-  - `10:16:15 [register] SAYS: VP mapping is clear except C0077 ("...shall read:"). Let me check §9 of the Validation Procedure to place C0077/C0078 correctly: || CALLS bash: {"command": "cd /app/files/Firm/QA && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work'); from plek`
-  - `10:16:48 [register] SAYS: §9 confirmed: C0077 → stamp row H17, C0078 → H18. Now the other scope documents: || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nc=json.load(open('candidates.json'))\ndef show(docfrag, n=200):\n    for x in c:\n        if docf`
+  - `10:21:09 [register] CALLS bash: {"command": "cd /app/output && python3 -c \"\nimport csv\nrows=list(csv.DictReader(open('CFDME-2025-041_constraint_register.csv')))\ncols=list(rows[0].keys())\nfor r in rows:\n    for c in cols:\n        if not r[c]: print('EMPTY', r['id'], c)\n\""`
+  - `10:21:18 [register] SAYS: H13's value was missed. Filling it and re-verifying: || CALLS bash: {"command": "cd /app/output && python3 -c \"\nimport csv, re\np='CFDME-2025-041_constraint_register.csv'\nrows=list(csv.DictReader(open(p)))\ncols=list(rows[0].keys())\nfor r in rows:\n `
+  - `10:21:35 [register] SAYS: Register is complete and verified. Now let me record the key facts (single source of truth for the memo step) and update notes: || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit imp`
+  - `10:21:43 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys, os; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import fact_set\nfacts = [\n('D','118','min','Red Butte RBFMT-25-0918 \u00a75.2 via Ironwood IWFPE-CERT-25-0374 \u00a71.3; single-point `
+  - `10:21:46 [register] CALLS bash: {"command": "cd /tmp/ple_work && cat facts.json 2>/dev/null | head -c 800; echo; python3 -c \"import json; d=json.load(open('facts.json')); print(type(d)); print(list(d.keys())[:20])\" 2>/dev/null || echo \"not json or missing\""}`
+  - `10:22:08 [register] SAYS: Facts stored (15 keys under "facts" wrapper). Now let me check python-docx and update notes: || CALLS bash: {"command": "python3 -c \"import docx; print('docx OK', docx.__version__ if hasattr(docx,'__version__') else '')\" && cd /tmp/ple_work && cat >> n`
 
-### foundation-strategy__8rcwygj_  (47 minutes ago)
+### foundation-strategy__8rcwygj_  (52 minutes ago)
 - phase: 10:16:27 register: done (2116 chars)
-- turns 190, calls {'read': 180, 'write': 36, 'run': 35}, first write at turn 3, reads since write 1
+- turns 214, calls {'read': 201, 'write': 36, 'run': 43}, first write at turn 3, reads since write 22
+- **FLAG** READING-PARALYSIS: 22 reads since the last write
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 9474 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8640 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 1117 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 21762 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 14677 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 21506 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 1721 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `10:17:20 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport docx\nd = docx.Document('project/owner/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx')\nfor i,p in enumerate(d.paragraphs):\n    t = p.text.strip()`
-  - `10:17:24 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport docx\nd = docx.Document('project/owner/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx')\nprint('NUM TABLES:', len(d.tables))\nfor ti, tb in enumerat`
-  - `10:17:33 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport docx\nd = docx.Document('project/owner/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx')\nparas = [p.text.strip() for p in d.paragraphs if p.text.str`
-  - `10:17:39 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport docx\nd = docx.Document('project/owner/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx')\nprint('n paras:', len(d.paragraphs))\nfor i,p in enumerate(`
-  - `10:17:43 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && find project -type f | sort", "timeout_sec": 30} || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && cat project/geotech/lab_summary.tx`
-  - `10:17:49 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('project/geotech/lab/AV-CR-2604_laboratory_test_summary.xlsx', data_only=True)\nprint(wb.sheetnames)\nfor ws in`
+  - `10:22:05 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport ezdxf\ndoc = ezdxf.readfile('project/structural/AV-CR-2604_column_grid.dxf')\nmsp = doc.modelspace()\nfor e in msp:\n    print(e.dxftype(), e.dxf.lay`
+  - `10:22:12 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport docx\nd = docx.Document('project/structural/AV-CR-2604_load_combination_memo.docx')\nfor i,p in enumerate(d.paragraphs):\n    t = p.text.strip()\n   `
+  - `10:22:38 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && sed -n '2830,3000p' project/criteria/ufgs033000.txt", "timeout_sec": 30}`
+  - `10:22:49 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && grep -n -i \"negligible\\|very severe\\|moderate sulfate\\|severe sulfate\\|water-soluble sulfate\" project/references/em2502.txt | head -20 && ls project/references/", "t`
+  - `10:22:55 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && sed -n '1,60p' project/references/em1905.txt && grep -n -i \"elastic settlement\\|settlement equation\\|influence factor\\|Es \" project/references/em1905.txt | head -20",`
+  - `10:22:59 [checks-first] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && sed -n '1886,1975p' project/references/em1905.txt", "timeout_sec": 30}`
