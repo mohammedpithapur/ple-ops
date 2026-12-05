@@ -13,3 +13,6 @@
 00:37:29 register+1: same conversation, 4 min
 00:41:31 register+1: done (188 chars)
 00:41:31 facts: start, 14 min
+00:53:15 facts: done (3510 chars)
+00:53:16 facts: incomplete (/tmp/ple_work/facts.json), resuming
+00:53:16 facts+1: same conversation, 4 min
