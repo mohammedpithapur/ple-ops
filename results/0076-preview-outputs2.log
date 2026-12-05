@@ -1,0 +1,78 @@
+Installed 15 packages in 767ms
+no fonts available, not even fallback fonts
+no default font found: no fonts available, not even fallback fonts
+== emergency-spillway-check
+   Memo_to_Callaway_Spillway_2026-10-31.docx 46111
+   FINAL_MESSAGE.md 5556
+   Cost Estimates/DSR_Ph3_Engineers_Estimate.xlsx 24485
+   Cost Estimates/CC_Unit_Cost_Schedule.pdf 36741
+   Reference/CC_Shade_Canopy_Guidance.pdf 9710
+   Reference/CC_Map_Amendment_and_Vacation_Procedures.pdf 18561
+   Reference/FunctionalTurf_Compliance_Bulletin.pdf 18202
+   Reference/Title/DSR_Ph3_Preliminary_Title_Report.pdf 12624
+   Health and Safety/DSR_Ph3_Grading_Permit_Application.pdf 19468
+   Health and Safety/NVR100000_General_Permit_current.pdf 30903
+   Health and Safety/NOT_NVR100000_Ph1-2.pdf 12941
+   Health and Safety/DSR_Ph3_DustControl_Permit.pdf 21261
+   Health and Safety/DSR_SWPPP_original.pdf 31376
+   Health and Safety/NOI_and_Authorization_original.pdf 15433
+   Correspondence/DSR_Ph3_Resubmittal_Tracker.xlsx 18794
+   Correspondence/DSR_Ph3_internal_design_coordination.eml 8857
+   Correspondence/Client/DSR_HOA_park_landscape_letter.pdf 7088
+   Correspondence/Client/Title_officer_map_runway.eml 2611
+   Correspondence/Client/Callaway_counsel_turf_exemption.eml 3288
+   Correspondence/Client/Nokes_redline_and_resubmit.eml 1362
+   Correspondence/Agency/SewerCapacity_Confirmation_09302025.pdf 6880
+   Correspondence/Agency/RE_DSR_tentative_map_status_thread.eml 4020
+   Correspondence/Agency/CC-PW_Ph2_Comments_1st_2nd.pdf 17175
+   Correspondence/Agency/CCFD_Ph2_Access_Approval.pdf 7369
+   Correspondence/Agency/CC-PW_1stReview_Comments_10092026.pdf 12841
+   Correspondence/Agency/TM-22-500041_DetailedTeamReview_draft_conditions.pdf 16689
+   Correspondence/Agency/DSR_ExtensionOfTime_request_and_response.pdf 9927
+   Correspondence/Agency/DSR_Ph2_Comment_Response_Matrix.xlsx 13542
+   Correspondence/Agency/FCD_MDS_Acceptance_Letter.pdf 7279
+   Correspondence/Agency/DSR_Ph3_Transmittal_Clearance_Log.xlsx 10359
+   Correspondence/Agency/CC-PW_Ph2_Acceptance_032025.pdf 10155
+   Correspondence/Agency/TM-22-500041_Conditions_of_Approval_03142022.pdf 15266
+   Correspondence/Agency/DSR_Ph2_County_Inspection_Reports.pdf 19585
+   Correspondence/Agency/WillServe_Water_07222026.pdf 7823
+   Design-Drafting/Survey/DSR_Ph3_FinalMap_FM-26-100290_checkprint.pdf 7229
+   Design-Drafting/Survey/DSR_Ph1-2_FinalMap_recorded_12232024.pdf 21044
+   Design-Drafting/Phase 2 As-Builts/DSR_Ph2_AsBuilts.pdf 14506
+   Design-Drafting/Phase 3/DSR_Ph3_QAQC_Checklist.xlsx 19804
+   Design-Drafting/Phase 3/DSR_Ph3_Street_FireAccess_Plan.pdf 11435
+   Design-Drafting/Phase 3/DSR_Ph3_Improvement_Plans_C1-C9.pdf 39270
+   Design-Drafting/Phase 3/DSR_Ph3_DryUtility_Composite.pdf 16371
+   Design-Drafting/Landscape/DSR_Ph1-2_Landscape_APPROVED_2022.pdf 20811
+   Design-Drafting/Landscape/DSR_Ph3_Landscape_L1-L4.pdf 32208
+   Design-Drafting/Landscape/DSR_Ph3_Turf_Planting_Tabulation.xlsx 15575
+   Reports-Studies/DSR_Irrigation_Demand_Worksheet.xlsx 16469
+   Reports-Studies/DSR_Master_Drainage_Study.pdf 27615
+   Reports-Studies/DSR_Ph3_Water_Budget.xlsx 14224
+   Reports-Studies/DSR_Ph3_Hydrology_Worksheet.xlsx 13246
+   Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx 21084
+   Reports-Studies/DSR_Ph3_Detention_Calc_prelim.xlsx 15958
+   Reports-Studies/DSR_Ph3_Traffic_Impact_Statement.pdf 29456
+   Reports-Studies/DSR_Geotechnical_Report.pdf 35570
+   Tenders-Contracts/DSR_CCRs_CommonArea_Exhibit.pdf 25467
+   Tenders-Contracts/DSR_Ph2_SIA_and_Bond.pdf 23706
+   Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx 44772
+   Meeting Notes/DSR_Ph2_Precon_Meeting_Notes.docx 44923
+   Meeting Notes/DSR_Ph3_PreApp_Meeting_Notes.docx 41926
+   Meeting Notes/EnterpriseTAB_Calendar_Agenda.pdf 10856
+== frame-extension-method
+   stability_check.csv 2631
+   construction_sequence.csv 22179
+   method_note.md 3804
+   temporary_works.json 53978
+   constraint_register.csv 6044
+   occupancy_report.csv 1906
+== wind-diaphragm-shear
+   constraint_register.xlsx 9076
+   lateral_schedule.xlsx 23768
+   calculations.pdf 10637
+   design_basis.md 2035
+   diaphragm_plan.dxf 41743
+rendered wind-diaphragm-shear/diaphragm_plan.dxf
+1.4M	/home/ple/ple-ops/preview/full2
+pushed
