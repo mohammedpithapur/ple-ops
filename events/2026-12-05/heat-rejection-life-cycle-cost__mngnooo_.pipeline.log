@@ -60,3 +60,5 @@
 01:37:23 package:design_basis.md: skipped, no time
 01:37:24 package:design_basis.md: incomplete (the file /filesystem/<submission.zip>/design_basis.md is still the empty starting file: fill it with the real content), resuming
 01:37:24 package:design_basis.md+1: start, 4 min
+01:41:23 package:design_basis.md+1: done (3572 chars)
+01:41:24 write-now: start, 26 min

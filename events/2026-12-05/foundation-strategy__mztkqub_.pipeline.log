@@ -54,3 +54,7 @@
 01:38:23 package:foundation_feasibility_matrix.md: skipped, no time
 01:38:23 package:foundation_feasibility_matrix.md: incomplete (the file /filesystem/.../output/foundation_feasibility_matrix.md is still the empty starting file: fill it with the real content), resuming
 01:38:23 package:foundation_feasibility_matrix.md+1: start, 4 min
+01:42:27 package:foundation_feasibility_matrix.md+1: done (2546 chars)
+01:42:27 package:design_basis.md: skipped, no time
+01:42:28 package:design_basis.md: incomplete (the file /filesystem/.../output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+01:42:28 package:design_basis.md+1: start, 4 min
