@@ -67,3 +67,6 @@
 02:04:51 write-now+1: same conversation, 4 min
 02:09:32 write-now+1: done (185 chars)
 02:09:33 verify0: start, 9 min
+02:17:09 verify0: done (3901 chars)
+02:17:10 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+02:17:10 verify0+1: same conversation, 4 min
