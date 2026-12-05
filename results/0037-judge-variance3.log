@@ -1,0 +1,31 @@
+  --artifacts SUBMISSION_DIR
+                        grade the entry's artifacts/ the way the server does:
+                        your harness does not run; rubric and checks-judge
+                        tasks still call the judge
+
+  uv run python eval/run.py <submission dir> [--tasks id,id]
+      [--env-file local.env] [--out runs/x]
+emergency-spillway-check
+fire-test-validation-memo
+manifest.json
+run 1 exit 0
+verify-gated-engineer (openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b): 0.438 over 2 task(s)
+results: /home/ple/ple/runs/jv2-1/results.json
+graded 2 of the 29 dev tasks (--tasks); the server grades all of them
+a preview: the official dev score is the server's grade of the artifacts in the commit you submit
+fire-test-validation-memo            score=0.255 ok                                0.1 min
+emergency-spillway-check             score=0.622 ok                                0.1 min
+run 2 exit 0
+verify-gated-engineer (openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b): 0.398 over 2 task(s)
+results: /home/ple/ple/runs/jv2-2/results.json
+graded 2 of the 29 dev tasks (--tasks); the server grades all of them
+a preview: the official dev score is the server's grade of the artifacts in the commit you submit
+fire-test-validation-memo            score=0.255 ok                                0.1 min
+emergency-spillway-check             score=0.541 ok                                0.1 min
+run 3 exit 0
+verify-gated-engineer (openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b): 0.405 over 2 task(s)
+results: /home/ple/ple/runs/jv2-3/results.json
+graded 2 of the 29 dev tasks (--tasks); the server grades all of them
+a preview: the official dev score is the server's grade of the artifacts in the commit you submit
+fire-test-validation-memo            score=0.269 ok                                0.1 min
+emergency-spillway-check             score=0.541 ok                                0.1 min
