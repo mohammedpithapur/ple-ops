@@ -15,3 +15,6 @@
 09:57:33 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
 10:03:36 reqscan: REQSCAN 600 candidates kept of 8396 found in 59 documents; 7 flagged superseded
 10:03:36 register: start, 15 min
+10:16:27 register: done (2116 chars)
+10:16:28 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+10:16:28 checks-first: start, 12 min
