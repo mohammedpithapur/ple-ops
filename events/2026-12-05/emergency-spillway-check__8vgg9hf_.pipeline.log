@@ -9,3 +9,20 @@
 10:21:57 build: done (6034 chars)
 10:22:00 best: 0 defect(s) after round0, snapshot kept
 10:22:00 verify0: start, 42 min
+10:28:27 verify0: done (4 chars)
+10:28:28 checks: 5 FAIL
+10:28:29 defects0: [HARD] checks.py: FAIL H5 stated 0.60 ft (basin notes) / 0.71 ft (detail callout) vs one consistent statement equal to exact 0.59 ft (Sheet C-9 Detail — Emergency Spillway vs. Basin Notes — internal conflict) | [HARD] checks.py: FAIL H8 15 ft x 20 ft, D50 = 12 in, end elev. 2,853.00 ft — unverified by calculation vs apron sizing verified by calculation per RFCD HCDDM (Sheet C-9 Detail — 
+10:28:29 fix0: start, 59 min
+10:30:48 fix0: done (5104 chars)
+10:30:51 rollback: round1 left 5 defect(s), best was 0; restored
+10:30:52 verify1: start, 38 min
+10:31:39 verify1: done (4 chars)
+10:31:40 checks: 5 FAIL
+10:31:41 defects1: [HARD] checks.py: FAIL H5 stated 0.60 ft (basin notes) / 0.71 ft (detail callout) vs one consistent statement equal to exact 0.59 ft (Sheet C-9 Detail — Emergency Spillway vs. Basin Notes — internal conflict) | [HARD] checks.py: FAIL H8 15 ft x 20 ft, D50 = 12 in, end elev. 2,853.00 ft — unverified by calculation vs apron sizing verified by calculation per RFCD HCDDM (Sheet C-9 Detail — 
+10:31:41 verify1: no progress on 5 objective failure(s), stopping
+10:31:43 rollback: verify left 5 defect(s), best was 0; restored
+10:31:43 verification: not passed
+10:31:45 gate: ['[HARD] checks.py: FAIL H5 stated 0.60 ft (basin notes) / 0.71 ft (detail callout) vs one consistent statement equal to exact 0.59 ft (Sheet C-9 Detail — Emergency Spillway vs. Basin Notes — internal conflict)', '[HARD] checks.py: FAIL H8 15 ft x 20 ft, D50 = 12 in, end elev. 2,853.00 ft — unverified by calculation vs apron sizing verified by calculation per RFCD HCDDM (Sheet C-9 Detail — E
+10:31:45 gate-fix: start, 153 min
+10:33:02 gate-fix: done (5453 chars)
+10:33:04 rollback: gate-fix left 5 defect(s), best was 0; restored
