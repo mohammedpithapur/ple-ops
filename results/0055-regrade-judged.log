@@ -1,0 +1,7 @@
+artifacts: /home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts
+### full1-judged-regrade  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.428015
+fire-test-validation-memo            score=0.288 ok                                0.1 min  in=         0 out=        0  ~$0.000
+emergency-spillway-check             score=0.568 ok                                0.1 min  in=         0 out=        0  ~$0.000
+results: /home/ple/ple/runs/full1-judged-regrade/results.json
+graded 2 of the 29 dev tasks (--tasks); the server grades all of them
+a preview: the official dev score is the server's grade of the artifacts in the commit you submit
