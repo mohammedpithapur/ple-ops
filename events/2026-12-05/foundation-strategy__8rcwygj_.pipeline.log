@@ -52,3 +52,4 @@
 11:40:33 checks: 0 FAIL
 11:40:36 defects1: [CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 3 of 26 rows break the one-requirement-per-row rule or lack a source (12%; graders score register precision): row 2: lists several values (one requirement per row); row 5: lists several values (one requirement per row); row 15: lists several values (one requirement per row) | [HARD] re
 11:40:37 fix1: start, 11 min
+11:49:28 fix1: done (126 chars)
