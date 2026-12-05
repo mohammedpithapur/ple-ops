@@ -1,23 +1,36 @@
-# Live tasks — 2026-12-05T09:57Z
+# Live tasks — 2026-12-05T10:02Z
 
-6 task container(s) running. Finished since watcher start: mv-conveyance-study__wrofdd9_ @04:18, heat-rejection-life-cycle-cost__rkgz2x4_ @04:18, wind-diaphragm-shear__ul4crp8_ @04:18, frame-extension-method__sbzahvq_ @04:18, lv-cable-sizing__4ildq8t_ @04:18, data-hall-mep-routing__gcdj33w_ @04:18, emergency-spillway-check__3mtj7ql_ @04:39, fire-test-validation-memo__97s2q3e_ @04:54, wind-diaphragm-shear__rydue3c_ @06:37, mv-conveyance-study__3otgag8_ @07:02, data-hall-mep-routing__eucad5v_ @07:02, lv-cable-sizing__noqszh6_ @07:07, frame-extension-method__49zwush_ @07:12, heat-rejection-life-cycle-cost__cpswy9v_ @07:12, foundation-strategy__samfrpu_ @07:12, emergency-spillway-check__fncevva_ @07:33, mv-conveyance-study__uzeuedk_ @07:59, lv-cable-sizing__hip5zu9_ @07:59, foundation-strategy__3j7qvks_ @08:04, mv-conveyance-study__fzo954j_ @08:40, lv-cable-sizing__btgu7ap_ @08:45, foundation-strategy__axt2gyi_ @09:00, mv-conveyance-study__cmfvxeb_ @09:05, frame-extension-method__tdnkj76_ @09:31, lv-cable-sizing__rdmdfqj_ @09:47, foundation-strategy__8djim4o_ @09:57, mv-conveyance-study__mihtg5k_ @09:57
+6 task container(s) running. Finished since watcher start: mv-conveyance-study__wrofdd9_ @04:18, heat-rejection-life-cycle-cost__rkgz2x4_ @04:18, wind-diaphragm-shear__ul4crp8_ @04:18, frame-extension-method__sbzahvq_ @04:18, lv-cable-sizing__4ildq8t_ @04:18, data-hall-mep-routing__gcdj33w_ @04:18, emergency-spillway-check__3mtj7ql_ @04:39, fire-test-validation-memo__97s2q3e_ @04:54, wind-diaphragm-shear__rydue3c_ @06:37, mv-conveyance-study__3otgag8_ @07:02, data-hall-mep-routing__eucad5v_ @07:02, lv-cable-sizing__noqszh6_ @07:07, frame-extension-method__49zwush_ @07:12, heat-rejection-life-cycle-cost__cpswy9v_ @07:12, foundation-strategy__samfrpu_ @07:12, emergency-spillway-check__fncevva_ @07:33, mv-conveyance-study__uzeuedk_ @07:59, lv-cable-sizing__hip5zu9_ @07:59, foundation-strategy__3j7qvks_ @08:04, mv-conveyance-study__fzo954j_ @08:40, lv-cable-sizing__btgu7ap_ @08:45, foundation-strategy__axt2gyi_ @09:00, mv-conveyance-study__cmfvxeb_ @09:05, frame-extension-method__tdnkj76_ @09:31, lv-cable-sizing__rdmdfqj_ @09:47, foundation-strategy__8djim4o_ @09:57, mv-conveyance-study__mihtg5k_ @09:57, wind-diaphragm-shear__eks9pay_ @10:02
 
-### foundation-strategy__8rcwygj_  (26 minutes ago)
-- phase: 09:54:55 recon+1: same conversation, 4 min
-- turns 125, calls {'read': 115, 'write': 21, 'run': 14}, first write at turn 3, reads since write 0
+### fire-test-validation-memo__3vvvtvj_  (About a minute ago)
+- phase: 10:00:54 recon: start, 26 min
+- turns 10, calls {'write': 8, 'read': 8, 'run': 2}, first write at turn 1, reads since write 0
+- outputs: none
+- recent errors:
+- last turns:
+  - `10:01:22 [recon] CALLS bash: {"command": "cd /app/files && sed -n '120,224p' /tmp/ple_work/rb_test.txt", "timeout_sec": 30}`
+  - `10:01:30 [recon] SAYS: Now let me read the Ironwood certification memo and the firm's validation procedure. || CALLS bash: {"command": "cd /app/files && pdftotext -layout \"Projects/CFDME-2025-041_Ocotillo_WUI/Validation/Ironwood_certification_memo_20250929.pdf\" /tmp/ple_work/ir`
+  - `10:01:35 [recon] SAYS: Let me read the rest of the validation procedure and the Phase 1 report and scoping memo. || CALLS bash: {"command": "cd /app/files && sed -n '150,192p' /tmp/ple_work/valproc.txt", "timeout_sec": 30} || CALLS bash: {"command": "cd /app/files && pandoc -t pl`
+  - `10:01:41 [recon] CALLS bash: {"command": "cd /app/files && python3 -c \"\nimport docx\nd = docx.Document('Projects/CFDME-2025-041_Ocotillo_WUI/Reports/CFDME-2025-041_Phase1_report_revB.docx')\nfor p in d.paragraphs:\n    if p.text.strip(): print(p.text)\nprint('=== TABLES ===')\n`
+  - `10:02:22 [recon] SAYS: I have the core facts. Let me gather the remaining critical items: the peer review checklist, scoping memo, units SOP, modeling standards, deliverable manifest, and the drawing's revision content. || CALLS bash: {"command": "cd /app/files && python3 -c \"\n`
+  - `10:02:33 [recon] CALLS bash: {"command": "cd /app/files && python3 /tmp/ple_work/drawkit.py colors --merge 40 \"Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS_wall_assembly_section.png\" | head -30; echo \"=== SHAPES black ===\"; python3 /tmp/ple_work/drawkit.py shapes --color`
+
+### foundation-strategy__8rcwygj_  (32 minutes ago)
+- phase: 09:57:33 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
+- turns 126, calls {'read': 115, 'write': 21, 'run': 14}, first write at turn 3, reads since write 0
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 7755 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8640 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 1117 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 20037 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 14677 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 21506 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 1721 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `09:56:24 [recon] CALLS bash: {"command": "cd /tmp/ple_work && sed -i \"s/P={d\\['P'\\]:.2f} kip/P={d.get('P',0):.2f} kip/\" build2.py && python3 build2.py 2>&1 | tail -6 && ls -la /filesystem/dc_structural__foundation_strategy__blind/output/"}`
   - `09:56:31 [recon] CALLS bash: {"command": "cd /tmp/ple_work && python3 - << 'PYEOF'\ns=open('build2.py').read()\nold='lines.append(f\"- Sliding FS={d[\\'slid_fs\\']:.2f} (req 1.5)  Overturning FS={d[\\'ot_fs\\']:.2f} (req 1.5)  Uplift FS={d[\\'upl_fs\\']:.2f} (req 1.5)  Eccentrici`
   - `09:56:37 [recon] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/output && python3 - << 'PYEOF'\nimport zipfile, json, openpyxl\nz=zipfile.ZipFile(\"submission.zip\")\nprint(\"members:\", z.namelist())\nprint(\"size:\", __import__('os').path.gets`
   - `09:56:43 [recon] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/output && python3 - << 'PYEOF'\nimport zipfile, json, openpyxl, io\nz=zipfile.ZipFile(\"submission.zip\")\nwb=openpyxl.load_workbook(io.BytesIO(z.read(\"foundation_schedule.xlsx\"))`
   - `09:56:57 [recon] CALLS bash: {"command": "cd /tmp/ple_work && python3 - << 'PYEOF'\n# Fix design_basis.md: move fenced json block to the very top\nimport json, re\np=\"/filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md\"\ns=open(p).read()\n# extract exis`
   - `09:57:01 [recon] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/output && rm -f submission.zip && python3 - << 'PYEOF'\nimport zipfile, os\nZIP=\"submission.zip\"\nfiles=[\"foundation_geometry.json\",\"ground_improvement_plan.json\",\"foundation`
+  - `09:57:31 [recon] SAYS: ## Submittal specification (verbatim) Deliverable: a single file `output/submission.zip` at `/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip` containing exactly six files at the archive root: 1. `foundation_geometry.json` — Revit`
 
 ### lv-cable-sizing__7gyqusa_  (3 hours ago)
 - phase: 09:51:15 gate-fix: start, 18 min
-- turns 518, calls {'read': 375, 'run': 92, 'write': 159}, first write at turn 64, reads since write 1
+- turns 525, calls {'read': 381, 'run': 93, 'write': 160}, first write at turn 64, reads since write 5
 - **FLAG** long read streak earlier (36)
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 39072 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 5890 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 54123 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 15267 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 7023 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 10004 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
@@ -28,16 +41,16 @@
   - `09:51:15 gate: ["[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'front_sheet' has a header but no data rows", "[MISSING] /filesystem/electrical__lv`
   - `09:51:15 gate-fix: start, 18 min`
 - last turns:
-  - `09:56:01 [gate-fix] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && pdftotext site/GEO-4210-T_thermal_resistivity_report.pdf - 2>/dev/null | grep -A5 -i \"ground temperature\\|earth ambient\" | head; echo \"===G-001===\"; pdftotext drawings/G`
-  - `09:56:07 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nt=read_text('/filesystem/electrical__lv_cable_sizing__blind/project/drawings/G-001_code_of_record_and_general_notes.dxf')\`
-  - `09:56:18 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nt=read_text('/filesystem/electrical__lv_cable_sizing__blind/project/vendor/Cascadia_Wire_engineering_data_2026.pdf')\ni=t.`
-  - `09:56:23 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nt=read_text('/filesystem/electrical__lv_cable_sizing__blind/project/vendor/Cascadia_Wire_engineering_data_2026.pdf')\ni=t.`
-  - `09:56:31 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nt=read_text('/filesystem/electrical__lv_cable_sizing__blind/project/vendor/Cascadia_Wire_engineering_data_2026.pdf')\ni=t.`
-  - `09:56:38 [gate-fix] SAYS: Now let me read EDS-26 Rev 4 fully — it carries most governing clauses. || CALLS bash: {"command": "cd /tmp/ple_work && cat eds4.txt"}`
+  - `09:58:57 [gate-fix] SAYS: Now I have the full schedule. Critical corrections needed: design currents per EDS §2.1 (device floor for feeders/branches), EGC per 250.122, raceway ref sizes per §4.4, max 5 sizes >#1. Let me check UFC VD text, conduit prices, and drawings. || CALLS ba`
+  - `09:59:07 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1525,1620p' ufc3501.txt"}`
+  - `10:00:43 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && head -80 vendor_data.txt && echo \"===PROCUREMENT===\" && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('/filesystem/electrical__lv_cable_sizing__blind/project/procurement/P-4210_unit_price_book_2026.xls`
+  - `10:01:24 [gate-fix] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/vendor && cat Cascadia_Wire_price_list_2026.csv"}`
+  - `10:01:58 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport ezdxf, math, glob, os\nD='/filesystem/electrical__lv_cable_sizing__blind/project/drawings'\nfor f in sorted(glob.glob(D+'/E-6*.dxf')):\n    d=ezdxf.readfile(f)\n    tot={}\n    for e in d.model`
+  - `10:02:09 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nfor f in ['/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-618_riser_diagram.dxf','/filesystem/electrica`
 
 ### mv-conveyance-study__m7rp8n4_  (3 hours ago)
 - phase: 09:37:54 gate-fix: start, 31 min
-- turns 394, calls {'write': 117, 'read': 336, 'run': 47}, first write at turn 1, reads since write 3
+- turns 397, calls {'write': 118, 'read': 337, 'run': 47}, first write at turn 1, reads since write 0
 - **FLAG** long read streak earlier (42)
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 15251 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 35418 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 39155 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
@@ -48,37 +61,18 @@
   - `09:37:54 gate: ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[`
   - `09:37:54 gate-fix: start, 31 min`
 - last turns:
-  - `09:52:17 [gate-fix] SAYS: All quotes captured. Now the government estimate template, ampacity Air ratings, inside wireman rates, and UFGS cover clauses. || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 -c \"\nimport ope`
-  - `09:52:32 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('40_electrical_data/cable/TD-15AL-133_Ampacity_Tables.xlsx', data_only=True)\nfor sn in ['Earth_Ambie`
-  - `09:53:47 [gate-fix] SAYS: I have nearly everything. Let me read the tree survey, SUE survey, and transmittal body — then build. || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && cat 20_drawings/site/TS-24-0117_Arborist_Tree_Surv`
   - `09:54:34 [gate-fix] SAYS: All site data gathered. Let me check E-101 room polygons (SCIF keep-out for C05 routing) and A-501 ceiling schedule. || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 << 'EOF'\ndef parse_dxf(pat`
   - `09:56:25 [gate-fix] SAYS: I now have all governing data. Let me review checks.py in detail (especially H3's loaded-rate formula vs RFP 3.2) before building. || CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"H3\\|H4\\|H21\\|H24\\|H25\\|S1\\|def check\" checks.py | head -40`
   - `09:56:54 [gate-fix] SAYS: H3 only requires a formula — good. Now let me read the template workbook structure. || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 << 'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('temp`
-
-### wind-diaphragm-shear__eks9pay_  (3 hours ago)
-- phase: 09:52:27 gate-fix: start, 17 min
-- turns 525, calls {'read': 401, 'write': 188, 'run': 45}, first write at turn 11, reads since write 1
-- outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep; 9076 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx; 46532 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip; 23768 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx; 10637 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf; 2035 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md; 41743 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf
-- recent errors:
-  - `09:33:07 best: 74 defect(s) after round0, snapshot kept`
-  - `09:40:35 checks: 63 FAIL`
-  - `09:40:39 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip | **STATUS: Reconnaissance complete; nothing d`
-  - `09:52:18 best: 54 defect(s) after verify, snapshot kept`
-  - `09:52:27 gate: ["[CHECK] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['Registe`
-  - `09:52:27 gate-fix: start, 17 min`
-- last turns:
-  - `09:56:10 [gate-fix] SAYS: Now run the checks to verify everything passes. || CALLS bash: {"command": "cd /tmp/ple_work && rm -f check_results.json && python3 checks.py 2>&1 | tail -60", "timeout_sec": 60}`
-  - `09:56:37 [gate-fix] SAYS: Two remaining failures: `Diaphragm` and `Chords` need combined keys in the first column (`W01-S-0.25`, `W01-C1`). Let me fix those sheets. || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport openpyxl\np='/filesystem/final_batch4__struct`
-  - `09:56:58 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && rm -f check_results.json && python3 checks.py 2>&1 | tail -25", "timeout_sec": 60}`
-  - `09:57:10 [gate-fix] SAYS: All checks pass (63 PASS, 0 FAIL). Now verify the DXF layers and design_basis.md, then create the zip. || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport ezdxf\np='/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/`
-  - `09:57:18 [gate-fix] SAYS: Everything validates. Now create `submission.zip` with exactly the five members at archive root. || CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output && rm -f submission.zip && python3 -c \"\nimport`
-  - `09:57:26 [gate-fix] SAYS: Let me do a final end-to-end validation reading directly from the zip (as the grader will). || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport zipfile, io, openpyxl, ezdxf, fitz\nzp='/filesystem/final_batch4__structural_task5_wind_diap`
+  - `10:01:19 [gate-fix] SAYS: I have all governing data. Time to build the computation script. Let me write it carefully.`
+  - `10:01:41 [gate-fix] SAYS: Let me confirm C06/C07 currents and item mapping from the settings schedule before building. || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 << 'EOF'\nimport openpyxl\nwb = openpyxl.load_workb`
+  - `10:02:33 [gate-fix] SAYS: I have all feeder settings confirmed. Now let me get CUP-1, W-3 and other terminal locations from C-101 before building. || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 << 'EOF'\ndef parse_dxf`
 
 ### heat-rejection-life-cycle-cost__axkwwns_  (3 hours ago)
 - phase: 09:49:11 gate-fix: start, 20 min
-- turns 584, calls {'read': 411, 'write': 162, 'run': 98}, first write at turn 2, reads since write 1
+- turns 589, calls {'read': 413, 'write': 165, 'run': 98}, first write at turn 2, reads since write 0
 - **FLAG** long read streak earlier (39)
-- outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 22510 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf; 14949 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_LAB.xlsx; 24200 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf; 108110 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 24176 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf; 4784 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 4931 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 7962 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md; 14803 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx; 15026 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx
+- outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 22510 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf; 15015 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_LAB.xlsx; 24201 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf; 108110 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 24176 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf; 4784 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 4931 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 7962 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md; 14865 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx; 15096 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx
 - recent errors:
   - `09:26:53 best: 22 defect(s) after round0, snapshot kept`
   - `09:36:17 checks: 16 FAIL`
@@ -87,25 +81,25 @@
   - `09:49:11 gate: ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_CALC_P.xlsx'; it holds: ['constraint_register.csv', 'ct_calc_ann`
   - `09:49:11 gate-fix: start, 20 min`
 - last turns:
-  - `09:55:28 [gate-fix] SAYS: Now let me look at the simulation library and current file states. || CALLS read_file: {"path": "/tmp/ple_work/sim_lib.py"}`
-  - `09:55:31 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '380,480p' sim_lib.py && echo ======BUILD_FINAL====== && cat build_final.py", "timeout_sec": 20}`
-  - `09:55:53 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && ls -la output/ 2>/dev/null; echo ---ZIP---; python3 -c \"\nimport zipfile\nz=zipfile.ZipFile('output/submission.zip')\nfor i in z.infolist(): print(i.filename, i.file_`
-  - `09:55:56 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('output/CT_CALC_CUP.xlsx')\nprint(wb.sheetnames)\nfor sh in wb.sheetnames:\n    ws=wb[sh]\n    print('==',sh,`
-  - `09:56:06 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 /tmp/ple_work/checks.py 2>&1 | tail -40; echo ===REGISTER===; cat output/constraint_register.csv", "timeout_sec": 60}`
   - `09:56:59 [gate-fix] SAYS: Most XLSX/DXF structure is good. Key defects remaining: missing XLSX header rows on 3 sheets (causing the `'value' is not in list` failures), DXF `WBDESIGN` hardcoded 75 (should be 80), register rows with multiple clauses/values, and empty `CT_CALC_P.xls`
+  - `09:59:08 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && cat > /tmp/ple_work/fix_all.py << 'EOF'\nimport os, sys, math, zipfile, shutil, csv\nimport openpyxl, ezdxf\nsys.path.insert(0, \"/tmp/ple_work\")\nfrom sim_lib import`
+  - `09:59:51 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - << 'EOF'\nimport os, sys, math\nimport openpyxl, ezdxf\nsys.path.insert(0, \"/tmp/ple_work\")\nfrom sim_lib import climate_bins, TOWERS, DRIFT\nPRJ = \"/file`
+  - `10:00:11 [gate-fix] SAYS: CUP updated fine. ANNEX Energy sheet keys may differ slightly — let me inspect. || CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 -c \"\nimport openpyxl\nfor p in ('ANNEX','LAB'):\n    wb=openpyxl.loa`
+  - `10:01:22 [gate-fix] SAYS: ANNEX and LAB already have headers and saturated-exit values from the earlier build; CUP wasn't saved (crash happened before save). Let me debug the ANNEX KeyError and then finalize all fixes idempotently. || CALLS bash: {"command": "cd /filesystem/final`
+  - `10:01:56 [gate-fix] SAYS: ANNEX's Energy sheet has no header row and is missing `AnnualChillerEnergy_kWh` (row 1 holds data). I'll rewrite all three XLSX files cleanly from their current values (recomputing any missing annual energy from the OffDesign bins), then fix the ANNEX DX`
 
 ### data-hall-mep-routing__byyjqmh_  (3 hours ago)
 - phase: 09:40:33 gate-fix: start, 29 min
-- turns 334, calls {'read': 78, 'write': 237, 'run': 29}, first write at turn 2, reads since write 0
-- outputs: 31618 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 2220 /app/files/dc_model__hall_seed000_d000__mep_routing/output/output/reconciliation.json; 131608 /app/files/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 32298 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 158920 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc; 31618 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 2220 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/output/reconciliation.json; 131608 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 32298 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 158920 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/model.ifc
+- turns 342, calls {'read': 82, 'write': 241, 'run': 30}, first write at turn 2, reads since write 3
+- outputs: 31718 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 2220 /app/files/dc_model__hall_seed000_d000__mep_routing/output/output/reconciliation.json; 131608 /app/files/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 32421 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 3844 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 158920 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model2.ifc; 158920 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc; 31718 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 2220 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/output/reconciliation.json; 131608 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 32421 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 3844 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json
 - recent errors:
   - `09:40:28 rollback: verify left 3 defect(s), best was 0; restored`
   - `09:40:33 gate: ["[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 36 IFC schema violation(s), first: On instance:\n    #2572=IfcRelDefinesByProperti`
   - `09:40:33 gate-fix: start, 29 min`
 - last turns:
-  - `09:56:48 [gate-fix] SAYS: Now update the self-check section: proper length reporting, two-pass clash detection, and a units check that works in 0.8.4. || CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000_d000__mep_routing/output/solution.py", "old_string": "def se`
-  - `09:56:55 [gate-fix] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "def seg_length(box):\n    xs0, xs1, ys0, ys1, zs0, zs1 = box\n    return max(xs1 - xs0, ys1 - ys0, zs1 - zs0)\n\ntotals = {}\ncounts = {}\nfor s in`
-  - `09:57:02 [gate-fix] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "f2 = ifcopenshell.open(out_path)\nscale = ifcopenshell.util.unit.calculate_unit_scale(f2)\nguids = Counter(e.GlobalId for e in f2 if getattr(e, \"G`
-  - `09:57:04 [gate-fix] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "if clash_count:\n    print(\"FATAL: hard clashes remain \u2014 exit nonzero\")\n    sys.exit(1)\nprint(\"All self-checks passed.\")\nsys.exit(0)", `
-  - `09:57:10 [gate-fix] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && rm -f output/model.ifc output/reconciliation.json && python3 output/solution.py output/model.ifc; echo \"EXIT=$?\""}`
-  - `09:57:21 [gate-fix] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "    y0, y1 = sorted((ry, SPINE_Y - BUS_W / 2.0))   # butt-jointed to the spine face at Y = 7620", "new_text": "    y0, y1 = sorted((ry, SPINE_Y - B`
+  - `09:58:53 [gate-fix] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && rm -f output/model.ifc output/reconciliation.json && python3 output/solution.py output/model.ifc; echo \"EXIT=$?\""}`
+  - `09:59:33 [gate-fix] SAYS: All self-checks pass. Now let me examine `checks.py` and run it, plus test fresh-directory execution and determinism. || CALLS read_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/checks.py"} || CALLS bash: {"command": "cd /app/files/`
+  - `10:00:25 [gate-fix] SAYS: Determinism differs only in hash — likely the IFC header timestamp. Let me check `checks.py` in /tmp/ple_work and whether the header timestamp can be pinned. || CALLS bash: {"command": "ls /tmp/ple_work/ && echo --- && python3 -c \"\nimport ifcopenshell\`
+  - `10:00:59 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/checks.py"}`
+  - `10:01:31 [gate-fix] SAYS: This is critical: `checks.py` parses `add_route`/`add_solid` calls from `solution.py` (superseded structure), and H12 uses `ifcopenshell.util.unit` + `project.Units` which may not exist in 0.8.4. Let me test the environment. || CALLS bash: {"command": "c`
+  - `10:01:58 [gate-fix] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && python3 -c \"\nimport ifcopenshell, ifcopenshell.util.unit as uu\nf = ifcopenshell.open('output/model.ifc')\nprint('scale:', uu.calculate_unit_scale(f))\npl = f.by_type('IfcLoca`
