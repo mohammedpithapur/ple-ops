@@ -65,3 +65,10 @@
 21:24:05 verify1: done (2803 chars)
 21:24:06 verify1: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 21:24:07 verify1+1: same conversation, 4 min
+21:28:06 verify1+1: done (6333 chars)
+21:28:07 checks: 20 FAIL
+21:28:11 defects1: Time's up — here is my final summary before I continue executing. |  | ## State of the work |  | I am in `/filesystem/dc_structural__eor_revision__blind`. I have read `task.md`, both markup logs, both checklists, the roster, the CO memo, the solicitation schedule, both index exports, the README, the rate schedule, all templates, and extracted every annotation from the current sheets (32 
+21:28:12 verify1: no progress on 23 objective failure(s), stopping
+21:28:16 verification: not passed
+21:28:20 gate: ["[CHECK] /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['constraint_register!D19']", '[CHECK] register /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx: 23 of 30 rows break the one-requirement-per-row rule or lack a source (77%; graders score register precision): row
+21:28:20 gate-fix: start, 18 min

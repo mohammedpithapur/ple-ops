@@ -21,3 +21,7 @@
 21:16:41 checks: 8 FAIL
 21:16:58 defects0: [MISSING] deliverable not found or empty: /app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json | PASS is **not** achieved. I verified the existing deliverables at `/app/files/dc_model__hall_seed005_d100__mep_routing/output/` (running `solution.py` fresh in a clean directory, parsing the IFC with ifcopenshell 0.8.4, and independently recomputing every hard number
 21:16:58 fix0: start, 10 min
+21:24:37 fix0: done (3260 chars)
+21:24:41 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed005_d100_), resuming
+21:24:41 fix0+1: same conversation, 4 min
+21:29:22 fix0+1: done (73 chars)
