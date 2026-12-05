@@ -1,0 +1,14 @@
+              [--tasks-dir DIR] [--regrade RUN_DIR] [--no-export]
+              [--artifacts SUBMISSION_DIR]
+              [submission]
+--
+  --regrade RUN_DIR     grade the tasks of a finished run (runs/<name>-<time>)
+                        whose judge grading failed again from the deliverables
+                        its harness left, and rewrite its results
+--
+1 fire-test-validation-memo            score=1.000 ok                             
+2 fire-test-validation-memo            score=1.000 ok                             
+3 fire-test-validation-memo            score=1.000 ok                             
+1 emergency-spillway-check             score=0.649 ok                             
+2 emergency-spillway-check             score=0.649 ok                             
+3 emergency-spillway-check             score=0.649 ok                             
