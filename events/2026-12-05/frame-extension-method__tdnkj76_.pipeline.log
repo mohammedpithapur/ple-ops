@@ -37,3 +37,7 @@
 08:30:24 package:method_note.md: done (2088 chars)
 08:30:31 best: 201 defect(s) after round0, snapshot kept
 08:30:33 verify0: start, 25 min
+08:46:01 verify0: done (4 chars)
+08:46:05 checks: 0 FAIL
+08:46:08 defects0: [HARD] /filesystem/field_eng__constructability_4d__blind/output/submission.zip crashes when run as the grader runs it (cd output && zip -r submission.zip <the deliverable files>), exit 2: sh: 1: Syntax error: end of file unexpected
+08:46:08 fix0: start, 29 min
