@@ -26,3 +26,4 @@
 06:41:49 verification: not passed
 06:42:04 gate: ["[HARD] checks.py: FAIL H1 hard clashes=7 (e.g. [('Pipe Segment', 'Pipe Segment'), ('Pipe Segment', 'Pipe Segment'), ('Busway Segment', 'Busway Segment'), ('Busway Segment', 'Busway Segment'), ('Busway Segment', 'Busway Segment'), ('Tray Segment', 'Tray Segment')])", '[HARD] checks.py: FAIL H8 tray-busway min vertical separation over plan-overlap = 110 mm (need >=300)']
 06:42:04 gate-fix: start, 28 min
+06:57:21 gate-fix: done (1789 chars)

@@ -49,3 +49,7 @@
 06:49:13 fix0: done (2901 chars)
 06:49:15 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
 06:49:15 fix0+1: same conversation, 4 min
+06:53:10 fix0+1: done (3507 chars)
+06:53:10 verification: not passed
+06:53:14 gate: ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lc
+06:53:14 gate-fix: start, 18 min
