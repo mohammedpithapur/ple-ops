@@ -56,3 +56,4 @@
 21:17:35 verification: not passed
 21:17:41 gate: ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 3 of 29 rows break the one-requirement-per-row rule or lack a source (10%; graders score register precision): row 2: lists several values (one requirement per row); row 14: lists several values (one requirement per row); row 18: lists several values (one requirement per row)', '[HARD] re
 21:17:41 gate-fix: start, 29 min
+21:44:42 gate-fix: done (3435 chars)
