@@ -1,0 +1,27 @@
+emergency-spillway-check: no zip under 8 MB
+/home/ple/ple-ops/jobs/0075-preview-outputs.sh: line 9: unzip: command not found
+== frame-extension-method
+data-hall-mep-routing: no zip under 8 MB
+Downloading matplotlib (9.4MiB)
+Downloading kiwisolver (1.4MiB)
+Downloading pillow (6.8MiB)
+Downloading fonttools (6.4MiB)
+Downloading numpy (15.0MiB)
+Downloading ezdxf (5.9MiB)
+ Downloaded kiwisolver
+ Downloaded ezdxf
+ Downloaded matplotlib
+ Downloaded pillow
+ Downloaded fonttools
+ Downloaded numpy
+Installed 13 packages in 654ms
+8.0K	/home/ple/ple-ops/preview/full2
+On branch main
+Your branch is up to date with 'origin/main'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	results/0075-preview-outputs.log
+	results/0075-preview-outputs.running
+
+nothing added to commit but untracked files present (use "git add" to track)
