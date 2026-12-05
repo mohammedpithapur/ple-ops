@@ -58,3 +58,6 @@
 07:27:18 [recon] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '95,150p' owner_rev4.txt", "timeout_sec": 30}
 07:27:23 [recon] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '55,95p' owner_rev4.txt", "timeout_sec": 30}
 07:27:52 [recon] SAYS: I need to re-read EDS sections 5.4–5.6 precisely — the SE-1 duct bank sizing looks tight. Let me view the exact text. || CALLS bash: {"command": "cd /tmp/ple_work && sed -n '280,335p' owner_rev4.txt", "timeout_sec": 30}
+07:28:28 [recon] SAYS: Let me re-read EDS 5.5's opening paragraphs precisely (the termination rule). || CALLS bash: {"command": "cd /tmp/ple_work && sed -n '255,290p' owner_rev4.txt", "timeout_sec": 30}
+07:28:48 [recon] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1,55p' owner_rev4.txt", "timeout_sec": 30}
+07:30:05 [recon] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport ezdxf\ndoc = ezdxf.readfile('/filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-615_site_electrical_plan.dxf')\nmsp = doc.modelspace()\nprint('layers:', [l.dxf.name for l in doc.layers])\nfor e in msp:\n    if e.dxftype() in ('LWPOLYLINE','LINE','CIRCLE'):\n        if e.dxftype()=='LWPOLYLINE':\n            pts=list(e.get_points
