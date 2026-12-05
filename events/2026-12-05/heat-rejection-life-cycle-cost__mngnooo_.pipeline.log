@@ -52,3 +52,11 @@
 01:28:37 package:CT_CALC_LAB.xlsx+1: start, 4 min
 01:33:19 package:CT_CALC_LAB.xlsx+1: done (4954 chars)
 01:33:19 package:design_basis.md: start, 2 min
+01:35:50 package:design_basis.md: done (2210 chars)
+01:35:51 package:design_basis.md: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+01:35:51 package:design_basis.md+1: same conversation, 4 min
+01:37:23 package:design_basis.md+1: done (1507 chars)
+01:37:23 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+01:37:23 package:design_basis.md: skipped, no time
+01:37:24 package:design_basis.md: incomplete (the file /filesystem/<submission.zip>/design_basis.md is still the empty starting file: fill it with the real content), resuming
+01:37:24 package:design_basis.md+1: start, 4 min
