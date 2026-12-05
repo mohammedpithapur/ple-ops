@@ -33,3 +33,9 @@
 20:10:39 package:sheet_index.csv: done (59 chars)
 20:10:42 package:sheet_index.csv: incomplete (the file /filesystem/dc_structural__eor_revision__blind/output/sheet_index.csv is still the empty starting file: fill it with the real content), resuming
 20:10:42 package:sheet_index.csv+1: same conversation, 4 min
+20:12:42 package:sheet_index.csv+1: done (1587 chars)
+20:12:43 packed 7 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
+20:12:43 package:revision_log.csv: start, 4 min
+20:16:20 package:revision_log.csv: done (158 chars)
+20:16:22 package:revision_log.csv: incomplete (the file /filesystem/dc_structural__eor_revision__blind/output/revision_log.csv is still the empty starting file: fill it with the real content), resuming
+20:16:23 package:revision_log.csv+1: same conversation, 4 min
