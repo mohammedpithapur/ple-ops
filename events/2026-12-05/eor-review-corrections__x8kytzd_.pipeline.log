@@ -18,3 +18,5 @@
 19:36:21 register: done (3133 chars)
 19:36:23 register: incomplete (the register file(s) /filesystem/dc_structural__eor_revision__blind/output/disposition_register.csv, /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx do not exist yet or ), resuming
 19:36:23 register+1: same conversation, 4 min
+19:41:04 register+1: done (126 chars)
+19:41:05 checks-first: start, 12 min
