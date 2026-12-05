@@ -1,0 +1,5 @@
+04:15:21 tools: drawkit installed
+04:15:22 contract: ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip'] includes {'/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip': ['wire_schedule.csv', 'E-621_wire_schedule.dxf', 'calc_book.xlsx', 'design_basis.md', 'constraint_register.xlsx']}
+04:15:26 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
+04:15:28 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+04:15:28 recon: start, 26 min
