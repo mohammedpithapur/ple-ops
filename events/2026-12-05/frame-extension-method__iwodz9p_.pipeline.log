@@ -13,3 +13,8 @@
 20:06:29 register: start, 32 min
 20:10:32 register: done (2420 chars)
 20:10:36 checks-first: start, 12 min
+20:20:19 checks-first: done (2156 chars)
+20:20:29 checks-first: 10 FAIL on the skeleton, lenient: ['S52-count', 'S52', 'S52-pred', 'H29', 'H26/H39', 'H2', 'H3', 'H1', 'S45', 'stability', 'S44', 'occupancy-crane', 'occupancy-laydown', 'H24', 'shoring-grid', 'H7/H8', 'H9', 'S49', 'S50', 'H10', 'H11-H14', 'H15', 'H17/H18', 'H19/H40', 'H34/H35/H36/H37', 'H27/H28', 'S47', 'register-count', 'S53', 'zip']
+20:20:30 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['S52-count', 'S52', 'S52-pred', 'H29', 'H26/H39', 'H2', 'H3', 'H1', 'S45', 'stabilit), resuming
+20:20:32 checks-first+1: same conversation, 4 min
+20:21:08 checks-first: 10 FAIL on the skeleton, lenient: ['S52-count', 'S52', 'S52-pred', 'H29', 'H26/H39', 'H2', 'H3', 'H1', 'S45', 'stability', 'S44', 'occupancy-crane', 'occupancy-laydown', 'H24', 'shoring-grid', 'H7/H8', 'H9', 'S49', 'S50', 'H10', 'H11-H14', 'H15', 'H17/H18', 'H19/H40', 'H34/H35/H36/H37', 'H27/H28', 'S47', 'register-count', 'S53', 'zip']
