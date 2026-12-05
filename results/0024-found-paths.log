@@ -1,0 +1,51 @@
+ls: cannot access '/filesystem/output': No such file or directory
+/filesystem/:
+total 24
+drwxr-xr-x 1 root root 4096 Dec  5 00:13 .
+drwxr-xr-x 1 root root 4096 Dec  4 23:50 ..
+drwxr-xr-x 3 root root 4096 Dec  5 00:13 ...
+drwxrwxr-x 1 root root 4096 Dec  5 00:24 dc_structural__foundation_strategy__blind
+total 100
+drwxrwxr-x 1 root root  4096 Dec  5 01:37 .
+drwxrwxr-x 1 root root  4096 Dec  5 00:24 ..
+-rw-rw-r-- 1 root root     0 Dec  4 10:57 .keep
+-rw-r--r-- 1 root root  7831 Dec  5 01:37 constraint_register.xlsx
+-rw-r--r-- 1 root root  5727 Dec  5 01:37 design_basis.md
+-rw-r--r-- 1 root root  5764 Dec  5 01:37 foundation_feasibility_matrix.md
+-rw-r--r-- 1 root root 21213 Dec  5 01:41 foundation_geometry.json
+-rw-r--r-- 1 root root  8512 Dec  5 01:37 foundation_schedule.xlsx
+-rw-r--r-- 1 root root   978 Dec  5 01:37 ground_improvement_plan.json
+-rw-r--r-- 1 root root 21184 Dec  5 01:37 submission.zip
+total 2920
+drwxr-xr-x 2 root root   4096 Dec  5 01:40 .
+drwxrwxrwt 1 root root   4096 Dec  5 01:37 ..
+-rw-r--r-- 1 root root  33013 Dec  5 00:38 OUT.json
+-rw-r--r-- 1 root root  13452 Dec  5 00:13 brief.md
+-rw-r--r-- 1 root root   6491 Dec  5 01:10 build_all.py
+-rw-r--r-- 1 root root  24678 Dec  5 01:36 build_final.py
+-rw-r--r-- 1 root root   5884 Dec  5 00:35 compute.py
+-rw-r--r-- 1 root root  19526 Dec  5 01:03 design.py
+-rw-r--r-- 1 root root  18103 Dec  4 23:51 drawkit.py
+-rw-r--r-- 1 root root 467889 Dec  5 00:01 em1905.txt
+-rw-r--r-- 1 root root 305266 Dec  5 00:02 em2104.txt
+-rw-r--r-- 1 root root   5163 Dec  5 00:37 fast.py
+-rw-r--r-- 1 root root   1768 Dec  5 00:40 final.py
+-rw-r--r-- 1 root root   7041 Dec  5 01:41 fix_deliverables.py
+-rw-r--r-- 1 root root   5259 Dec  5 00:50 gdr.txt
+-rw-r--r-- 1 root root 724020 Dec  5 00:03 gec13.txt
+-rw-r--r-- 1 root root   3212 Dec  4 23:54 ki.txt
+-rw-r--r-- 1 root root   2570 Dec  5 01:09 notes.md
+-rw-r--r-- 1 root root   5679 Dec  5 01:38 pipeline.log
+-rw-r--r-- 1 root root   2249 Dec  5 00:30 run_design.py
+-rw-r--r-- 1 root root   1543 Dec  5 00:13 skeleton.json
+-rw-r--r-- 1 root root   3267 Dec  5 00:13 skeleton.py
+-rw-r--r-- 1 root root 145215 Dec  5 01:41 transcript.log
+-rw-r--r-- 1 root root  71470 Dec  5 00:52 ufc.txt
+-rw-r--r-- 1 root root  71470 Dec  4 23:54 ufc22001.txt
+-rw-r--r-- 1 root root 585484 Dec  4 23:55 ufc3301.txt
+-rw-r--r-- 1 root root 252396 Dec  4 23:55 ufgs0330.txt
+-rw-r--r-- 1 root root 137258 Dec  5 00:02 ufgs3100.txt
+-rw-r--r-- 1 root root    263 Dec  5 01:38 untouched.py
+head: cannot open '/tmp/ple_work/facts.json' for reading: No such file or directory
+
+2570 /tmp/ple_work/notes.md
