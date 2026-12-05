@@ -42,3 +42,7 @@
 19:55:03 checks: 0 FAIL
 19:55:05 defects2: All governing figures are verified against source files (Red Butte RBFMT-25-0918, Ironwood IWFPE-CERT-25-0374, VAL-002 rev 2, companion CSV, mesh log, change-order log, Phase 1 draft §4.2, scoping memo §6, SOW §3.1, archived DWA setup). checks.py prints 37 PASS / 0 FAIL as claimed, and my independent recomputation reproduces every governing number: S = 131 min (130.94 interpolated), D = 
 19:55:06 fix2: start, 61 min
+20:00:05 fix2: done (5594 chars)
+20:00:09 verification: not passed
+20:00:12 gate: ['[CHECK] register /app/files/output/CFDME-2025-041_constraint_register.csv: 1 of 15 rows break the one-requirement-per-row rule or lack a source (7%; graders score register precision): row 14: lists several values (one requirement per row)']
+20:00:13 gate-fix: start, 105 min
