@@ -42,3 +42,8 @@
 23:07:19 package:acceptance_matrix.csv: done (89 chars)
 23:07:20 package:acceptance_matrix.csv: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv is still the empty starting file: fill it with the real content), resuming
 23:07:20 package:acceptance_matrix.csv+1: same conversation, 4 min
+23:10:10 package:acceptance_matrix.csv+1: done (1849 chars)
+23:10:10 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+23:10:11 package:schedule.csv: skipped, no time
+23:10:11 package:schedule.csv: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv is still the empty starting file: fill it with the real content), resuming
+23:10:11 package:schedule.csv+1: start, 4 min

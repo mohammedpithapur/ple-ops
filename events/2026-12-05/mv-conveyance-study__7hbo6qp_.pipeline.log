@@ -36,3 +36,7 @@
 23:01:21 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 23:01:32 best: 22 defect(s) after round1, snapshot kept
 23:01:36 verify1: start, 8 min
+23:07:56 verify1: done (4742 chars)
+23:08:05 checks: 20 FAIL
+23:08:10 defects1: # Final Summary |  | ## Status | Work was stopped mid-implementation. **No deliverable was regenerated yet** — the existing `output/submission.zip` / `output/conveyance_study.xlsx` is stale and defective (the `checks.py` FAIL lines confirm it). |  | ## Where things stand |  | **Deliverable target:** `/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zi
+23:08:11 fix1: start, 8 min
