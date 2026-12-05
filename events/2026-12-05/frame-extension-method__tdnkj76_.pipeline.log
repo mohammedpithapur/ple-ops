@@ -13,3 +13,10 @@
 07:33:57 register: start, 28 min
 07:45:31 register: done (1709 chars)
 07:45:33 checks-first: start, 12 min
+07:55:15 checks-first: done (2117 chars)
+07:55:15 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+07:55:16 checks-first+1: same conversation, 4 min
+07:57:43 checks-first: 199 FAIL on the skeleton, lenient: ['H1', 'H23-L2-Z-A-N', 'H23c-L2-Z-A-N', 'H23-L2-Z-A-S', 'H23c-L2-Z-A-S', 'H23-L2-Z-B-N', 'H23c-L2-Z-B-N', 'H23-L2-Z-B-S', 'H23c-L2-Z-B-S', 'H23-L2-Z-C-N', 'H23c-L2-Z-C-N', 'H23-L2-Z-C-S', 'H23c-L2-Z-C-S', 'H23-L2-Z-D-N', 'H23c-L2-Z-D-N', 'H23-L2-Z-D-S', 'H23c-L2-Z-D-S', 'H23-L2-Z-E-N', 'H23c-L2-Z-E-N', 'H23-L2-Z-E-S', 'H23c-L2-Z-E-S', 'H23-L2-Z-F-N'
+07:59:01 checks-first: 199 FAIL on the skeleton, lenient: []
+07:59:01 checks-first+1: done (410 chars)
+07:59:01 facts: start, 15 min
