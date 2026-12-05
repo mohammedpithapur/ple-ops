@@ -1,0 +1,24 @@
+builder keys: 3
+judge model: nvidia/nemotron-3-ultra-550b-a55b
+4
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          30           0           0          30
+daceae3 Key pool: MODEL_API_KEY may hold several comma-separated keys; each model call takes the next (free tiers limit per key). prep_env pools NVIDIA_API_KEY_2.. for the builder, judge keeps one; dev/add_key.sh stores a key with hidden input and test-calls it
+active
+active
+DEV-ENTRY-READY at /home/ple/ple-dev-full (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+attempt 1: 9 task(s), 6 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261205-041205/attempt1/harbor.log (tail -f it to follow)
+mv-conveyance-study__wrofdd9__env-main-1 5 seconds ago
+heat-rejection-life-cycle-cost__rkgz2x4__env-main-1 5 seconds ago
+wind-diaphragm-shear__ul4crp8__env-main-1 5 seconds ago
+frame-extension-method__sbzahvq__env-main-1 5 seconds ago
+lv-cable-sizing__4ildq8t__env-main-1 5 seconds ago
+data-hall-mep-routing__gcdj33w__env-main-1 5 seconds ago
+== mv-conveyance-study__wrofdd9__env-main-1
+== heat-rejection-life-cycle-cost__rkgz2x4__env-main-1
+== wind-diaphragm-shear__ul4crp8__env-main-1
+== frame-extension-method__sbzahvq__env-main-1
+== lv-cable-sizing__4ildq8t__env-main-1
+== data-hall-mep-routing__gcdj33w__env-main-1
