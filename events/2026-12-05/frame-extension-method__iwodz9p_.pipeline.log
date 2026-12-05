@@ -33,3 +33,10 @@
 20:41:37 package:stability_check.csv: start, 6 min
 20:42:13 package:stability_check.csv: done (1692 chars)
 20:42:16 package:occupancy_report.csv: start, 7 min
+20:43:10 package:occupancy_report.csv: done (1287 chars)
+20:43:12 package:temporary_works.json: start, 7 min
+20:43:58 package:temporary_works.json: done (2408 chars)
+20:44:01 package:method_note.md: start, 54 min
+20:45:08 package:method_note.md: done (2111 chars)
+20:45:24 best: 8 defect(s) after round0, snapshot kept
+20:45:26 verify0: start, 31 min
