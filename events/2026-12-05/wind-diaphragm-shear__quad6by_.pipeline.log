@@ -43,3 +43,7 @@
 23:32:48 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 23:32:56 best: 17 defect(s) after round0, snapshot kept
 23:32:58 verify0: start, 18 min
+23:48:27 verify0: done (3967 chars)
+23:48:37 checks: 17 FAIL
+23:48:47 defects0: I did not complete any deliverables this step — time expired while I was gathering source facts. Here is my final summary: |  | ## State at time-out |  | **Nothing was written to disk this step.** `output/submission.zip` on disk is still the old version (if any) that produced these FAIL lines from `/tmp/ple_work/checks.py`: |  | - **H2/H4/H6/H7/H9**: negative values reported (`ShearWalls
+23:48:47 fix0: start, 17 min
