@@ -62,3 +62,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 20: SUBMIT on Kaggle. Afterwards: improve, regenerate, re-submit until Jan 5.
 - 06:58Z 7d41baa register precision guard (wind voided at precision 0.12): prompt fix (old prompt said extra rows don't hurt!), add_requirement refuses notes, lint [HARD] >25% notes. Pushed before probes/full2 pull, so both include it.
 - TODO (user: keep for later, not started): #18 register majority voting, #19 watchdog read-lock, #20 A* routing + AABB clash helper, #21 N-version double calc, #22 unit-typed values, #23 solver for optimisation. Candidates for Dec 7-12 window or after first submission, chosen by full2 results.
+- TODO engineering techniques (not started): #24 design margin, #25 traceability matrix at gate, #26 fractional factorial A/B, #27 run-to-run noise measurement, #28 FMEA ranking, #29 more poka-yoke. Recommended first: #24, #25 (Dec 7-12); #26/#27 shape the runs from Dec 13.
