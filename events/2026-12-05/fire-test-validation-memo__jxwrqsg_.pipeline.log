@@ -36,3 +36,5 @@
 19:43:28 checks: 0 FAIL
 19:43:30 defects1: [CHECK] register /app/files/output/CFDME-2025-041_constraint_register.csv: 1 of 15 rows break the one-requirement-per-row rule or lack a source (7%; graders score register precision): row 2: lists several values (one requirement per row)
 19:43:31 fix1: start, 43 min
+19:49:04 fix1: done (3528 chars)
+19:49:14 verify2: start, 26 min
