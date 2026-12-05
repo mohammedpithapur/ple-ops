@@ -21,3 +21,5 @@
 01:33:02 checks: 12 FAIL
 01:33:04 defects1: 1. [HARD] H1 — `output/model.ifc`: 117 hard clashes (> 2 mm overlap on X, Y and Z) between solid pairs in the actual written geometry (tray/pipe/column/rack overlaps per the clash scan). Required: zero hard clashes anywhere. Source: Task text, constraint H1 (zero hard clashes). |  | 2. [HARD] H1-col — `output/model.ifc`: 4 structural columns do not span from access-floor slab top to stru
 01:33:04 fix1: start, 22 min
+01:52:26 fix1: done (4412 chars)
+01:52:29 verify2: start, 7 min
