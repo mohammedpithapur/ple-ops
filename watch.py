@@ -114,7 +114,7 @@ def main():
             t = task_name(name)
             pipe = sh(f"docker exec {name} sh -c 'tail -c 200000 {WORK}/pipeline.log 2>/dev/null'")
             tran = sh(f"docker exec {name} sh -c 'tail -c {CAP} {WORK}/transcript.log 2>/dev/null'")
-            outs = sh(f"docker exec {name} sh -c 'for d in /output /app/output /filesystem/*/output; do [ -d $d ] && find $d -maxdepth 3 -type f -printf \"%s %p\\n\"; done 2>/dev/null | head -40'")
+            outs = sh(f"docker exec {name} sh -c 'for d in /output /app/output /app/files/*/output /filesystem/[a-zA-Z0-9_]*/output; do [ -d $d ] && find $d -maxdepth 3 -type f -printf \"%s %p\\n\"; done 2>/dev/null | head -40'")
             for suffix, body in (("pipeline.log", pipe), ("transcript.log", tran)):
                 with open(os.path.join(evdir, f"{t}.{suffix}"), "w") as fh:
                     fh.write(body[-CAP:])
