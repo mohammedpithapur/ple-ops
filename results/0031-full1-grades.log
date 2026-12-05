@@ -1,0 +1,11 @@
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408
+### verify-gated-engineer-20261205-041408  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.070758
+data-hall-mep-routing                score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+wind-diaphragm-shear                 score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+mv-conveyance-study                  score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+heat-rejection-life-cycle-cost       score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+frame-extension-method               score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+lv-cable-sizing                      score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+foundation-strategy                  score=0.000 not run                           0.0 min  in=         0 out=        0  ~$0.000
+fire-test-validation-memo            score=0.312 ok                               34.5 min  in= 6,025,024 out=  202,374  ~$0.615
+emergency-spillway-check             score=0.324 ok                               17.3 min  in= 3,170,287 out=  112,610  ~$0.326
