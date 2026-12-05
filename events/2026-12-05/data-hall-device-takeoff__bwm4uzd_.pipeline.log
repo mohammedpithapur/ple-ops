@@ -27,3 +27,8 @@
 22:18:24 facts: done (3304 chars)
 22:18:24 facts: incomplete (/tmp/ple_work/facts.json), resuming
 22:18:25 facts+1: same conversation, 4 min
+22:22:50 facts+1: done (84 chars)
+22:22:50 package:takeoff.csv: start, 3 min
+22:25:47 package:takeoff.csv: done (4013 chars)
+22:25:49 package:takeoff.csv: incomplete (the file /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/takeoff.csv is still the empty starting file: fill it with the real content), resuming
+22:25:49 package:takeoff.csv+1: same conversation, 4 min
