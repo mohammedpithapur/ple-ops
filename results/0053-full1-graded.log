@@ -1,0 +1,48 @@
+chain: 1 windows (created Sat Dec  5 06:05:50 2026)
+chain2: 1 windows (created Sat Dec  5 06:10:45 2026)
+chain3: 1 windows (created Sat Dec  5 06:26:21 2026)
+7d41baa Register precision guard (from full1 wind: 50 of 57 rows were inputs/notes, precision 0.12 < 0.6 floor, task voided): - REGISTER prompt no longer says extra rows do not hurt; explains the 60% void and sends inputs/assumptions/revisions to facts.json - plekit.add_requirement refuses rows with no requirement wording (shall/must/limit/max/min/not exceed/<=/>=) - register lint: [HARD] when >25% of rows read as notes, so the fix loop moves them out
+DEV-ENTRY-READY at /home/ple/ple-dev-probe-base (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T07:09:52Z probe base start
+2026-12-05T07:11:16Z full2 code 7d41baa Register precision guard (from full1 wind: 50 of 57 
+DEV-ENTRY-READY at /home/ple/ple-dev-full2 (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T07:11:16Z full2 start
+data-hall-mep-routing__eucAd5V running | "valid": 1.0 
+emergency-spillway-check__3mtj7QL running | 
+fire-test-validation-memo__97S2Q3E running | 
+foundation-strategy__SamfRpU running | 
+frame-extension-method__49zwUSH running | 
+heat-rejection-life-cycle-cost__CPswy9V 0 | "valid": 0.0 "hard_pass_rate": 0.0 
+lv-cable-sizing__NoqSzH6 running | 
+mv-conveyance-study__3oTgAg8 0.12557029177718831 | "mean_p": 0.32556 "hard_pass_rate": 0.0 "valid": 1 
+wind-diaphragm-shear__rYDue3c 0 | "recall_hard": 0.15151515151515152 "precision": 0.1228070175438597 "voided": true "mean_p": 0.0 "valid": 1.0 
+
+### verify-gated-engineer-20261205-041408  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.128466
+data-hall-mep-routing                score=0.000 ok                              163.1 min  in=24,180,607 out=  997,415  ~$2.535
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 26 min
+    [pipeline] recon: done (4266 chars)
+    [pipeline] recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+    [pipeline] recon+1: same conversation, 4 min
+    [pipeline] recon+1: done (11487 chars)
+    [pipeline] deliverables: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc'
+    [pipeline] skeleton: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json (empty)']
+    [pipeline] build: start, 83 min
+    [pipeline] build: done (3871 chars)
+    [pipeline] verify0: start, 18 min
+    [pipeline] verify0: done (3234 chars)
+    [pipeline] verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+    [pipeline] verify0+1: same conversation, 4 min
+    [pipeline] verify0+1: done (130 chars)
+    [pipeline] checks: 6 FAIL
+    [pipeline] defects0: The last patch broke routing (0 length — `build()` calls an undefined/`service_network`). One quick inline fix, then final answer. | [HARD] checks.py
+    [pipeline] fix0: start, 15 min
+    [pipeline] fix0: done (3026 chars)
+    [pipeline] verify1: start, 5 min
+    [pipeline] verify1: done (3495 chars)
+    [pipeline] checks: 2 FAIL
+    [pipeline] defects1: I am stopping tool use. Here is the final summary. |  | ## What was delivered |  | All three deliverables exist at their exact required paths: |  | -
+    [pipeline] fix1: start, 5 min
+    [pipeline] fix1: done (3574 chars)
+    [pipeline] verification: not passed
+    [pipeline] gate: ["[HARD] checks.py: FAIL H1 hard clashes=7 (e.g. [('Pipe Segment', 'Pipe Segment'), ('Pipe Segment', 'Pipe Segment'), ('Busway Segment', 'Busway Segment'
