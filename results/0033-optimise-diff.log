@@ -1,0 +1,32 @@
+== verify-gated-engineer-20261205-041408 emergency-spillway-check: recon: start, 26 min|recon: done (6614 chars)|build: start, 101 min|build: done (4747 chars)|verify0: start, 42 min|verify0: done (4 chars)|defects0: PASS|verification: PASS|
+total 24
+drwxrwxrwx  5 ple ple 4096 Dec  5 04:33 .
+drwxrwxrwx  6 ple ple 4096 Dec  5 04:36 ..
+drwxr-xr-x  4 ple ple 4096 Dec  5 04:33 app
+drwxr-xr-x 10 ple ple 4096 Dec  5 04:33 filesystem
+45612 /home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL/verifier/submission/Memo_to_Callaway_Spillway_2026-10-31.docx
+== verify-gated-engineer-20261205-041408 fire-test-validation-memo: recon: start, 26 min|recon: done (7033 chars)|register: start, 37 min|register: done (2765 chars)|build: start, 89 min|build: done (7125 chars)|verify0: start, 39 min|verify0: done (4 chars)|fix0: start, 53 min|fix0: done (6014 chars)|verify1: start, 35 min|verify1: done (4 chars)|defects1: PASS|verification: PASS|
+total 20
+drwxrwxrwx 4 ple ple 4096 Dec  5 04:49 .
+drwxrwxrwx 6 ple ple 4096 Dec  5 04:53 ..
+drwxr-xr-x 3 ple ple 4096 Dec  5 04:49 app
+drwxrwxrwx 4 ple ple 4096 Dec  5 04:49 logs
+42925 /home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E/artifacts/app/files/output/CFDME-2025-041_E119_validation_memo.docx
+42925 /home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E/verifier/candidate/CFDME-2025-041_E119_validation_memo.docx
+42925 /home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E/verifier/submission/CFDME-2025-041_E119_validation_memo.docx
+== verify-gated-engineer-20261204-235032 emergency-spillway-check: recon: start, 26 min|recon: done (10529 chars)|build: start, 96 min|build: done (5315 chars)|verify0: start, 41 min|verify0: done (4 chars)|defects0: PASS|verification: PASS|
+total 24
+drwxrwxrwx  5 ple ple 4096 Dec  5 02:56 .
+drwxrwxrwx  6 ple ple 4096 Dec  5 02:58 ..
+drwxr-xr-x  4 ple ple 4096 Dec  5 02:56 app
+drwxr-xr-x 10 ple ple 4096 Dec  5 02:56 filesystem
+44646 /home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u/verifier/submission/Memo_to_Callaway_Spillway_2026-10-31.docx
+== verify-gated-engineer-20261204-200452 fire-test-validation-memo: recon: start, 17 min|recon: done (15450 chars)|build: start, 65 min|build: done (5899 chars)|verify0: start, 26 min|verify0: done (4 chars)|defects0: PASS|verification: PASS|optimise: start, 56 min|optimise: done (3056 chars)|verify0: start, 35 min|verify0: done (4 chars)|defects0: PASS|
+total 20
+drwxrwxrwx 4 ple ple 4096 Dec  4 22:26 .
+drwxrwxrwx 6 ple ple 4096 Dec  4 22:29 ..
+drwxr-xr-x 3 ple ple 4096 Dec  4 22:26 app
+drwxrwxrwx 4 ple ple 4096 Dec  4 22:26 logs
+44549 /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc/artifacts/app/files/output/E119_validation_memo_CFDME-2025-041.docx
+44549 /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc/verifier/candidate/E119_validation_memo_CFDME-2025-041.docx
+44549 /home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc/verifier/submission/E119_validation_memo_CFDME-2025-041.docx
