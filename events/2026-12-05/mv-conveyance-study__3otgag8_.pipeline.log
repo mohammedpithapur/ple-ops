@@ -26,3 +26,7 @@
 06:31:52 verify1: done (3300 chars)
 06:31:52 verify1: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 06:31:52 verify1+1: same conversation, 4 min
+06:33:00 verify1+1: done (2371 chars)
+06:33:02 checks: 0 FAIL
+06:33:06 defects1: ## Verdict: NOT PASS — one verified [HARD] defect |  | I ran independent verification rather than trusting the existing `checks.py`, which only checks headers, presence, one-recommended-per-item, and that formula strings exist (it prints all PASS but never recomputes the governing numbers). |  | ### Verified defect |  | **[HARD] Bond rate is wrong and cascades through the entire roll-up*
+06:33:06 fix1: start, 5 min

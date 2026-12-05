@@ -16,3 +16,5 @@
 06:20:38 checks: 6 FAIL
 06:20:47 defects0: The last patch broke routing (0 length — `build()` calls an undefined/`service_network`). One quick inline fix, then final answer. | [HARD] checks.py: FAIL H11 validate error AttributeError("module 'ifcopenshell' has no attribute 'validate'") | [HARD] checks.py: FAIL H5 lowest solid bottom z=0 -> headroom -600 mm (need >=2600) | [HARD] checks.py: FAIL H4 worst CRAH-to-pipe = 9000000000 m
 06:20:47 fix0: start, 15 min
+06:33:13 fix0: done (3026 chars)
+06:33:22 verify1: start, 5 min
