@@ -7,3 +7,5 @@
 04:25:53 register: start, 37 min
 04:33:21 register: done (2765 chars)
 04:33:21 build: start, 89 min
+04:38:47 build: done (7125 chars)
+04:38:49 verify0: start, 39 min

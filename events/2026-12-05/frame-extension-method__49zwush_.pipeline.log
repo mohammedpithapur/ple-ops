@@ -3,3 +3,8 @@
 04:15:24 skeleton: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json (empty)', '/filesystem/field_eng__co
 04:15:25 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 04:15:26 recon: start, 26 min
+04:37:45 recon: done (2614 chars)
+04:37:46 deliverables: ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']
+04:37:47 skeleton: []
+04:37:48 register: ['/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
+04:37:48 register: start, 26 min
