@@ -25,3 +25,5 @@
 22:55:44 package:design_record.json: done (1882 chars)
 22:55:45 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
 22:55:45 package:diaphragm_plan.dxf: start, 3 min
+22:57:49 package:diaphragm_plan.dxf: done (1671 chars)
+22:57:50 package:seismic_calculations.xlsx: start, 10 min
