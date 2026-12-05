@@ -14,3 +14,6 @@
 05:05:01 register+1: done (141 chars)
 05:05:01 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 05:05:02 facts: start, 14 min
+05:16:48 facts: done (4903 chars)
+05:16:49 facts: incomplete (/tmp/ple_work/facts.json), resuming
+05:16:49 facts+1: same conversation, 4 min
