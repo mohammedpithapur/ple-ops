@@ -15,3 +15,6 @@
 19:16:24 register: ['/filesystem/dc_structural__eor_revision__blind/output/disposition_register.csv', '/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx']
 19:21:28 reqscan: REQSCAN 600 candidates kept of 1638 found in 89 documents; 9 flagged superseded
 19:21:28 register: start, 17 min
+19:36:21 register: done (3133 chars)
+19:36:23 register: incomplete (the register file(s) /filesystem/dc_structural__eor_revision__blind/output/disposition_register.csv, /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx do not exist yet or ), resuming
+19:36:23 register+1: same conversation, 4 min

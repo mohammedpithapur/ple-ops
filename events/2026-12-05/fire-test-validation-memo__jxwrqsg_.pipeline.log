@@ -25,3 +25,10 @@
 19:24:19 build: done (5566 chars)
 19:24:30 best: 14 defect(s) after round0, snapshot kept
 19:24:33 verify0: start, 36 min
+19:37:09 verify0: done (2669 chars)
+19:37:14 checks: 2 FAIL
+19:37:19 defects0: All verification is complete. Two genuine defects remain after fixing only checks.py artifacts (every requirement's substance preserved; 35 PASS / 2 FAIL). |  | 1. **[HARD] `output/CFDME-2025-041_E119_validation_memo.docx` — certification scope not stated.** The memo's assembly-identity conclusion (§3) never states that Ironwood's certification IWFPE-CERT-25-0374 is limited to the tabula
+19:37:19 fix0: start, 47 min
+19:39:22 fix0: done (4556 chars)
+19:39:30 best: 0 defect(s) after round1, snapshot kept
+19:39:34 verify1: start, 30 min
