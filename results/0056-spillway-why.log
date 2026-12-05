@@ -1,0 +1,25 @@
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/egress.log
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/serve.log
+emergency-spillway-check             score=0.324 ok                               17.3 min  in= 3,170,287 out=  112,610  ~$0.326
+    [pipeline] tools: drawkit installed
+    [pipeline] recon: start, 26 min
+    [pipeline] recon: done (6614 chars)
+    [pipeline] deliverables: ['/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx']
+    [pipeline] skeleton: []
+    [pipeline] build: start, 101 min
+    [pipeline] build: done (4747 chars)
+    [pipeline] verify0: start, 42 min
+    [pipeline] verify0: done (4 chars)
+    [pipeline] checks: 0 FAIL
+    [pipeline] defects0: PASS
+    [pipeline] verification: PASS
+
+9 measured task(s): mean score 0.128, mean cost ~$2.576/task at gpt-oss-120b prices
+== data-hall-mep-routing__eucAd5V
+"combined_score": 0.0 "valid": 1.0 
+== heat-rejection-life-cycle-cost__CPswy9V
+"combined_score": 0.0 "valid": 0.0 "hard_pass_rate": 0.0 
+== mv-conveyance-study__3oTgAg8
+"combined_score": 0.021963226785364352 "parse_ok": true "mean_p": 0.32556 "hard_pass_rate": 0.0 "register_recall_hard": 0.3076923076923077 "register_missing_hard":  "register_wrong_rows": 0 "register_wrong_row_kinds":  "
+== wind-diaphragm-shear__rYDue3c
+"parse_ok": true "combined_score": 0.0 "mean_p": 0.0 "valid": 1.0 
