@@ -5,3 +5,5 @@
 04:25:53 skeleton: []
 04:25:53 register: ['/app/files/output/CFDME-2025-041_constraint_register.txt']
 04:25:53 register: start, 37 min
+04:33:21 register: done (2765 chars)
+04:33:21 build: start, 89 min
