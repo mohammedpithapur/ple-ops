@@ -60,3 +60,8 @@
 21:11:37 checks: 20 FAIL
 21:11:41 defects0: I have not yet created `output/submission.zip` — I was still in the research/verification phase when time ran out. No deliverable exists on disk yet. |  | ## What was accomplished (research phase) |  | **Read and confirmed:** | - `task.md`, both markup logs (`eor_markup_log_BP-2.xml` = 16 comments EOR-2-001…EOR-2-033; `BP-3` = 18 comments EOR-3-002…EOR-3-036) | - `reviewer_roster.csv` — 
 21:11:42 fix0: start, 11 min
+21:20:44 fix0: done (4294 chars)
+21:20:53 verify1: start, 4 min
+21:24:05 verify1: done (2803 chars)
+21:24:06 verify1: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+21:24:07 verify1+1: same conversation, 4 min

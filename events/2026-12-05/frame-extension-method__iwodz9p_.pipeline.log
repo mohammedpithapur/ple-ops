@@ -44,3 +44,6 @@
 20:56:24 checks: 6 FAIL
 20:56:28 defects0: All verification is complete. `checks.py` now runs cleanly (34 PASS, 5 FAIL; the spurious H29 crash line was a tool bug I removed), and every FAIL was confirmed by two independent implementations of the resimulation. No project files were changed this step — only check scripts in `/tmp/ple_work`. |  | Defects: |  | 1. **[HARD] `output/construction_sequence.csv` — yard stock exceeded.** P
 20:56:29 fix0: start, 40 min
+21:24:02 fix0: done (2926 chars)
+21:24:12 best: 5 defect(s) after round1, snapshot kept
+21:24:14 verify1: start, 15 min
