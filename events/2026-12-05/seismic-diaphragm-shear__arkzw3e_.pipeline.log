@@ -38,3 +38,9 @@
 23:26:26 package:design_basis.md: done (2458 chars)
 23:26:35 best: 39 defect(s) after round0, snapshot kept
 23:26:36 verify0: start, 20 min
+23:36:53 verify0: done (4 chars)
+23:36:55 checks: 0 FAIL
+23:37:00 defects0: PASS
+23:37:07 best: 1 defect(s) after verify, snapshot kept
+23:37:07 verification: PASS
+23:37:08 optimise: start, 40 min
