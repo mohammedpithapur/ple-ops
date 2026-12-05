@@ -52,3 +52,7 @@
 06:44:36 checks: 9 FAIL
 06:44:40 defects0: [MISSING] deliverable not found or empty: /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip | ## Summary |  | **What was attempted:** Produce `output/submission.zip` (5 top-level members) for the LV cable sizing benchmark, fixing the one known defect (`corrected_ampacity_a` stored as total instead of per-set). |  | **Where work happened:** Scripts in `/tmp/ple_work/`; 
 06:44:40 fix0: start, 7 min
+06:50:53 fix0: done (4945 chars)
+06:50:54 verification: not passed
+06:50:59 gate: ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx: 8 of 21 rows break the one-requirement-per-row rule or lack a source (38%; graders score register precision): row 3: cites several clauses (one requirement per row); row 4: cites several clauses (one requirement per row); row 5: cites several clauses (one requirement per row); row 6: cites seve
+06:50:59 gate-fix: start, 20 min

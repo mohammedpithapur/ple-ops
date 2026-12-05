@@ -46,3 +46,6 @@
 06:42:08 checks: 22 FAIL
 06:42:11 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | checks.py ran: **127 PASS, 11 FAIL**. The deliverable is defective; I will not reply PASS. Here are the specific defects to fix: |  | 1. **[FORMAT][HARD]** All three `CT_SCHEDULE_*.dxf` files are invalid DXF — `ezdxf.readfile` (strict) raises `missing 'AcDbPolyl
 06:42:11 fix0: start, 9 min
+06:49:13 fix0: done (2901 chars)
+06:49:15 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+06:49:15 fix0+1: same conversation, 4 min
