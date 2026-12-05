@@ -67,7 +67,7 @@ def analyse(transcript, pipeline, outputs, idle_min):
             empties = 0
         for call in re.findall(r"CALLS (.*?)(?= \|\| |$)", line):
             k = kind_of(call); kinds[k] += 1
-            recent_calls.append(call)
+            recent_calls.append((call, k))
             if k == "write":
                 streak = 0
                 if first_write is None:
@@ -82,8 +82,13 @@ def analyse(transcript, pipeline, outputs, idle_min):
         flags.append(f"NO WRITE YET after {phase_turns} turns outside recon")
     if max_empty >= 3:
         flags.append(f"EMPTY TURNS: {max_empty} in a row")
+    # a loop is the same call repeated with no write in between (rerunning a script
+    # after editing it is iteration, not a loop)
     tail = recent_calls[-12:]
-    rep = Counter(tail).most_common(1)
+    since = []
+    for c, kd in tail:
+        since = [] if kd == "write" else since + [c]
+    rep = Counter(since).most_common(1)
     if rep and rep[0][1] >= 3:
         flags.append(f"LOOP: identical call x{rep[0][1]} in last 12: {rep[0][0][-140:]}")
     errs = [l for l in pipeline.splitlines() if re.search(r"error|fail|429|timed out|timeout|defect|missing|gate", l, re.I)]
