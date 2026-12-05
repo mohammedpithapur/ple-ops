@@ -295,3 +295,19 @@
 09:02:15 [verify0] SAYS: Now let me read the authoritative `checks.py` to understand exactly what each check requires (this is what I must pass). || CALLS read_file: {"path": "/tmp/ple_work/checks.py"}
 09:03:06 [verify0] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && ls -la output/ templates/ 2>/dev/null; echo \"---DXF---\"; find . -name \"*.dxf\" 2>/dev/null; echo \"---PKL---\"; ls -la /tmp/ple_build_state.pkl /tmp/ple_work/snap_best.tar 2>/dev/null; echo \"---openpyxl---\"; python3 -c \"import openpyxl; print('openpyxl OK', openpyxl.__version__)\""}
 09:03:13 [verify0] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport pickle\nd = pickle.load(open('/tmp/ple_build_state.pkl','rb'))\nprint('rec:', d['rec'])\nprint('ROUTE_LEN:', {k:round(v,1) for k,v in d['ROUTE_LEN'].items()})\nprint('AMP:', {k:round(v,1) for k,v in d['AMP'].items()})\nprint('BOND_RATE_PCT:', d.get('BOND_RATE_PCT'))\nprint('ESC_FACTOR:', d.get('ESC_FACTOR'))\nfor k,v in d['ALT'].items():\n    
+09:07:51 [verify0] (empty turn)
+09:08:33 [verify0] SAYS: I now have the full picture. The corrected `build.py`/`models.py` exist in `/tmp/ple_work/build/` but have a critical bond issue: `Markups!bond_rate_pct` is set to the computed effective rate (1.289) instead of the required 1.03, and the Alternatives bond formula uses the Sierra schedule rather than referencing the Markups cell. Let me run build.py first to see its current state, then fix it. || CALLS bash: {"command": "cd /tmp/ple_work/build && python3 build.py 2>&1 | tail -20; echo \"EXIT: $?\""}
+09:08:52 [verify0] SAYS: build.py runs. Now let me inspect the full build.py to find the bond/Markups section and other areas needing fixes before I rezip. || CALLS read_file: {"path": "/tmp/ple_work/build/build.py"}
+09:09:07 [verify0] SAYS: The file truncated mid-way. Let me read checks.py to understand exactly what each constraint requires, plus the missing middle of build.py. || CALLS read_file: {"path": "/tmp/ple_work/checks.py"}
+09:09:45 [fix0] CALLS bash: {"command": "ls -la /filesystem/final_batch4__electrical_task12_conveyance_study__blind/ && echo \"---\" && ls -la /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/ 2>/dev/null && echo \"---\" && ls -la /tmp/ple_work/"} || CALLS read_file: {"path": "/filesystem/final_batch4__electrical_task12_conveyance_study__blind/task.md"}
+09:09:50 [fix0] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS read_file: {"path": "/tmp/ple_work/checks.py"}
+09:09:57 [fix0] CALLS bash: {"command": "ls -la /tmp/ple_work/build/ && echo \"=== NOTES HEAD ===\" && head -50 /tmp/ple_work/notes.md 2>/dev/null; echo \"=== pipeline.log ===\" && cat /tmp/ple_work/pipeline.log 2>/dev/null | tail -30"}
+09:10:01 [fix0] CALLS read_file: {"path": "/tmp/ple_work/build/build.py"}
+09:10:08 [fix0] CALLS read_file: {"path": "/tmp/ple_work/build/models.py"}
+09:10:18 [fix0] CALLS read_file: {"path": "/tmp/ple_work/build/build.py", "offset": "380"}
+09:10:22 [fix0] CALLS bash: {"command": "sed -n '390,520p' /tmp/ple_work/build/build.py"}
+09:10:28 [fix0] CALLS bash: {"command": "sed -n '520,620p' /tmp/ple_work/build/build.py"}
+09:10:39 [fix0] CALLS bash: {"command": "sed -n '620,760p' /tmp/ple_work/build/build.py"}
+09:10:45 [fix0] CALLS bash: {"command": "ls -la /tmp/ple_work/build/ && wc -l /tmp/ple_work/build/build.py /tmp/ple_work/build/models.py /tmp/ple_work/checks.py 2>/dev/null; ls /tmp/ple_work/"}
+09:10:51 [fix0] CALLS read_file: {"path": "/tmp/ple_work/checks.py"}
+09:10:57 [fix0] CALLS read_file: {"path": "/tmp/ple_work/build_submission.py"} || CALLS bash: {"command": "cat /tmp/ple_work/notes.md | tail -60"}

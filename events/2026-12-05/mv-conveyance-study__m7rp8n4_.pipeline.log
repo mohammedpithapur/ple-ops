@@ -28,3 +28,7 @@
 08:51:55 package:conveyance_study_report.md: done (2127 chars)
 08:52:03 best: 18 defect(s) after round0, snapshot kept
 08:52:06 verify0: start, 20 min
+09:09:32 verify0: done (4122 chars)
+09:09:38 checks: 17 FAIL
+09:09:42 defects0: ## Summary — Independent Verification, Pacific Crest Conveyance Study |  | **Status:** Time ran out during inspection; no corrections were written yet. The deliverable at `/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip` still exists but currently **fails multiple checks.py checks** (H4, H5, H7/H28, H9/H13–H17, H21/S1, H23, H26, H29–H30, and othe
+09:09:43 fix0: start, 19 min
