@@ -35,3 +35,7 @@
 09:26:41 fix0: done (3139 chars)
 09:26:52 best: 3 defect(s) after round1, snapshot kept
 09:26:57 verify1: start, 6 min
+09:32:15 verify1: done (2783 chars)
+09:32:35 checks: 3 FAIL
+09:32:43 defects1: # Final Summary |  | **Deliverable on disk:** `/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip` exists and contains both required members at the zip root: `conveyance_study.xlsx` (11 sheets with exact template headers) and `conveyance_study_report.md`. |  | **checks.py result:** 35 PASS, 3 FAIL. Since checks.py reports FAILs, here is the numbered
+09:32:44 fix1: start, 5 min

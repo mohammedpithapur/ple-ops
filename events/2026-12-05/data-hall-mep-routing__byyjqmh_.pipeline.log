@@ -17,3 +17,8 @@
 09:18:45 defects0: I have enough to deliver the verdict. Here is my final summary: |  | ## Verdict |  | This step is **not PASS**. Below is the numbered list of defects found. |  | ### Deliverables confirmed present | - `/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py` — runs headless, deterministic, exits 0, writes IFC to `sys.argv[1]` (default `output/model.ifc`), baking all drawin
 09:18:45 fix0: start, 15 min
 09:31:42 fix0: done (3001 chars)
+09:31:50 verify1: start, 5 min
+09:35:55 verify1: done (2923 chars)
+09:35:59 checks: 3 FAIL
+09:36:07 defects1: ## Final summary (time cut off) |  | ### What was delivered this step | - **`/tmp/ple_work/checks.py`** — independent verification script created (one line per check ID, PASS/FAIL, reads deliverables at exact paths, recomputes values from `solution.py` literals itself, no UNBOUND literals, prints `FAIL` on missing file/exception). It ran successfully through H13 but hit an unhandled `Val
+09:36:07 fix1: start, 5 min
