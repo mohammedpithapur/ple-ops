@@ -60,3 +60,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 15: Kimi on all 29 (cross-model table).
 - Dec 17-19: kit check + kit artifacts on VM, figures 2+3, cover image, finish writeup, switch model_api to claude-opus-5-5, commit SHA.
 - Dec 20: SUBMIT on Kaggle. Afterwards: improve, regenerate, re-submit until Jan 5.
+- 06:58Z 7d41baa register precision guard (wind voided at precision 0.12): prompt fix (old prompt said extra rows don't hurt!), add_requirement refuses notes, lint [HARD] >25% notes. Pushed before probes/full2 pull, so both include it.
