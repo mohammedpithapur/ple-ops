@@ -70,3 +70,7 @@
 02:17:09 verify0: done (3901 chars)
 02:17:10 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 02:17:10 verify0+1: same conversation, 4 min
+02:21:15 verify0+1: done (89 chars)
+02:21:15 checks: no checks.py
+02:21:20 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | I have enough understanding. Time is critical — I'll write the complete build script now. | [MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf is still the empty starting file the harness wrote: fill it with the real
+02:21:21 fix0: start, 7 min
