@@ -17,3 +17,7 @@
 21:08:23 write-now+1: done (25 chars)
 21:08:43 best: 2 defect(s) after round0, snapshot kept
 21:08:43 verify0: start, 9 min
+21:16:36 verify0: done (4617 chars)
+21:16:41 checks: 8 FAIL
+21:16:58 defects0: [MISSING] deliverable not found or empty: /app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json | PASS is **not** achieved. I verified the existing deliverables at `/app/files/dc_model__hall_seed005_d100__mep_routing/output/` (running `solution.py` fresh in a clean directory, parsing the IFC with ifcopenshell 0.8.4, and independently recomputing every hard number
+21:16:58 fix0: start, 10 min

@@ -23,3 +23,6 @@
 21:08:02 checks: 7 FAIL
 21:08:05 defects0: ## Verdict: defects found (not PASS) |  | My independent recomputation from `output/model.ifc` (geometry extracted via my own AABB code, not the engineer's) confirms the model opens and is clash-free, but fails the connectivity gate — which cascades into row coverage and CHW-CRAH proximity. |  | ### Defects |  | 1. **[HARD] H2 — Connectivity (core failure).** In `output/model.ifc`, none 
 21:08:05 fix0: start, 12 min
+21:17:42 fix0: done (3384 chars)
+21:17:47 rollback: round1 left 8 defect(s), best was 1; restored
+21:17:49 verify1: start, 4 min
