@@ -14,3 +14,6 @@
 22:18:19 register: ['/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/constraint_register.xlsx']
 22:19:16 reqscan: REQSCAN 600 candidates kept of 1162 found in 26 documents; 3 flagged superseded
 22:19:16 register: start, 22 min
+22:37:18 register: done (1856 chars)
+22:37:19 packed 4 file(s) into /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip
+22:37:22 checks-first: start, 12 min

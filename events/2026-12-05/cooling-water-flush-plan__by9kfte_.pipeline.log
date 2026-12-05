@@ -22,3 +22,5 @@
 22:33:43 checks-first: 54 FAIL on the skeleton, lenient: ['H32']
 22:33:43 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H32']. Rewrite each to read the delivered value with check_read(...)), resuming
 22:33:43 checks-first+1: same conversation, 4 min
+22:37:44 checks-first+1: done (3473 chars)
+22:37:46 facts: start, 11 min

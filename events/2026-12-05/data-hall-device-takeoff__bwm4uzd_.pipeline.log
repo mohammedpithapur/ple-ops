@@ -37,3 +37,10 @@
 22:32:13 package:locations.csv: done (3184 chars)
 22:32:15 package:locations.csv: incomplete (the file /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/locations.csv is still the empty starting file: fill it with the real content), resuming
 22:32:15 package:locations.csv+1: same conversation, 4 min
+22:36:56 package:locations.csv+1: done (198 chars)
+22:36:57 package:bom.csv: start, 2 min
+22:39:32 package:bom.csv: done (120 chars)
+22:39:33 package:bom.csv: incomplete (the file /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/bom.csv is still the empty starting file: fill it with the real content), resuming
+22:39:33 package:bom.csv+1: same conversation, 4 min
+22:41:22 package:bom.csv+1: done (1859 chars)
+22:41:24 package:task.md: start, 13 min

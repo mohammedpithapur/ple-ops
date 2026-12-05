@@ -30,3 +30,6 @@
 22:33:45 facts+1: same conversation, 4 min
 22:35:15 facts+1: done (2746 chars)
 22:35:16 package:CT_SCHEDULE_P.dxf: start, 4 min
+22:38:45 package:CT_SCHEDULE_P.dxf: done (4814 chars)
+22:38:47 package:CT_SCHEDULE_P.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf is still the empty starting file: fill it with the real content), resuming
+22:38:47 package:CT_SCHEDULE_P.dxf+1: same conversation, 4 min
