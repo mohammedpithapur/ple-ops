@@ -46,3 +46,4 @@
 20:00:09 verification: not passed
 20:00:12 gate: ['[CHECK] register /app/files/output/CFDME-2025-041_constraint_register.csv: 1 of 15 rows break the one-requirement-per-row rule or lack a source (7%; graders score register precision): row 14: lists several values (one requirement per row)']
 20:00:13 gate-fix: start, 105 min
+20:04:26 gate-fix: done (5631 chars)
