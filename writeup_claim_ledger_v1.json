@@ -1,0 +1,19 @@
+{"evidence_scope": "Graded run reports (cf1, hard1, full1, full2), grader metrics on our submissions, STATE.md, google-research/ple docs/rules.md",
+ "claims": [
+  {"id": "C1", "claim": "Most of the score lost went on bookkeeping", "status": "uncertain", "evidence": "register recall 0.08-0.55, voided wind register, invalid deliveries; but frame and foundation also fail engineering families (shoring, scaffold)", "remedy": "qualify"},
+  {"id": "C2", "claim": "Moving bookkeeping into code raised the mean from 0.128 to 0.194", "status": "uncertain", "evidence": "full1 0.128, full2 0.194 on the same 9 tasks; several changes at once; per-task noise up to about 0.2", "remedy": "qualify"},
+  {"id": "C3", "claim": "8 of the 9 tasks now score", "status": "supported", "evidence": "full2 report", "remedy": "keep"},
+  {"id": "C4", "claim": "No task passes every hard requirement yet", "status": "uncertain", "evidence": "hard_pass_rate 0 on constraint-graded tasks; judged memo tasks (spillway 0.514, fire 0.394) are scored differently", "remedy": "qualify"},
+  {"id": "C5", "claim": "score = 0.4 p + 0.6 G O'", "status": "uncertain", "evidence": "docs/rules.md; applies to constraint-graded tasks, judged memos score 0-1 on a rubric", "remedy": "qualify"},
+  {"id": "C6", "claim": "In full2 all 9 tasks delivered files the grader accepted", "status": "supported", "evidence": "valid = 1.0 in full2 grades", "remedy": "keep"},
+  {"id": "C7", "claim": "5 of 9 tasks scored after the path fixes (cf1, hard1)", "status": "supported", "evidence": "cf1 + hard1 reports", "remedy": "keep"},
+  {"id": "C8", "claim": "wind: 50 of 57 rows notes, precision 0.12, score 0; next run precision 1.00, recall 0.15 to 0.45, score 0.075", "status": "supported", "evidence": "full1 and full2 wind metrics", "remedy": "keep"},
+  {"id": "C9", "claim": "lv first circuit: 19 families met, 5 recorded", "status": "supported", "evidence": "full2 lv grade.json per_item[0]", "remedy": "keep"},
+  {"id": "C10", "claim": "Recall still 0.08-0.55 per task in full2", "status": "uncertain", "evidence": "only 4 tasks report register recall (mv, lv, wind, foundation)", "remedy": "qualify"},
+  {"id": "C11", "claim": "frame: every model check passed, grader 0.249", "status": "supported", "evidence": "cf1 frame result", "remedy": "keep"},
+  {"id": "C12", "claim": "A late fix round lowered a scored file", "status": "unsupported", "evidence": "no logged instance in the run reports at hand", "remedy": "qualify"},
+  {"id": "C13", "claim": "7 of 15 early attempts delivered nothing; 3 of 15 scored", "status": "supported", "evidence": "early graded attempts summary", "remedy": "keep"},
+  {"id": "C14", "claim": "fire-test 1.000 in-run, about 0.26 re-graded", "status": "supported", "evidence": "cf1 in-run vs regrade 0.255-0.269", "remedy": "keep"},
+  {"id": "C15", "claim": "lv 0.101 to 0.046, spillway 0.324 to 0.514 between full1 and full2", "status": "supported", "evidence": "full1, full2 reports", "remedy": "keep"},
+  {"id": "C16", "claim": "probe splice failed silently from a missing spreadsheet library", "status": "supported", "evidence": "probe splice logs (openpyxl missing)", "remedy": "keep"}
+ ]}
