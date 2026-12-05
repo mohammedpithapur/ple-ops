@@ -1,0 +1,22 @@
+## wind verifier files:
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+ "feasible_all_scenarios": false
+scenario keys: ['p', 'failed', 'unregistered']
+{"p": 0.19444444444444445, "failed": ["G1_FOOTPRINT", "G3_PIERS", "G4_ZONE_ASSIGN", "G5_TYPE_CAP", "G6_CATALOGUE", "G7_CHORD_ASSIGN", "G8_SPAN_FACTOR", "G9_ASD_CAPACITY", "G10_CAP", "G11_EMBED_SPACING", "G12_DXF", "G13_PDF", "F1_DECK_CAPACITY", "F4_PIER_BASE", "F5_EMBED_CAPACITY", "F6_OVERTURNING", "F7_DIAPH_DRIFT", "F9_SHEAR_AGREE", "F10_REACT_AGREE", "F11_LINELOAD_AGREE", "F12_CHORD_AGREE", "F13_DRIFT_AGREE", "D1_GOVERNING", "D6_ASBUILT_DOOR"], "unregistered": ["G2_PARAPET_HEIGHT", "F2_CHORD_CAPACITY", "D2_KZT", "D3_KE", "D5_SCREEN"]}
+ls: cannot access '/home/ple/ple/runs/full2/attempt1/jobs/*/spillway*__*/': No such file or directory
+ls: cannot access '/verifier': No such file or directory
+## spillway: 
+## fire-test: candidate grade.json grade.log no_output.txt reward.json submission task.json test-stdout.txt 
+## foundation: grade.json grade.log reward.json submission test-stdout.txt 
+## frame: grade.json grade.log reward.json submission test-stdout.txt 
+## lv: grade.json grade.log reward.json submission test-stdout.txt 
+paper_score.json [Errno 2] No such file or directory: '/home/ple/ple/runs/full2/attempt1/jobs/dev/lv-cable-sizing__7gyQusA//verifier/paper_score.json'
+client_metrics.json [Errno 2] No such file or directory: '/home/ple/ple/runs/full2/attempt1/jobs/dev/lv-cable-sizing__7gyQusA//verifier/client_metrics.json'
