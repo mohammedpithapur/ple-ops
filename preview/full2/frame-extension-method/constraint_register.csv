@@ -1,0 +1,36 @@
+requirement,document,clause,value,unit,items_bound
+"H1 — The works shall reach practical completion no later than day 250, i.e. every zone-lift finish_day shall be ≤ 250 measured from the first working day",rules/TWP-09_temporary_works_procedure.md rev C,3.3,250,days,completion date; all zone-lifts
+H2 — One tower crane shall serve the site and shall draw no more than 10 crane hours per shift,rules/TWP-09_temporary_works_procedure.md rev C,8.1,10,crane hours per day,crane resource
+H3 — No more than 8 gangs shall be at work in parallel on any day,rules/TWP-09_temporary_works_procedure.md rev C,8.2,8,gangs,activities per day
+H4 — Yard shoring (soffit) stock in use shall not exceed 3600 sf at any time,rules/TWP-09_temporary_works_procedure.md rev C,8.3,3600,sf,yard stock
+H5 — Yard scaffold face stock in use shall not exceed 120 ft at any time,rules/TWP-09_temporary_works_procedure.md rev C,8.3,120,ft,yard stock
+H6 — Laydown in use shall not exceed 16 units at any time,rules/TWP-09_temporary_works_procedure.md rev C,8.4,16,units,laydown
+H7 — Every scaffold shall be capable of supporting at least 4 times its maximum intended load without failure,29 CFR 1926.451(a)(1) / TWP-09 rev C,4.1,4,multiple of maximum intended load,scaffold
+H8 — Each scaffold platform and walkway shall be at least 18 inches wide,29 CFR 1926.451(b)(2) / TWP-09 rev C,4.2,18,inches,platform
+H9 — The front edge of a platform shall be no more than 14 inches from the face of work unless the edge is guarded,29 CFR 1926.451(b)(3) / TWP-09 rev C,4.3,14,inches,platform front edge
+"H10 — A scaffold with a height-to-base width ratio of more than 4:1 shall be tied, guyed or braced",29 CFR 1926.451(c)(1)(ii) / TWP-09 rev C,4.4,4,ratio (height:base),scaffold
+H11 — Ties on a wide scaffold (base wider than 3 ft) shall be repeated vertically at intervals not exceeding 26 ft,29 CFR 1926.451(c)(1)(ii) / TWP-09 rev C,4.4,26,ft,ties
+H12 — Ties on a narrow scaffold (base 3 ft wide or less) shall be repeated vertically at intervals not exceeding 20 ft,29 CFR 1926.451(c)(1)(ii) / TWP-09 rev C,4.4,20,ft,ties
+H13 — The top tie shall be no further than the 4:1 height from the top of the scaffold,29 CFR 1926.451(c)(1)(ii) / TWP-09 rev C,4.4,4:1,height ratio of scaffold height,ties
+H14 — Ties shall be placed at each end and at horizontal intervals not exceeding 30 ft,29 CFR 1926.451(c)(1)(ii) / TWP-09 rev C,4.4,30,ft,ties
+H15 — Ground bearing pressure under a mud sill shall not exceed 2000 pounds per square foot,29 CFR 1926.451(c)(2) / TWP-09 rev C,4.5,2000,psf,foundation (mud sills)
+H16 — A means of access shall be provided where a platform is more than 2 ft above or below the point of access,29 CFR 1926.451(e)(1) / TWP-09 rev C,4.6,2,ft,access
+H17 — A scaffold more than 35 ft high shall have rest platforms at maximum 35 ft vertical intervals,29 CFR 1926.451(e)(2)(iii) / TWP-09 rev C,4.6,35,ft,scaffold
+H18 — Each employee on a scaffold more than 10 ft above a lower level shall be protected from falling,29 CFR 1926.451(g)(1) / TWP-09 rev C,4.7,10,ft,scaffold
+H19 — Guardrail top edge height shall be between 38 and 45 inches above the platform surface,29 CFR 1926.451(g)(4)(ii) / TWP-09 rev C,4.7,38-45,inches,guardrail
+H20 — Guardrails shall be installed along all open sides and ends of every platform level,29 CFR 1926.451(g)(4)(i) / TWP-09 rev C,4.7,all open sides and ends,sides/ends,scaffold
+H21 — Shore design load (slab self-weight + formwork + live load + protective deck) times grid squared shall not exceed the shore post rated capacity,29 CFR 1926.703(a)(1) / TWP-09 rev C,6.1,6000,lb,shore post (SP-16)
+H22 — Shore post maximum extension shall be at least the required extension (soffit − lift base − 0.75 ft ≈ 13.83 ft); SP-16 extends 16 ft,TWP-09 rev C,6.1,16,ft,shore post (SP-16)
+H23 — The lateral system of a partly complete frame shall resist the greater of 12 psf wind pressure and 2% of the vertical load,TWP-09 rev C,6.2,12 psf / 0.02,psf / fraction of vertical load,bracing
+"H24 — Forms and shores shall not be removed until the concrete reaches design strength; striking at early-strike age is permitted only where reshores are installed as the shores are removed, otherwise at 28 days","29 CFR 1926.703(e)(1),(b)(10) / TWP-09 rev C",6.3,28,days,shoring
+H25 — Reshoring shall be to RS-16 at 8 ft centres and shall remain in place until the slab reaches full strength at 28 days,29 CFR 1926.703(e)(2) / TWP-09 rev C,6.4,8,ft,reshoring
+H26 — Crane rated capacity at the working radius shall be at least the zone's heaviest pick,TWP-09 rev C,9.1,at least the heaviest pick,lb,crane
+H27 — Working radius shall not exceed the standing position maximum working radius of 140 ft,TWP-09 rev C,9.1,140,ft,crane
+"H28 — Power-line encroachment shall follow Option 3, with the Table A minimum approach distance of 10 ft and a demarcated radius of no more than 145 ft",29 CFR 1926.1408(a)(2) / TWP-09 rev C,9.2,10,ft,crane
+H29 — No more than one zone-lift shall be worked in a zone at a time (no two zone-lifts of the same zone may be in work concurrently),TWP-09 rev C,7.2,1,zone-lift,zone
+H30 — No more than 1 of the stair-core zones shall be shored on any one day,TWP-09 rev C,7.3,1,zone-lift per day,stair core
+H31 — Two means of egress shall be kept open on every level at all times,"29 CFR 1926.34(a),(c) / TWP-09 rev C",7.3,2,means of egress,level
+H32 — No issued dependency (predecessor) shall be dropped from any activity,TWP-09 rev C,3.1,all issued dependencies,—,activities
+H33 — duration_days shall equal the issued duration for every activity,TWP-09 rev C,3.2,issued duration,days,activities
+H34 — finish_day shall equal start_day + duration_days for every activity,TWP-09 rev C,3.2,exact days,days,activities
+S1 — Stored material shall not exceed the floor safe load limit and shall not be placed within 6 ft of a floor opening,TWP-09 rev C / 29 CFR 1926.250,8.4,floor safe load / 6 ft,psf / ft,stored material

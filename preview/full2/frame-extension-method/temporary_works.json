@@ -1,0 +1,2292 @@
+{
+ "designer": "Senior Construction Engineer (method package, TWP-09 rev C 6.5)",
+ "drawing_reference": "TWP-09 rev C method package \u2014 frame extension over occupied floor",
+ "zone_lifts": {
+  "L2-Z-A-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 67,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 14,
+    "remove_day": 34.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 78.563,
+    "rated_capacity_lb": 16110.7341,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.563
+   }
+  },
+  "L2-Z-A-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 64,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 14,
+    "remove_day": 34.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 38.5069,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.5069
+   }
+  },
+  "L2-Z-B-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 101,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 20,
+    "install_day": 15,
+    "remove_day": 35.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 5,
+    "frames": 30,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 16,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 81.8384,
+    "rated_capacity_lb": 15012.8112,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 81.8384
+   }
+  },
+  "L2-Z-B-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 97,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 19,
+    "install_day": 27,
+    "remove_day": 47.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 5,
+    "frames": 30,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 16,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 44.8126,
+    "rated_capacity_lb": 34631.1606,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 44.8126
+   }
+  },
+  "L2-Z-C-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 28,
+    "remove_day": 48.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 80.9245,
+    "rated_capacity_lb": 15254.9962,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 80.9245
+   }
+  },
+  "L2-Z-C-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 40,
+    "remove_day": 60.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 43.121,
+    "rated_capacity_lb": 35815.2922,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 43.121
+   }
+  },
+  "L2-Z-D-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 41,
+    "remove_day": 61.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 78.5543,
+    "rated_capacity_lb": 16114.4129,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.5543
+   }
+  },
+  "L2-Z-D-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 47,
+    "remove_day": 67.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 3,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 6.25,
+    "tie_levels_ft": [
+     13.0
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 38.4892,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.4892
+   }
+  },
+  "L2-Z-E-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 51,
+    "remove_day": 74.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 3,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 3.75,
+    "tie_levels_ft": [],
+    "tie_columns": 2,
+    "ties": 0,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 81.6993,
+    "rated_capacity_lb": 15049.6758,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 81.6993
+   }
+  },
+  "L2-Z-E-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 58,
+    "remove_day": 81.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 3,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 3.75,
+    "tie_levels_ft": [],
+    "tie_columns": 2,
+    "ties": 0,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 44.5581,
+    "rated_capacity_lb": 34809.351,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 44.5581
+   }
+  },
+  "L2-Z-F-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 58,
+    "remove_day": 81.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 3,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 3.75,
+    "tie_levels_ft": [],
+    "tie_columns": 2,
+    "ties": 0,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 82.2726,
+    "rated_capacity_lb": 14897.7596,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 82.2726
+   }
+  },
+  "L2-Z-F-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 69,
+    "remove_day": 92.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 18,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 3,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 12,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 3.75,
+    "tie_levels_ft": [],
+    "tie_columns": 2,
+    "ties": 0,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 45.6007,
+    "rated_capacity_lb": 34079.5272,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 45.6007
+   }
+  },
+  "L2-Z-G-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 81,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 16,
+    "install_day": 69,
+    "remove_day": 92.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 4,
+    "frames": 24,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 3,
+    "planks": 20,
+    "guardrail_height_in": 42.0,
+    "guardrails": 14,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 3.75,
+    "tie_levels_ft": [],
+    "tie_columns": 2,
+    "ties": 0,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 78.5651,
+    "rated_capacity_lb": 16109.8409,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.5651
+   }
+  },
+  "L2-Z-G-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 78,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 15,
+    "install_day": 80,
+    "remove_day": 103.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 4,
+    "frames": 24,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 3,
+    "planks": 20,
+    "guardrail_height_in": 42.0,
+    "guardrails": 14,
+    "height_ft": 18.75,
+    "height_to_base_ratio": 3.75,
+    "tie_levels_ft": [],
+    "tie_columns": 2,
+    "ties": 0,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 38.5112,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.5112
+   }
+  },
+  "L3-Z-A-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 67,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 82,
+    "remove_day": 102.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 78.563,
+    "rated_capacity_lb": 16110.7341,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.563
+   }
+  },
+  "L3-Z-A-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 64,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 93,
+    "remove_day": 113.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 38.5069,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.5069
+   }
+  },
+  "L3-Z-B-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 101,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 20,
+    "install_day": 96,
+    "remove_day": 116.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 5,
+    "frames": 60,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 22,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 81.8384,
+    "rated_capacity_lb": 15012.8112,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 81.8384
+   }
+  },
+  "L3-Z-B-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 97,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 19,
+    "install_day": 106,
+    "remove_day": 126.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 5,
+    "frames": 60,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 22,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 44.8126,
+    "rated_capacity_lb": 34631.1606,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 44.8126
+   }
+  },
+  "L3-Z-C-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 109,
+    "remove_day": 129.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 80.9245,
+    "rated_capacity_lb": 15254.9962,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 80.9245
+   }
+  },
+  "L3-Z-C-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 119,
+    "remove_day": 139.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 43.121,
+    "rated_capacity_lb": 35815.2922,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 43.121
+   }
+  },
+  "L3-Z-D-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 119,
+    "remove_day": 139.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 78.5543,
+    "rated_capacity_lb": 16114.4129,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.5543
+   }
+  },
+  "L3-Z-D-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 122,
+    "remove_day": 142.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 6,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 11.8067,
+    "tie_levels_ft": [
+     13.0,
+     32.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 38.4892,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.4892
+   }
+  },
+  "L3-Z-E-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 130,
+    "remove_day": 153.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 6,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 7.084,
+    "tie_levels_ft": [
+     19.5
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 81.6993,
+    "rated_capacity_lb": 15049.6758,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 81.6993
+   }
+  },
+  "L3-Z-E-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 133,
+    "remove_day": 156.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 6,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 7.084,
+    "tie_levels_ft": [
+     19.5
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 44.5581,
+    "rated_capacity_lb": 34809.351,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 44.5581
+   }
+  },
+  "L3-Z-F-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 137,
+    "remove_day": 160.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 6,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 7.084,
+    "tie_levels_ft": [
+     19.5
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 82.2726,
+    "rated_capacity_lb": 14897.7596,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 82.2726
+   }
+  },
+  "L3-Z-F-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 141,
+    "remove_day": 164.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 36,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 6,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 18,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 7.084,
+    "tie_levels_ft": [
+     19.5
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 45.6007,
+    "rated_capacity_lb": 34079.5272,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 45.6007
+   }
+  },
+  "L3-Z-G-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 81,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 16,
+    "install_day": 148,
+    "remove_day": 171.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 4,
+    "frames": 48,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 6,
+    "planks": 20,
+    "guardrail_height_in": 42.0,
+    "guardrails": 20,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 7.084,
+    "tie_levels_ft": [
+     19.5
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 78.5651,
+    "rated_capacity_lb": 16109.8409,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.5651
+   }
+  },
+  "L3-Z-G-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 78,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 15,
+    "install_day": 152,
+    "remove_day": 175.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 4,
+    "frames": 48,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 6,
+    "planks": 20,
+    "guardrail_height_in": 42.0,
+    "guardrails": 20,
+    "height_ft": 35.42,
+    "height_to_base_ratio": 7.084,
+    "tie_levels_ft": [
+     19.5
+    ],
+    "tie_columns": 2,
+    "ties": 2,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 38.5112,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.5112
+   }
+  },
+  "L4-Z-A-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 67,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 161,
+    "remove_day": 181.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 78.563,
+    "rated_capacity_lb": 16110.7341,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.563
+   }
+  },
+  "L4-Z-A-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 64,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 165,
+    "remove_day": 185.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 38.5069,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.5069
+   }
+  },
+  "L4-Z-B-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 101,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 20,
+    "install_day": 175,
+    "remove_day": 195.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 5,
+    "frames": 90,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 28,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 81.8384,
+    "rated_capacity_lb": 15012.8112,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 81.8384
+   }
+  },
+  "L4-Z-B-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 97,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 19,
+    "install_day": 178,
+    "remove_day": 198.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 5,
+    "frames": 90,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 28,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-W",
+    "radius_ft": 44.8126,
+    "rated_capacity_lb": 34631.1606,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 44.8126
+   }
+  },
+  "L4-Z-C-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 188,
+    "remove_day": 208.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 80.9245,
+    "rated_capacity_lb": 15254.9962,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 80.9245
+   }
+  },
+  "L4-Z-C-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 191,
+    "remove_day": 211.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 43.121,
+    "rated_capacity_lb": 35815.2922,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 43.121
+   }
+  },
+  "L4-Z-D-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 191,
+    "remove_day": 211.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 78.5543,
+    "rated_capacity_lb": 16114.4129,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.5543
+   }
+  },
+  "L4-Z-D-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 4748.1
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 204,
+    "remove_day": 224.0
+   },
+   "scaffold": {
+    "system": "SF-3",
+    "base_width_ft": 3.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 3,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 4000.0,
+    "platform_levels": 9,
+    "planks": 9,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 17.36,
+    "tie_levels_ft": [
+     13.0,
+     32.5,
+     52.0
+    ],
+    "tie_columns": 2,
+    "ties": 6,
+    "maximum_intended_load_lb": 1000.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1187.025,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 38.4892,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.4892
+   }
+  },
+  "L4-Z-E-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 202,
+    "remove_day": 225.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 9,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 10.416,
+    "tie_levels_ft": [
+     19.5,
+     45.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 81.6993,
+    "rated_capacity_lb": 15049.6758,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 81.6993
+   }
+  },
+  "L4-Z-E-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 206,
+    "remove_day": 229.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 9,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 10.416,
+    "tie_levels_ft": [
+     19.5,
+     45.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-C",
+    "radius_ft": 44.5581,
+    "rated_capacity_lb": 34809.351,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 44.5581
+   }
+  },
+  "L4-Z-F-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 71,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 14,
+    "install_day": 213,
+    "remove_day": 236.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 9,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 10.416,
+    "tie_levels_ft": [
+     19.5,
+     45.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 82.2726,
+    "rated_capacity_lb": 14897.7596,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 82.2726
+   }
+  },
+  "L4-Z-F-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 68,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 13,
+    "install_day": 217,
+    "remove_day": 240.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 3,
+    "frames": 54,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 9,
+    "planks": 15,
+    "guardrail_height_in": 42.0,
+    "guardrails": 24,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 10.416,
+    "tie_levels_ft": [
+     19.5,
+     45.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 45.6007,
+    "rated_capacity_lb": 34079.5272,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 45.6007
+   }
+  },
+  "L4-Z-G-N": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 81,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 16,
+    "install_day": 222,
+    "remove_day": 245.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 4,
+    "frames": 72,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 9,
+    "planks": 20,
+    "guardrail_height_in": 42.0,
+    "guardrails": 26,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 10.416,
+    "tie_levels_ft": [
+     19.5,
+     45.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 3,
+    "capacity_lb": 12000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 78.5651,
+    "rated_capacity_lb": 16109.8409,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 78.5651
+   }
+  },
+  "L4-Z-G-S": {
+   "shoring": {
+    "post_type": "SP-16",
+    "spacing_ft": 3.5,
+    "posts": 78,
+    "design_load_per_post_lb": 5054.35
+   },
+   "reshore": {
+    "required": "yes",
+    "posts": 15,
+    "install_day": 228,
+    "remove_day": 251.0
+   },
+   "scaffold": {
+    "system": "SF-5",
+    "base_width_ft": 5.0,
+    "bays": 4,
+    "frames": 72,
+    "planks_per_bay": 5,
+    "platform_width_in": 28.5,
+    "platform_capacity_lb": 7000.0,
+    "platform_levels": 9,
+    "planks": 20,
+    "guardrail_height_in": 42.0,
+    "guardrails": 26,
+    "height_ft": 52.08,
+    "height_to_base_ratio": 10.416,
+    "tie_levels_ft": [
+     19.5,
+     45.5
+    ],
+    "tie_columns": 2,
+    "ties": 4,
+    "maximum_intended_load_lb": 1750.0,
+    "front_edge_gap_in": 12.0,
+    "front_edge_guardrail": true,
+    "mudsill": "4.0 sf timber bearing pad per post",
+    "bearing_pressure_psf": 1263.588,
+    "access_means": "stair_tower",
+    "fall_protection": "guardrail"
+   },
+   "bracing": {
+    "lateral_system": "temporary_bracing",
+    "braced_bays": 2,
+    "capacity_lb": 8000.0
+   },
+   "crane": {
+    "position": "CP-E",
+    "radius_ft": 38.5112,
+    "rated_capacity_lb": 38000.0,
+    "encroachment_option": "option3",
+    "min_approach_ft": 10.0,
+    "demarcated_radius_ft": 38.5112
+   }
+  }
+ }
+}
