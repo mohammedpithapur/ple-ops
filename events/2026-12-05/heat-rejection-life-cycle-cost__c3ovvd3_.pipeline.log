@@ -54,3 +54,7 @@
 23:46:14 verify0: done (2227 chars)
 23:46:15 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 23:46:19 verify0+1: same conversation, 4 min
+23:50:17 verify0+1: done (5060 chars)
+23:50:33 checks: 77 FAIL
+23:50:36 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | # Final Summary |  | ## What was delivered |  | **File:** `/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip` (all members at archive root) |  | | Member | Content | | |---|---| | | `CT_SCHEDULE_CUP/ANNEX/LAB.dxf` | Layers `M-CT
+23:50:37 fix0: start, 8 min
