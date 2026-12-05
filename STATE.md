@@ -52,3 +52,11 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - [ ] Figures: 1 architecture (done in draft), 2 score-vs-cost, 3 failure breakdown on 29 tasks; cover image
 - [ ] Writeup <=2000 words, 5 criteria, headline near top, judge model named, 40-char SHA + repo URL
 - [ ] Safety-first submission: a complete valid entry SUBMITTED on Kaggle by Dec 20, then improve and re-submit
+
+## PLAN TO FIRST SUBMISSION (agreed with user: submit valid entry by Dec 20)
+- Dec 5-6: full2 + probes + Kimi(9) running; read results, keep/kill switches.
+- Dec 7-12: harness fixes driven by those results only (no new big features).
+- Dec 13: FREEZE v1 code; start Nemotron run on all 29 dev tasks (artifacts for submission).
+- Dec 15: Kimi on all 29 (cross-model table).
+- Dec 17-19: kit check + kit artifacts on VM, figures 2+3, cover image, finish writeup, switch model_api to claude-opus-5-5, commit SHA.
+- Dec 20: SUBMIT on Kaggle. Afterwards: improve, regenerate, re-submit until Jan 5.
