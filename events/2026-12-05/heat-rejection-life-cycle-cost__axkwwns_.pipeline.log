@@ -8,3 +8,9 @@
 07:37:57 recon: done (2062 chars)
 07:37:57 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
 07:37:57 recon+1: same conversation, 4 min
+07:38:53 recon+1: done (18891 chars)
+07:38:53 deliverables: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']
+07:38:55 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf (empty drawing)']
+07:38:55 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
+07:43:45 reqscan: REQSCAN 600 candidates kept of 8089 found in 42 documents; 5 flagged superseded
+07:43:46 register: start, 18 min
