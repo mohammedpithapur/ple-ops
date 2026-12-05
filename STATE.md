@@ -33,3 +33,11 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Committed (harness): 70efab1 B checks-first (PLE_CHECKSFIRST, mutation test on skeleton); d2be1f5 C rollback (PLE_ROLLBACK keep_best; snapshots include archive members); 71e34b3 helpers read_text/find_value/read_table/write_md/write_dxf_table. 69 tests green.
 - Queued: chain (0041) probes base/kit/scan after full1 -> ~/probe_report.txt; chain2 (0042) full2 all 9 tasks on new code after full1 -> ~/full2_report.txt.
 - TODO when results land: event-log rows (B, C, helpers, full1, probes, full2); compare full2 vs full1 per task.
+
+## 06:35Z Dec 5 — official Evaluation tab (user paste)
+- Must submit with one of 11 google-cloud/* models (incl. claude-opus-5-5, gemini-3.8-flash, gpt-oss-120b, glm-5.2, gemma-4-26b, llama-4-maverick, gemini-4-*). Google pays Stage 2 inference.
+- Prizes: top 3 by MEAN Stage 2 score among entries on the score-vs-cost Pareto frontier; min mean 0.138. The highest-scoring entry is always on the frontier => cost only matters below the top. Target model: Opus 5.5 (OpenAI Chat Completions supported by proxy, docs/models.md).
+- Stage 1 = qualification gate (top 100 of ~181 teams): writeup <=2000 words, 5 criteria (Insight 25, Eng reasoning 25, Cross-model 15 (>=2 models on the 29 dev tasks), Efficiency 20 (score vs compute plot), Clarity 15), 3 figures (architecture, score-vs-cost, failure breakdown on 29 dev tasks), cover image.
+- Repo: commit SHA + submission.yaml (google-cloud/<id>), serve.py, harness.py, LICENSE, unpacked artifacts/ from eval/run.py on all 29 dev tasks (<=512 MiB, 10k files, no LFS/symlinks); pass kit check + kit artifacts. Dev artifacts may come from any model; document model + judge (JUDGE_MODEL) used.
+- Stage 2: 3 runs x 56 hidden tasks, 2 CPU/4 GB, read-only /opt/harness, 1 GB /tmp, 6 h; HTTP 400s and crashes count against us. Live re-run of a random dev sample; hard-coded outputs => DQ.
+- TODO: run all 29 dev tasks (we only use 9); small Opus test (needs paid key or sponsored credits — forum thread exists); kit check; figures.
