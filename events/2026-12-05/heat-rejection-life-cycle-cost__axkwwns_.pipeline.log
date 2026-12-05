@@ -5,3 +5,6 @@
 07:14:06 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (header)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis
 07:14:08 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 07:14:08 recon: start, 26 min
+07:37:57 recon: done (2062 chars)
+07:37:57 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+07:37:57 recon+1: same conversation, 4 min
