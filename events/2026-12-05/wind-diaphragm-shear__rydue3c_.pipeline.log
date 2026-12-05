@@ -11,3 +11,9 @@
 04:40:00 skeleton: []
 04:40:00 register: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx']
 04:40:00 register: start, 23 min
+05:00:40 register: done (2498 chars)
+05:00:41 register: incomplete (the register file(s) /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+05:00:41 register+1: same conversation, 4 min
+05:04:42 register+1: done (1972 chars)
+05:04:43 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+05:04:43 facts: start, 14 min

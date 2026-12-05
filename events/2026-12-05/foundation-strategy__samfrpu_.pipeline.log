@@ -11,3 +11,9 @@
 04:43:28 skeleton: []
 04:43:28 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
 04:43:28 register: start, 20 min
+05:01:00 register: done (2952 chars)
+05:01:01 register: incomplete (the register file(s) /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+05:01:01 register+1: same conversation, 4 min
+05:03:52 register+1: done (2149 chars)
+05:03:53 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+05:03:53 facts: start, 14 min
