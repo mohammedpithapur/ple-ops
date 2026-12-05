@@ -22,3 +22,6 @@
 19:49:48 checks-first: done (2337 chars)
 19:49:50 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
 19:49:50 checks-first+1: same conversation, 4 min
+19:52:58 checks-first: 9 FAIL on the skeleton, lenient: ['H1', 'H2', 'H5', 'H6', 'H7', 'H7-afi', 'H11', 'H12', 'H13-fc', 'H13-wcm', 'H14', 'H14-max', 'H15', 'H16', 'H19', 'H20', 'H21', 'H22', 'S1', 'S2-count', 'S2-agree', 'S3', 'S4']
+19:53:45 checks-first+1: done (831 chars)
+19:53:45 facts: start, 11 min

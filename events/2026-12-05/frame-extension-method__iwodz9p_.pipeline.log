@@ -1,0 +1,7 @@
+19:50:36 tools: plekit.py installed
+19:50:37 tools: reqscan.py installed
+19:50:40 tools: drawkit installed
+19:50:40 contract: ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip'] includes {'/filesystem/field_eng__constructability_4d__blind/output/submission.zip': ['construction_sequence.csv', 'stability_check.csv', 'occupancy_report.csv', 'temporary_works.json', 'constraint_register.csv', 'method_note.md']}
+19:50:41 skeleton: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json (empty)', '/filesystem/field_eng__co
+19:50:42 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+19:50:42 recon: start, 26 min

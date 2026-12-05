@@ -38,3 +38,7 @@
 19:43:31 fix1: start, 43 min
 19:49:04 fix1: done (3528 chars)
 19:49:14 verify2: start, 26 min
+19:54:59 verify2: done (2063 chars)
+19:55:03 checks: 0 FAIL
+19:55:05 defects2: All governing figures are verified against source files (Red Butte RBFMT-25-0918, Ironwood IWFPE-CERT-25-0374, VAL-002 rev 2, companion CSV, mesh log, change-order log, Phase 1 draft §4.2, scoping memo §6, SOW §3.1, archived DWA setup). checks.py prints 37 PASS / 0 FAIL as claimed, and my independent recomputation reproduces every governing number: S = 131 min (130.94 interpolated), D = 
+19:55:06 fix2: start, 61 min
