@@ -4,6 +4,7 @@
 Plan: A) register by code sweep + per-candidate LLM verdict + missed-family pass + superseded excluded;
 B) checks.py from register BEFORE build, each HARD row bound to a deliverable value, mutation-tested on skeleton;
 C) done only when all HARD checks pass; fix failing HARD one at a time; snapshot/rollback.
+Implement via helpers (model decides content, code guarantees format/units/consistency): 1) facts store fact_set/fact_get with source; 2) add_requirement() validated register writer (exact columns, one clause/value, no superseded/placeholder); 3) check(id, actual, op, limit, unit) with pint, must read a real deliverable value; then writers (write_sheet/csv/md_json/dxf/ifc) and readers (doc_index, find_value, read_table, read_dxf_text). No domain-specific calcs (overfit, rules). Each behind a switch.
 Measure with register probe: PLE_STOP_AFTER=register run -> dev/splice_register.py PROBE BASE ENTRY OUT -> `eval/run.py --artifacts OUT` (NOT --regrade: only regrades failed tasks). Metrics: register_recall_hard, hard_pass_rate (metrics.json). No hand labels (rules C4b).
 
 ## Repos
