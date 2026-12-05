@@ -22,3 +22,6 @@
 10:37:23 checks-first: 0 FAIL on the skeleton, lenient: ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H8', 'H9', 'H10', 'H11', 'H12', 'H12b', 'H13', 'H14', 'H15', 'H16', 'H17', 'H18', 'H19', 'H20', 'H21', 'H22', 'H23', 'H24', 'H25', 'H26', 'H27', 'H28', 'H28b', 'H28c', 'S1', 'S2', 'S2a', 'S2b', 'S3']
 10:37:35 checks-first+1: done (784 chars)
 10:37:36 build: start, 71 min
+10:41:11 build: done (4943 chars)
+10:41:14 best: 0 defect(s) after round0, snapshot kept
+10:41:15 verify0: start, 35 min

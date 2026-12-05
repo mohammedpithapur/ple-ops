@@ -25,3 +25,6 @@
 10:29:55 checks-first: 2 FAIL on the skeleton, lenient: ['H1', 'H1A', 'H1B', 'H3', 'H19', 'H4', 'H5', 'H6', 'H7', 'H7B', 'H8', 'H9', 'H10', 'H11', 'H12', 'H14A', 'H14B', 'H14C', 'H14C_S1', 'H15', 'H16', 'H17', 'H17B', 'H17A', 'H17A2', 'H18', 'H18A', 'H18B', 'H20', 'H21', 'H22', 'S1', 'S2', 'S3', 'S4']
 10:30:39 checks-first+1: done (1151 chars)
 10:30:39 facts: start, 12 min
+10:39:52 facts: done (4461 chars)
+10:39:52 facts: incomplete (/tmp/ple_work/facts.json), resuming
+10:39:53 facts+1: same conversation, 4 min
