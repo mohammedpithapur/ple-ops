@@ -2,3 +2,7 @@
 07:13:57 tools: reqscan.py installed
 07:14:02 tools: drawkit installed
 07:14:03 recon: start, 26 min
+07:23:43 recon: done (10234 chars)
+07:23:43 deliverables: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json', '/tmp/ple_work/']
+07:23:43 skeleton: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json (empty)']
+07:23:44 build: start, 98 min
