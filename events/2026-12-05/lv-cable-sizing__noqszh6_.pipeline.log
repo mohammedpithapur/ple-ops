@@ -11,3 +11,6 @@
 05:01:06 register: done (3809 chars)
 05:01:07 register: incomplete (the register file(s) /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
 05:01:08 register+1: same conversation, 4 min
+05:05:01 register+1: done (141 chars)
+05:05:01 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+05:05:02 facts: start, 14 min
