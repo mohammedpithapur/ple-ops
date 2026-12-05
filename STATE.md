@@ -42,3 +42,13 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Stage 2: 3 runs x 56 hidden tasks, 2 CPU/4 GB, read-only /opt/harness, 1 GB /tmp, 6 h; HTTP 400s and crashes count against us. Live re-run of a random dev sample; hard-coded outputs => DQ.
 - TODO: run all 29 dev tasks (we only use 9); small Opus test (needs paid key or sponsored credits — forum thread exists); kit check; figures.
 - WRITEUP DRAFT doc: project 2230b9f7-ccaf-4a36-96f2-9fb8f1f4744b, body node 2e790a89-a492, tab file 7c1519f7-86e9, url https://claude.ai/artifact/5DshkPBNPtnJ75XZJDaS6W. Filled: Headline, Architecture (fig 1 widget 0b374d89-9aff), Insight table (results column 'pending'). Still pending blocks: mn0e10xmqgf.37 eng reasoning, .38 cross-model, .39 efficiency, .40 failure breakdown. Update after every graded run.
+
+## STAGE 1 GATE CHECKLIST (user priority: clear Stage 1 at minimum)
+- [x] LICENSE, serve.py, harness.py, submission.yaml in repo root
+- [ ] submission.yaml model_api -> google-cloud/claude-opus-5-5 (now gpt-oss-120b; switch at final commit)
+- [ ] kit check passes (local run here fails only for lack of MODEL_PROXY_URL/KEY: run on VM with a proxy to our dev model)
+- [ ] artifacts/ from eval/run.py on ALL 29 dev tasks, unpacked, <=512 MiB, <=10k files, no LFS/symlinks; kit artifacts passes
+- [ ] 2 models on the 29 dev tasks (Nemotron + Kimi) -> comparison table
+- [ ] Figures: 1 architecture (done in draft), 2 score-vs-cost, 3 failure breakdown on 29 tasks; cover image
+- [ ] Writeup <=2000 words, 5 criteria, headline near top, judge model named, 40-char SHA + repo URL
+- [ ] Safety-first submission: a complete valid entry SUBMITTED on Kaggle by Dec 20, then improve and re-submit
