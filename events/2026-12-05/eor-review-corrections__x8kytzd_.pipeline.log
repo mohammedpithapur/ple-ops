@@ -42,3 +42,9 @@
 20:19:23 package:revision_log.csv+1: done (1684 chars)
 20:19:23 packed 7 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
 20:19:24 package:issue_plan.csv: start, 3 min
+20:22:25 package:issue_plan.csv: done (3090 chars)
+20:22:37 package:issue_plan.csv: incomplete (the file /filesystem/dc_structural__eor_revision__blind/output/issue_plan.csv is still the empty starting file: fill it with the real content), resuming
+20:22:39 package:issue_plan.csv+1: same conversation, 4 min
+20:26:42 package:issue_plan.csv+1: done (2950 chars)
+20:26:42 package:continuation_sheet.md: skipped, no time
+20:26:43 package:design_basis.md: start, 11 min
