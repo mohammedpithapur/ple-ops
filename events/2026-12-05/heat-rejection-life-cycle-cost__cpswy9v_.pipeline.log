@@ -29,3 +29,6 @@
 05:26:52 package:CT_CALC_P.xlsx+1: same conversation, 4 min
 05:30:45 package:CT_CALC_P.xlsx+1: done (81 chars)
 05:30:45 package:design_basis.md: start, 32 min
+06:00:32 package:design_basis.md: done (2652 chars)
+06:00:33 package:design_basis.md: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+06:00:33 package:design_basis.md+1: same conversation, 4 min
