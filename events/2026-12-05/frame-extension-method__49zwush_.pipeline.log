@@ -28,3 +28,7 @@
 06:00:27 package:method_note.md: done (2086 chars)
 06:00:27 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 06:00:29 verify0: start, 18 min
+06:15:58 verify0: done (81 chars)
+06:15:58 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+06:15:58 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+06:15:58 verify0+1: same conversation, 4 min

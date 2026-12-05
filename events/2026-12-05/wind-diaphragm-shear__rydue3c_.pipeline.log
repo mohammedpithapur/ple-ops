@@ -36,3 +36,6 @@
 05:59:28 package:design_basis.md: start, 3 min
 06:00:50 package:design_basis.md: done (2934 chars)
 06:00:52 verify0: start, 18 min
+06:16:26 verify0: done (4762 chars)
+06:16:27 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+06:16:27 verify0+1: same conversation, 4 min

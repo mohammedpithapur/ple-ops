@@ -9,3 +9,6 @@
 04:39:45 build: start, 83 min
 06:00:09 build: done (3871 chars)
 06:00:12 verify0: start, 18 min
+06:16:34 verify0: done (3234 chars)
+06:16:34 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+06:16:34 verify0+1: same conversation, 4 min
