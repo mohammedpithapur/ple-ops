@@ -46,3 +46,7 @@
 01:24:29 package:CT_CALC_ANNEX.xlsx: skipped, no time
 01:24:30 package:CT_CALC_ANNEX.xlsx: incomplete (the file /filesystem/<submission.zip>/CT_CALC_ANNEX.xlsx is still the empty starting file: fill it with the real content), resuming
 01:24:30 package:CT_CALC_ANNEX.xlsx+1: start, 4 min
+01:28:36 package:CT_CALC_ANNEX.xlsx+1: done (4096 chars)
+01:28:37 package:CT_CALC_LAB.xlsx: skipped, no time
+01:28:37 package:CT_CALC_LAB.xlsx: incomplete (the file /filesystem/<submission.zip>/CT_CALC_LAB.xlsx is still the empty starting file: fill it with the real content), resuming
+01:28:37 package:CT_CALC_LAB.xlsx+1: start, 4 min
