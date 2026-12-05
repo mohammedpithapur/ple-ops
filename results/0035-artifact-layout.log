@@ -1,0 +1,67 @@
+agent/trajectory.json
+config.json
+verifier/artifacts.json
+verifier/client_metrics.json
+verifier/metrics.json
+verifier/paper_score.json
+artifacts/manifest.json
+artifacts/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+result.json
+lock.json
+deliverables/files/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+deliverables/capture.json
+artifacts
+attempt1
+export.json
+results.json
+tasks
+harbor.log
+job.yaml
+jobs
+task-limits.yaml
+fire-test-validation-memo
+frame-extension-method
+lv-cable-sizing
+manifest.json
+mv-conveyance-study
+wind-diaphragm-shear
+usage: run.py [-h] [--url URL] [--name NAME] [--model MODEL] [--tasks TASKS]
+              [--trials TRIALS] [--attempts ATTEMPTS] [--env-file ENV_FILE]
+              [--model-base-url MODEL_BASE_URL] [--out OUT] [--rebuild]
+              [--tasks-dir DIR] [--regrade RUN_DIR] [--no-export]
+              [--artifacts SUBMISSION_DIR]
+              [submission]
+
+Score a submission on the public dev set with the leaderboard's graders.
+
+positional arguments:
+  submission            a directory holding submission.yaml (or that file)
+
+options:
+  -h, --help            show this help message and exit
+  --url URL             use a server that is already running instead of
+                        building one (ws://host:port)
+  --name NAME           with --url: what to call the harness in the results
+  --model MODEL         with --url: the model it calls, for the results
+  --tasks TASKS         comma-separated dev task ids (default: all of them)
+  --trials TRIALS       tasks run (and graded) at once (default: as many as
+                        Docker's CPUs and memory hold; 1 with --url)
+  --attempts ATTEMPTS   runs per task while the evaluator fails it
+  --env-file ENV_FILE   NAME=value lines for this run: MODEL_PROXY_URL/KEY,
+                        your own model's key, JUDGE_* (never in the entry)
+  --model-base-url MODEL_BASE_URL
+                        local runs only: use this server instead of
+                        model_base_url (a model you serve)
+  --out OUT             a new or empty folder for the run (default
+                        runs/<name>-<time>)
+  --rebuild             build even if nothing changed since the last build
+  --tasks-dir DIR       use the dev task folders in DIR (one per task id)
+                        instead of the dataset dev_set.yaml pins
+  --regrade RUN_DIR     grade the tasks of a finished run (runs/<name>-<time>)
+                        whose judge grading failed again from the deliverables
+                        its harness left, and rewrite its results
+  --no-export           leave the entry's artifacts/ as it is (the run's own
+                        artifacts/ is written anyway)
+  --artifacts SUBMISSION_DIR
+                        grade the entry's artifacts/ the way the server does:
+                        your harness does not run; rubric and checks-judge
