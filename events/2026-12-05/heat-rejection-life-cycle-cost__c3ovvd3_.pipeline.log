@@ -25,3 +25,8 @@
 22:21:00 checks-first+1: same conversation, 4 min
 22:24:54 checks-first+1: done (2385 chars)
 22:24:54 facts: start, 11 min
+22:33:44 facts: done (130 chars)
+22:33:45 facts: incomplete (/tmp/ple_work/facts.json), resuming
+22:33:45 facts+1: same conversation, 4 min
+22:35:15 facts+1: done (2746 chars)
+22:35:16 package:CT_SCHEDULE_P.dxf: start, 4 min

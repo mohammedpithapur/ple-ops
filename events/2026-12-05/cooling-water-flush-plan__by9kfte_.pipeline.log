@@ -18,3 +18,7 @@
 22:23:50 register+1: done (2044 chars)
 22:23:51 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 22:23:51 checks-first: start, 12 min
+22:33:41 checks-first: done (4020 chars)
+22:33:43 checks-first: 54 FAIL on the skeleton, lenient: ['H32']
+22:33:43 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H32']. Rewrite each to read the delivered value with check_read(...)), resuming
+22:33:43 checks-first+1: same conversation, 4 min

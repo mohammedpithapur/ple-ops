@@ -34,3 +34,6 @@
 22:25:49 package:takeoff.csv+1: same conversation, 4 min
 22:29:39 package:takeoff.csv+1: done (91 chars)
 22:29:40 package:locations.csv: start, 3 min
+22:32:13 package:locations.csv: done (3184 chars)
+22:32:15 package:locations.csv: incomplete (the file /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/locations.csv is still the empty starting file: fill it with the real content), resuming
+22:32:15 package:locations.csv+1: same conversation, 4 min
