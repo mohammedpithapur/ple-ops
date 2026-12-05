@@ -1,0 +1,22 @@
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/wind-diaphragm-shear__rYDue3c/:
+agent
+artifacts
+config.json
+deliverables
+lock.json
+result.json
+trial.log
+verifier
+
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/wind-diaphragm-shear__rYDue3c//verifier:
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+"status":  "parse_ok": true "combined_score": 0.0 "split":  "parse_errors":  "bound": 171415.15 "register":  "matched":  "wrong_rows": 50 "rows_filed": 57 "neutral_rows": 8 "rows_judged": 57 "recall_hard": 0.15151515151515152 "recall_all": 0.1346153846153846 "precision": 0.1228070175438597 "registered_families":  "touched_families":  "precision_floor": 0.6 "voided": true "installed_cost": 171040.15 "cost_parts":  "total": 171040.15 "deck": 120780.0 "chord": 14190.15 "embed": 26270.0 
+{"exec_status": "ok", "valid": 1.0, "combined_score": 0.0}
