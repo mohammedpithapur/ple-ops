@@ -33,3 +33,7 @@
 01:08:58 package:CT_SCHEDULE_ANNEX.dxf: skipped, no time
 01:08:59 package:CT_SCHEDULE_ANNEX.dxf: incomplete (the file /filesystem/<submission.zip>/CT_SCHEDULE_ANNEX.dxf is still the empty starting file: fill it with the real content), resuming
 01:08:59 package:CT_SCHEDULE_ANNEX.dxf+1: start, 4 min
+01:13:03 package:CT_SCHEDULE_ANNEX.dxf+1: done (3336 chars)
+01:13:04 package:CT_SCHEDULE_LAB.dxf: skipped, no time
+01:13:04 package:CT_SCHEDULE_LAB.dxf: incomplete (the file /filesystem/<submission.zip>/CT_SCHEDULE_LAB.dxf is still the empty starting file: fill it with the real content), resuming
+01:13:05 package:CT_SCHEDULE_LAB.dxf+1: start, 4 min
