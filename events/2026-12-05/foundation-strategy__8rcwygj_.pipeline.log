@@ -53,3 +53,9 @@
 11:40:36 defects1: [CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 3 of 26 rows break the one-requirement-per-row rule or lack a source (12%; graders score register precision): row 2: lists several values (one requirement per row); row 5: lists several values (one requirement per row); row 15: lists several values (one requirement per row) | [HARD] re
 11:40:37 fix1: start, 11 min
 11:49:28 fix1: done (126 chars)
+11:49:33 best: 0 defect(s) after round2, snapshot kept
+11:49:34 verify2: start, 4 min
+11:51:33 verify2: done (2483 chars)
+11:51:35 checks: 0 FAIL
+11:51:39 defects2: I confirmed a real, citable defect verified against source documents. The checks.py run is circular (reads register.json derived from the design), so it cannot catch this. I will not reply PASS. |  | **Defect found:** |  | 1. **[HARD]** `foundation_geometry.json` and `ground_improvement_plan.json` — pad **CR-P6** reports `pier_depth_ft = 12.5` (geometry) and `treatment_depth_ft = 12.5` w
+11:51:39 fix2: start, 8 min
