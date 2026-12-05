@@ -1,0 +1,23 @@
+pool keys: 6
+stored nvidia keys: 6
+judge key set: 1
+chain3: 1 windows (created Sat Dec  5 11:54:58 2026)
+2026-12-05T11:49:10Z probe scan re-graded
+2026-12-05T12:00:56Z full2 graded
+2026-12-05T12:00:59Z all29 code ba26a39 Margin flag (council: flag only, no prompt rule): pl
+DEV-ENTRY-READY at /home/ple/ple-dev-all29 (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T12:00:59Z all29 start
+### full2  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.194018
+data-hall-mep-routing                score=0.000 ok                              173.4 min  in=23,119,255 out=1,090,719  ~$2.473
+wind-diaphragm-shear                 score=0.075 ok                              166.2 min  in=30,811,039 out=1,032,933  ~$3.145
+mv-conveyance-study                  score=0.109 ok                              173.7 min  in=27,795,950 out=1,090,200  ~$2.894
+heat-rejection-life-cycle-cost       score=0.179 ok                              173.5 min  in=36,475,482 out=  982,171  ~$3.636
+frame-extension-method               score=0.303 ok                              135.9 min  in=23,112,499 out=  875,276  ~$2.395
+lv-cable-sizing                      score=0.046 ok                              173.7 min  in=27,745,373 out=1,065,859  ~$2.881
+foundation-strategy                  score=0.128 ok                              148.1 min  in=29,228,189 out=  773,616  ~$2.909
+fire-test-validation-memo            score=0.394 ok                               45.9 min  in= 8,372,195 out=  284,852  ~$0.856
+emergency-spillway-check             score=0.514 ok                               24.2 min  in= 3,603,924 out=  152,914  ~$0.379
+containers: 0
+               total        used        free      shared  buff/cache   available
+Mem:              31           3           4           0          23          27
+ 14:54:52 up 10:57,  1 user,  load average: 43.40, 20.47, 9.55
