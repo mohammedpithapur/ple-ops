@@ -18,3 +18,6 @@
 10:16:27 register: done (2116 chars)
 10:16:28 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
 10:16:28 checks-first: start, 12 min
+10:26:29 checks-first: done (4968 chars)
+10:26:29 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+10:26:29 checks-first+1: same conversation, 4 min

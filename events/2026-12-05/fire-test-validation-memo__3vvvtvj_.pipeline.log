@@ -8,3 +8,5 @@
 10:06:32 register: ['/app/output/CFDME-2025-041_constraint_register.csv']
 10:06:33 reqscan: REQSCAN 418 candidates kept of 418 found in 40 documents; 0 flagged superseded
 10:06:34 register: start, 42 min
+10:26:56 register: done (2043 chars)
+10:26:57 checks-first: start, 12 min
