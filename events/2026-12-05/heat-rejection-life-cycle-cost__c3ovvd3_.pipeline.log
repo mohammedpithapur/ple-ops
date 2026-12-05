@@ -17,3 +17,6 @@
 22:08:10 register: done (3458 chars)
 22:08:19 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
 22:08:19 register+1: same conversation, 4 min
+22:11:08 register+1: done (1301 chars)
+22:11:09 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+22:11:10 checks-first: start, 12 min
