@@ -52,3 +52,7 @@
 09:20:19 fix1: done (3037 chars)
 09:20:23 best: 1 defect(s) after round2, snapshot kept
 09:20:24 verify2: start, 5 min
+09:24:34 verify2: done (4 chars)
+09:24:35 checks: 0 FAIL
+09:24:37 defects2: [HARD] /filesystem/field_eng__constructability_4d__blind/output/submission.zip crashes when run as the grader runs it (cd output && zip -r submission.zip <the deliverable files>), exit 2: sh: 1: Syntax error: end of file unexpected
+09:24:38 fix2: start, 10 min
