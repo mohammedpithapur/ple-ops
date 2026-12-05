@@ -28,3 +28,8 @@
 20:03:23 facts: done (6123 chars)
 20:03:24 facts: incomplete (/tmp/ple_work/facts.json), resuming
 20:03:24 facts+1: same conversation, 4 min
+20:07:19 facts+1: done (4283 chars)
+20:07:20 package:sheet_index.csv: start, 4 min
+20:10:39 package:sheet_index.csv: done (59 chars)
+20:10:42 package:sheet_index.csv: incomplete (the file /filesystem/dc_structural__eor_revision__blind/output/sheet_index.csv is still the empty starting file: fill it with the real content), resuming
+20:10:42 package:sheet_index.csv+1: same conversation, 4 min

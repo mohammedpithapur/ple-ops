@@ -5,3 +5,11 @@
 19:50:41 skeleton: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json (empty)', '/filesystem/field_eng__co
 19:50:42 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 19:50:42 recon: start, 26 min
+20:06:26 recon: done (13740 chars)
+20:06:26 deliverables: ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']
+20:06:27 skeleton: []
+20:06:28 register: ['/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
+20:06:29 reqscan: REQSCAN 396 candidates kept of 396 found in 32 documents; 7 flagged superseded
+20:06:29 register: start, 32 min
+20:10:32 register: done (2420 chars)
+20:10:36 checks-first: start, 12 min
