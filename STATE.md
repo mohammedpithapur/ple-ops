@@ -28,3 +28,8 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Model choice: gpt-oss 3.8% vs Opus 48% on hidden set (Mercor/PLE paper) — biggest lever; 2x2 test.
 - Task container in Stage 2: 2 CPU / 4 GB; dev should match.
 - Make harness repo private (needs VM deploy key).
+
+## 06:15Z Dec 5
+- Committed (harness): 70efab1 B checks-first (PLE_CHECKSFIRST, mutation test on skeleton); d2be1f5 C rollback (PLE_ROLLBACK keep_best; snapshots include archive members); 71e34b3 helpers read_text/find_value/read_table/write_md/write_dxf_table. 69 tests green.
+- Queued: chain (0041) probes base/kit/scan after full1 -> ~/probe_report.txt; chain2 (0042) full2 all 9 tasks on new code after full1 -> ~/full2_report.txt.
+- TODO when results land: event-log rows (B, C, helpers, full1, probes, full2); compare full2 vs full1 per task.
