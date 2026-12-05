@@ -6,3 +6,6 @@
 19:11:03 deliverables: ['/app/files/dc_model__hall_seed005_d100__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed005_d100__mep_routing/output/model.ifc', '/app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json', '/tmp/ple_work/notes.md']
 19:11:04 skeleton: ['/app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json (empty)', '/tmp/ple_work/notes.md (title)']
 19:11:05 build: start, 88 min
+20:36:35 build: done (3599 chars)
+20:36:46 build: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed005_d100_), resuming
+20:36:47 build+1: same conversation, 4 min

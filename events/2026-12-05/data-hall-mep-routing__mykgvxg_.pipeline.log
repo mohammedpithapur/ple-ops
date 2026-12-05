@@ -8,3 +8,6 @@
 18:54:44 facts: start, 25 min
 19:17:08 facts: done (2685 chars)
 19:17:09 package:model.ifc: start, 80 min
+20:34:55 package:model.ifc: done (3060 chars)
+20:34:56 package:model.ifc: incomplete (the file /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc/model.ifc does not exist yet), resuming
+20:34:57 package:model.ifc+1: same conversation, 4 min
