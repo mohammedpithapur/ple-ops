@@ -1,0 +1,5 @@
+chain: 1 windows (created Sat Dec  5 06:05:50 2026)
+full1: 1 windows (created Sat Dec  5 04:14:05 2026)
+ea89587 E12 PLE_ANYTIME: a package writes and runs a build script for its file within the first third of its time, then refines (cf1: two computation-heavy files never got their first write)
+DEV-ENTRY-READY at /home/ple/ple-dev-hard (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T02:58:14Z hard1 finished: /home/ple/ple/runs/verify-gated-engineer-20261204-235032
