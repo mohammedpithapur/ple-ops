@@ -12,3 +12,5 @@
 21:47:04 deliverables: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']
 21:47:05 skeleton: []
 21:47:06 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
+21:52:23 reqscan: REQSCAN 600 candidates kept of 8089 found in 42 documents; 5 flagged superseded
+21:52:24 register: start, 18 min

@@ -55,3 +55,7 @@
 21:47:24 fix1: done (3537 chars)
 21:47:29 best: 1 defect(s) after round2, snapshot kept
 21:47:30 verify2: start, 6 min
+21:52:45 verify2: done (4317 chars)
+21:52:48 checks: 1 FAIL
+21:52:51 defects2: I did not complete my independent re-check run before the time limit, but I reviewed all governing documents and the existing deliverables thoroughly. Here is my final summary. |  | ## Deliverable state |  | All six required files exist, both loose in `output/` and as root members of `output/submission.zip` (zip rebuilt after the last register change and byte-identical to loose files): |
+21:52:51 fix2: start, 11 min

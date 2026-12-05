@@ -15,3 +15,6 @@
 21:38:31 register: ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv']
 21:40:25 reqscan: REQSCAN 600 candidates kept of 3545 found in 20 documents; 2 flagged superseded
 21:40:25 register: start, 20 min
+21:54:17 register: done (989 chars)
+21:54:17 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+21:54:18 checks-first: start, 12 min
