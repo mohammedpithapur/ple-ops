@@ -29,3 +29,7 @@
 08:15:40 checks-first+1: done (875 chars)
 08:15:41 facts: start, 11 min
 08:24:51 facts: done (11357 chars)
+08:24:52 facts: incomplete (/tmp/ple_work/facts.json), resuming
+08:24:52 facts+1: same conversation, 4 min
+08:28:42 facts+1: done (1988 chars)
+08:28:43 package:wire_schedule.csv: start, 10 min
