@@ -7,3 +7,5 @@
 00:15:59 deliverables: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json']
 00:15:59 skeleton: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json (empty)']
 00:15:59 facts: start, 20 min
+00:31:19 facts: done (2405 chars)
+00:31:20 package:model.ifc: start, 67 min
