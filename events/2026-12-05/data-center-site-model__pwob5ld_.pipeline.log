@@ -2,3 +2,6 @@
 18:49:56 tools: reqscan.py installed
 18:50:03 tools: drawkit installed
 18:50:03 recon: start, 26 min
+19:13:59 recon: done (3131 chars)
+19:14:00 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+19:14:00 recon+1: same conversation, 4 min

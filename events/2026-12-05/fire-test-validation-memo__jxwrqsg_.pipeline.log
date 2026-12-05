@@ -10,3 +10,9 @@
 18:57:38 register: start, 40 min
 19:04:13 register: done (2908 chars)
 19:04:18 checks-first: start, 12 min
+19:10:45 checks-first: 1 FAIL on the skeleton, lenient: ['H1', 'H2', 'H2b', 'H3', 'H3b', 'H3c', 'H3d', 'H4', 'H4b', 'H4_condition', 'H4c', 'H5', 'H5b', 'H6', 'H6b', 'H6c', 'H6d', 'H6e', 'H7', 'H7b', 'H8', 'H9', 'H10', 'H11', 'H11b', 'H1_reg', 'H3_reg', 'H5_reg', 'H11_reg', 'S1', 'S2', 'S2b', 'S2c', 'S2d', 'S3', 'S4']
+19:13:39 checks-first: 1 FAIL on the skeleton, lenient: ['H1', 'H2', 'H2b', 'H3', 'H3b', 'H3c', 'H3d', 'H4', 'H4b', 'H4_condition', 'H4c', 'H5', 'H5b', 'H6', 'H6b', 'H6c', 'H6d', 'H6e', 'H7', 'H7b', 'H8', 'H9', 'H10', 'H11', 'H11b', 'H1_reg', 'H3_reg', 'H5_reg', 'H11_reg', 'S1', 'S2', 'S2b', 'S2c', 'S2d', 'S3', 'S4']
+19:13:59 checks-first: done (1711 chars)
+19:14:06 checks-first: 1 FAIL on the skeleton, lenient: ['H1', 'H2', 'H2b', 'H3', 'H3b', 'H3c', 'H3d', 'H4', 'H4b', 'H4_condition', 'H4c', 'H5', 'H5b', 'H6', 'H6b', 'H6c', 'H6d', 'H6e', 'H7', 'H7b', 'H8', 'H9', 'H10', 'H11', 'H11b', 'H1_reg', 'H3_reg', 'H5_reg', 'H11_reg', 'S1', 'S2', 'S2b', 'S2c', 'S2d', 'S3', 'S4']
+19:14:06 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H1', 'H2', 'H2b', 'H3', 'H3b', 'H3c', 'H3d', 'H4', 'H4b', 'H4_condition', 'H4c', 'H), resuming
+19:14:07 checks-first+1: same conversation, 4 min
