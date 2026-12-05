@@ -1,0 +1,26 @@
+### verify-gated-engineer-20261204-200452  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.261212
+wind-diaphragm-shear                 score=0.000 ok                              113.3 min  in=12,527,189 out=  487,728  ~$1.303
+mv-conveyance-study                  score=0.057 ok                              111.1 min  in=16,402,072 out=  529,012  ~$1.667
+frame-extension-method               score=0.249 ok                              107.0 min  in=14,033,773 out=  518,160  ~$1.450
+lv-cable-sizing                      score=0.000 ok                              113.8 min  in=11,414,078 out=  551,989  ~$1.226
+fire-test-validation-memo            score=1.000 ok                               29.4 min  in= 4,052,304 out=  108,065  ~$0.404
+-- fire-test-validation-memo__pyCH6fc: no metrics
+-- lv-cable-sizing__UUmGktT: no metrics
+-- frame-extension-method__7FNZUGr: no metrics
+--- plan
+2026-12-04T23:49:02Z cf1 done, starting hard1
+ea89587 E12 PLE_ANYTIME: a package writes and runs a build script for its file within the first third of its time, then refines (cf1: two computation-heavy files never got their first write)
+DEV-ENTRY-READY at /home/ple/ple-dev-hard (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+hard1: 1 windows (created Fri Dec  4 20:21:01 2026)
+ple: 1 windows (created Thu Dec  3 18:06:07 2026)
+hard1 run: /home/ple/ple/runs/verify-gated-engineer-20261204-235032
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+attempt 1: 4 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/harbor.log (tail -f it to follow)
+== foundation-strategy__mztkqub__env-main-1
+23:51:07 contract: ['/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip'] includes {'/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip': ['foundation_geometry.json', 'ground_improvement_plan.json', 'foundation
+23:51:08 skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json (empty)', '/filesystem/dc_structural__foundation_str
+== data-hall-mep-routing__assfdxx__env-main-1
+== heat-rejection-life-cycle-cost__mngnooo__env-main-1
+23:51:05 contract: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip'] includes {'/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip': ['CT_SCHEDULE_P.dxf', 'CT_CALC_P.xlsx', 'constraint_regi
+23:51:06 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_
