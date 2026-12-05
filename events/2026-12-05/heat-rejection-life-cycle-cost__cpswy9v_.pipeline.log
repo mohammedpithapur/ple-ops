@@ -24,3 +24,6 @@
 05:18:24 package:CT_SCHEDULE_P.dxf+1: same conversation, 4 min
 05:22:15 package:CT_SCHEDULE_P.dxf+1: done (2231 chars)
 05:22:15 package:CT_CALC_P.xlsx: start, 5 min
+05:26:51 package:CT_CALC_P.xlsx: done (3662 chars)
+05:26:51 package:CT_CALC_P.xlsx: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx is still the empty starting file: fill it with the real content), resuming
+05:26:52 package:CT_CALC_P.xlsx+1: same conversation, 4 min
