@@ -1,0 +1,25 @@
+chain2: 1 windows (created Sat Dec  5 06:10:45 2026)
+chain3: 1 windows (created Sat Dec  5 06:26:21 2026)
+2026-12-05T07:11:16Z full2 start
+2026-12-05T08:06:46Z probe base graded
+DEV-ENTRY-READY at /home/ple/ple-dev-probe-kit (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T08:06:46Z probe kit start
+2026-12-05T09:04:54Z probe kit graded
+DEV-ENTRY-READY at /home/ple/ple-dev-probe-scan (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T09:04:54Z probe scan start
+2026-12-05T10:02:12Z probe scan graded
+##### base
+mv-conveyance-study                  score=0.126 ok                                0.1 min  in=         0 out=        0  ~$0.000
+lv-cable-sizing                      score=0.101 ok                                0.1 min  in=         0 out=        0  ~$0.000
+foundation-strategy                  score=0.013 ok                                0.1 min  in=         0 out=        0  ~$0.000
+"combined_score": 0.021963226785364352 "mean_p": 0.32556 "hard_pass_rate": 0.0 "register_recall_hard": 0.3076923076923077 "register_missing_hard":  "register_wrong_rows": 0 "register_wrong_row_kinds":  "register_rows_fil
+##### kit
+mv-conveyance-study                  score=0.126 ok                                0.1 min  in=         0 out=        0  ~$0.000
+lv-cable-sizing                      score=0.101 ok                                0.1 min  in=         0 out=        0  ~$0.000
+foundation-strategy                  score=0.013 ok                                0.1 min  in=         0 out=        0  ~$0.000
+"combined_score": 0.021963226785364352 "mean_p": 0.32556 "hard_pass_rate": 0.0 "register_recall_hard": 0.3076923076923077 "register_missing_hard":  "register_wrong_rows": 0 "register_wrong_row_kinds":  "register_rows_fil
+##### scan
+mv-conveyance-study                  score=0.126 ok                                0.1 min  in=         0 out=        0  ~$0.000
+lv-cable-sizing                      score=0.101 ok                                0.1 min  in=         0 out=        0  ~$0.000
+foundation-strategy                  score=0.013 ok                                0.1 min  in=         0 out=        0  ~$0.000
+"combined_score": 0.021963226785364352 "mean_p": 0.32556 "hard_pass_rate": 0.0 "register_recall_hard": 0.3076923076923077 "register_missing_hard":  "register_wrong_rows": 0 "register_wrong_row_kinds":  "register_rows_fil
