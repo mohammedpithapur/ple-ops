@@ -33,3 +33,9 @@
 10:07:12 [register] CALLS bash: {"command": "cd /tmp/ple_work && wc -l candidates.json && python3 -c \"\nimport json\nd = json.load(open('candidates.json'))\nprint('rows:', len(d))\nfor r in d[:80]:\n    print(r['id'], '|', r['doc'], '|', r.get('where',''), '|', r.get('clause',''), '|', r.get('text','')[:160])\n\""}
 10:07:14 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nd = json.load(open('candidates.json'))\nfor r in d[80:200]:\n    print(r['id'], '|', r['doc'], '|', r.get('where',''), '|', r.get('clause',''), '|', r.get('text','')[:170])\n\""}
 10:07:20 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nd = json.load(open('candidates.json'))\nfor r in d[200:320]:\n    print(r['id'], '|', r['doc'], '|', r.get('where',''), '|', r.get('clause',''), '|', r.get('text','')[:170])\n\""}
+10:07:49 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nd = json.load(open('candidates.json'))\nfor r in d[320:]:\n    print(r['id'], '|', r['doc'], '|', r.get('where',''), '|', r.get('clause',''), '|', r.get('text','')[:170])\n\""}
+10:08:48 [register] SAYS: I have all 418 candidates. Most are out of scope (HR, Copperline MSA, DryWash, etc.). Now let me read the governing documents in full to verify exact clauses. || CALLS read_file: {"path": "/tmp/ple_work/valproc.txt"}
+10:09:32 [register] SAYS: Now the test report and certification memo: || CALLS read_file: {"path": "/tmp/ple_work/rb_test.txt"}
+10:09:38 [register] CALLS read_file: {"path": "/tmp/ple_work/ironwood.txt"}
+10:09:43 [register] CALLS read_file: {"path": "/tmp/ple_work/units.txt"} || CALLS read_file: {"path": "/tmp/ple_work/std.txt"}
+10:10:41 [register] SAYS: I have all governing documents verified. Let me read plekit.py in full to use the helpers correctly. || CALLS bash: {"command": "cd /tmp/ple_work && cat plekit.py"}
