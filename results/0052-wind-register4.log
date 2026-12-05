@@ -1,0 +1,18 @@
+Installed 2 packages in 3ms
+== Register 68
+['document', 'clause', 'requirement', 'value', 'units', 'items']
+['Criteria Rev2', '1. Scope', 'Criteria Rev2 governs the lateral package: roof diaphragm, c', '-', '-', 'all sheets/calcs']
+['Criteria Rev2', '3.3', 'All reported quantities are ASD from the 0.6W load combinati', 'ASD (0.6W)', '-', 'all reported values']
+['T-204', '12', 'Transmittal lists Criteria Rev2 (14 Aug 2026) as the current', 'Rev2', 'rev', 'all sheets/calcs']
+['T-204', 'superseded', 'Rev0 (3 May 2024) is superseded by the transmittal; do not u', 'Rev0', 'rev', 'all sheets/calcs']
+['WT-2026-07', '6.1 Wall patches', 'Wall pressure coefficient Cp by patch (full panel length x o', 'by patch/azimuth', '-', 'ShearWalls, Diaphragm loads']
+['WT-2026-07', '6.3 Parapet patches', 'Parapet pressure p = q_p x GCpn from the coefficient data fi', 'GCpn', '-', 'ShearWalls, Diaphragm loads']
+['TS-2026-02', '4. Result', 'Topographic factor over the whole footprint at all elevation', 'Kzt = 1.19', '-', 'wind pressures']
+['NDDC-AHJ-014', '2. Wind design parameters accepted', 'Basic wind speed, risk category, exposure and directionality', '115 / III / 0.85', 'mph / - / -', 'wind pressures']
+['Criteria Rev2', '4.1', 'Exposure C in all directions; enclosed building, GCpi = +/-0', 'GCpi = +/-0.18', '-', 'wind pressures']
+['Criteria Rev2', '4.2', 'Velocity pressure at roof deck elevation z = 28 ft', 'q_h = 28.74', 'psf', 'ShearWalls']
+['Criteria Rev2', '4.2', 'Parapet velocity pressure at z = 31 ft', 'q_p = 29.37', 'psf', 'ShearWalls']
+['Criteria Rev2', '4.4', 'Ground elevation factor Ke from the site benchmark elevation', 'Ke = 0.8670', '-', 'wind pressures']
+['ALTA-2025-77', '1. Benchmark and datum', 'Site benchmark BM-2 elevation used for Ke', '3,941.02', 'ft', 'wind pressures']
+['ALTA-2025-77', '1. Benchmark and datum', 'Roof deck elevation EL +28 ft above finished floor (structur', '28', 'ft', 'geometry take-off']
+['SR-2026-118', '5.1', 'Parapet top elevation +31 ft; parapet carries load to the di', '31.00', 'ft', 'Piers, diaphragm model']
