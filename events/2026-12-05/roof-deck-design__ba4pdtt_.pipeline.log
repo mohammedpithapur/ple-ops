@@ -18,3 +18,8 @@
 22:37:19 packed 4 file(s) into /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip
 22:37:22 checks-first: start, 12 min
 22:47:16 checks-first: done (2850 chars)
+22:47:16 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+22:47:17 checks-first+1: same conversation, 4 min
+22:49:19 checks-first: 44 FAIL on the skeleton, lenient: []
+22:49:20 checks-first+1: done (192 chars)
+22:49:20 facts: start, 12 min

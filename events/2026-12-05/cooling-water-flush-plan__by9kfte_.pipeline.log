@@ -27,3 +27,5 @@
 22:46:36 facts: done (7119 chars)
 22:46:37 facts: incomplete (/tmp/ple_work/facts.json), resuming
 22:46:37 facts+1: same conversation, 4 min
+22:50:42 facts+1: done (7702 chars)
+22:50:43 package:flush_plan.csv: start, 4 min
