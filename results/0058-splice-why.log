@@ -1,0 +1,56 @@
+== base
+Traceback (most recent call last):
+  File "/home/ple/ple-harness/dev/splice_register.py", line 90, in <module>
+    main(*sys.argv[1:])
+  File "/home/ple/ple-harness/dev/splice_register.py", line 72, in main
+    files, sheets = register_members(z), sheet_registers(z)
+                                         ^^^^^^^^^^^^^^^^^^
+  File "/home/ple/ple-harness/dev/splice_register.py", line 31, in sheet_registers
+    import openpyxl
+ModuleNotFoundError: No module named 'openpyxl'
+== kit
+Traceback (most recent call last):
+  File "/home/ple/ple-harness/dev/splice_register.py", line 90, in <module>
+    main(*sys.argv[1:])
+  File "/home/ple/ple-harness/dev/splice_register.py", line 72, in main
+    files, sheets = register_members(z), sheet_registers(z)
+                                         ^^^^^^^^^^^^^^^^^^
+  File "/home/ple/ple-harness/dev/splice_register.py", line 31, in sheet_registers
+    import openpyxl
+ModuleNotFoundError: No module named 'openpyxl'
+== scan
+Traceback (most recent call last):
+  File "/home/ple/ple-harness/dev/splice_register.py", line 90, in <module>
+    main(*sys.argv[1:])
+  File "/home/ple/ple-harness/dev/splice_register.py", line 72, in main
+    files, sheets = register_members(z), sheet_registers(z)
+                                         ^^^^^^^^^^^^^^^^^^
+  File "/home/ple/ple-harness/dev/splice_register.py", line 31, in sheet_registers
+    import openpyxl
+ModuleNotFoundError: No module named 'openpyxl'
+artifacts
+attempt1
+export.json
+results.json
+tasks
+/home/ple/ple/runs/probe-scan/tasks/foundation-strategy/tests/grading/register_check.py
+/home/ple/ple/runs/probe-scan/tasks/foundation-strategy/tests/grading/register_map.json
+/home/ple/ple/runs/probe-scan/tasks/lv-cable-sizing/tests/grading/register_check.py
+/home/ple/ple/runs/probe-scan/tasks/lv-cable-sizing/tests/grading/register_map.json
+-- foundation-strategy__8DJiM4o
+filesystem
+logs
+manifest.json
+-- lv-cable-sizing__RDmdFQj
+filesystem
+logs
+manifest.json
+-- mv-conveyance-study__MihtG5k
+filesystem
+logs
+manifest.json
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  ok       lv-cable-sizing  (1 file(s), 0.9 MiB)
+commit them with the harness: git -C /home/ple/ple-dev-probe-scan add -A && git -C /home/ple/ple-dev-probe-scan commit -m 'dev artifacts'
