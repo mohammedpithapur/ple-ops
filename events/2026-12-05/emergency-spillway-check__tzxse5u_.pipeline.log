@@ -6,3 +6,7 @@
 02:45:37 build: start, 96 min
 02:49:45 build: done (5315 chars)
 02:49:47 verify0: start, 41 min
+02:55:33 verify0: done (4 chars)
+02:55:34 checks: 0 FAIL
+02:55:35 defects0: PASS
+02:55:35 verification: PASS
