@@ -13,3 +13,9 @@
 21:26:05 register: start, 17 min
 21:36:25 register: done (1468 chars)
 21:36:26 checks-first: start, 12 min
+21:46:25 checks-first: done (6539 chars)
+21:46:26 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+21:46:26 checks-first+1: same conversation, 4 min
+21:49:06 checks-first: 67 FAIL on the skeleton, lenient: []
+21:49:06 checks-first+1: done (235 chars)
+21:49:07 facts: start, 13 min
