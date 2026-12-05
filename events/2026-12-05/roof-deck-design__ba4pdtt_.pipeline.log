@@ -32,3 +32,6 @@
 23:33:13 package:roof_deck_plan.dxf: start, 4 min
 23:36:57 package:roof_deck_plan.dxf: done (3530 chars)
 23:36:58 package:design_basis.md: start, 3 min
+23:40:07 package:design_basis.md: done (3477 chars)
+23:40:15 best: 6 defect(s) after round0, snapshot kept
+23:40:16 verify0: start, 17 min
