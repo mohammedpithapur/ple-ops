@@ -1,0 +1,15 @@
+### verify-gated-engineer-20261204-235032  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.189506
+data-hall-mep-routing                score=0.000 ok                              161.3 min  in=14,181,189 out=1,002,625  ~$1.637
+heat-rejection-life-cycle-cost       score=0.000 ok                              173.6 min  in=30,139,213 out=  686,567  ~$2.960
+foundation-strategy                  score=0.109 ok                              173.6 min  in=26,440,449 out=  687,294  ~$2.627
+emergency-spillway-check             score=0.649 ok                               22.2 min  in= 3,011,521 out=  109,801  ~$0.311
+-- data-hall-mep-routing__ASsfDXx
+{"combined_score": 0.0, "valid": 1.0, "script_seconds": 0.8, "violation_rate": null, "clash_count": null, "objective": null}
+
+-- emergency-spillway-check__tzxSE5u: no metrics
+-- foundation-strategy__MzTKqUB: no metrics
+-- heat-rejection-life-cycle-cost__mNGnooo
+{"combined_score": 0.0, "valid": 0.0, "hard_pass_rate": 0.0, "mean_O": 0.0, "harbor_reward": 0.0}
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+
+Sat Dec  5 08:21:22 UTC 2026
