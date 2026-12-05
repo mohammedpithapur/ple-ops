@@ -50,3 +50,5 @@
 01:28:37 package:CT_CALC_LAB.xlsx: skipped, no time
 01:28:37 package:CT_CALC_LAB.xlsx: incomplete (the file /filesystem/<submission.zip>/CT_CALC_LAB.xlsx is still the empty starting file: fill it with the real content), resuming
 01:28:37 package:CT_CALC_LAB.xlsx+1: start, 4 min
+01:33:19 package:CT_CALC_LAB.xlsx+1: done (4954 chars)
+01:33:19 package:design_basis.md: start, 2 min
