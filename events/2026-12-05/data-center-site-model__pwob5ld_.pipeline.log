@@ -21,3 +21,6 @@
 20:54:42 fix0: start, 15 min
 21:07:38 fix0: done (3029 chars)
 21:07:44 verify1: start, 5 min
+21:11:56 verify1: done (3064 chars)
+21:11:59 verify1: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+21:11:59 verify1+1: same conversation, 4 min

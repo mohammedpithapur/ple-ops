@@ -1,0 +1,7 @@
+21:12:29 tools: plekit.py installed
+21:12:31 tools: reqscan.py installed
+21:12:40 tools: drawkit installed
+21:12:40 contract: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip'] includes {'/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip': ['design_basis.xlsx']}
+21:12:41 skeleton: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx (sheets)']
+21:12:47 packed 1 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+21:12:48 recon: start, 26 min

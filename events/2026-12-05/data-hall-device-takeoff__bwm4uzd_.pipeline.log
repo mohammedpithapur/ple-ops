@@ -1,0 +1,7 @@
+21:12:28 tools: plekit.py installed
+21:12:31 tools: reqscan.py installed
+21:12:39 tools: drawkit installed
+21:12:40 contract: ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip'] includes {'/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip': ['task.md', 'takeoff.csv', 'locations.csv', 'bom.csv', 'register.csv', 'basis.md']}
+21:12:40 skeleton: ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/task.md (template)', '/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/basis.md (title)']
+21:12:42 packed 2 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+21:12:42 recon: start, 26 min
