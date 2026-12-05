@@ -18,3 +18,6 @@
 21:54:17 register: done (989 chars)
 21:54:17 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
 21:54:18 checks-first: start, 12 min
+22:04:11 checks-first: done (2713 chars)
+22:04:12 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+22:04:12 checks-first+1: same conversation, 4 min
