@@ -1,10 +1,11 @@
-2026-12-05T11:29:24Z
- 11:29:24 up  7:31,  0 user,  load average: 0.28, 0.27, 0.30
+2026-12-05T11:39:52Z
+ 11:39:52 up  7:42,  0 user,  load average: 1.03, 0.76, 0.52
 --- tmux
 chain2: 1 windows (created Sat Dec  5 06:10:45 2026)
 chain3: 1 windows (created Sat Dec  5 06:26:21 2026)
---- task containers: 1
+resplice: 1 windows (created Sat Dec  5 11:33:50 2026)
+--- task containers: 2
 --- keep awake until: 1796525005
                total        used        free      shared  buff/cache   available
-Mem:              31           1          17           0          12          30
-/dev/root       247G   65G  183G  26% /
+Mem:              31           1          17           0          12          29
+/dev/root       247G   64G  183G  26% /
