@@ -5,3 +5,11 @@
 18:50:44 skeleton: ['/filesystem/dc_structural__eor_revision__blind/output/continuation_sheet.md (title)', '/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx (template)', '/filesystem/dc_structural__eor_revision__blind/output/design_basis.md (title)']
 18:50:45 packed 3 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
 18:50:46 recon: start, 26 min
+19:14:44 recon: done (4298 chars)
+19:14:45 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+19:14:46 recon+1: same conversation, 4 min
+19:16:21 recon+1: done (21498 chars)
+19:16:22 deliverables: ['/filesystem/dc_structural__eor_revision__blind/output/submission.zip']
+19:16:22 skeleton: ['/filesystem/dc_structural__eor_revision__blind/output/disposition_register.csv (header)', '/filesystem/dc_structural__eor_revision__blind/output/sheet_index.csv (header)', '/filesystem/dc_structural__eor_revision__blind/output/revision_log.csv (header)', '/filesystem/dc_structural__eor_revision__blind/output/issue_plan.csv (header)']
+19:16:23 packed 7 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
+19:16:24 register: ['/filesystem/dc_structural__eor_revision__blind/output/disposition_register.csv', '/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx']
