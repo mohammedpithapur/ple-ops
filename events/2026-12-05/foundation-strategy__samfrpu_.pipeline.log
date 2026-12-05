@@ -38,3 +38,7 @@
 06:16:24 verify0: done (3709 chars)
 06:16:24 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 06:16:25 verify0+1: same conversation, 4 min
+06:20:19 verify0+1: done (286 chars)
+06:20:20 checks: no checks.py
+06:20:24 defects0: The engine works but there's a decision bug: CR-P1 shows "-> IMP" even though spread ($121k) < improved ($138k). Ground improvement is a per-pad all-or-nothing decision (all foundations on a pad share treatment), so I must compare total pad costs. Let me fix and build all deliverables. | [CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xls
+06:20:24 fix0: start, 15 min
