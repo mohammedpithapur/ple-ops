@@ -39,3 +39,10 @@
 06:28:21 write-now+1: same conversation, 4 min
 06:31:02 write-now+1: done (2097 chars)
 06:31:03 verify0: start, 10 min
+06:39:01 verify0: done (2472 chars)
+06:39:01 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+06:39:02 verify0+1: same conversation, 4 min
+06:42:07 verify0+1: done (2344 chars)
+06:42:08 checks: 22 FAIL
+06:42:11 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | checks.py ran: **127 PASS, 11 FAIL**. The deliverable is defective; I will not reply PASS. Here are the specific defects to fix: |  | 1. **[FORMAT][HARD]** All three `CT_SCHEDULE_*.dxf` files are invalid DXF — `ezdxf.readfile` (strict) raises `missing 'AcDbPolyl
+06:42:11 fix0: start, 9 min

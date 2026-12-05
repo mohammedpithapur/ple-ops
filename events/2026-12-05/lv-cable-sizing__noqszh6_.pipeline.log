@@ -45,3 +45,6 @@
 06:33:01 write-now+1: done (2532 chars)
 06:33:02 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 06:33:03 verify0: start, 9 min
+06:40:40 verify0: done (2787 chars)
+06:40:40 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+06:40:41 verify0+1: same conversation, 4 min

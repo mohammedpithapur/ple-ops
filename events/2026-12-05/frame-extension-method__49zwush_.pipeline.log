@@ -39,3 +39,11 @@
 06:32:43 fix0: done (3917 chars)
 06:32:44 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 06:32:45 verify1: start, 5 min
+06:37:07 verify1: done (3699 chars)
+06:37:09 checks: 1 FAIL
+06:37:11 defects1: ## Final summary |  | **What is on disk** |  | In `/filesystem/field_eng__constructability_4d__blind/output/`, all six loose deliverable files are present and appear complete: |  | | File | Rows/content | Status | | |---|---|---| | | `construction_sequence.csv` | 294 activity rows (295 lines w/ header) — all issued activity_ids kept, issued durations exact, `finish_day = start_day + dura
+06:37:11 fix1: start, 5 min
+06:39:35 fix1: done (2607 chars)
+06:39:36 verification: not passed
+06:39:38 gate: ['[HARD] checks.py: FAILS: 0']
+06:39:38 gate-fix: start, 31 min
