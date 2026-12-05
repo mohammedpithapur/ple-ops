@@ -1,0 +1,14 @@
+### verify-gated-engineer-20261205-041408  model=openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b  judge=nvidia/nemotron-3-ultra-550b-a55b  mean=0.128466
+data-hall-mep-routing                score=0.000 ok                              163.1 min  in=24,180,607 out=  997,415  ~$2.535
+wind-diaphragm-shear                 score=0.000 ok                              142.0 min  in=25,188,496 out=  923,639  ~$2.599
+mv-conveyance-study                  score=0.126 ok                              164.2 min  in=32,250,962 out=1,036,326  ~$3.276
+heat-rejection-life-cycle-cost       score=0.000 ok                              173.4 min  in=37,349,282 out=1,106,067  ~$3.760
+frame-extension-method               score=0.280 ok                              173.7 min  in=35,588,205 out=1,087,571  ~$3.594
+lv-cable-sizing                      score=0.101 ok                              171.3 min  in=31,478,334 out=1,041,772  ~$3.208
+foundation-strategy                  score=0.013 ok                              173.3 min  in=32,727,686 out=  909,168  ~$3.273
+fire-test-validation-memo            score=0.312 ok                               34.5 min  in= 6,025,024 out=  202,374  ~$0.615
+emergency-spillway-check             score=0.324 ok                               17.3 min  in= 3,170,287 out=  112,610  ~$0.326
+== data-hall-mep-routing__eucAd5V
+== heat-rejection-life-cycle-cost__CPswy9V
+== mv-conveyance-study__3oTgAg8
+== wind-diaphragm-shear__rYDue3c
