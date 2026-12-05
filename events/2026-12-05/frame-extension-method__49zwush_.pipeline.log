@@ -21,3 +21,7 @@
 05:18:10 package:stability_check.csv: start, 5 min
 05:20:02 package:stability_check.csv: done (1731 chars)
 05:20:03 package:occupancy_report.csv: start, 5 min
+05:23:28 package:occupancy_report.csv: done (2372 chars)
+05:23:29 package:temporary_works.json: start, 5 min
+05:24:05 package:temporary_works.json: done (1973 chars)
+05:24:05 package:method_note.md: start, 39 min
