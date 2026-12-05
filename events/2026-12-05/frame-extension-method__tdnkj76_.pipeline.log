@@ -26,3 +26,9 @@
 08:11:52 facts+1: same conversation, 4 min
 08:12:53 facts+1: done (2633 chars)
 08:12:53 package:construction_sequence.csv: start, 4 min
+08:16:44 package:construction_sequence.csv: done (2909 chars)
+08:16:45 package:stability_check.csv: start, 5 min
+08:18:05 package:stability_check.csv: done (1020 chars)
+08:18:06 package:occupancy_report.csv: start, 5 min
+08:19:30 package:occupancy_report.csv: done (1336 chars)
+08:19:31 package:temporary_works.json: start, 6 min

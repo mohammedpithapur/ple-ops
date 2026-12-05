@@ -25,3 +25,6 @@
 08:11:49 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
 08:11:49 checks-first+1: same conversation, 4 min
 08:13:46 checks-first: 196 FAIL on the skeleton, lenient: ['C0211', 'SOFT-ocpd-positive', 'SOFT-design-current-positive', 'SOFT-duct-sheet']
+08:15:37 checks-first: 197 FAIL on the skeleton, lenient: ['C0211', 'SOFT-ocpd-positive', 'SOFT-design-current-positive']
+08:15:40 checks-first+1: done (875 chars)
+08:15:41 facts: start, 11 min
