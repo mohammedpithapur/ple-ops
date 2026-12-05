@@ -1,0 +1,9 @@
+/register {'matched': 'list7', 'wrong_rows': 50, 'rows_filed': 57, 'neutral_rows': 8, 'rows_judged': 57, 'recall_hard': 0.15151515151515152, 'recall_all': 0.1346153846153846, 'precision': 0.1228070175438597, 'registered_families': 'list4', 'touched_families': 'list7', 'precision_floor': 0.6, 'voided': True}
+  matched example: "R011"
+  registered_families example: "F4_PIER_BASE"
+  touched_families example: "F4_PIER_BASE"
+/home/ple/ple-ops/jobs/0049-wind-register.sh: line 18: unzip: command not found
+== 
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'openpyxl'
