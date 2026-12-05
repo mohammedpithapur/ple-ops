@@ -1,0 +1,38 @@
+== verify-gated-engineer-20261205-041408 emergency-spillway-check
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:harness: [pipeline] deliverables: ['/filesystem/Memo_to_Ca
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n'
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '04:28:48 [build] SAYS: T
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '04:32:20 [verify0] CALLS
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:harness: write_file {"path": "/tmp/ple_work/checks.py", "c
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '04:33:16 [verify0] SAYS:
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:harness: [pipeline] verification: PASS
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/emergency-spillway-check__3mtj7QL//agent/verify-gated-engineer.txt:exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n'
+== verify-gated-engineer-20261205-041408 fire-test-validation-memo
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:exec {"command": "cd /tmp/ple_work && sed -n '120,192p' C
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '04:18:51 [recon] CALLS 
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:harness: bash {"command": "cd /app/files && cat Projects/
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:exec {"command": "cd /app/files && cat Projects/CFDME-202
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '04:22:02 [recon] SAYS: 
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '04:24:53 [recon] SAYS: 
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:harness: [pipeline] deliverables: ['/app/files/output/CFD
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/attempt1/jobs/dev/fire-test-validation-memo__97S2Q3E//agent/verify-gated-engineer.txt:exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n
+cut: write error: Broken pipe
+== verify-gated-engineer-20261204-235032 emergency-spillway-check
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:harness: [pipeline] deliverables: ['/filesystem/Memo_to_Ca
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n'
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '02:49:17 [build] SAYS: T
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '02:50:05 [verify0] SAYS:
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '02:53:29 [verify0] SAYS:
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:harness: bash {"command": "cat > /tmp/ple_work/checks.py <
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:exec {"command": "cat > /tmp/ple_work/checks.py << 'EOF'\n
+/home/ple/ple/runs/verify-gated-engineer-20261204-235032/attempt1/jobs/dev/emergency-spillway-check__tzxSE5u//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '02:55:29 [verify0] SAYS:
+== verify-gated-engineer-20261204-200452 fire-test-validation-memo
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:harness: bash {"command": "cd /app/files/Projects/CFDME-2
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:exec {"command": "cd /app/files/Projects/CFDME-2025-041_O
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:harness: [pipeline] deliverables: ['/app/files/output/E11
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:exec {"command": "cd /app/files && sed -n '45,150p' /tmp/
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '22:10:52 [build] SAYS: 
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:exec {"command": "printf '%s\\n' '22:11:14 [build] SAYS: 
+/home/ple/ple/runs/verify-gated-engineer-20261204-200452/attempt1/jobs/dev/fire-test-validation-memo__pyCH6fc//agent/verify-gated-engineer.txt:read_file {"path": "/tmp/ple_work/pipeline.log"} -> "303 
+cut: write error: Broken pipe
