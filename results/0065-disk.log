@@ -1,0 +1,7 @@
+/dev/root       247G  194G   54G  79% /
+Filesystem      Size  Used Avail Use% Mounted on
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          30        0         58.53GB   53.25GB (90%)
+Containers      0         0         0B        0B
+Local Volumes   0         0         0B        0B
+Build Cache     445       57        150.6GB   76.18GB
