@@ -23,3 +23,6 @@
 06:10:12 fix0: start, 19 min
 06:26:49 fix0: done (76 chars)
 06:26:51 verify1: start, 6 min
+06:31:52 verify1: done (3300 chars)
+06:31:52 verify1: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+06:31:52 verify1+1: same conversation, 4 min
