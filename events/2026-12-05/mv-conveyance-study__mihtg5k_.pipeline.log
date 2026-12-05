@@ -5,3 +5,7 @@
 09:06:58 skeleton: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md (title)', '/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx (template)']
 09:07:00 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 09:07:00 recon: start, 26 min
+09:31:07 recon: done (3461 chars)
+09:31:09 deliverables: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']
+09:31:10 skeleton: []
+09:31:11 register: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx']
