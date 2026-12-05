@@ -25,3 +25,7 @@
 21:24:41 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed005_d100_), resuming
 21:24:41 fix0+1: same conversation, 4 min
 21:29:22 fix0+1: done (73 chars)
+21:29:47 rollback: verify left 10 defect(s), best was 2; restored
+21:29:47 verification: not passed
+21:30:05 gate: ['[FORMAT] /app/files/dc_model__hall_seed005_d100__mep_routing/output/model.ifc does not open as .ifc: 7988 IFC schema violation(s), first: With attribute:\n    <attribute Axis?: <entity IfcDirection>>\nValue:\n    #42750=IfcCartesianPoint((0.,0.,1.))\nNot valid\n (Axis)', '[MISSING] /app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json is still the empty starting fi
+21:30:05 gate-fix: start, 17 min
