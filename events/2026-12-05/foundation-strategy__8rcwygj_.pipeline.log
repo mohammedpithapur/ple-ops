@@ -46,3 +46,5 @@
 11:11:57 checks: 2 FAIL
 11:12:01 defects0: 1 defect list below. The on-disk `output/submission.zip` fails two hard families in `/tmp/ple_work/checks.py`; the design itself is unsafe at 8 foundations, so this step is reported as defects rather than PASS. |  | [HARD] **H2 — Net allowable bearing pressure violated (q_net > q_allow).** Source: EM 1110-1-1905 Vesic general bearing-capacity equation (least of three), UFC 3-220-01 Table
 11:12:01 fix0: start, 28 min
+11:38:03 fix0: done (2537 chars)
+11:38:09 verify1: start, 8 min
