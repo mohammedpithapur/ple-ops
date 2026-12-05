@@ -1,0 +1,73 @@
+## wind test-stdout (reasons)
+## lv-cable grade.json
+.score_key combined_score
+.valid 1.0
+.judge_call_log list 1 [{"requested_model": "nvidia/nemotron-3-ultra-550b-a55b", "ok": true, "chars_in": 12756, "chars_out": 342, "max_tokens_requested": 4000, "max_tokens_sent": 16000, "finish_reason": "stop", "completion_tokens": 4853, "seconds": 99.7}]
+.metrics.combined_score 0.005580705009276438
+.metrics.valid 1.0
+.metrics.hard_pass_rate 0.0
+.metrics.register_recall_hard 0.36
+.metrics.register_recall_all 0.2571428571428571
+.metrics.register_precision 1.0
+.metrics.register_rows 400.0
+.metrics.register_bad_rows 0.0
+.artifacts.per_item list 22 [{"P": 1.0, "p": 0.14285714285714285, "G": 0.0, "A": 0.0, "O": 0.0, "O_prime": 0.0, "score": 0.008163265306122448, "n_satisfied": 19, "n_engineered": 5, "families": {"F17": false, "F18": true, "F19": false, "F20": false, "F21": false, "F22": true, "S02": false
+.artifacts.family_pass_rate.F17 0.0
+.artifacts.family_pass_rate.F18 0.9999999999999997
+.artifacts.family_pass_rate.F19 0.0
+.artifacts.family_pass_rate.F20 0.0
+.artifacts.family_pass_rate.F21 0.0
+.artifacts.family_pass_rate.F22 0.9999999999999997
+.artifacts.family_pass_rate.S02 0.0
+.artifacts.family_pass_rate.S03 0.0
+.artifacts.family_pass_rate.D1 0.0
+.artifacts.family_pass_rate.D2 0.0
+grep: write error: Broken pipe
+## foundation grade.json
+.score_key combined_score
+.valid 1.0
+.judge_call_log list 1 [{"requested_model": "nvidia/nemotron-3-ultra-550b-a55b", "ok": true, "chars_in": 11431, "chars_out": 700, "max_tokens_requested": 4000, "max_tokens_sent": 16000, "finish_reason": "stop", "completion_tokens": 3718, "seconds": 91.4}]
+.metrics.combined_score 0.04111328125
+.metrics.valid 1.0
+.metrics.hard_pass_rate 0.0
+.metrics.physical_hard_pass_rate 0.0
+.metrics.mean_hard_documented_fraction 0.375
+.metrics.register_recall_hard 0.5454545454545454
+.metrics.register_recall_all 0.53125
+.metrics.register_precision 0.935483870967742
+.metrics.register_rows 31.0
+.artifacts.per_pad list 4 [{"score": 0.0390625, "families": {"F01": true, "F02": false, "F03": true, "F04": true, "F05": false, "F06": true, "F07": true, "F08": true, "F09": false, "F10": true, "F11": true, "F12": false, "F13": true, "F14": true, "F15": true, "F16": true, "F17": true, 
+.artifacts.family_pass_rate.F01 1.0
+.artifacts.family_pass_rate.F02 0.0
+.artifacts.family_pass_rate.F03 1.0
+.artifacts.family_pass_rate.F04 1.0
+.artifacts.family_pass_rate.F05 0.0
+.artifacts.family_pass_rate.F06 0.5
+.artifacts.family_pass_rate.F07 1.0
+.artifacts.family_pass_rate.F08 1.0
+.artifacts.family_pass_rate.F09 0.0
+grep: write error: Broken pipe
+## frame-ext grade.json
+.score_key combined_score
+.valid 1.0
+.metrics.combined_score 0.1535
+.metrics.valid 1.0
+.metrics.field_eng.score 0.1535
+.metrics.field_eng.per_family_pass_rate.F01_precedence_logic 1.0
+.metrics.field_eng.per_family_pass_rate.F02_strength_gain 1.0
+.metrics.field_eng.per_family_pass_rate.F03_shoring_capacity 0.129
+.metrics.field_eng.per_family_pass_rate.F04_reshoring 1.0
+.metrics.field_eng.per_family_pass_rate.F05_stage_stability 1.0
+.metrics.field_eng.per_family_pass_rate.F06_scaffold_capacity 0.0
+.metrics.field_eng.per_family_pass_rate.F07_platform_width 0.5806
+.metrics.field_eng.per_family_pass_rate.F08_guardrail_height 1.0
+.metrics.field_eng.per_family_pass_rate.F09_tie_and_ratio 1.0
+.metrics.field_eng.per_family_pass_rate.F10_crane_single_shift 1.0
+.metrics.field_eng.per_family_pass_rate.F11_yard_stock 1.0
+.metrics.field_eng.per_family_pass_rate.F12_workspace_exclusive 1.0
+.metrics.field_eng.per_family_pass_rate.F13_programme_deadline 1.0
+.metrics.field_eng.per_family_pass_rate.F14_occupancy_agrees 1.0
+.metrics.field_eng.per_family_pass_rate.F15_gang_cap 1.0
+.metrics.field_eng.per_family_pass_rate.F16_laydown_capacity 1.0
+.metrics.field_eng.per_family_pass_rate.F17_egress_two_means 1.0
+grep: write error: Broken pipe
