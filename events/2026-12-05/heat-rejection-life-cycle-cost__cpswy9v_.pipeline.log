@@ -11,3 +11,6 @@
 04:43:35 skeleton: []
 04:43:35 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
 04:43:36 register: start, 20 min
+04:56:31 register: done (2224 chars)
+04:56:31 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+04:56:32 facts: start, 16 min
