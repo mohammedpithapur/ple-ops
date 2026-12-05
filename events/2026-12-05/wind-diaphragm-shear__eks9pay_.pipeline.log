@@ -53,3 +53,7 @@
 09:32:52 write-now+1: done (118 chars)
 09:33:07 best: 74 defect(s) after round0, snapshot kept
 09:33:12 verify0: start, 9 min
+09:40:31 verify0: done (3308 chars)
+09:40:35 checks: 63 FAIL
+09:40:39 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip | **STATUS: Reconnaissance complete; nothing delivered yet.** I have gathered all source data and verified the solver, but `output/submission.zip` does not yet exist. I must build the five deliverables now. |  | ## What I established (all from source file
+09:40:39 fix0: start, 9 min

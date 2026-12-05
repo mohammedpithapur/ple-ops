@@ -39,3 +39,7 @@
 09:32:35 checks: 3 FAIL
 09:32:43 defects1: # Final Summary |  | **Deliverable on disk:** `/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip` exists and contains both required members at the zip root: `conveyance_study.xlsx` (11 sheets with exact template headers) and `conveyance_study_report.md`. |  | **checks.py result:** 35 PASS, 3 FAIL. Since checks.py reports FAILs, here is the numbered
 09:32:44 fix1: start, 5 min
+09:37:26 fix1: done (3132 chars)
+09:37:40 verification: not passed
+09:37:54 gate: ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 'source', 'hourly_rate
+09:37:54 gate-fix: start, 31 min
