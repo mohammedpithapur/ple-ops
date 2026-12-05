@@ -2,3 +2,9 @@
 18:49:56 tools: reqscan.py installed
 18:50:04 tools: drawkit installed
 18:50:04 recon: start, 26 min
+18:57:34 recon: done (10794 chars)
+18:57:34 deliverables: ['/app/files/output/CFDME-2025-041_E119_validation_memo.docx']
+18:57:35 skeleton: []
+18:57:35 register: ['/app/files/output/CFDME-2025-041_constraint_register.csv']
+18:57:37 reqscan: REQSCAN 418 candidates kept of 418 found in 40 documents; 0 flagged superseded
+18:57:38 register: start, 40 min
