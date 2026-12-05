@@ -1,0 +1,7 @@
+18:50:37 tools: plekit.py installed
+18:50:39 tools: reqscan.py installed
+18:50:43 tools: drawkit installed
+18:50:43 contract: ['/filesystem/dc_structural__eor_revision__blind/output/submission.zip'] includes {'/filesystem/dc_structural__eor_revision__blind/output/submission.zip': ['disposition_register.csv', 'sheet_index.csv', 'revision_log.csv', 'issue_plan.csv', 'continuation_sheet.md', 'constraint_register.xlsx', 'design_basis.md']}
+18:50:44 skeleton: ['/filesystem/dc_structural__eor_revision__blind/output/continuation_sheet.md (title)', '/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx (template)', '/filesystem/dc_structural__eor_revision__blind/output/design_basis.md (title)']
+18:50:45 packed 3 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
+18:50:46 recon: start, 26 min
