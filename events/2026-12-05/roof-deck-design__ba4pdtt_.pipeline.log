@@ -35,3 +35,7 @@
 23:40:07 package:design_basis.md: done (3477 chars)
 23:40:15 best: 6 defect(s) after round0, snapshot kept
 23:40:16 verify0: start, 17 min
+23:55:17 verify0: done (2668 chars)
+23:55:22 checks: 6 FAIL
+23:55:28 defects0: I ran out of time before completing the deliverable. Here is the honest state: |  | ## What exists on disk |  | `/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip` exists with all four required members (`deck_design.xlsx`, `roof_deck_plan.dxf`, `constraint_register.xlsx`, `design_basis.md`), but it carries over the defects from the earlier draft: | 
+23:55:28 fix0: start, 17 min
