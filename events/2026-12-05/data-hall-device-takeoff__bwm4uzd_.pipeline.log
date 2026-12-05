@@ -54,3 +54,10 @@
 23:11:47 write-now: done (1470 chars)
 23:11:50 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_ta), resuming
 23:11:50 write-now+1: same conversation, 15 min
+23:13:09 write-now+1: done (1871 chars)
+23:13:13 best: 4 defect(s) after round0, snapshot kept
+23:13:14 verify0: start, 14 min
+23:14:44 verify0: done (1473 chars)
+23:14:45 checks: 2 FAIL
+23:14:49 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip | checks.py prints 2 FAIL lines (H5 and H19), so the submission is not yet compliant despite the engineer's summary claiming otherwise. |  | 1. [HARD] H5 — basis.md does not satisfy the ≥500-word requirement as checked. checks.py FAIL H5 flags a violation on bas
+23:14:49 fix0: start, 20 min

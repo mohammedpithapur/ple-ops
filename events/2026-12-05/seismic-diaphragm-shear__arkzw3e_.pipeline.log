@@ -29,3 +29,9 @@
 22:57:50 package:seismic_calculations.xlsx: start, 10 min
 23:05:41 package:seismic_calculations.xlsx: done (3299 chars)
 23:05:42 package:task.md: start, 10 min
+23:13:38 package:task.md: done (5996 chars)
+23:13:39 package:task.md: incomplete (the file /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file: fill it with the real content), resuming
+23:13:39 package:task.md+1: same conversation, 4 min
+23:14:54 package:task.md+1: done (2206 chars)
+23:14:54 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+23:14:55 package:design_basis.md: start, 21 min
