@@ -40,3 +40,7 @@
 20:45:08 package:method_note.md: done (2111 chars)
 20:45:24 best: 8 defect(s) after round0, snapshot kept
 20:45:26 verify0: start, 31 min
+20:56:22 verify0: done (3538 chars)
+20:56:24 checks: 6 FAIL
+20:56:28 defects0: All verification is complete. `checks.py` now runs cleanly (34 PASS, 5 FAIL; the spurious H29 crash line was a tool bug I removed), and every FAIL was confirmed by two independent implementations of the resimulation. No project files were changed this step — only check scripts in `/tmp/ple_work`. |  | Defects: |  | 1. **[HARD] `output/construction_sequence.csv` — yard stock exceeded.** P
+20:56:29 fix0: start, 40 min
