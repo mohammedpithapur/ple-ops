@@ -1,0 +1,3 @@
+log "all29 graded"
+bash ~/chain_kimi.sh
+bash ~/chain_regrep.sh
