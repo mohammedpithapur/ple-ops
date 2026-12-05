@@ -24,3 +24,7 @@
 23:27:36 fix0: done (2331 chars)
 23:27:41 rollback: round1 left 49 defect(s), best was 0; restored
 23:27:43 verify1: start, 6 min
+23:32:44 verify1: done (3112 chars)
+23:32:47 checks: 50 FAIL
+23:32:49 defects1: ## Status Summary |  | I investigated the existing (failing) deliverables in `/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/`. Here is what I found and what must be fixed before anything scores: |  | ### Defects identified (all verified against source documents) |  | | # | Deliverable | Defect | Source/root cause | | |---|---|---|---| | | 1 | All 6 `specs/*.do
+23:32:49 fix1: start, 6 min

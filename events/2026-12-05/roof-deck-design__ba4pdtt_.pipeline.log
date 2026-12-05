@@ -25,3 +25,8 @@
 22:49:20 facts: start, 12 min
 23:00:02 facts: done (5847 chars)
 23:00:03 package:deck_design.xlsx: start, 32 min
+23:29:22 package:deck_design.xlsx: done (98 chars)
+23:29:23 package:deck_design.xlsx: incomplete (the file /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/deck_design.xlsx is still the empty starting file: fill it with the real content), resuming
+23:29:23 package:deck_design.xlsx+1: same conversation, 4 min
+23:33:13 package:deck_design.xlsx+1: done (98 chars)
+23:33:13 package:roof_deck_plan.dxf: start, 4 min

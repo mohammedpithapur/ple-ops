@@ -68,3 +68,7 @@
 23:24:40 fix0+1: done (1997 chars)
 23:24:45 best: 2 defect(s) after round1, snapshot kept
 23:24:45 verify1: start, 9 min
+23:31:46 verify1: done (1722 chars)
+23:31:47 checks: 0 FAIL
+23:31:49 defects1: [MISSING] deliverable not found or empty: /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip | I cannot in good conscience reply PASS: checks.py only re-reads the deliverables (it does not recompute counts from the source drawings), and I confirmed two concrete defects. |  | Numbered defects: |  | 1. **[QUALITY]** `output/locations.csv` — `grid_bay` col
+23:31:49 fix1: start, 10 min
