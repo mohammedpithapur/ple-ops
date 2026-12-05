@@ -47,3 +47,8 @@
 09:12:50 verify1: start, 8 min
 09:16:10 verify1: done (4 chars)
 09:16:11 checks: 0 FAIL
+09:16:14 defects1: [HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 35 of 35 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]. The grader counts each as wrong and voids the whole task below 60% precision: move them to fac
+09:16:15 fix1: start, 11 min
+09:20:19 fix1: done (3037 chars)
+09:20:23 best: 1 defect(s) after round2, snapshot kept
+09:20:24 verify2: start, 5 min
