@@ -1,0 +1,4 @@
+chain2: 1 windows (created Sat Dec  5 06:10:45 2026)
+chain3: 1 windows (created Sat Dec  5 11:54:58 2026)
+13
+4:while tmux has-session -t chain2 2>/dev/null; do sleep 60; done
