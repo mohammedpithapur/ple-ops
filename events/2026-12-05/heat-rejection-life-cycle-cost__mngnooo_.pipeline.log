@@ -8,3 +8,6 @@
 00:15:31 skeleton: ['/filesystem/<submission.zip>/constraint_register.csv (header)', '/filesystem/<submission.zip>/design_basis.md (title)', '/filesystem/<submission.zip>/CT_SCHEDULE_CUP.dxf (empty drawing)', '/filesystem/<submission.zip>/CT_SCHEDULE_ANNEX.dxf (empty drawing)', '/filesystem/<submission.zip>/CT_SCHEDULE_LAB.dxf (empty drawing)', '/filesystem/<submission.zip>/CT_CALC_CUP.xlsx (sheets)', '/fi
 00:15:31 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv', '/filesystem/<submission.zip>/constraint_register.csv']
 00:15:31 register: start, 24 min
+00:37:28 register: done (4620 chars)
+00:37:29 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv, /filesystem/<submission.zip>/constraint_register.csv do not exist yet or are still th), resuming
+00:37:29 register+1: same conversation, 4 min

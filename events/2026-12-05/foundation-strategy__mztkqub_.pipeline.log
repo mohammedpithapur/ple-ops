@@ -8,3 +8,7 @@
 00:13:26 skeleton: ['/filesystem/.../output/ground_improvement_plan.json (empty)', '/filesystem/.../output/foundation_schedule.xlsx (sheets)', '/filesystem/.../output/foundation_feasibility_matrix.md (title)', '/filesystem/.../output/constraint_register.xlsx (template)', '/filesystem/.../output/design_basis.md (title)']
 00:13:26 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx', '/filesystem/.../output/constraint_register.xlsx']
 00:13:26 register: start, 26 min
+00:36:50 register: done (2774 chars)
+00:36:51 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+00:36:51 register: incomplete (the register file(s) /filesystem/.../output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+00:36:52 register+1: same conversation, 4 min
