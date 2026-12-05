@@ -1,0 +1,24 @@
+              [--artifacts SUBMISSION_DIR]
+              [submission]
+
+Score a submission on the public dev set with the leaderboard's graders.
+
+positional arguments:
+  submission            a directory holding submission.yaml (or that file)
+
+options:
+  -h, --help            show this help message and exit
+  --url URL             use a server that is already running instead of
+                        building one (ws://host:port)
+emergency-spillway-check
+fire-test-validation-memo
+manifest.json
+run 1 exit 2
+usage: run.py [-h] [--url URL] [--name NAME] [--model MODEL] [--tasks TASKS]
+run.py: error: --artifacts takes the entry's directory (no other submission, no --url)
+run 2 exit 2
+usage: run.py [-h] [--url URL] [--name NAME] [--model MODEL] [--tasks TASKS]
+run.py: error: --artifacts takes the entry's directory (no other submission, no --url)
+run 3 exit 2
+usage: run.py [-h] [--url URL] [--name NAME] [--model MODEL] [--tasks TASKS]
+run.py: error: --artifacts takes the entry's directory (no other submission, no --url)
