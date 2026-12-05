@@ -45,3 +45,6 @@
 08:51:19 package:calc_book.xlsx+1: same conversation, 4 min
 08:55:09 package:calc_book.xlsx+1: done (114 chars)
 08:55:09 package:design_basis.md: start, 6 min
+09:00:21 package:design_basis.md: done (2523 chars)
+09:00:22 package:design_basis.md: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+09:00:22 package:design_basis.md+1: same conversation, 4 min

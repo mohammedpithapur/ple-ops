@@ -33,3 +33,10 @@
 08:48:16 package:lateral_schedule.xlsx+1: same conversation, 4 min
 08:52:11 package:lateral_schedule.xlsx+1: done (2152 chars)
 08:52:12 package:diaphragm_plan.dxf: start, 4 min
+08:55:47 package:diaphragm_plan.dxf: done (3539 chars)
+08:55:48 package:diaphragm_plan.dxf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf is still the empty starting file: fill it with the real content), resuming
+08:55:48 package:diaphragm_plan.dxf+1: same conversation, 4 min
+08:59:37 package:diaphragm_plan.dxf+1: done (196 chars)
+08:59:37 package:calculations.pdf: skipped, no time
+08:59:38 package:calculations.pdf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf does not exist yet), resuming
+08:59:38 package:calculations.pdf+1: start, 4 min
