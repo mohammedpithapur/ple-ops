@@ -20,3 +20,9 @@
 07:59:01 checks-first: 199 FAIL on the skeleton, lenient: []
 07:59:01 checks-first+1: done (410 chars)
 07:59:01 facts: start, 15 min
+08:11:51 facts: done (2749 chars)
+08:11:52 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+08:11:52 facts: incomplete (/tmp/ple_work/facts.json), resuming
+08:11:52 facts+1: same conversation, 4 min
+08:12:53 facts+1: done (2633 chars)
+08:12:53 package:construction_sequence.csv: start, 4 min

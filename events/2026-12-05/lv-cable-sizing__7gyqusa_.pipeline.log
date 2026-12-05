@@ -21,3 +21,7 @@
 08:01:48 register+1: done (1364 chars)
 08:01:48 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 08:01:49 checks-first: start, 12 min
+08:11:48 checks-first: done (196 chars)
+08:11:49 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+08:11:49 checks-first+1: same conversation, 4 min
+08:13:46 checks-first: 196 FAIL on the skeleton, lenient: ['C0211', 'SOFT-ocpd-positive', 'SOFT-design-current-positive', 'SOFT-duct-sheet']
