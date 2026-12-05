@@ -63,3 +63,7 @@
 01:59:23 verify0: done (2587 chars)
 01:59:24 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 01:59:24 verify0+1: same conversation, 4 min
+02:03:31 verify0+1: done (3990 chars)
+02:03:31 checks: no checks.py
+02:03:37 defects0: ## Status summary |  | **Nothing was delivered.** `/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip` does not exist; none of the six required files was written. Time ran out during the calculation-engine build, so no final submission is on disk. |  | ### What was established (from `project/` documents) | - AHJ letter: USC00444909 Lincoln VA, AFI₁₀₀yr = 556 °F-d
+02:03:37 fix0: start, 13 min
