@@ -50,3 +50,8 @@
 16:52:02 write-now+1: done (52 chars)
 16:52:09 best: 40 defect(s) after round0, snapshot kept
 16:52:11 verify0: start, 10 min
+17:00:09 verify0: done (3127 chars)
+17:00:12 checks: 28 FAIL
+17:00:17 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip | Nothing has been delivered yet. Below is my findings summary so you can pick up the build immediately. |  | ## What I established from the source documents |  | **Governing criteria:** EOR-NDDC-A2-S01 Structural Design Criteria Rev 2 (14 Aug 2026) gover
+17:00:17 fix0: hard-first, 42 lower-priority defect(s) deferred
+17:00:17 fix0: start, 10 min
