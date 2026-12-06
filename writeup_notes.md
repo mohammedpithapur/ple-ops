@@ -1,0 +1,14 @@
+# Writeup notes (material to fold in at the next ple-writeup-rewrite; evidence only)
+- Dec 6, register probe (single-mechanism ablation, same design, register swapped in): hard-requirement recall
+  0.128 (no helpers, 7 rows) -> 0.436 (helpers, 38 rows) -> 0.564 (helpers + document scan, 120 rows); 0 wrong rows in
+  every arm. Source: probe_report, mv-conveyance-study metrics.
+- Dec 6, all29 first pass: 18 tasks graded, mean 0.122, 15 of 18 nonzero; 10 tasks never started (VM overload while
+  task images built) -> lesson for infrastructure section: cap concurrency at 9, build images first.
+- Three zeros were file validity, not engineering: no IfcBuilding (site model), 321 IFC violations from a graded
+  script (data-hall routing), graded script crashing at once (offset). Fix: gate validates IFC structure and the IFC a
+  script produces; flags scratch-folder and hard-coded paths.
+- Failure map, hidden-set weighted (19 graded): not run 0.278, hard fail 0.157, register recall 0.155, invalid file
+  0.135, judged/other 0.130.
+- Ideas in test: lean variant (3 steps, 300-word prompt vs 12 steps, 946 words), hard-first fix loop, register
+  completion, vision (view_image). Results pending.
+- Cost: 7-39 M input tokens per task, 40-55% cached; VM about $7/day.
