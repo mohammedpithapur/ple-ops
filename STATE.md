@@ -101,3 +101,10 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Mechanism counts on all29 attempt 1 (job 0111): watchdog fired on 16/19 tasks (1-9 times); poka-yoke refused 0 writes; traceability 0 (PLE_TRACE off in that run); THIN MARGIN notes on 8 tasks (fire 49, device-takeoff 26); rollback on 6 tasks (data-hall routing 6). Writeup note: watchdog is the mechanism that actually fires; poka-yoke never needed.
 - all29 still missing 8 tasks; waiting on user: bigger disk vs 2-3 at a time with cleanup.
 - 05:36Z health recheck (job 0114): six-hour attempt 1 lost all 3 trials (frame, foundation: evaluator OSError; spillway: unreadable result.json), almost certainly from the 05:15Z disk-full moment. eval/run.py started attempt 2 on its own (3 tasks), so the 6-hour test restarts from zero and ends about 11:40Z. Disk 70%, 2 env containers, load 42 while Kimi and six-hour build images.
+
+## 05:45Z Dec 6 — USER APPROVED disk grow to 512 GB
+- Azure can't grow an OS disk while the VM runs (must Stop/deallocate), so resize waits for a quiet point.
+- chain_day2 now: Kimi (9 tasks, 6 at a time) -> regrep -> wait for sixh -> writes ~/READY_FOR_RESIZE and exits. Estimated ready ~12:00-13:00Z (17:30-18:30 IST).
+- At READY: PushNotification the user to Stop VM -> Disks -> OS disk -> Size + performance -> 512 GiB (same type) -> Save -> Start.
+- After boot: ple-ops.service autostarts the runner; cloud-init growpart grows / automatically. Then: check df shows ~500G, git -C ~/ple-harness checkout main, launch chain_ab (nextfull, nextlean, vision) and the 8 missing tasks (backfeed, spillway, engineers-estimate, footing, permission, solar-witness, fire-solve, les-mesh, solar-supplemental, pre-application — check list) at most 9 environments total.
+- Note: /mnt is a 150 GB ephemeral temp disk (wiped on deallocate). Do not store results there.
