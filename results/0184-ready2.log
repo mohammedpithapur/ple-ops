@@ -1,0 +1,31 @@
+Sun Dec  6 15:41:03 UTC 2026
+2026-12-06T11:44:05Z ultrastrong graded
+2026-12-06T11:47:47Z regrep stopped (obsolete after REGFLOOD; Docker networks exhausted: ultra + ultrastrong f
+2026-12-06T11:47:53Z regrep runs done
+2026-12-06T11:49:00Z ultra (rerun after network exhaustion) start, code 5fede04 fix: KIT_NOTE had literal brac
+2026-12-06T12:14:29Z flood round 5 graded
+2026-12-06T14:47:42Z ultra graded (rerun)
+day2: 1 windows (created 
+hygiene: 1 windows (creat
+ultrasingle: 1 windows (c
+ultrastrong2: 1 windows (
+envs 3
+ 15:41:03 up 1 day, 11:43,  0 user,  load average: 0.29, 0.45, 0.52
+hygiene attempts: attempt1 attempt2 
+ultrasingle attempts: attempt1 attempt2 
+ultra attempts: attempt1 
+ultrastrong attempts: attempt1 attempt2 attempt3 
+mainflood    {'frame': [0.249], 'foundation': [0.138], 'wind': [0.008, 0.054]}
+     frame      {'mean_p': 0.609, 'frac_gated': 0, 'n_matched': 53, 'unreg': 0}
+     foundation {'mean_p': 0.344, 'hard_pass_rate': 0.0, 'precision': 0.684, 'recall_hard': 0.591}
+     wind       {'recall_hard': 0.515, 'precision': 0.696, 'mean_p': 0.135}
+hygiene      {'frame': None, 'foundation': [0.0], 'wind': None}
+     foundation {'mean_p': 0.0, 'hard_pass_rate': 0.0, 'precision': 0.0, 'recall_hard': 0.0}
+ultrasingle  {'frame': [0.262], 'foundation': None, 'wind': [0.0, 0.0]}
+     frame      {'mean_p': 0.677, 'frac_gated': 0, 'n_matched': 15, 'unreg': 10}
+     wind       {'recall_hard': 0.0, 'precision': 0.0, 'mean_p': 0.0}
+ultra        {'frame': [0.214], 'foundation': [0.0], 'wind': [0.008, 0.054]}
+     frame      {'mean_p': 0.553, 'frac_gated': 0, 'n_matched': 53, 'unreg': 1}
+     foundation {'mean_p': 0.0, 'hard_pass_rate': 0.0, 'precision': 0.678, 'recall_hard': 0.727}
+     wind       {'recall_hard': 0.424, 'precision': 0.667, 'mean_p': 0.135}
+ultrastrong  {'frame': None, 'foundation': None, 'wind': None}
