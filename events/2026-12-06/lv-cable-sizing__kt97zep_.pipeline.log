@@ -5,3 +5,6 @@
 00:13:31 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
 00:13:32 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 00:13:32 recon: start, 26 min
+00:37:31 recon: done (2467 chars)
+00:37:35 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+00:37:35 recon+1: same conversation, 4 min
