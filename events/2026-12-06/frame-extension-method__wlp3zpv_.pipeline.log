@@ -54,3 +54,7 @@
 10:45:39 defects1: PASS
 10:45:41 verification: PASS
 10:45:42 register-complete: start, 10 min
+10:52:34 register-complete: done (2 chars)
+10:52:38 rollback: register-complete left 1 defect(s), best was 0; restored
+10:52:41 gate: ["[HARD] traceability: 5 of 33 HARD requirements have no check that reads the delivered value: no check ['H23', 'H24', 'H32', 'H27', 'H28'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+10:52:41 gate-fix: start, 46 min
