@@ -1,0 +1,66 @@
+29_CFR_1926_1408.md 29_CFR_1926_250.md 29_CFR_1926_34.md 29_CFR_1926_450_definitions.md 29_CFR_1926_451.md 29_CFR_1926_703.md TWP-09_parameters.csv TWP-09_rev_B_SUPERSEDED.md TWP-09_temporary_works_procedure.md 
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_451.md
+18:and scaffold component shall be capable of supporting, without failure, its
+19:own weight and at least 4 times the
+24:shall be capable of resisting at least 4
+32:connecting hardware, used on non-adjustable suspension scaffolds shall be
+34:at least 6 times the maximum intended
+38:connecting hardware, used on adjustable suspension scaffolds shall be capable of supporting, without failure, at
+46:shall not exceed 3 times its rated load.
+47:(6) Scaffolds shall be designed by a
+48:qualified person and shall be constructed and loaded in accordance with
+56:scaffolds shall be fully planked or
+61:deck, or fabricated platform) shall be
+70:demonstration provided for in paragraph (b)(1)(i) of this section, the platform shall be planked or decked as
+grep: write error: Broken pipe
+== headings
+grep: write error1:# 29 CFR 1926.451 — Scaffolds, general requirements
+15:(a) Capacity. (1) Except as provided in
+22:(2) Direct connections to roofs and
+31:(3) Each suspension rope, including
+37:(4) Each suspension rope, including
+42:(minimum) times the stall load of the
+45:(5) The stall load of any scaffold hoist
+47:(6) Scaffolds shall be designed by a
+54:(b) Scaffold platform construction. (1)
+59:(i) Each platform unit (e.g., scaffold
+69:(ii) Where the employer makes the
+74:(24.1 cm).
+80:(2) Except as provided in paragraphs
+81:(b)(2)(i) and (b)(2)(ii) of this section,
+84:(i) Each ladder jack scaffold, top
+: Broken pipe
+== instruction rules on register
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md:10:named in `rules/TWP-09_temporary_works_procedure.md` claus
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md:41:finding the governing clause, reading it and working to it
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:33:corpus and none of them are restated here.** Finding the governing clause,
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:35:constraint register*).
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:50:| `constraint_register.csv` | `requirement`, `document`, `clause`, `value`, `unit`, `i
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:54:in the issued activity list** — one row each, keeping the issued `activity_id`.
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:69:`stability_check.csv` carries **one row per zone-lift** and is keyed by its
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:75:`occupancy_report.csv` carries **one row per zone-lift**. Its days and totals
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:102:| each entry of `scaffold.tie_levels_ft` against the horizontal member the clause put
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:140:demand is recomputed from the rows you wrote: each issued dependency, the
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:149:shipped catalogues and the shipped clauses against the numbers you declared. A
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:152:## The constraint register
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:154:`constraint_register.csv` is where you record the requirements you actually
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:155:applied: one row per requirement, naming the document and the clause it comes
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:160:- **register recall floor 0.55** — at least 0.55 of the requirements the grader
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:161:  indexes must be present in your register;
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:166:thoroughness is not punished. What counts against you is a row that should not
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:168:scope that is not in this package, or to a clause that does not exist.
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:171:register fails the register family of every zone-lift it binds, which is one of
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md:185:engineering families and the register family, which a zone-lift passes only if
+== our flooded rows (sample)
+['requirement', 'document', 'clause', 'value', 'unit', 'items_bound']
+['H1 — The works shall reach practical completion no later tha', 'rules/TWP-09_temporary_works_procedure.md rev C', '3.3', '250', 'days', 'completion date; all zone-lifts']
+['H2 — One tower crane shall serve the site and shall draw no ', 'rules/TWP-09_temporary_works_procedure.md rev C', '8.1', '10', 'crane hours per day', 'crane resource']
+['H3 — No more than 8 gangs shall be at work in parallel on an', 'rules/TWP-09_temporary_works_procedure.md rev C', '8.2', '8', 'gangs', 'activities per day']
+['H4 — Yard shoring (soffit) stock in use shall not exceed 360', 'rules/TWP-09_temporary_works_procedure.md rev C', '8.3', '3600', 'sf', 'yard stock']
+['H5 — Yard scaffold face stock in use shall not exceed 120 ft', 'rules/TWP-09_temporary_works_procedure.md rev C', '8.3', '120', 'ft', 'yard stock']
+['4.7 Each employee on a scaffold more than **10 feet** above ', 'TWP-09 temporary works procedure', '4.7', '', '', 'S001']
+['4.2 Each scaffold platform and walkway shall be at least **1', 'TWP-09 temporary works procedure', '4.2', '', '', 'S002']
+['4.3 The front edge of a platform shall be no more than **14 ', 'TWP-09 temporary works procedure', '4.3', '', '', 'S003']
+['4.6 A means of access shall be provided where the platform i', 'TWP-09 temporary works procedure', '4.6', '', '', 'S004']
+['than 35 feet high shall have rest platforms at 35-foot maxim', 'TWP-09 temporary works procedure', '4.6', '', '', 'S005']
+['6.4 Reshoring shall be to `RS-16` at **8 feet** centres', 'TWP-09 temporary works procedure', '6.4', '', '', 'S006']
