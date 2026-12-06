@@ -1,0 +1,58 @@
+Sun Dec  6 14:23:55 UTC 2026
+2026-12-06T11:33:39Z ultrastrong start
+2026-12-06T11:40:43Z mainflood graded
+2026-12-06T11:40:50Z ultra graded
+2026-12-06T11:44:05Z ultrastrong graded
+2026-12-06T11:47:47Z regrep stopped (obsolete after REGFLOOD; Docker networks exhausted: ultra + ultrastrong f
+2026-12-06T11:47:53Z regrep runs done
+2026-12-06T11:49:00Z ultra (rerun after network exhaustion) start, code 5fede04 fix: KIT_NOTE had literal brac
+2026-12-06T12:14:29Z flood round 5 graded
+day2: 1 windows (created 
+hygiene: 1 windows (creat
+ultra2: 1 windows (create
+ultrasingle: 1 windows (c
+ultrastrong2: 1 windows (
+envs 5 nets 14
+/dev/root       247G  199G   49G  81% /
+ 14:23:55 up 1 day, 10:26,  0 user,  load average: 0.55, 0.74, 0.92
+13
+== round5
+### flood round 5 (9401bcd regf)
+  constraint_register.csv: REGFLOOD added 293 rows to constraint_register.csv (35 already; 292 from cited documents, 1 of 1 from uncited ones)
+  constraint_register.xlsx[CONSTRAINT REGISTER]: REGFLOOD added 1359 rows to constraint_register.xlsx (31 already; 1233 from cited documents, 126 of 448 from uncited ones)
+  constraint_register.xlsx[constraint_register]: REGFLOOD added 533 rows to constraint_register.xlsx (511 already; 523 from cited documents, 10 of 10 from uncited ones)
+  constraint_register.csv: REGFLOOD added 14 rows to constraint_register.csv (38 already; 10 from cited documents, 4 of 879 from uncited ones)
+  conveyance_study.xlsx[Register]: REGFLOOD added 23 rows to conveyance_study.xlsx (24 already; 19 from cited documents, 4 of 1988 from uncited ones)
+  constraint_register.xlsx[Register]: REGFLOOD added 37 rows to constraint_register.xlsx (40 already; 30 from cited documents, 7 of 544 from uncited ones)
+full2            frame={"rewa foundation={"rewa lv={"rewa heat=0.1785 mv=0.1086 wind=0.0746
+flood5-graded    frame={"rewa foundation={"rewa lv={"rewa heat=0.1928 mv=0.1086 wind=0.0952
+-- full2 register:
+   frame            {'F25_register_recall': 0.0, 'n_matched': 14, 'recall': 0.233, 'n_wrong_rows': 0, 'unreg_hard': 9}
+   foundation       {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.545, 'register_recall_all': 0.531, 'register_precision': 0.935, 'registe
+   lv-cable         {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0, 'precision'
+   heat-rejection   {}
+   mv-conveyance    {'mean_objective': 0.0, 'register_recall_hard': 0.077, 'register_wrong_rows': 0}
+   wind-diaphragm   {'wrong_rows': 0, 'recall_hard': 0.455, 'recall_all': 0.5, 'precision': 1.0, 'mean_objective': 0.0}
+-- flood5-graded register:
+   frame            {'F25_register_recall': 1.0, 'n_matched': 51, 'recall': 0.85, 'n_wrong_rows': 0, 'unreg_hard': 0}
+   foundation       {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.636, 'register_recall_all': 0.625, 'register_precision': 0.764, 'registe
+   lv-cable         {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0, 'precision'
+   heat-rejection   {}
+   mv-conveyance    {'mean_objective': 0.0, 'register_recall_hard': 0.077, 'register_wrong_rows': 0}
+   wind-diaphragm   {'wrong_rows': 2, 'recall_hard': 0.576, 'recall_all': 0.615, 'precision': 0.941, 'mean_objective': 0.0}
+full2         {'frame': 0.303, 'foundation': 0.128, 'wind': 0.075, 'heat': 0.179}
+     frame      {'mean_p': 0.783, 'frac_gated': 0, 'n_matched': 14, 'unreg': 9}
+     foundation {'mean_p': 0.32, 'hard_pass_rate': 0.0, 'precision': 0.935, 'recall_hard': 0.545}
+     wind       {'recall_hard': 0.455, 'precision': 1.0, 'mean_p': 0.187}
+mainflood     {'frame': 0.249, 'foundation': 0.138, 'wind': 0.054, 'heat': None}
+     frame      {'mean_p': 0.609, 'frac_gated': 0, 'n_matched': 53, 'unreg': 0}
+     foundation {'mean_p': 0.344, 'hard_pass_rate': 0.0, 'precision': 0.684, 'recall_hard': 0.591}
+     wind       {'recall_hard': 0.515, 'precision': 0.696, 'mean_p': 0.135}
+hygiene       {'frame': None, 'foundation': None, 'wind': None, 'heat': None}
+ultrasingle   {'frame': None, 'foundation': None, 'wind': None, 'heat': None}
+ultra         {'frame': None, 'foundation': None, 'wind': None, 'heat': None}
+ultrastrong   {'frame': None, 'foundation': None, 'wind': None, 'heat': None}
+flood5-graded {'frame': 0.343, 'foundation': 0.153, 'wind': 0.095, 'heat': 0.193}
+     frame      {'mean_p': 0.852, 'frac_gated': 0, 'n_matched': 51, 'unreg': 0}
+     foundation {'mean_p': 0.383, 'hard_pass_rate': 0.0, 'precision': 0.764, 'recall_hard': 0.636}
+     wind       {'recall_hard': 0.576, 'precision': 0.941, 'mean_p': 0.238}
