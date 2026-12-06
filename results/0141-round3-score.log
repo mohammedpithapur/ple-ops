@@ -1,0 +1,18 @@
+frame           full2=0.3028 r2=0.3295 r3=0.3295
+      full2 {'n_matched': 14, 'n_wrong_rows': 0, 'unreg_hard': 9}
+      r3    {'n_matched': 43, 'n_wrong_rows': 0, 'unreg_hard': 3}
+foundation      full2=0.1281 r2=0.1656 r3=0.1531
+      full2 {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.545, 'register_precision': 0.935, 'register_precision_scale': 1.0, 'precision': 0.935, 'recall_hard': 0.545}
+      r3    {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.636, 'register_precision': 0.689, 'register_precision_scale': 1.0, 'precision': 0.689, 'recall_hard': 0.636}
+lv-cable        full2=0.0457 r2=0.0457 r3=0.0457
+      full2 {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_precision': 1.0, 'precision': 1.0, 'recall_hard': 0.36}
+      r3    {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_precision': 1.0, 'precision': 1.0, 'recall_hard': 0.36}
+heat-rejection  full2=0.1786 r2=0.1786 r3=0.1786
+      full2 {}
+      r3    {}
+mv-conveyance   full2=0.1086 r2=0.1086 r3=0.1086
+      full2 {'mean_objective': 0.0, 'register_recall_hard': 0.077, 'register_wrong_rows': 0}
+      r3    {'mean_objective': 0.0, 'register_recall_hard': 0.077, 'register_wrong_rows': 0}
+wind-diaphragm  full2=0.0746 r2=0.0841 r3=0.0952
+      full2 {'wrong_rows': 0, 'recall_hard': 0.455, 'precision': 1.0, 'mean_objective': 0.0}
+      r3    {'wrong_rows': 12, 'recall_hard': 0.606, 'precision': 0.733, 'mean_objective': 0.0}
