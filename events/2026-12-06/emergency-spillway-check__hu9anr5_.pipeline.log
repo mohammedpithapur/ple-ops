@@ -12,3 +12,7 @@
 09:41:30 build: failed: InternalServerError: Error code: 503 - {'message': 'Service temporarily overloaded', 'type': 'Overloaded', 'code': 503}
 09:41:30 build: done (0 chars)
 09:41:31 verify0: start, 31 min
+10:00:56 verify0: done (1362 chars)
+10:00:57 checks: 15 FAIL
+10:00:58 defects0: 1. [MISSING] `/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx` does not exist. The required valid DOCX memo to Callaway, dated 10/31/2026 and prepared for Max Braddock’s signature, is therefore missing all committed dispositions, calculations, revised C-9 requirements, overflow routing, units, and source citations. |  | 2. [HARD] Issued C-9 cannot close comment G-4 because it conta
+10:00:58 fix0: start, 34 min
