@@ -1,0 +1,8 @@
+model_api: openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b
+model_base_url: https://integrate.api.nvidia.com/v1
+model: nvidia/nemotron-3.5-super-vl-120b-a12b
+2026-12-06T08:37:51Z mainflood code bafa820 PLE_REGFLOOD: the wide scan runs with the register s
+DEV-ENTRY-READY at /home/ple/ple-dev-mainflood (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 1080
+2026-12-06T08:37:51Z mainflood start
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
