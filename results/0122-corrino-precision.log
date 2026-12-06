@@ -1,0 +1,83 @@
+=== wind-diaphragm-shear
+"""register.py — score the solver's constraint register against the builder's requirement map.
+
+Corpus navigation is a *measured* property of the submission, not an input property: a design
+that satisfies a limit without having found the clause that imposes it earns no objective credit
+for the items that limit binds.
+
+Matching rules, all disclosed in instruction.md so the solver can aim at them:
+  * a row cites ONE document and at most THREE clauses; more and the row matches nothing and
+    counts as a wrong row (a citation that resolves to half the corpus is not a citation);
+  * a row carries at most EIGHT numbers; more and it counts as a wrong row (a number sweep is
+    not a reading);
+  * a row whose clause does not appear anywhere in the document it cites is FABRICATED and counts
+    as a wrong row. A row that cites a real clause this map does not happen to index is NEUTRAL -
+    neither credited nor penalised. Documenting more genuine requirements than the builder
+    indexed is thoroughness, and thoroughness is never punished;
+  * every number in a row must be a value the cited clause actually states (or a stated
+    equivalent, or a printed value of that clause).  One number that contradicts makes the whole
+    row wrong, and a wrong row credits nothing;
+  * PRECISION counts rows that should not have been filed - distractor documents, superseded
+    revisions, fabricated clauses, contradicting values.  Extra rows that are genuine readings
+    of the corpus are neutral: thoroughness is never punished.
+"""
+
+
+MAX_CLAUSES = 3
+208:    def score(self, rows):
+209-        """Return per-requirement match state plus recall/precision metrics.
+210-
+211-        Duplicate rows are collapsed first, so filing the same harmless row many times cannot drive
+212-        precision up. A register is a set of requirements, so it is scored as one."""
+213-        seen_rows, deduped = set(), []
+214-        for r in rows:
+215-            # The key must be built from what the row RESOLVES to, not from how it was spelled.
+216-            
+217-            
+218-            
+219-            
+220-            
+=== mv-conveyance-study
+"""Constraint-register scoring. A row matches a requirement when its document matches an
+alias, its clause matches the clause pattern (searched in the clause cell, and in document + clause), and where values are
+listed, the value / requirement text contains one of them. Extra rows are neutral; rows citing superseded documents
+(IEDS Rev 2, Amendment 0001, Rev C settings, Mod 2 as the governing rate basis) are counted as wrong rows. No floor, no cap.
+"""
+
+
+UFC550 = r"3[-\s]?550[-\s]?01"
+UFC520 = r"3[-\s]?520[-\s]?01"
+UFC501 = r"3[-\s]?501[-\s]?01"
+UFC740 = r"3[-\s]?740[-\s]?05"
+UFS701 = r"3[-\s]?701[-\s]?01"
+UFGS_UG = r"33\s?71\s?02"
+UFGS_IN = r"26\s?20\s?00"
+IEDS = r"IEDS|Installation Electrical Design Standard"
+CFR1926 = r"1926|Subpart\s*P|OSHA"
+CFR1 = r"29\s*C\.?F\.?R\.?\s*(Part\s*)?1\b|29\s*CFR\s*1\.6|Part\s*1\b"
+EP = r"1110[-\s]?1[-\s]?8"
+SUB = r"SUB[-\s]?33\s?71\s?02[-\s]?07|[Ss]ubmittal|Cordillera"
+SETTINGS = r"[Ss]ettings|[Pp]rotective [Dd]evice"
+SUE = r"SUE|[Uu]tility [Ss]urvey"
+P405 = r"P-?405|[Ll]abor[- ]?[Uu]nit|PCEC"
+RFP = r"01\s?11\s?00|RFP|FA4610|Section 01"
+OUT = ["C01", "C02", "C03", "C04", "C06", "C07"]
+ALL = OUT + ["C05"]
+
+# id, document regex, clause regex, values (None = no check), hard, items bound, description
+REQS = [
+111:def score(rows):
+112-    rows = rows or []
+113-    matched = {r[0]: False for r in REQS}
+114-    wrong = []
+115-    for row in rows:
+116-        doc = str(row.get("document") or "")
+117-        clause = str(row.get("clause") or "")
+118-        body = f"{row.get('requirement') or ''} {row.get('value') or ''}"
+119-        hay_clause = f"{clause} || {doc} {clause}"
+120-        for rid, dre, cre, vals, hard, items, _ in REQS:
+121-            if matched[rid]:
+122-                continue
+123-            if not re.search(dre, doc + " " + clause, re.I):
+=== all graders with a register module:
+frame-extension-method mv-conveyance-study roof-deck-design seismic-diaphragm-shear wind-diaphragm-shear 
