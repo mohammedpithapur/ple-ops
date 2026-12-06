@@ -1,0 +1,9 @@
+== 2026-12-06T04:12:41Z  host ple-vm  4 vCPU
+load (1/5/15 min): 15.31 18.41 17.91   = 383% of CPU
+memory: 3 GB used of 31 GB, 27 GB available
+disk: 237G used of 247G (96%), 11G free
+task containers: 0   all containers: 1
+runs: chain3 sixh 
+uptime this boot: 24.3 h  ~ $7.03 at $0.29/h; running 24 h a day costs ~ $6.96/day
+kept awake for 33.8 more h  ~ $9.80 more
+Azure credit balance: Azure portal > Subscriptions > Azure for Students > Cost analysis (or microsoftazuresponsorships.com)
