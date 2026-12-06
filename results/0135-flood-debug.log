@@ -1,0 +1,46 @@
+config.json foundation-strategy__mXuM4xx frame-extension-method__Xu2YRD8 heat-rejection-life-cycle-cost__2BWtH5f job.log lock.json lv-cable-sizing__iVZUabC mv-conveyance-study__VM3whys result.json wind-diaphragm-shear__hZ5HScw 
+== heat-rejection /home/ple/ple/runs/flood2-graded/attempt1/jobs/dev/heat-rejection-life-cycle-cost__2BWtH5f/
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+{"exec_status": "ok", "valid": 1.0, "combined_score": 0.098342}
+== mv-conveyance /home/ple/ple/runs/flood2-graded/attempt1/jobs/dev/mv-conveyance-study__VM3whys/
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+{"exec_status": "ok", "valid": 1, "combined_score": 0.017252859662383473}
+== wind-diaphragm /home/ple/ple/runs/flood2-graded/attempt1/jobs/dev/wind-diaphragm-shear__hZ5HScw/
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+{"exec_status": "ok", "valid": 1.0, "combined_score": 0.017857142857142856}
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'openpyxl'
+00_admin
+10_criteria
+20_drawings
+30_geotech
+40_electrical_data
+50_cost
+output
+task.md
+templates
