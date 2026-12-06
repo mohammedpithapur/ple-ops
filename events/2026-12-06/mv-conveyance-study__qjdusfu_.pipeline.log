@@ -14,3 +14,8 @@
 06:16:43 register: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx']
 06:24:34 reqscan: REQSCAN 600 candidates kept of 8274 found in 63 documents; 7 flagged superseded
 06:24:34 register: start, 9 min
+06:33:33 register: done (409 chars)
+06:33:34 register: incomplete (the register file(s) /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx do not exist yet or are still the empty starting file), resuming
+06:33:34 register+1: same conversation, 4 min
+06:37:27 register+1: done (308 chars)
+06:37:28 checks-first: start, 12 min

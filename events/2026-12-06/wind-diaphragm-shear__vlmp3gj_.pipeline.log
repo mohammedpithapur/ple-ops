@@ -11,3 +11,9 @@
 06:04:51 register: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx']
 06:05:30 reqscan: REQSCAN 600 candidates kept of 949 found in 31 documents; 6 flagged superseded
 06:05:31 register: start, 28 min
+06:32:57 register: done (0 chars)
+06:32:58 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+06:32:58 register: incomplete (the register file(s) /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+06:32:58 register+1: same conversation, 4 min
+06:36:13 register+1: done (215 chars)
+06:36:13 checks-first: start, 12 min
