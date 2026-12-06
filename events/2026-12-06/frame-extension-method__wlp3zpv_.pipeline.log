@@ -39,3 +39,10 @@
 10:06:19 package:method_note.md: done (2324 chars)
 10:06:24 best: 2 defect(s) after round0, snapshot kept
 10:06:24 verify0: start, 24 min
+10:27:39 verify0: done (1998 chars)
+10:27:40 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+10:27:40 verify0+1: same conversation, 4 min
+10:28:59 verify0+1: done (4 chars)
+10:29:00 checks: 0 FAIL
+10:29:03 defects0: [HARD] traceability: 7 of 22 HARD requirements have no check that reads the delivered value: no check ['H7', 'H12', 'H16', 'H18', 'H19', 'H20', 'H22'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each
+10:29:03 fix0: start, 22 min
