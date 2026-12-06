@@ -1,0 +1,21 @@
+== full2 /home/ple/ple/runs/full2/attempt1/jobs/dev/heat-rejection-life-cycle-cost__AxkwWNS/artifacts/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+   CT_SCHEDULE_CUP.dxf 24176
+   CT_CALC_CUP.xlsx 14865
+   CT_SCHEDULE_ANNEX.dxf 24201
+   CT_CALC_ANNEX.xlsx 15096
+   CT_SCHEDULE_LAB.dxf 22510
+   CT_CALC_LAB.xlsx 15015
+   constraint_register.csv 5788
+   design_basis.md 7962
+   CT_CALC_P.xlsx 14865
+== lad-glm53 /home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G/artifacts/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+   CT_CALC_P.xlsx 4784
+   CT_SCHEDULE_P.dxf 15267
+   constraint_register.csv 49
+   design_basis.md 15
+== lad-step5 /home/ple/ple/runs/lad-step5/attempt1/jobs/dev/heat-rejection-life-cycle-cost__p7Lkwoc/artifacts/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+   CT_CALC_P.xlsx 4784
+   CT_SCHEDULE_P.dxf 15265
+   constraint_register.csv 49
+   design_basis.md 15
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
