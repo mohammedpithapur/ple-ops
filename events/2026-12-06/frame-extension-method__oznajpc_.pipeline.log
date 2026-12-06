@@ -9,3 +9,10 @@
 18:57:21 recon: done (794 chars)
 18:57:21 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
 18:57:21 recon+1: same conversation, 4 min
+19:02:02 recon+1: done (794 chars)
+19:02:24 deliverables: ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']
+19:02:40 skeleton: []
+19:02:48 register: ['/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
+19:02:54 reqscan: REQSCAN 449 candidates kept of 449 found in 32 documents; 7 flagged superseded
+19:02:57 regflood scan: REQSCAN 449 candidates kept of 449 found in 32 documents; 7 flagged superseded
+19:02:58 register: start, 16 min

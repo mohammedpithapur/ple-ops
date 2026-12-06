@@ -9,3 +9,7 @@
 18:57:24 recon: done (0 chars)
 18:57:25 recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
 18:57:25 recon+1: same conversation, 4 min
+19:02:06 recon+1: done (0 chars)
+19:02:24 deliverables: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']
+19:02:40 skeleton: []
+19:02:49 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
