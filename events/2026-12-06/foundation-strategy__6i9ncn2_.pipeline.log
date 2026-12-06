@@ -4,3 +4,6 @@
 17:33:53 tools: drawkit installed
 17:33:54 skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx (sheets)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.m
 17:33:55 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+17:39:19 regflood scan: REQSCAN 3000 candidates kept of 7129 found in 48 documents; 7 flagged superseded
+17:39:19 requirements brief: 69 lines
+17:39:19 understand: start, 39 min
