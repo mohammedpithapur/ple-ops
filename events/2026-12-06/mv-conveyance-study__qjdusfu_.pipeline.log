@@ -24,3 +24,6 @@
 06:48:01 checks-first+1: same conversation, 4 min
 06:52:42 checks-first+1: done (0 chars)
 06:52:43 facts: start, 10 min
+07:01:59 facts: done (0 chars)
+07:02:00 facts: incomplete (/tmp/ple_work/facts.json), resuming
+07:02:00 facts+1: same conversation, 4 min
