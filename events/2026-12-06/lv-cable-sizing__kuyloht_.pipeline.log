@@ -5,3 +5,9 @@
 05:42:27 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
 05:42:28 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 05:42:29 recon: start, 26 min
+06:08:48 recon: done (19446 chars)
+06:08:49 deliverables: ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip']
+06:08:50 skeleton: []
+06:08:50 register: ['/filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx']
+06:09:27 reqscan: REQSCAN 600 candidates kept of 656 found in 31 documents; 4 flagged superseded
+06:09:27 register: start, 21 min
