@@ -1,0 +1,11 @@
+chain pid 276022
+    PID     ELAPSED COMMAND
+ 288095    16:51:24 uv run python eval/run.py /home/ple/ple-dev-all29 --env-file /home/ple/secrets/local.env --trials 9 --out /home/ple/ple/runs/all29
+    PID     ELAPSED COMMAND
+ 288098    16:51:24 /home/ple/ple/.venv/bin/python eval/run.py /home/ple/ple-dev-all29 --env-file /home/ple/secrets/local.env --trials 9 --out /home/ple/ple/run
+drwxr-xr-x  3 ple ple  4096 Dec  6 04:12 attempt3
+-rw-r--r--  1 ple ple  8329 Dec  6 04:12 export.json
+-rw-r--r--  1 ple ple 12811 Dec  6 04:12 results.json
+drwxr-xr-x 31 ple ple  4096 Dec  5 18:47 tasks
+vironmentStartTimeoutError), les-mesh-resolution (evaluator: EnvironmentStartTimeoutError), emergency-spillway-check (evaluator: EnvironmentStartTimeoutError), permission-to-operate-memo (evaluator: RuntimeError), backfeed-energization-reply (evaluator: RuntimeError); running again
+attempt 3: 8 task(s), 8 at a time; Harbor writes /home/ple/ple/runs/all29/attempt3/harbor.log (tail -f it to follow)
