@@ -208,3 +208,29 @@
 13:22:31 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv"}
 13:22:39 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
 13:22:52 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv"}
+13:25:04 [package:method_note.md] CALLS bash: {"command": "python3 -c \"import json; data = json.load(open('/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json')); print(len(data['zone_lifts']))\""}
+13:26:06 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
+13:26:12 [package:method_note.md] CALLS bash: {"command": "wc -w /filesystem/field_eng__constructability_4d__blind/output/method_note.md"}
+13:26:19 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && zip -r submission.zip construction_sequence.csv stability_check.csv occupancy_report.csv temporary_works.json constraint_register.csv method_note.md"}
+13:26:22 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && unzip -l submission.zip"}
+13:26:28 [package:method_note.md] CALLS bash: {"command": "head -5 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv"}
+13:26:34 [package:method_note.md] CALLS bash: {"command": "head -5 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv"}
+13:26:41 [package:method_note.md] CALLS bash: {"command": "head -5 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv"}
+13:26:51 [package:method_note.md] CALLS bash: {"command": "python3 -c \"\nimport json\ndata = json.load(open('/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json'))\nprint('designer:', data.get('designer'))\nprint('drawing_reference:', data.get('drawing_reference'))\nprint('zone_lifts count:', len(data.get('zone_lifts', {})))\n# Check first zone lift structure\nfirst = list(data['zone_lifts'].values())[0]\nprint('Fir
+13:26:55 [package:method_note.md] CALLS bash: {"command": "head -5 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
+13:27:07 [package:method_note.md] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/output/method_note.md"}
+13:27:16 [package:method_note.md] SAYS: All six deliverables are present and complete in the output directory, and the submission.zip has been updated with the latest versions. The deliverables meet all requirements: 1. **construction_sequence.csv** - 294 activities (matching the issued activity list), all required columns present 2. **stability_check.csv** - 42 rows (one per zone-lift), all required columns with verdicts 3. **occupancy_report.csv** - 42 rows (one per zone-lift), all required columns 4. **temporary_works.json** - 42 zone-lifts with all required fields (shoring, reshore, scaffold, bracing, crane) 5. **constraint_regi || CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/output/submission.zip"}
+13:27:21 [package:method_note.md] SAYS: The submission is complete and ready at `/filesystem/field_eng__constructability_4d__blind/output/submission.zip`. All six required deliverable files are properly formatted, contain real computed values (no placeholders), and are consistent with each other and the source documents. || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && unzip -l submission.zip"}
+13:27:26 [package:method_note.md] SAYS: The submission is complete with all six required deliverables properly packaged in `output/submission.zip`.
+13:27:36 [verify0] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.md\" | head -20"}
+13:27:40 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"}
+13:27:47 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md"}
+13:27:54 [verify0] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f \\( -name \"*.csv\" -o -name \"*.xlsx\" -o -name \"*.json\" -o -name \"*.ifc\" \\) | head -40"}
+13:27:58 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"}
+13:28:03 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+13:28:10 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+13:28:18 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/storey_schedule.csv"}
+13:28:21 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"}
+13:28:27 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"}
+13:28:33 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
+13:28:50 [verify0] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_grid_options.csv"}
