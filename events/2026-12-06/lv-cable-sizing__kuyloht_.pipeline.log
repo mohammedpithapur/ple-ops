@@ -44,3 +44,6 @@
 07:28:30 package:design_basis.md: skipped, no time
 07:28:31 package:design_basis.md: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
 07:28:31 package:design_basis.md+1: start, 4 min
+07:32:34 package:design_basis.md+1: done (549 chars)
+07:32:35 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+07:32:35 write-now: start, 26 min
