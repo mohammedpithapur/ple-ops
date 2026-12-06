@@ -38,3 +38,7 @@
 01:49:25 package:design_basis.md: done (1865 chars)
 01:49:35 best: 42 defect(s) after round0, snapshot kept
 01:49:39 verify0: start, 20 min
+02:07:44 verify0: done (3770 chars)
+02:07:51 checks: 42 FAIL
+02:07:55 defects0: ## Final summary — state of work |  | **Nothing was delivered to disk.** None of the five required files exists, and no `submission.zip` was created. All work remains in scratch space under `/tmp/ple_work/`. |  | ### What exists (scratch only) | - `/tmp/ple_work/build_size.py` — sizing engine with Cascadia CU/AL XHHW-2 90°C tables (cmil, OD, Rac75, X, ampacities 60/75/90), price list (ma
+02:07:55 fix0: start, 20 min
