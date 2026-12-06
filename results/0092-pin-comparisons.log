@@ -1,0 +1,6 @@
+7:git -C ~/ple-harness fetch -q; git -C ~/ple-harness checkout -q ba26a39; log "kimi1 code $(git -C ~/ple-harness log --oneline -1 | cut -c1-60)"
+5:git -C ~/ple-harness fetch -q; git -C ~/ple-harness checkout -q ba26a39; log "six-hour code $(git -C ~/ple-harness log --oneline -1 | cut -c1-60)"
+git -C ~/ple-harness checkout -q main && git -C ~/ple-harness pull -q
+2026-12-05T12:00:59Z all29 code ba26a39 Margin flag (council: flag only, no prompt rule): pl
+DEV-ENTRY-READY at /home/ple/ple-dev-all29 (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipel
+2026-12-05T12:00:59Z all29 start
