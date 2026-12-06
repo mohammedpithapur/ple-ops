@@ -1,0 +1,12 @@
+failed families over 31 items: [('F06_scaffold_capacity', 31), ('F20_scaffold_foundation', 31), ('F28_note_revision_conflict', 31), ('F03_shoring_capacity', 27), ('F07_platform_width', 13)]
+F06_scaffold_capacity L2-Z-A-S declared platform capacity 4000.0 against 4500; the SF-3 leg carries 6000 lb against 6098 lb required
+F20_scaffold_foundation L2-Z-A-S no base plates and mud sills declared (29 CFR 1926.451(c)(2))
+F28_note_revision_conflict L2-Z-A-S the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A
+F06_scaffold_capacity L2-Z-B-N declared platform capacity 4000.0 against 4500; the SF-3 leg carries 6000 lb against 6098 lb required
+F20_scaffold_foundation L2-Z-B-N no base plates and mud sills declared (29 CFR 1926.451(c)(2))
+F28_note_revision_conflict L2-Z-B-N the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A
+F03_shoring_capacity L2-Z-D-N declared design load 4748.1 against 4564 lb
+F03_shoring_capacity L2-Z-D-S declared design load 4748.1 against 4564 lb
+F07_platform_width L2-Z-E-S 28.5 in is not 5 x 9.5 in planks; 5 planks leave 12.5 in open between the platform and the uprights of a 5 ft frame, more than the 9.5 in of 29 CFR 1926.451(b)(1)(ii)
+F07_platform_width L2-Z-F-N 28.5 in is not 5 x 9.5 in planks; 5 planks leave 12.5 in open between the platform and the uprights of a 5 ft frame, more than the 9.5 in of 29 CFR 1926.451(b)(1)(ii)
+G per item: Counter({0: 31})
