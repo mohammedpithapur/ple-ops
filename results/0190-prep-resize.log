@@ -1,0 +1,16 @@
+envs now: 0, containers: 0
+== docker daemon.json before:
+(none)
+daemon.json written (applies at the reboot)
+{
+  "default-address-pools": [
+    {
+      "base": "10.200.0.0/16",
+      "size": 24
+    }
+  ]
+}
+enabled enabled 
+sda      256G 
+├─sda1   255G /
+├─sda14    4M 
