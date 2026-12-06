@@ -1,0 +1,40 @@
+  the evaluator failed frame-extension-method (evaluator: InfraError), foundation-strategy (evaluator: RuntimeError), wind-diaphragm-shear (evaluator: InfraError); running again
+task                    score  status
+frame-extension-method  0.000  evaluator: InfraError
+foundation-strategy     0.000  evaluator: RuntimeError
+wind-diaphragm-shear    0.000  evaluator: InfraError
+verify-gated-engineer (openai-compatible/nvidia/nemotron-3-ultra-550b-a55b): 0.000 over 3 task(s)
+warning: 3 task(s) have no measurement: frame-extension-method (evaluator: InfraError), foundation-strategy (evaluator: RuntimeError), wind-diaphragm-shear (evaluator: InfraError). They count 0 above, as on the leaderboa
+results: /home/ple/ple/runs/ultra/results.json
+artifacts: none
+  frame-extension-method: not exported, it has no measured result in this run
+  foundation-strategy: not exported, it has no measured result in this run
+  wind-diaphragm-shear: not exported, it has no measured result in this run
+config.json
+foundation-strategy__VXrGS4p
+frame-extension-method__pvjZokD
+job.log
+lock.json
+result.json
+wind-diaphragm-shear__oTAmxd6
+== /home/ple/ple/runs/ultra/attempt1/jobs/dev/foundation-strategy__VXrGS4p/
+ Network foundation-strategy__vxrgs4p__env_default failed to create network foundation-strategy__vxrgs4p__env_default: Error response from daemon: all predefined address pools have been fully subnetted 
+failed to create network foundation-strategy__vxrgs4p__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+== /home/ple/ple/runs/ultra/attempt1/jobs/dev/frame-extension-method__pvjZokD/
+  File "/home/ple/ple/kit/stack.py", line 1010, in _create_network
+    raise InfraError(
+kit.stack.InfraError: docker network create: Error response from daemon: all predefined address pools have been fully subnetted
+== /home/ple/ple/runs/ultra/attempt1/jobs/dev/wind-diaphragm-shear__oTAmxd6/
+  File "/home/ple/ple/kit/stack.py", line 1010, in _create_network
+    raise InfraError(
+kit.stack.InfraError: docker network create: Error response from daemon: all predefined address pools have been fully subnetted
+frame      full2          {'mean_p': 0.783, 'frac_gated': 0, 'n_matched': 14, 'unreg_hard': 9}
+frame      flood4-graded  {'mean_p': 0.852, 'frac_gated': 0, 'n_matched': 52, 'unreg_hard': 0}
+frame      mainflood      {'mean_p': 0.609, 'frac_gated': 0, 'n_matched': 53, 'unreg_hard': 0}
+foundation full2          {'mean_p': 0.32, 'mean_p_squared': 0.103, 'hard_pass_rate': 0.0, 'physical_hard_pass_rate': 0.0, 'register_recall_hard': 0.545, 'register_precision': 0.935, 'register_precision_scale': 1.0, 'precision': 0.935, 'recall_hard': 0.545}
+foundation flood4-graded  {'mean_p': 0.383, 'mean_p_squared': 0.147, 'hard_pass_rate': 0.0, 'physical_hard_pass_rate': 0.0, 'register_recall_hard': 0.636, 'register_precision': 0.708, 'register_precision_scale': 1.0, 'precision': 0.708, 'recall_hard': 0.636}
+foundation mainflood      {'mean_p': 0.344, 'mean_p_squared': 0.119, 'hard_pass_rate': 0.0, 'physical_hard_pass_rate': 0.0, 'register_recall_hard': 0.591, 'register_precision': 0.684, 'register_precision_scale': 1.0, 'precision': 0.684, 'recall_hard': 0.591}
+wind       full2          {'recall_hard': 0.455, 'precision': 1.0, 'mean_p': 0.187}
+wind       flood4-graded  {'recall_hard': 0.606, 'precision': 0.846, 'mean_p': 0.238}
+wind       mainflood      {'recall_hard': 0.515, 'precision': 0.696, 'mean_p': 0.135}
