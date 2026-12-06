@@ -6,3 +6,13 @@
 08:43:08 skeleton: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (template)', '/filesystem/final_batch4__structural_task5_win
 08:43:11 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 08:43:11 recon: start, 26 min
+09:07:06 recon: done (5404 chars)
+09:07:06 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+09:07:07 recon+1: same conversation, 4 min
+09:08:20 recon+1: done (15166 chars)
+09:08:21 deliverables: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']
+09:08:22 skeleton: []
+09:08:23 register: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx']
+09:09:04 reqscan: REQSCAN 600 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+09:09:40 regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+09:09:40 register: start, 21 min
