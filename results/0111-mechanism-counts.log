@@ -1,0 +1,24 @@
+cooling-water-flush-plan           wd=6 pk=0 trace=0 thin=0 rollback=0
+data-center-site-model             wd=0 pk=0 trace=0 thin=0 rollback=0
+data-hall-device-takeoff           wd=9 pk=0 trace=0 thin=26 rollback=2
+data-hall-mep-routing-offset       wd=2 pk=0 trace=0 thin=0 rollback=4
+data-hall-mep-routing              wd=0 pk=0 trace=0 thin=0 rollback=6
+division-26-specifications         wd=5 pk=0 trace=0 thin=0 rollback=4
+eor-review-corrections             wd=6 pk=0 trace=0 thin=0 rollback=0
+fill-compaction-acceptance         wd=0 pk=0 trace=0 thin=0 rollback=0
+fire-test-validation-memo          wd=1 pk=0 trace=0 thin=49 rollback=0
+foundation-strategy                wd=5 pk=0 trace=0 thin=1 rollback=0
+frame-extension-method             wd=2 pk=0 trace=0 thin=13 rollback=0
+heat-rejection-life-cycle-cost     wd=7 pk=0 trace=0 thin=7 rollback=0
+landscape-sheet-revision           wd=0 pk=0 trace=0 thin=0 rollback=0
+lv-cable-sizing                    wd=2 pk=0 trace=0 thin=11 rollback=0
+mv-conveyance-study                wd=5 pk=0 trace=0 thin=0 rollback=2
+roof-deck-design                   wd=2 pk=0 trace=0 thin=0 rollback=0
+seismic-diaphragm-shear            wd=2 pk=0 trace=0 thin=19 rollback=0
+shoring-design-verification        wd=1 pk=0 trace=0 thin=0 rollback=0
+wind-diaphragm-shear               wd=3 pk=0 trace=0 thin=0 rollback=0
+mkdir: cannot create directory ‘/home/ple/ple-dev-vision0’: No space left on device
+2026-12-06T05:15:51Z vision0 start (ba26a39 Margin flag (council: flag only,)
+2026-12-06T05:15:51Z vision0 graded
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+/dev/root       247G  162G   86G  66% /
