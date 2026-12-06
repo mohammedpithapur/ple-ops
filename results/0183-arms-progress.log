@@ -1,0 +1,14 @@
+== hygiene: attempt1 
+another kit run is building in /home/ple/.cache/plebench/verify-gated-engineer; waiting for it to finish
+attempt 1: 3 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/hygiene/attempt1/harbor.log (tail -f it to follow)
+== ultrasingle: attempt1 
+building single-loop-baseline ...
+attempt 1: 3 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/ultrasingle/attempt1/harbor.log (tail -f it to follow)
+== ultra: attempt1 
+building verify-gated-engineer ...
+attempt 1: 3 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/ultra/attempt1/harbor.log (tail -f it to follow)
+foundation-strategy__uxus5lb__env-main-1 Up 3 hours
+frame-extension-method__nvpu6n3__env-main-1 Up 3 hours
+wind-diaphragm-shear__6mr9hac__env-main-1 Up 3 hours
+foundation-strategy__a9cwcf8__env-main-1 Up 3 hours
+wind-diaphragm-shear__omym9zz__env-main-1 Up 3 hours
