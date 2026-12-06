@@ -1,0 +1,10 @@
+Sun Dec  6 23:55:06 UTC 2026
+/dev/root       495G  411G   85G  84% /
+ 23:55:06 up  5:27,  0 user,  load average: 15.42, 20.22, 26.49
+envs 15 nets 34
+missing: 1 windows (
+three: 1 windows (cr
+3pipe: errors=0 graded=0
+3strong: errors=0 graded=0
+3plain: errors=0 graded=0
+missing: errors=7 graded=2
