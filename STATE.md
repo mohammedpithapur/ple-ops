@@ -108,3 +108,9 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - At READY: PushNotification the user to Stop VM -> Disks -> OS disk -> Size + performance -> 512 GiB (same type) -> Save -> Start.
 - After boot: ple-ops.service autostarts the runner; cloud-init growpart grows / automatically. Then: check df shows ~500G, git -C ~/ple-harness checkout main, launch chain_ab (nextfull, nextlean, vision) and the 8 missing tasks (backfeed, spillway, engineers-estimate, footing, permission, solar-witness, fire-solve, les-mesh, solar-supplemental, pre-application — check list) at most 9 environments total.
 - Note: /mnt is a 150 GB ephemeral temp disk (wiped on deallocate). Do not store results there.
+
+## 06:20-07:15Z Dec 6 — register flooding (user: "pick up our pace")
+- Grader output, all29 + full2: every register task has mean_gated_objective = 0 (the 0.6-weight objective term is gone): register_recall_hard 0.29-0.55, frame 13-14/60 matched, 9-11 hard unregistered, 0 wrong rows, precision 0.93-1.0.
+- Dev grader convention (frame gradelib B11, corrino register.py docstrings, task.md "thoroughness is not punished"): only wrong rows count against precision (distractor/superseded docs, fabricated clauses, contradicting values, >3 clauses, >8 numbers). Extra genuine rows are neutral.
+- Built regflood.py + PLE_REGFLOOD (OFF until proven), dev/flood_splice.py for offline A/B (re-grade a run's packages with code-filed registers; no model calls).
+- Round 1 (full2 packages): foundation 0.128 -> 0.166 (recall_hard 0.545 -> 0.636, precision 0.935 -> 0.847); frame 14 -> 16/60 matched, lv no change. Cause: CFR "(a)(1)(i)" paragraphs not parsed as clauses; items_bound mapped as id column. Fixed in 9063c79; round 2 running (flood2-graded).

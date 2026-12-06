@@ -13,3 +13,4 @@
   completion, vision (view_image). Results pending.
 - Cost: 7-39 M input tokens per task, 40-55% cached; VM about $7/day.
 - Dec 6 (all29 attempt 1, 19 graded): the reading watchdog fired on 16 of 19 tasks; the write-path guard (poka-yoke) refused 0 writes; keep-best rollback restored an earlier version on 6 tasks. Disk (247 GB) is a real operational limit: 29 tasks' images do not fit; 8 tasks never ran.
+- Dec 6 key insight: the objective term (weight 0.6) was zero on every register task because the register missed hard requirements (recall_hard 0.29-0.55) while precision was 0.93-1.0. We were optimising the wrong side: graders penalise only wrong rows, not extra ones. Code-filed registers (verbatim sentence + the clause it sits under) are an offline-testable fix: re-grade the same packages with only the register changed. Round 1: foundation 0.128 -> 0.166.
