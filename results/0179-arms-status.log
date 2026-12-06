@@ -1,0 +1,29 @@
+2026-12-06T11:32:42Z ultra code 5fede04 fix: KIT_NOTE had literal braces ({req_id: ...}) and
+DEV-ENTRY-READY at /home/ple/ple-dev-ultra (model nvidia/nemotron-3-ultra-550b-a55b, mode pipeline, budget 10800)
+2026-12-06T11:32:42Z ultra start
+2026-12-06T11:33:38Z ultrastrong code 0bc2f49 PLE_LEAN strong-model mode: lean variant (understand
+DEV-ENTRY-READY at /home/ple/ple-dev-ultrastrong (model nvidia/nemotron-3-ultra-550b-a55b, mode pipeline, budget 10800)
+2026-12-06T11:33:39Z ultrastrong start
+2026-12-06T11:40:50Z ultra graded
+2026-12-06T11:44:05Z ultrastrong graded
+== hygiene
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+another kit run is building in /home/ple/.cache/plebench/verify-gated-engineer; waiting for it to finish
+attempt 1: 3 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/hygiene/attempt1/harbor.log (tail -f it to follow)
+== ultrasingle
+note: model_api openai-compatible/nvidia/nemotron-3-ultra-550b-a55b is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building single-loop-baseline ...
+attempt 1: 3 task(s), 3 at a time; Harbor writes /home/ple/ple/runs/ultrasingle/attempt1/harbor.log (tail -f it to follow)
+== ultrastrong
+artifacts: none
+  frame-extension-method: not exported, it has no measured result in this run
+  foundation-strategy: not exported, it has no measured result in this run
+  wind-diaphragm-shear: not exported, it has no measured result in this run
+13
+      1 foundation-strategy
+      3 lv-cable-sizing
+      3 mv-conveyance-study
+      4 wind-diaphragm-shear
+wind register keys: ['matched', 'wrong_rows', 'rows_filed', 'neutral_rows', 'rows_judged', 'recall_hard', 'recall_all', 'precision', 'registered_families', 'touched_families', 'precision_floor']
