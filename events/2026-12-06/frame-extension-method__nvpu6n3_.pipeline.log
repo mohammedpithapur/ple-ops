@@ -17,3 +17,6 @@
 12:21:22 reqscan: REQSCAN 449 candidates kept of 449 found in 32 documents; 7 flagged superseded
 12:21:23 regflood scan: REQSCAN 449 candidates kept of 449 found in 32 documents; 7 flagged superseded
 12:21:23 register: start, 18 min
+12:36:51 register: done (1924 chars)
+12:36:52 register: incomplete (449 of 449 candidates in /tmp/ple_work/candidates.json have no decision in /tmp/ple_work/decisions.json yet (e.g. C0001 C0002 C0003 C0004 C0005 C0006 C0007 C0008 C0009 C0010 C0011 C0012 C0013 C0014 C0), resuming
+12:36:52 register+1: same conversation, 4 min
