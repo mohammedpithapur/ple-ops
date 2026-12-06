@@ -70,3 +70,4 @@
 08:23:44 verification: not passed
 08:23:50 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!wire_schedule.csv has a header but no data rows', '[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf is stil
 08:23:50 gate-fix: start, 14 min
+08:35:39 gate-fix: done (1557 chars)

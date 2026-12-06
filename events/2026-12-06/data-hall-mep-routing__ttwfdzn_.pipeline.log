@@ -29,3 +29,6 @@
 08:17:56 verification: not passed
 08:18:48 gate: ['[HARD] checks.py: FAIL H30 drawing transcription complete provisional vs verified coordinates/elevations from seven sheets (A-101/A-301/A-601/A-602/M-101/E-101/F-101 and reconciliation.json)', "[HARD] checks.py: FAIL H13 all-pairs rack solid clashes 120 clashes; first ('Rack A01', 'Rack A02', (450.0, 750.0, 2200.0)) vs 0 overlaps >2 mm (IFC rack placements and A-601 dimensions)", '[HARD] c
 08:18:49 gate-fix: start, 19 min
+08:33:07 gate-fix: failed: InternalServerError: Error code: 503 - {'message': 'Service temporarily overloaded', 'type': 'Overloaded', 'code': 503}
+08:33:07 gate-fix: done (0 chars)
+08:33:46 rollback: gate-fix left 4 defect(s), best was 0; restored
