@@ -1,0 +1,24 @@
+### flood round 4 (600b602 reqs)
+  constraint_register.csv: REGFLOOD added 324 rows to constraint_register.csv (35 already; 292 from cited documents, 32 of 32 from uncited ones)
+  constraint_register.xlsx[CONSTRAINT REGISTER]: REGFLOOD added 1485 rows to constraint_register.xlsx (31 already; 1233 from cited documents, 252 of 1029 from uncited ones)
+  constraint_register.xlsx[constraint_register]: REGFLOOD added 539 rows to constraint_register.xlsx (511 already; 523 from cited documents, 16 of 16 from uncited ones)
+  constraint_register.csv: REGFLOOD added 19 rows to constraint_register.csv (38 already; 10 from cited documents, 9 of 1269 from uncited ones)
+  conveyance_study.xlsx[Register]: REGFLOOD added 27 rows to conveyance_study.xlsx (24 already; 19 from cited documents, 8 of 2585 from uncited ones)
+  constraint_register.xlsx[Register]: REGFLOOD added 44 rows to constraint_register.xlsx (40 already; 30 from cited documents, 14 of 831 from uncited ones)
+full2            frame={"rewa foundation={"rewa lv={"rewa heat=0.1785 mv=0.1086 wind=0.0746
+flood4-graded    frame={"rewa foundation={"rewa lv={"rewa heat=0.1928 mv=0.1086 wind=0.0952
+-- full2 register:
+   frame            {'F25_register_recall': 0.0, 'n_matched': 14, 'recall': 0.233, 'n_wrong_rows': 0, 'unreg_hard': 9}
+   foundation       {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.545, 'register_recall_all': 0.531, 'register_precision': 0.935, 'register_precision_scale': 1.0, 'precision': 0.935, 'recall_hard': 0.545, 'recall_all': 0.531}
+   lv-cable         {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0, 'precision': 1.0, 'recall_hard': 0.36, 'recall_all': 0.257}
+   heat-rejection   {}
+   mv-conveyance    {'mean_objective': 0.0, 'register_recall_hard': 0.077, 'register_wrong_rows': 0}
+   wind-diaphragm   {'wrong_rows': 0, 'recall_hard': 0.455, 'recall_all': 0.5, 'precision': 1.0, 'mean_objective': 0.0}
+-- flood4-graded register:
+   frame            {'F25_register_recall': 1.0, 'n_matched': 52, 'recall': 0.867, 'n_wrong_rows': 0, 'unreg_hard': 0}
+   foundation       {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.636, 'register_recall_all': 0.625, 'register_precision': 0.708, 'register_precision_scale': 1.0, 'precision': 0.708, 'recall_hard': 0.636, 'recall_all': 0.625}
+   lv-cable         {'mean_objective': 0.0, 'mean_objective_prime': 0.0, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0, 'precision': 1.0, 'recall_hard': 0.36, 'recall_all': 0.257}
+   heat-rejection   {}
+   mv-conveyance    {'mean_objective': 0.0, 'register_recall_hard': 0.077, 'register_wrong_rows': 0}
+   wind-diaphragm   {'wrong_rows': 6, 'recall_hard': 0.606, 'recall_all': 0.635, 'precision': 0.846, 'mean_objective': 0.0}
+/dev/root       247G  196G   52G  80% /
