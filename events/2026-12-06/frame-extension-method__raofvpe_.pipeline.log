@@ -43,3 +43,7 @@
 07:15:13 package:occupancy_report.csv: done (0 chars)
 07:15:14 package:occupancy_report.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv is still the empty starting file: fill it with the real content), resuming
 07:15:15 package:occupancy_report.csv+1: same conversation, 4 min
+07:19:56 package:occupancy_report.csv+1: done (0 chars)
+07:19:56 package:temporary_works.json: skipped, no time
+07:19:57 package:temporary_works.json: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json is still the empty starting file: fill it with the real content), resuming
+07:19:57 package:temporary_works.json+1: start, 4 min
