@@ -30,3 +30,7 @@
 19:57:09 package:CT_SCHEDULE_CUP.dxf: skipped, no time
 19:57:10 package:CT_SCHEDULE_CUP.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf is still the empty starting file: fill it with the real content), resuming
 19:57:10 package:CT_SCHEDULE_CUP.dxf+1: start, 4 min
+20:01:51 package:CT_SCHEDULE_CUP.dxf+1: done (0 chars)
+20:02:01 package:CT_SCHEDULE_ANNEX.dxf: skipped, no time
+20:02:15 package:CT_SCHEDULE_ANNEX.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf is still the empty starting file: fill it with the real content), resuming
+20:02:22 package:CT_SCHEDULE_ANNEX.dxf+1: start, 4 min

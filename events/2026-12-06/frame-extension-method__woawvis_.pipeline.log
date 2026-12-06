@@ -32,3 +32,6 @@
 19:51:53 package:temporary_works.json: start, 5 min
 19:56:20 package:temporary_works.json: done (2325 chars)
 19:56:21 package:method_note.md: start, 32 min
+19:58:38 package:method_note.md: done (2556 chars)
+19:58:44 best: 142 defect(s) after round0, snapshot kept
+19:58:46 verify0: start, 25 min
