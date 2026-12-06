@@ -1,0 +1,40 @@
+== hygiene/attempt1 foundation-strategy
+Error: Couldn
+Traceback
+harness: [pipeline] gate-fix: done (72 chars)
+== hygiene/attempt1 frame-extension-method
+failed to create network frame-extension-method__zaxlykj__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+== hygiene/attempt1 wind-diaphragm-shear
+failed to create network wind-diaphragm-shear__rjzytrb__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+== ultra/attempt1 foundation-strategy
+harness: [pipeline] gate-fix: done (104 chars)
+Error: [Errno 2] No such file or directory: 
+Error: [Errno 2] No such file or directory: 
+== ultra/attempt1 frame-extension-method
+Traceback
+Traceback
+harness: [pipeline] gate-fix: done (167 chars)
+== ultra/attempt1 wind-diaphragm-shear
+Error: could not convert string to float: 
+harness: [pipeline] gate-fix: start, 12 min
+harness: [pipeline] gate-fix: done (0 chars)
+== ultrastrong/attempt1 foundation-strategy
+failed to create network foundation-strategy__awieajm__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+== ultrastrong/attempt1 frame-extension-method
+failed to create network frame-extension-method__v4osksx__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+== ultrastrong/attempt1 wind-diaphragm-shear
+Traceback (most recent call last):
+kit.stack.InfraError: docker network create: Error response from daemon: all predefined address pools have been fully subnetted
+== ultrastrong/attempt2 foundation-strategy
+failed to create network foundation-strategy__sqbl72b__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
+== ultrastrong/attempt2 frame-extension-method
+Traceback (most recent call last):
+kit.stack.InfraError: docker network create: Error response from daemon: all predefined address pools have been fully subnetted
+== ultrastrong/attempt2 wind-diaphragm-shear
+failed to create network wind-diaphragm-shear__d4hwzgs__env_default: Error response from daemon: all predefined address pools have been fully subnetted
+. Stderr: None. 
