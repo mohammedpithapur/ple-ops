@@ -1,23 +1,23 @@
-# Live tasks — 2026-12-06T00:56Z
+# Live tasks — 2026-12-06T01:01Z
 
 2 task container(s) running. Finished since watcher start: mv-conveyance-study__wrofdd9_ @04:18, heat-rejection-life-cycle-cost__rkgz2x4_ @04:18, wind-diaphragm-shear__ul4crp8_ @04:18, frame-extension-method__sbzahvq_ @04:18, lv-cable-sizing__4ildq8t_ @04:18, data-hall-mep-routing__gcdj33w_ @04:18, emergency-spillway-check__3mtj7ql_ @04:39, fire-test-validation-memo__97s2q3e_ @04:54, wind-diaphragm-shear__rydue3c_ @06:37, mv-conveyance-study__3otgag8_ @07:02, data-hall-mep-routing__eucad5v_ @07:02, lv-cable-sizing__noqszh6_ @07:07, frame-extension-method__49zwush_ @07:12, heat-rejection-life-cycle-cost__cpswy9v_ @07:12, foundation-strategy__samfrpu_ @07:12, emergency-spillway-check__fncevva_ @07:33, mv-conveyance-study__uzeuedk_ @07:59, lv-cable-sizing__hip5zu9_ @07:59, foundation-strategy__3j7qvks_ @08:04, mv-conveyance-study__fzo954j_ @08:40, lv-cable-sizing__btgu7ap_ @08:45, foundation-strategy__axt2gyi_ @09:00, mv-conveyance-study__cmfvxeb_ @09:05, frame-extension-method__tdnkj76_ @09:31, lv-cable-sizing__rdmdfqj_ @09:47, foundation-strategy__8djim4o_ @09:57, mv-conveyance-study__mihtg5k_ @09:57, wind-diaphragm-shear__eks9pay_ @10:02, lv-cable-sizing__7gyqusa_ @10:07, mv-conveyance-study__m7rp8n4_ @10:07, heat-rejection-life-cycle-cost__axkwwns_ @10:07, data-hall-mep-routing__byyjqmh_ @10:07, emergency-spillway-check__8vgg9hf_ @10:38, fire-test-validation-memo__3vvvtvj_ @10:48, mv-conveyance-study__x64ij7d_ @11:39, foundation-strategy__8rcwygj_ @11:59, landscape-sheet-revision__mgjdaby_ @19:45, fire-test-validation-memo__jxwrqsg_ @20:11, data-center-site-model__pwob5ld_ @21:19, data-hall-mep-routing__mykgvxg_ @21:34, eor-review-corrections__x8kytzd_ @21:45, foundation-strategy__dcqi3v9_ @21:50, data-hall-mep-routing-offset__cschqwy_ @21:50, frame-extension-method__iwodz9p_ @22:05, fill-compaction-acceptance__b5xgmys_ @23:02, shoring-design-verification__38pzt4w_ @23:38, mv-conveyance-study__7hbo6qp_ @23:49, data-hall-device-takeoff__bwm4uzd_ @23:54, division-26-specifications__ndqwwrg_ @00:05, heat-rejection-life-cycle-cost__c3ovvd3_ @00:20, cooling-water-flush-plan__by9kfte_ @00:31, seismic-diaphragm-shear__arkzw3e_ @00:31, wind-diaphragm-shear__quad6by_ @00:41, roof-deck-design__ba4pdtt_ @00:51
 
-### emergency-spillway-check__g77new5_  (About a minute ago)
+### emergency-spillway-check__g77new5_  (7 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
 - outputs: none
 - recent errors:
 - last turns:
 
-### lv-cable-sizing__kt97zep_  (43 minutes ago)
+### lv-cable-sizing__kt97zep_  (48 minutes ago)
 - phase: 00:55:07 register: done (2490 chars)
-- turns 146, calls {'read': 97, 'run': 36, 'write': 36}, first write at turn 23, reads since write 1
+- turns 173, calls {'read': 110, 'run': 43, 'write': 46}, first write at turn 23, reads since write 2
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 13284 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 5888 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 22535 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 15265 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 293 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 15 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `00:55:29 [checks-first] CALLS bash: {"command": "ls -la /filesystem/electrical__lv_cable_sizing__blind/output/; echo \"=== plekit head ===\"; head -100 /tmp/ple_work/plekit.py", "timeout_sec": 30} || CALLS read_file: {"path": "/tmp/ple_work/final2.py"}`
-  - `00:55:34 [checks-first] CALLS read_file: {"path": "/tmp/ple_work/plekit.py", "offset": "100"} || CALLS bash: {"command": "ls -la /tmp/ple_work/build/ /tmp/ple_work/texts/; echo \"===\"; cat /tmp/ple_work/plan_lengths.json; echo; echo \"=== skeleton.json ===\"; cat /tmp/ple_work/s`
-  - `00:55:40 [checks-first] CALLS read_file: {"path": "/tmp/ple_work/build/final2.py"}`
-  - `00:55:49 [checks-first] CALLS read_file: {"path": "/tmp/ple_work/build/results.json"} || CALLS bash: {"command": "cat /tmp/ple_work/register.json | head -c 3000; echo; echo \"=== notes tail ===\"; tail -20 /tmp/ple_work/notes.md", "timeout_sec": 30}`
-  - `00:56:31 [checks-first] SAYS: Let me look at the register data and key source documents I need for values. || CALLS bash: {"command": "python3 -c \"\nimport json\nr=json.load(open('/tmp/ple_work/register.json'))\nprint(len(r))\nfor x in r: print(x['req_id'], '|', x['document'][:6`
-  - `00:56:38 [checks-first] SAYS: The register exists with 50 rows. Now let me verify key pricing/quantity-break rules and length rules from the extracted text. || CALLS bash: {"command": "grep -l \"38,000\\|38000\\|quantity break\" /tmp/ple_work/candidates.json /tmp/ple_work/texts/*`
+  - `01:01:00 [checks-first] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -30; echo \"=== EXIT $? ===\"; python3 checks.py 2>&1 | grep -c FAIL", "timeout_sec": 60}`
+  - `01:01:06 [checks-first] CALLS edit_file: {"path": "/tmp/ple_work/checks.py", "old_text": "def add(req, read, op, limit, unit=\"\"):\n    check_read(req, read, op, limit, unit)", "new_text": "def add(req, read, op=\">=\", limit=0.5, unit=\"\"):\n    check_read(req, read, op, limit`
+  - `01:01:12 [checks-first] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -15; echo \"=== counts ===\"; python3 checks.py 2>&1 | grep -c '^FAIL'; python3 checks.py 2>&1 | grep -c '^PASS'", "timeout_sec": 60}`
+  - `01:01:38 [checks-first] SAYS: All 658 checks fail cleanly — the harness works. Now I must build the actual design. Let me grab riser verticals from E-618 quickly. || CALLS bash: {"command": "pdftotext -layout /filesystem/electrical__lv_cable_sizing__blind/project/drawings/E-618_r`
+  - `01:01:41 [checks-first] CALLS bash: {"command": "ls /filesystem/electrical__lv_cable_sizing__blind/project/drawings/", "timeout_sec": 30}`
+  - `01:01:47 [checks-first] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport ezdxf\nfor f in ['E-618_riser_diagram.dxf','E-619_duct_bank_sections.dxf']:\n    doc=ezdxf.readfile('/filesystem/electrical__lv_cable_sizing__blind/project/drawings/'+f)\n    print('=====',`
