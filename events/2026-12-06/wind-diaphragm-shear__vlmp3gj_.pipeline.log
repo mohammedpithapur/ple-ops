@@ -53,3 +53,8 @@
 08:16:19 checks: 5 FAIL
 08:16:24 defects0: 1. **[HARD] Diaphragm drift exceeds the acceptance limit.** `lateral_schedule.xlsx`, sheet `Drift`: W01-Y = **2.7 in**, W02-Y = **2.4 in**, W04-Y = **2.4 in**, W05-Y = **2.5 in**, W06-Y = **2.4 in**, W08-Y = **2.6 in**, and W09-Y = **2.3 in**, versus **0.55 in maximum**. Source: OBD Rev3 §4.4 and criteria Rev2 §8.2. The PDF expressly identifies the package as provisional and not accepted
 08:16:24 fix0: start, 7 min
+08:22:21 fix0: done (0 chars)
+08:22:29 rollback: verify left 5 defect(s), best was 0; restored
+08:22:29 verification: not passed
+08:22:35 gate: ['[CHECK] register /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 3 of 164 rows break the one-requirement-per-row rule or lack a source (2%; graders score register precision): row 80: lists several values (one requirement per row); row 104: lists several values (one requirement per row); row 151: lists several values (one requirement p
+08:22:35 gate-fix: start, 18 min

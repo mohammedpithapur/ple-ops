@@ -30,3 +30,6 @@
 07:56:17 best: 190 defect(s) after round0, snapshot kept
 07:56:31 verify0: start, 55 min
 08:17:52 verify0: done (1695 chars)
+08:20:56 checks: 0 FAIL
+08:20:58 defects0: All verifiable facts confirmed. The deliverable is compliant with every hard requirement; the only checks.py FAIL is the soft 62-day *objective* (not a hard limit — the hard deadline H1/TWP-09 3.3 is day 250, met at 211). |  | 1. [QUALITY] `construction_sequence.csv` finishes at **day 211**, exceeding the brief's stated completion **objective of day 62** (checks.py `OBJECTIVE-COMPLETION`
+08:20:59 fix0: start, 68 min
