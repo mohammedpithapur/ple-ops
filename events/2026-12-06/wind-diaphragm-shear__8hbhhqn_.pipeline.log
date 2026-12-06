@@ -40,3 +40,7 @@
 20:31:13 best: 14 defect(s) after round0, snapshot kept
 20:31:48 verify0: start, 16 min
 20:45:44 verify0: done (2225 chars)
+20:46:42 checks: 7 FAIL
+20:46:47 defects0: **Verification result: NOT PASS** — `checks.py` final run: **77 PASS / 7 FAIL / 0 HARD without a check**. This step changed no project file; it fixed three genuine bugs in the check harness (`/tmp/ple_work/checks.py`, `plekit.py`) and recorded findings in `/tmp/ple_work/notes.md`. |  | **Check-bug fixes (requirement semantics kept, not loosened):** R03 (plekit ignored `tol` on `==`; q_h 
+20:46:47 fix0: hard-first, 13 lower-priority defect(s) deferred
+20:46:48 fix0: start, 16 min

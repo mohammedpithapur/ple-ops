@@ -47,3 +47,6 @@
 20:42:26 defects1: [HARD] checks.py: FAIL S2-register-value-agreement: 1 value(s) >= 122.8 requirements with the right value (floor 0.40); violations: ['packaged register rows carrying their value=120'] | [CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 34 of 307 rows break the one-requirement-per-row rule or lack a source (11%; graders score register preci
 20:42:26 fix1: hard-first, 1 lower-priority defect(s) deferred
 20:42:26 fix1: start, 12 min
+20:48:39 fix1: done (3322 chars)
+20:48:46 best: 0 defect(s) after round2, snapshot kept
+20:48:48 verify2: start, 5 min
