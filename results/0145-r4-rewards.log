@@ -1,0 +1,8 @@
+full2 frame {"reward": 0.3028}
+full2 foundation {"reward": 0.128125}
+full2 lv-cable {"reward": 0.045714285714285714}
+flood4-graded frame {"reward": 0.3428}
+flood4-graded foundation {"reward": 0.153125}
+flood4-graded lv-cable {"reward": 0.045714285714285714}
+frame: {'score': 0.1816, 'mean_p': 0.8521, 'frac_gated': 0, 'frac_full_compliance': 0, 'mean_O': 0.5456, 'O_prime': 0.1997} note: 31 items, 31 present; register_hard fails on 0 (B8 forfeit); mean h=0.847
+hard fails: ['F03_shoring_capacity', 'F06_scaffold_capacity', 'F07_platform_width']
