@@ -1,0 +1,22 @@
+Sun Dec  6 20:00:27 UTC 2026
+2026-12-06T18:28:38Z ladder mistral (mistralai/mistral-large-4-1t-a52b) start
+DEV-ENTRY-READY at /home/ple/ple-dev-lad-step5 (model stepfun-ai/step-5-preview, mode pipeline, budget 10800)
+2026-12-06T18:33:38Z ladder step5 (stepfun-ai/step-5-preview) start
+DEV-ENTRY-READY at /home/ple/ple-dev-lad-glm53 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-06T18:38:38Z ladder glm53 (z-ai/glm-5.3-flash) start
+2026-12-06T18:48:39Z missing code df83b9d regflood: an empty register (no cited documents) tak
+DEV-ENTRY-READY at /home/ple/ple-dev-missing (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, bud
+2026-12-06T18:48:39Z missing start (backfeed-energization-reply,emergency-spillway-check,engineers-estimate-ch
+ladder: 1 windows (create
+missing: 1 windows (creat
+ 20:00:27 up  1:33,  0 user,  load average: 16.96, 8.39, 7.21
+/dev/root       495G  241G  255G  49% /
+envs: 12 nets: 28
+      3 foundation-strategy Up About an hour
+      3 frame-extension-method Up About an hour
+      3 heat-rejection-life-cycle-cost Up About an hour
+      3 wind-diaphragm-shear Up About an hour
+lad-mistral: errors=0 graded=0
+lad-step5: errors=0 graded=0
+lad-glm53: errors=0 graded=0
+missing: errors=0 graded=0
