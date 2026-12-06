@@ -1,0 +1,14 @@
+W02 keys: ['p', 'failed', 'unregistered']
+   p 0.25
+mv item keys: ['score', 'P', 'p', 'G', 'A', 'O_raw', 'O', 'cost_usd', 'lower_bound_usd', 'failed', 'register_missing', 'notes']
+   score 0.006378
+   P 1
+   p 0.1786
+   G 0
+   A 0
+   O_raw 0.0
+   O 0.0
+   cost_usd null
+   lower_bound_usd 176199.39
+   register_missing ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08", "R09", "R10", "R12", "R13", "R14", "R15", "R16", "R17", "R18", "R20", "R21", "R22", "R23", "R24", "R25", "R26", "R31", "R32", "R33", "R36", "R40", "R41"]
+   notes {"H01_methods_permitted": "ok", "H02_route_separation": "vertical clearance to W-12 2.4 in", "H03_depth_encasement_space": "duct arrangement", "H04_ampacity": "280 A x 2 vs 640", "H05_pulling_spans": "pull START-C01-MH2 missing from Pulls", "H06_fill_jam": "conduit size 0", "H07_structures": "manhole C01-MH1 location", "H08_redundancy": "ok", "H09_excavation": "ok", "H10_short_circuit": "350 23.3 kA vs 16.5 kA", "H11_tree_protection": "CE trench within the protection zone of T-201", "S01_takeoff": "EX-MACH: 442.2092 vs 621.21", "S02_labor_hours": "CEDB REBAR MH 14.4553 vs 20.61", "S03_labor_rates": "loaded rate GROUNDMAN", "S04_equipment": "equipment rate H25CA040", "S05_material": "CEDB SPACER material $", "S06_rollup": "markup jooh_pct: 0.095 vs 9.5000", "S07_alternatives": "CEDB clause", "S08_recommendation": "Items totals", "S09_report": "recommendation / cost per LF not in report", 
