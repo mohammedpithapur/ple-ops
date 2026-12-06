@@ -1,6 +1,6 @@
 # timeout: 120
 cd /tmp && rm -rf lintrep && mkdir lintrep && cd lintrep
-Z=$(find /home/ple/ple/runs/full2/artifacts/frame-extension-method -name submission.zip | head -1); unzip -q -o $Z constraint_register.csv
+Z=$(find /home/ple/ple/runs/full2/artifacts/frame-extension-method -name submission.zip | head -1); python3 -c "import zipfile,sys; zipfile.ZipFile(sys.argv[1]).extract(\"constraint_register.csv\", \".\")" $Z
 head -3 constraint_register.csv | cut -c1-200; file constraint_register.csv
 python3 - <<'PY'
 import re,sys
