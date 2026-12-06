@@ -20,3 +20,9 @@
 07:12:48 register+1: done (2299 chars)
 07:12:48 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
 07:12:48 checks-first: start, 14 min
+07:25:00 checks-first: done (3459 chars)
+07:25:01 checks-first: 24 FAIL on the skeleton, lenient: ['H21b', 'H19']
+07:25:02 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H21b', 'H19']. Rewrite each to read the delivered value with check_read(...)), resuming
+07:25:02 checks-first+1: same conversation, 4 min
+07:28:55 checks-first+1: done (1939 chars)
+07:28:55 facts: start, 25 min

@@ -30,3 +30,6 @@
 07:22:36 package:lateral_schedule.xlsx: done (1131 chars)
 07:22:37 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 07:22:37 package:diaphragm_plan.dxf: start, 4 min
+07:27:15 package:diaphragm_plan.dxf: done (0 chars)
+07:27:16 package:diaphragm_plan.dxf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf is still the empty starting file: fill it with the real content), resuming
+07:27:16 package:diaphragm_plan.dxf+1: same conversation, 4 min

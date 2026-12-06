@@ -37,3 +37,10 @@
 07:14:20 package:E-621_wire_schedule.dxf+1: same conversation, 4 min
 07:17:29 package:E-621_wire_schedule.dxf+1: done (481 chars)
 07:17:30 package:calc_book.xlsx: start, 7 min
+07:24:05 package:calc_book.xlsx: done (510 chars)
+07:24:06 package:calc_book.xlsx: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx is still the empty starting file: fill it with the real content), resuming
+07:24:07 package:calc_book.xlsx+1: same conversation, 4 min
+07:28:30 package:calc_book.xlsx+1: done (508 chars)
+07:28:30 package:design_basis.md: skipped, no time
+07:28:31 package:design_basis.md: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+07:28:31 package:design_basis.md+1: start, 4 min

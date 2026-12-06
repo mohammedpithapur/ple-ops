@@ -42,3 +42,4 @@
 07:22:38 [build] CALLS bash: {"command": "python3 - <<'PY'\np='output/solution.py';s=open(p).read().replace('ch_nodes=sorted(set([2400,13600,10500]+ROW_Y))','ch_nodes=sorted(set([2400,13600,10500]+ROW_Y+[y for _,_,y in CRAHS]))');open(p,'w').write(s)\nPY\ntime python3 output/solution.py output/model.ifc", "timeout_sec": 120}
 07:23:05 [build] CALLS bash: {"command": "sed -i 's/assert all(z<0 for _,a,b,_,_ in ROUTES\\[\"CHW\"\\] for a,b in ((a,b),(b,b)))/assert all(p[2]<0 for _,a,b,_,_ in ROUTES[\"CHW\"] for p in (a,b))/' output/solution.py\ntime python3 output/solution.py output/model.ifc", "timeout_sec": 120}
 07:23:31 [build] CALLS bash: {"command": "sed -n '1,20p' output/solution.py"}
+07:28:48 [build] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "import ifcopenshell.validate", "new_text": "import ifcopenshell.validate\nimport ifcopenshell.guid"}
