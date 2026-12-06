@@ -58,3 +58,4 @@
 08:22:29 verification: not passed
 08:22:35 gate: ['[CHECK] register /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 3 of 164 rows break the one-requirement-per-row rule or lack a source (2%; graders score register precision): row 80: lists several values (one requirement per row); row 104: lists several values (one requirement per row); row 151: lists several values (one requirement p
 08:22:35 gate-fix: start, 18 min
+08:40:51 gate-fix: done (1702 chars)

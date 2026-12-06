@@ -46,3 +46,5 @@
 08:20:18 verification: not passed
 08:20:27 gate: ['[CHECK] register /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx: 8 of 16 rows break the one-requirement-per-row rule or lack a source (50%; graders score register precision): row 2: lists several values (one requirement per row); row 4: lists several values (one requirement per row); row 9: lists several values (one requirement per row); ro
 08:20:27 gate-fix: start, 21 min
+08:40:24 gate-fix: done (1536 chars)
+08:40:34 rollback: gate-fix left 15 defect(s), best was 1; restored

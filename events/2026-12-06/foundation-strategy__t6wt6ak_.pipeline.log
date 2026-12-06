@@ -44,3 +44,5 @@
 08:32:38 package:foundation_schedule.xlsx: done (133 chars)
 08:32:39 package:foundation_schedule.xlsx: incomplete (the file /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx is still the empty starting file: fill it with the real content), resuming
 08:32:39 package:foundation_schedule.xlsx+1: same conversation, 4 min
+08:36:34 package:foundation_schedule.xlsx+1: done (81 chars)
+08:36:34 package:foundation_feasibility_matrix.md: start, 7 min
