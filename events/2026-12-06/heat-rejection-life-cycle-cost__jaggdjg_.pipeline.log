@@ -62,3 +62,7 @@
 21:11:11 fix0: done (0 chars)
 21:11:15 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
 21:11:15 fix0+1: same conversation, 4 min
+21:15:56 fix0+1: done (1508 chars)
+21:16:02 verification: not passed
+21:16:08 gate: ['[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip!constraint_register.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/final_batch4__mechanical_task3_ct_hea
+21:16:08 gate-fix: start, 10 min

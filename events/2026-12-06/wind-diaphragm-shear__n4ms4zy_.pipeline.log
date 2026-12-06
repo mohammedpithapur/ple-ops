@@ -62,3 +62,6 @@
 21:09:38 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip | Verification complete. I wrote `/tmp/ple_work/checks.py` (kept all checks, added deliverable-existence/validity checks), ran it against `output/submission.zip` exactly as a grader would, and read the output: **15 FAIL lines, 0 hard requirements satisfie
 21:09:38 fix0: hard-first, 20 lower-priority defect(s) deferred
 21:09:38 fix0: start, 4 min
+21:13:30 fix0: done (228 chars)
+21:13:33 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+21:13:33 fix0+1: same conversation, 4 min

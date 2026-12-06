@@ -70,3 +70,7 @@
 21:11:14 fix0: done (1306 chars)
 21:11:18 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/field_eng__constructability), resuming
 21:11:19 fix0+1: same conversation, 4 min
+21:15:59 fix0+1: done (1306 chars)
+21:16:06 verification: not passed
+21:16:11 gate: ['[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!construction_sequence.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!stability_check.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!occupancy_report.csv has a header 
+21:16:11 gate-fix: start, 10 min
