@@ -1,0 +1,4 @@
+EXTRA_ENV="PLE_RESERVE=1 PLE_SUPNOTE=1 PLE_CONVENTIONS=1 PLE_REQBRIEF=1"
+hygiene: 1 windows (created Sun Dec  6 09:05:40 2026)
+ultra: 1 windows (created Sun Dec  6 09:05:40 2026)
+2026-12-06T09:05:05Z stopped hygiene + ultra (started early on a stale kimi1 line); requeued after K
