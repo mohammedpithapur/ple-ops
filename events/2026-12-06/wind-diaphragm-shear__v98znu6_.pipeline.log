@@ -40,3 +40,6 @@
 10:27:54 package:design_basis.md: done (2424 chars)
 10:28:04 best: 175 defect(s) after round0, snapshot kept
 10:28:07 verify0: start, 18 min
+10:43:37 verify0: done (3177 chars)
+10:43:38 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+10:43:38 verify0+1: same conversation, 4 min
