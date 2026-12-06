@@ -1,0 +1,8 @@
+2026-12-05T12:00:56Z full2 graded
+2026-12-05T12:00:59Z all29 code ba26a39 Margin flag (council: flag only, no prompt rule): pl
+DEV-ENTRY-READY at /home/ple/ple-dev-all29 (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T12:00:59Z all29 start
+chain3: 1 windows (created Sat Dec  5 11:54:58 2026)
+containers: 0
+Mem:              31           2           0           0          28          28
+ 03:28:28 up 23:30,  0 user,  load average: 22.88, 21.39, 13.67
