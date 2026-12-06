@@ -33,3 +33,4 @@
 07:01:12 [build] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "owner = f.createIfcOwnerHistory(None,None,None,None,None,None,None,None)", "new_text": "person=f.createIfcPerson(Identification=\"MEP\",FamilyName=\"Coordinator\")\norg=f.createIfcOrganization(Name=\"MEP Coordination\")\npao=f.createIfcPersonAndOrganization(person,org)\napp=f.createIfcApplication(org,\"
 07:01:47 [build] CALLS bash: {"command": "time python3 output/solution.py output/model.ifc", "timeout_sec": 120}
 07:02:38 [build] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "owner = f.createIfcOwnerHistory(pao,app,None,None,None,None,0)", "new_text": "owner = f.createIfcOwnerHistory(pao,app,None,None,None,None,None,0)"}
+07:04:36 [build] CALLS bash: {"command": "time python3 output/solution.py output/model.ifc", "timeout_sec": 120}

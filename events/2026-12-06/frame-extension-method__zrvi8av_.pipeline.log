@@ -18,3 +18,9 @@
 06:22:29 facts: start, 41 min
 06:56:12 facts: done (2490 chars)
 06:56:13 package:construction_sequence.csv: start, 13 min
+07:05:22 package:construction_sequence.csv: done (1750 chars)
+07:05:22 package:stability_check.csv: start, 13 min
+07:05:51 package:stability_check.csv: done (1370 chars)
+07:05:52 package:occupancy_report.csv: start, 15 min
+07:06:58 package:occupancy_report.csv: done (1360 chars)
+07:06:59 package:temporary_works.json: start, 17 min
