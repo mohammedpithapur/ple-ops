@@ -54,3 +54,7 @@
 00:09:09 checks: 0 FAIL
 00:09:14 defects1: The verification step is time-boxed. Here is my final summary of what exists on disk and the defects I found before the budget ran out. |  | ## What was delivered |  | `/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip` exists and contains exactly the five required members at archive root: | - `lateral_schedule.xlsx` — 9 worksheets (DeckZones, C
 00:09:14 fix1: start, 5 min
+00:12:40 fix1: done (2505 chars)
+00:12:49 verification: not passed
+00:12:57 gate: ['[CHECK] register /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 7 of 30 rows break the one-requirement-per-row rule or lack a source (23%; graders score register precision): row 9: cites several clauses (one requirement per row); row 11: lists several values (one requirement per row); row 18: cites several clauses (one requirement pe
+00:12:57 gate-fix: start, 30 min

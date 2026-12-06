@@ -39,3 +39,8 @@
 23:55:22 checks: 6 FAIL
 23:55:28 defects0: I ran out of time before completing the deliverable. Here is the honest state: |  | ## What exists on disk |  | `/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip` exists with all four required members (`deck_design.xlsx`, `roof_deck_plan.dxf`, `constraint_register.xlsx`, `design_basis.md`), but it carries over the defects from the earlier draft: | 
 23:55:28 fix0: start, 17 min
+00:10:37 fix0: done (2310 chars)
+00:10:55 verify1: start, 5 min
+00:15:13 verify1: done (1807 chars)
+00:15:14 verify1: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+00:15:14 verify1+1: same conversation, 4 min
