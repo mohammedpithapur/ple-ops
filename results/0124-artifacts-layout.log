@@ -1,0 +1,69 @@
+23:  uv run python eval/run.py --artifacts <submission dir>
+39:  `runs/<run>/artifacts/` and (unless `--no-export` is passed) to
+40:  `<submission dir>/artifacts/`.
+84:from kit import artifacts  # pylint: disable=g-import-not-at-top
+102:KIT_ARTIFACTS = "uv run python -m kit artifacts"
+234:  # --artifacts: review status for this task's exported artifacts
+236:  # --artifacts: prior local score recorded in manifest.json
+667:    dev_file: Path to `dev_set.yaml`; defaults to `artifacts.DEV_SET_FILE`.
+675:  dev_file = dev_file or artifacts.DEV_SET_FILE
+1966:          "src": f"{artifacts.FILES}/{rel}",
+1969:              if os.stat(dest / artifacts.FILES / rel).st_mode & 0o100
+1975:  said = (dest / artifacts.FINAL_MESSAGE).read_bytes().strip()
+1976:  (dest / artifacts.REPLAY).write_text(
+1982:              "final_message": artifacts.FINAL_MESSAGE if said else None,
+2090:        "kwargs": {"artifacts": str(staged), "harness": harness},
+2430:  # Assign a run label even for --url and --artifacts so remove_task_projects()
+2496:      `artifacts`, `no_export`, and the task folders' record, `tasks_record`)
+2892:  graded with (`recorded_tasks`); updates `results.json`, and exports artifacts
+2919:  if saved.get("artifacts"):
+2921:        "an --artifacts run grades the entry's artifacts/: run it again (`"
+2922:        "uv run python eval/run.py --artifacts <entry>`)"
+2925:  dev = artifacts.load_dev_set(artifacts.DEV_SET_FILE)
+2998:          "artifacts",
+3016:  # Export any newly measured tasks that are not yet present in artifacts/.
+3017:  held = (export.read_manifest(run_dir / artifacts.ROOT) or {}).get(
+grep: write error: Broken pipe
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/fire-test-validation-memo
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/fire-test-validation-memo/files
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/fire-test-validation-memo/files/app
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/fire-test-validation-memo/files/app/files
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/fire-test-validation-memo/final_message.md
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/fire-test-validation-memo/trajectory.json
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/.gitignore
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/frame-extension-method
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/frame-extension-method/files
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/frame-extension-method/files/filesystem
+/home/ple/ple/runs/verify-gated-engineer-20261205-041408/artifacts/frame-extension-method/files/filesystem/field_eng__constructability_4d__blind
+find: ‘standard output’: Broken pipe
+find: write error
+/home/ple/ple/runs/all29
+/home/ple/ple/runs/all29/attempt1
+/home/ple/ple/runs/all29/attempt1/jobs
+/home/ple/ple/runs/all29/attempt1/jobs/dev
+/home/ple/ple/runs/all29/tasks
+/home/ple/ple/runs/all29/tasks/fire-test-validation-memo
+/home/ple/ple/runs/all29/tasks/fire-test-validation-memo/environment
+/home/ple/ple/runs/all29/tasks/fire-test-validation-memo/tests
+/home/ple/ple/runs/all29/tasks/seismic-diaphragm-shear
+/home/ple/ple/runs/all29/tasks/seismic-diaphragm-shear/environment
+/home/ple/ple/runs/all29/tasks/seismic-diaphragm-shear/tests
+/home/ple/ple/runs/all29/tasks/backfeed-energization-reply
+find: ‘standard output’: Broken pipe
+find: write error
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/output
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/output/.keep
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/task.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/handover
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_450_definitions.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_703.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_250.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_rev_B_SUPERSEDED.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_1408.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/environment/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_34.md
