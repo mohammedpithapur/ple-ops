@@ -35,3 +35,8 @@
 19:58:38 package:method_note.md: done (2556 chars)
 19:58:44 best: 142 defect(s) after round0, snapshot kept
 19:58:46 verify0: start, 25 min
+20:17:47 verify0: done (2999 chars)
+20:17:55 checks: 3 FAIL
+20:18:00 defects0: Verification complete. `checks.py` now runs all 315 checks: **312 PASS, 3 FAIL**. All six deliverables exist, open, and validate; the zip has the six members at archive root; no project files were modified this step. |  | Defects to fix (the first three FAILs, deduplicated): |  | 1. **[HARD] Gang limit exceeded — `output/construction_sequence.csv`** (R-113, R-140). TWP-09 8.2 ("8.2 The c
+20:18:01 fix0: hard-first, 12 lower-priority defect(s) deferred
+20:18:01 fix0: start, 26 min

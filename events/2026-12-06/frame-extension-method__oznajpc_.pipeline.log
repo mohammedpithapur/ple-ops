@@ -46,3 +46,8 @@
 20:11:02 package:temporary_works.json: skipped, no time
 20:11:03 package:temporary_works.json: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json is still the empty starting file: fill it with the real content), resuming
 20:11:04 package:temporary_works.json+1: start, 4 min
+20:15:45 package:temporary_works.json+1: done (108 chars)
+20:15:46 package:method_note.md: start, 3 min
+20:18:39 package:method_note.md: done (0 chars)
+20:18:41 package:method_note.md: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/method_note.md is still the empty starting file: fill it with the real content), resuming
+20:18:41 package:method_note.md+1: same conversation, 4 min
