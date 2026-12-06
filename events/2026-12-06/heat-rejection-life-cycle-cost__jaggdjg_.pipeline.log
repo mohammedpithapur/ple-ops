@@ -23,3 +23,5 @@
 19:39:44 checks-first: done (113 chars)
 19:39:45 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
 19:39:45 checks-first+1: same conversation, 4 min
+19:44:26 checks-first+1: done (113 chars)
+19:44:26 facts: start, 8 min

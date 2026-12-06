@@ -22,3 +22,5 @@
 19:41:41 checks-first: 13 FAIL on the skeleton, lenient: ['FMT-REG.cols', 'FMT-REG.superseded', 'FMT-REG.recall']
 19:41:41 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['FMT-REG.cols', 'FMT-REG.superseded', 'FMT-REG.recall']. Rewrite each to read the de), resuming
 19:41:41 checks-first+1: same conversation, 4 min
+19:46:09 checks-first+1: done (118 chars)
+19:46:10 facts: start, 10 min
