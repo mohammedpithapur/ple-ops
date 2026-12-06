@@ -1,0 +1,41 @@
+# Failure map (19 graded of 27 tasks)
+
+Mean 0.120; hidden-set-weighted mean 0.114
+
+| Cause | Tasks | Weighted lost score |
+|---|---|---|
+| NOT_RUN | 8 | 0.278 |
+| HARD_FAIL | 4 | 0.157 |
+| REGISTER_RECALL | 6 | 0.155 |
+| INVALID_FILE | 3 | 0.135 |
+| JUDGED_OR_OTHER | 6 | 0.130 |
+
+| Task | Discipline | Score | Cause | Detail |
+|---|---|---|---|---|
+| emergency-spillway-check | civil | - | NOT_RUN | EnvironmentStartTimeoutError |
+| engineers-estimate-check | civil | - | NOT_RUN | EnvironmentStartTimeoutError |
+| footing-settlement-verification | civil | - | NOT_RUN | EnvironmentStartTimeoutError |
+| data-center-site-model | civil | 0.000 | INVALID_FILE | EXTRACTION_FAILED |
+| fill-compaction-acceptance | civil | 0.093 | JUDGED_OR_OTHER | rubric-graded or no constraint metrics |
+| foundation-strategy | civil | 0.106 | REGISTER_RECALL | recall_hard 0.45, hard pass 0.0 |
+| landscape-sheet-revision | civil | 0.234 | JUDGED_OR_OTHER | rubric-graded or no constraint metrics |
+| shoring-design-verification | civil | 0.246 | JUDGED_OR_OTHER | rubric-graded or no constraint metrics |
+| frame-extension-method | civil | 0.333 | JUDGED_OR_OTHER | rubric-graded or no constraint metrics |
+| backfeed-energization-reply | electrical | - | NOT_RUN | EnvironmentStartTimeoutError |
+| permission-to-operate-memo | electrical | - | NOT_RUN | EnvironmentStartTimeoutError |
+| solar-witness-test-package | electrical | - | NOT_RUN | EnvironmentStartTimeoutError |
+| data-hall-device-takeoff | electrical | 0.017 | JUDGED_OR_OTHER | rubric-graded or no constraint metrics |
+| mv-conveyance-study | electrical | 0.057 | REGISTER_RECALL | recall_hard 0.00, hard pass 0.0 |
+| lv-cable-sizing | electrical | 0.091 | HARD_FAIL | hard pass rate 0.00, recall 0.52 |
+| division-26-specifications | electrical | 0.137 | REGISTER_RECALL | recall_hard 0.47, hard pass 0.0 |
+| fire-solve-convergence | mechanical | - | NOT_RUN | RuntimeError |
+| les-mesh-resolution | mechanical | - | NOT_RUN | RuntimeError |
+| data-hall-mep-routing-offset | mechanical | 0.000 | INVALID_FILE | script exited 1:  |
+| data-hall-mep-routing | mechanical | 0.000 | INVALID_FILE | 321 schema/EXPRESS violations, first: Attribute not optional |
+| cooling-water-flush-plan | mechanical | 0.069 | HARD_FAIL | hard pass rate 0.00, recall None |
+| heat-rejection-life-cycle-cost | mechanical | 0.200 | HARD_FAIL | hard pass rate 0.00, recall None |
+| fire-test-validation-memo | mechanical | 0.332 | JUDGED_OR_OTHER | rubric-graded or no constraint metrics |
+| wind-diaphragm-shear | structural | 0.014 | REGISTER_RECALL | recall_hard 0.30, hard pass None |
+| eor-review-corrections | structural | 0.075 | REGISTER_RECALL | recall_hard 0.29, hard pass 0.0 |
+| roof-deck-design | structural | 0.136 | REGISTER_RECALL | recall_hard 0.37, hard pass 0.0 |
+| seismic-diaphragm-shear | structural | 0.141 | HARD_FAIL | hard pass rate 0.00, recall None |
