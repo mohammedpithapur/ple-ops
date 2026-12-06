@@ -51,3 +51,8 @@
 14:12:57 verify0: done (0 chars)
 14:12:57 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 14:12:57 verify0+1: same conversation, 4 min
+14:16:58 verify0+1: done (0 chars)
+14:17:03 checks: 48 FAIL
+14:17:08 defects0: [HARD] checks.py: FAIL H1: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL H2: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL H3: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL H4: UNBOUND: actual is not read from a deli
+14:17:08 fix0: hard-first, 46 lower-priority defect(s) deferred
+14:17:08 fix0: start, 8 min

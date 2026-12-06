@@ -64,3 +64,8 @@
 14:06:55 verify1: no progress on 11 objective failure(s), stopping
 14:06:58 verification: not passed
 14:06:58 register-complete: start, 10 min
+14:15:15 register-complete: done (227 chars)
+14:15:15 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+14:15:18 rollback: register-complete left 12 defect(s), best was 11; restored
+14:15:21 gate: ["[HARD] traceability: 24 of 24 HARD requirements have no check that reads the delivered value: no check ['REQ-002', 'REQ-003', 'REQ-007', 'REQ-023', 'REQ-024', 'REQ-025', 'REQ-026', 'REQ-028', 'REQ-029', 'REQ-030', 'REQ-031', 'REQ-032', 'REQ-033', 'REQ-034', 'REQ-036'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for ea
+14:15:22 gate-fix: start, 31 min

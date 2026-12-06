@@ -71,3 +71,6 @@
 14:14:44 fix0: done (2937 chars)
 14:14:46 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/dc_structural__foundation_s), resuming
 14:14:46 fix0+1: same conversation, 4 min
+14:18:40 fix0+1: done (2177 chars)
+14:18:46 verification: not passed
+14:18:46 register-complete: start, 10 min
