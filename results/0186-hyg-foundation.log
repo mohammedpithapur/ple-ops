@@ -1,0 +1,27 @@
+grade.json {"task_id": "foundation-strategy", "judge_model": "nvidia/nemotron-3-ultra-550b-a55b", "score_key": "combined_score", "reward": 0.0, "exec_status": "ok", "valid": 1.0, "judge_status": "ok", "judge_calls": 1, "container_log": "{\"combined_score\": 0.0, \"valid\": 1.0, \"split\": \"heldout\", \"n_pads\": 4.0, \"mean_p\": 0.0, \"mean_p_squared\": 0.0, \"parseable_rate\": 0.0, \"hard_pass_rate\": 0.0, \"physical_hard_pass_rate\": 0.0, \"mean_hard_documented_fraction\": 0.0, \"full_compliance_rate\": 0.0, \"mean_objective\": 0.0, \"mean_objective_prime\": 0.0, \"mean_gated_objective\": 0.0, \"mean_
+regflood.py.b64
+regflood.py.b64 > /tmp/ple_work/regflood.py && rm /tmp/ple_work/regflood.py.b64 && cd /tmp/ple_work && python3 -c 
+regflood
+regflood.py installed
+regflood.py installed
+Error: Couldn
+regflood scan: REQSCAN 3000 candidates kept of 7129 found in 48 documents; 7 flagged superseded
+regflood scan: REQSCAN 3000 candidates kept of 7129 found in 48 documents; 7 flagged superseded
+regflood.py installed
+NoFeasible|def summary\\\
+NoFeasible|def summary\
+NoFeasible|def summary\
+harness: [pipeline] package:design_basis.md: done (6539 chars)
+harness: [pipeline] package:design_basis.md+1: done (73 chars)
+harness: [pipeline] write-now: start, 25 min
+harness: [pipeline] write-now: done (3673 chars)
+harness: [pipeline] write-now+1: done (231 chars)
+harness: [pipeline] verify0: start, 9 min
+harness: [pipeline] verify0: done (3694 chars)
+harness: [pipeline] fix0: start, 9 min
+harness: [pipeline] fix0: done (2937 chars)
+harness: [pipeline] fix0+1: done (2177 chars)
+harness: [pipeline] register-complete: start, 10 min
+harness: [pipeline] register-complete: done (3526 chars)
+harness: [pipeline] gate-fix: start, 9 min
+harness: [pipeline] gate-fix: done (72 chars)
