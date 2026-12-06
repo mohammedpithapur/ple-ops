@@ -1,0 +1,29 @@
+2026-12-05T11:45:00Z probe kit re-graded
+2026-12-05T11:49:10Z probe scan re-graded
+2026-12-05T12:00:56Z full2 graded
+2026-12-05T12:00:59Z all29 code ba26a39 Margin flag (council: flag only, no prompt rule): pl
+DEV-ENTRY-READY at /home/ple/ple-dev-all29 (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, budget 10800)
+2026-12-05T12:00:59Z all29 start
+chain3: 1 windows (created Sat Dec  5 11:54:58 2026)
+building pre-application-capacity-response's image, which its verifier starts from (up to 60 min) ...
+building permission-to-operate-memo's image, which its verifier starts from (up to 60 min) ...
+building backfeed-energization-reply's image, which its verifier starts from (up to 60 min) ...
+note: solar-supplemental-review: its image did not build within 3600 s; it is not run
+note: pre-application-capacity-response: its image did not build within 3600 s; it is not run
+attempt 1: 27 task(s), 9 at a time; Harbor writes /home/ple/ple/runs/all29/attempt1/harbor.log (tail -f it to follow)
+build lines: 14  containers: 1
+trial dirs: 27
+cooling-water-flush-plan 0.069444000000000006
+data-hall-device-takeoff 0.017391
+division-26-specifications 0.13675000000000001
+heat-rejection-life-cycle-cost 0.20000000000000001
+mv-conveyance-study 0.057377794619173937
+roof-deck-design 0.135714
+seismic-diaphragm-shear 0.14117647058823532
+wind-diaphragm-shear 0.014285714285714287
+### lv-cable-sizing__kt97zep_  (33 minutes ago)
+- phase: 00:42:12 register: start, 19 min
+### roof-deck-design__ba4pdtt_  (3 hours ago)
+- phase: 00:46:20 best: 5 defect(s) after gate-fix, snapshot kept
+/dev/root       247G  198G   50G  80% /
+Mem:              31           3           2           0          25          27
