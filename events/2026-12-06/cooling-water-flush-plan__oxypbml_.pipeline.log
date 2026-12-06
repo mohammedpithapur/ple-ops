@@ -13,3 +13,7 @@
 23:31:35 reqscan: REQSCAN 600 candidates kept of 2904 found in 50 documents; 2 flagged superseded
 23:40:58 regflood scan: REQSCAN 2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
 23:40:59 register: start, 10 min
+23:48:38 register: done (1647 chars)
+23:48:40 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+23:48:47 requirements brief: 68 lines
+23:48:49 checks-first: start, 12 min
