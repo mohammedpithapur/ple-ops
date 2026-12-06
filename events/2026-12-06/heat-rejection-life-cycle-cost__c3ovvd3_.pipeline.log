@@ -1,0 +1,67 @@
+21:22:18 tools: plekit.py installed
+21:22:19 tools: reqscan.py installed
+21:22:31 tools: drawkit installed
+21:22:32 contract: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip'] includes {'/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip': ['CT_SCHEDULE_P.dxf', 'CT_CALC_P.xlsx', 'constraint_register.csv', 'design_basis.md']}
+21:22:35 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (header)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis
+21:22:36 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+21:22:38 recon: start, 26 min
+21:46:29 recon: done (3767 chars)
+21:46:29 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+21:46:30 recon+1: same conversation, 4 min
+21:47:02 recon+1: done (13934 chars)
+21:47:04 deliverables: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']
+21:47:05 skeleton: []
+21:47:06 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
+21:52:23 reqscan: REQSCAN 600 candidates kept of 8089 found in 42 documents; 5 flagged superseded
+21:52:24 register: start, 18 min
+22:08:10 register: done (3458 chars)
+22:08:19 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
+22:08:19 register+1: same conversation, 4 min
+22:11:08 register+1: done (1301 chars)
+22:11:09 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+22:11:10 checks-first: start, 12 min
+22:20:59 checks-first: done (3307 chars)
+22:21:00 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+22:21:00 checks-first+1: same conversation, 4 min
+22:24:54 checks-first+1: done (2385 chars)
+22:24:54 facts: start, 11 min
+22:33:44 facts: done (130 chars)
+22:33:45 facts: incomplete (/tmp/ple_work/facts.json), resuming
+22:33:45 facts+1: same conversation, 4 min
+22:35:15 facts+1: done (2746 chars)
+22:35:16 package:CT_SCHEDULE_P.dxf: start, 4 min
+22:38:45 package:CT_SCHEDULE_P.dxf: done (4814 chars)
+22:38:47 package:CT_SCHEDULE_P.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf is still the empty starting file: fill it with the real content), resuming
+22:38:47 package:CT_SCHEDULE_P.dxf+1: same conversation, 4 min
+22:42:46 package:CT_SCHEDULE_P.dxf+1: done (3856 chars)
+22:42:50 package:CT_CALC_P.xlsx: start, 3 min
+22:45:56 package:CT_CALC_P.xlsx: done (140 chars)
+22:45:58 package:CT_CALC_P.xlsx: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx is still the empty starting file: fill it with the real content), resuming
+22:45:58 package:CT_CALC_P.xlsx+1: same conversation, 4 min
+22:50:39 package:CT_CALC_P.xlsx+1: done (244 chars)
+22:50:39 package:design_basis.md: start, 19 min
+23:08:02 package:design_basis.md: done (4626 chars)
+23:08:04 package:design_basis.md: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
+23:08:04 package:design_basis.md+1: same conversation, 4 min
+23:11:53 package:design_basis.md+1: done (167 chars)
+23:11:54 write-now: start, 26 min
+23:35:33 write-now: done (2866 chars)
+23:35:35 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+23:35:35 write-now+1: same conversation, 4 min
+23:38:02 write-now+1: done (1621 chars)
+23:38:08 best: 82 defect(s) after round0, snapshot kept
+23:38:12 verify0: start, 10 min
+23:46:14 verify0: done (2227 chars)
+23:46:15 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+23:46:19 verify0+1: same conversation, 4 min
+23:50:17 verify0+1: done (5060 chars)
+23:50:33 checks: 77 FAIL
+23:50:36 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | # Final Summary |  | ## What was delivered |  | **File:** `/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip` (all members at archive root) |  | | Member | Content | | |---|---| | | `CT_SCHEDULE_CUP/ANNEX/LAB.dxf` | Layers `M-CT
+23:50:37 fix0: start, 8 min
+23:57:06 fix0: done (4293 chars)
+23:57:09 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+23:57:09 fix0+1: same conversation, 4 min
+00:01:04 fix0+1: done (115 chars)
+00:01:17 verification: not passed
+00:02:50 gate: ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lc
+00:02:54 gate-fix: start, 15 min

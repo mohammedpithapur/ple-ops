@@ -1,0 +1,48 @@
+21:48:53 tools: plekit.py installed
+21:48:54 tools: reqscan.py installed
+21:48:56 tools: drawkit installed
+21:48:56 contract: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip'] includes {'/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip': ['task.md', 'design_record.json', 'diaphragm_plan.dxf', 'seismic_calculations.xlsx', 'constraint_register.xlsx', 'design_basis.md']}
+21:48:57 skeleton: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/design_record.json (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphr
+21:48:58 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+21:48:58 recon: start, 26 min
+22:11:08 recon: done (15149 chars)
+22:11:09 deliverables: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']
+22:11:10 skeleton: []
+22:11:11 register: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx']
+22:12:26 reqscan: REQSCAN 600 candidates kept of 1262 found in 36 documents; 6 flagged superseded
+22:12:26 register: start, 24 min
+22:33:20 register: done (1857 chars)
+22:33:22 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+22:33:24 checks-first: start, 12 min
+22:43:14 checks-first: done (3138 chars)
+22:43:19 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+22:43:19 checks-first+1: same conversation, 4 min
+22:44:56 checks-first: 49 FAIL on the skeleton, lenient: []
+22:44:56 checks-first+1: done (729 chars)
+22:44:57 facts: start, 12 min
+22:55:05 facts: done (4254 chars)
+22:55:06 package:design_record.json: start, 2 min
+22:55:44 package:design_record.json: done (1882 chars)
+22:55:45 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+22:55:45 package:diaphragm_plan.dxf: start, 3 min
+22:57:49 package:diaphragm_plan.dxf: done (1671 chars)
+22:57:50 package:seismic_calculations.xlsx: start, 10 min
+23:05:41 package:seismic_calculations.xlsx: done (3299 chars)
+23:05:42 package:task.md: start, 10 min
+23:13:38 package:task.md: done (5996 chars)
+23:13:39 package:task.md: incomplete (the file /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file: fill it with the real content), resuming
+23:13:39 package:task.md+1: same conversation, 4 min
+23:14:54 package:task.md+1: done (2206 chars)
+23:14:54 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+23:14:55 package:design_basis.md: start, 21 min
+23:26:26 package:design_basis.md: done (2458 chars)
+23:26:35 best: 39 defect(s) after round0, snapshot kept
+23:26:36 verify0: start, 20 min
+23:36:53 verify0: done (4 chars)
+23:36:55 checks: 0 FAIL
+23:37:00 defects0: PASS
+23:37:07 best: 1 defect(s) after verify, snapshot kept
+23:37:07 verification: PASS
+23:37:08 optimise: start, 40 min
+23:54:15 optimise: done (3142 chars)
+23:54:39 verify0: start, 20 min
