@@ -1,0 +1,9 @@
+== summaries
+326 PASS, 841 FAIL, 5 HARD without a check: [
+== checks mentioning scaffold/platform/shor/leg/capacity/width
+== verification lines
+harness: [pipeline] verification: not passed
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '09:27:52 verification: not passed' >> /tmp/ple_work/pipeline.log", "timeout_sec": 30} -> 'exit_code=0\n' (0.2s)
+harness: [pipeline] gate: ['[HARD] /filesystem/field_eng__constructability_4d__blind/output/submission.zip crashes when run as the grader runs it (cd output && zip -r submission.zip <the deliverable files>), exit 2: sh: 1: Syntax error: end of file unexpected']
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '09:27:55 gate: ['\"'\"'[HARD] /filesystem/field_eng__constructability_4d__blind/output/submission.zip crashes when run as the grader runs it (cd output && zip -r submission.zip <the deliverable files>), exit 2: sh: 1: Syntax error: end of f
+exec {"command": "printf '%s\\n' '09:28:46 [gate-fix] SAYS: The zip command succeeds (EXIT=0) \u2014 the reported shell syntax error does not reproduce; it cannot originate from the `zip` binary with these clean filenames, and the prior failure was already resolved. Let me run a final end-to-end ver
