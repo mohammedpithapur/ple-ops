@@ -1,0 +1,4 @@
+Downloading openai (2.4MiB)
+ Downloaded openai
+Installed 14 packages in 33ms
+nvidia/nemotron-3-ultra-550b-a55b: OK tool-call run_bash {"command": "python3 -c 'print(6*7)'"} (1.4s)
