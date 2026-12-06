@@ -1,0 +1,25 @@
+ls: cannot access '/home/ple/ple/runs/all29/artifacts': No such file or directory
+/home/ple/ple-dev-all29
+ls: cannot access '/home/ple/ple/runs/all29/artifacts': No such file or directory
+
+Dockerfile
+filesystem
+39de68c regflood.py: file every code-scanned requirement into the register (no model calls)
+Downloading cryptography (4.7MiB)
+Downloading lxml (5.0MiB)
+Downloading pdfminer-six (6.3MiB)
+Downloading pypdfium2 (3.8MiB)
+ Downloaded pypdfium2
+ Downloaded cryptography
+ Downloaded pdfminer-six
+ Downloaded lxml
+Installed 17 packages in 63ms
+Traceback (most recent call last):
+  File "/home/ple/ple-flood/dev/flood_splice.py", line 76, in <module>
+    main(*sys.argv[1:])
+  File "/home/ple/ple-flood/dev/flood_splice.py", line 45, in main
+    shutil.copytree(os.path.join(base, "artifacts"), os.path.join(out, "artifacts"))
+  File "/usr/lib/python3.12/shutil.py", line 598, in copytree
+    with os.scandir(src) as itr:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ple/ple/runs/all29/artifacts'
