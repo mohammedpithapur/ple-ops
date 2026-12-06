@@ -19,3 +19,6 @@
 19:28:42 checks-first: 77 FAIL on the skeleton, lenient: ['R10', 'R13', 'R42', 'R45', 'R53', 'R60', 'X01']
 19:28:43 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['R10', 'R13', 'R42', 'R45', 'R53', 'R60', 'X01']. Rewrite each to read the delivered), resuming
 19:28:43 checks-first+1: same conversation, 4 min
+19:31:50 checks-first: 84 FAIL on the skeleton, lenient: []
+19:31:50 checks-first+1: done (760 chars)
+19:31:52 facts: start, 14 min
