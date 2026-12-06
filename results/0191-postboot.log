@@ -1,0 +1,15 @@
+ 18:27:59 up 0 min,  0 user,  load average: 1.42, 0.37, 0.13
+/dev/root       495G  199G  297G  41% /
+sda      512G 
+├─sda1   511G /
+├─sda14    4M 
+ Default Address Pools:
+   Base: 10.200.0.0/16, Size: 24
+ Firewall Backend: iptables
+  EnableUserlandProxy: true
+10.200.1.0/24
+active
+active
+error connecting to /tmp/tmux-1000/default (No such file or directory)
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          30           0           0          30
