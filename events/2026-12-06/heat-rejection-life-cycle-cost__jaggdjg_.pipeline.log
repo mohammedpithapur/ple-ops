@@ -14,3 +14,7 @@
 19:02:40 skeleton: []
 19:02:49 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
 19:12:51 reqscan: did not run
+19:22:53 regflood scan: no output
+19:22:54 register: skipped, no time
+19:22:56 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
+19:22:56 register+1: start, 4 min

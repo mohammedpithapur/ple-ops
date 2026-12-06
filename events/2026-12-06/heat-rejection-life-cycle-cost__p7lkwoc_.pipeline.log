@@ -13,3 +13,6 @@
 19:08:14 reqscan: REQSCAN 600 candidates kept of 7819 found in 42 documents; 5 flagged superseded
 19:18:17 regflood scan: no output
 19:18:18 register: start, 6 min
+19:23:55 register: done (2346 chars)
+19:23:57 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
+19:23:57 register+1: same conversation, 4 min

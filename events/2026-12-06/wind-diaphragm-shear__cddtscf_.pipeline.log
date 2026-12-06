@@ -13,3 +13,9 @@
 18:55:30 reqscan: REQSCAN 600 candidates kept of 1038 found in 31 documents; 6 flagged superseded
 18:56:39 regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
 18:56:39 register: start, 27 min
+19:22:38 register: done (1916 chars)
+19:22:40 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+19:22:44 register: incomplete (600 of 600 candidates in /tmp/ple_work/candidates.json have no decision in /tmp/ple_work/decisions.json yet (e.g. C0001 C0002 C0003 C0004 C0005 C0006 C0007 C0008 C0009 C0010 C0011 C0012 C0013 C0014 C0), resuming
+19:22:45 register+1: same conversation, 4 min
+19:25:07 register+1: done (1953 chars)
+19:25:08 checks-first: start, 12 min

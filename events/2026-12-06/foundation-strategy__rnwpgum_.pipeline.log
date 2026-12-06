@@ -14,3 +14,7 @@
 19:05:22 skeleton: []
 19:05:30 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
 19:15:35 reqscan: did not run
+19:25:37 regflood scan: no output
+19:25:37 register: skipped, no time
+19:25:38 register: incomplete (the register file(s) /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+19:25:38 register+1: start, 4 min
