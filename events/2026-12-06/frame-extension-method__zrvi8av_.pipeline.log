@@ -37,3 +37,6 @@
 08:30:30 best: 0 defect(s) after round1, snapshot kept
 08:31:43 verify1: start, 41 min
 08:59:05 verify1: done (1732 chars)
+09:02:57 checks: 0 FAIL
+09:03:03 defects1: All validation complete. Final state: |  | - **6 deliverables** exist at exact paths and are packaged at archive root in `output/submission.zip` (all 6 members at root). | - **checks.py: 3661 PASS, 1 FAIL** — the sole FAIL is `OBJECTIVE-COMPLETION: =206 vs ≤62 day`, which is the *soft* day-62 objective. |  | I'm treating that single FAIL as not a real defect: it's physically impossible (
+09:03:03 fix1: start, 43 min
