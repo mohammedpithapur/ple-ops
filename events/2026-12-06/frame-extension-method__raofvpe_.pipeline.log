@@ -56,3 +56,7 @@
 07:50:33 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 07:50:37 best: 1 defect(s) after round0, snapshot kept
 07:50:37 verify0: start, 12 min
+08:00:10 verify0: done (704 chars)
+08:00:12 checks: 1 FAIL
+08:00:14 defects0: 1. [HARD] `construction_sequence.csv` and `occupancy_report.csv`: all 28 level transitions overlap within their zones—for example, `Z-D-S`, `Z-B-N`, `Z-G-S`, and `Z-C-S`. Each upper-level `COL` starts after the lower-level `STRK` but before the lower-level `SCST` finishes, typically producing a one-day overlap. TWP-09 Revision C clause 7.2 requires the level below to finish completely be
+08:00:14 fix0: start, 12 min
