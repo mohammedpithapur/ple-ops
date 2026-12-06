@@ -65,3 +65,8 @@
 21:13:30 fix0: done (228 chars)
 21:13:33 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
 21:13:33 fix0+1: same conversation, 4 min
+21:18:14 fix0+1: done (228 chars)
+21:18:24 rollback: verify left 31 defect(s), best was 16; restored
+21:18:24 verification: not passed
+21:18:33 gate: ["[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip!lateral_schedule.xlsx sheet 'DeckZones' has a header but no data rows", "[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip!lateral_schedule.xlsx sheet 'ChordSchedule' has a header but no data rows", "[MISSING] /filesystem/final_batch4__
+21:18:34 gate-fix: start, 8 min

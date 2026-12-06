@@ -69,3 +69,6 @@
 21:10:51 rollback: register-complete left 3 defect(s), best was 1; restored
 21:10:57 gate: ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 6 of 34 rows break the one-requirement-per-row rule or lack a source (18%; graders score register precision): row 9: lists several values (one requirement per row); row 12: lists several values (one requirement per row); row 14: cites several clauses (one requirement per row), lists several v
 21:10:58 gate-fix: start, 20 min
+21:22:13 gate-fix: done (2959 chars)
+21:22:20 regflood (final): REGFLOOD added 294 rows to /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv (61 already; 293 from cited documents, 1 of 1 from uncited ones)
+21:22:21 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip

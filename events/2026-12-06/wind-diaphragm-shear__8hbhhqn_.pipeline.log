@@ -56,3 +56,6 @@
 21:08:41 register-complete: start, 10 min
 21:17:49 register-complete: done (3224 chars)
 21:17:50 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+21:18:35 rollback: register-complete left 4 defect(s), best was 1; restored
+21:19:19 gate: ["[CHECK] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['Register!C43']", "[HARD] checks.py: FAIL R63: 1 value(s) == 1; violations: ['B1_all_ok design fact=0']", "[HARD] checks.py: FAIL R69: cannot read the delivered value: ValueError: calculations.pdf lacks ('GCpi',)", "[
+21:19:20 gate-fix: start, 17 min

@@ -151,3 +151,7 @@
 21:14:25 [fix0] CALLS bash: {"command": "cat /tmp/ple_work/txt/project_40_wind_WT-2026-07_Boundary_Layer_Wind_Study.pdf.txt; echo \"=== CSV ===\"; head -5 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/project/40_wind/WT-2026-07_Cp_by_azimuth.csv; wc -l /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/project/40_wind/WT-2026-07_Cp_by_azimuth.csv"}
 21:15:05 [fix0] CALLS bash: {"command": "sed -n '60,100p' /tmp/ple_work/txt/project_30_structural_EOR-NDDC-A2-S01_Structural_Design_Criteria_Rev2.pdf.txt"}
 21:15:15 [fix0] CALLS write_workbook: {"path": "/tmp/ple_work/w/run.py", "sheets": {"a": [["b"]]}}
+21:21:26 [gate-fix] CALLS bash: {"command": "cat /tmp/ple_work/notes.md 2>/dev/null | tail -200; echo \"===== END NOTES =====\"; ls -la /tmp/ple_work/ 2>/dev/null; echo \"===== END LS =====\""}
+21:21:38 [gate-fix] CALLS bash: {"command": "cat /tmp/ple_work/w/run.py 2>/dev/null; echo \"===== PIPELINE.LOG =====\"; cat /tmp/ple_work/pipeline.log 2>/dev/null; echo \"===== LS output =====\"; ls -la /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/ 2>/dev/null; echo \"===== LS w =====\"; ls -la /tmp/ple_work/w/ 2>/dev/null"}
+21:21:55 [gate-fix] CALLS bash: {"command": "cat /tmp/ple_work/w/run_a2.py 2>/dev/null; echo \"===== FEM.PY =====\"; cat /tmp/ple_work/w/fem.py 2>/dev/null"}
+21:22:38 [gate-fix] CALLS bash: {"command": "cat /tmp/ple_work/w/fe.py 2>/dev/null"}
