@@ -38,3 +38,7 @@
 20:08:02 package:ground_improvement_plan.json: done (0 chars)
 20:08:04 package:ground_improvement_plan.json: incomplete (the file /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json is still the empty starting file: fill it with the real content), resuming
 20:08:04 package:ground_improvement_plan.json+1: same conversation, 4 min
+20:12:45 package:ground_improvement_plan.json+1: done (0 chars)
+20:12:46 package:foundation_schedule.xlsx: skipped, no time
+20:12:47 package:foundation_schedule.xlsx: incomplete (the file /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx is still the empty starting file: fill it with the real content), resuming
+20:12:47 package:foundation_schedule.xlsx+1: start, 4 min

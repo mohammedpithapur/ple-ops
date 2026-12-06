@@ -35,3 +35,12 @@
 20:02:47 package:foundation_geometry.json+1: same conversation, 4 min
 20:07:24 package:foundation_geometry.json+1: done (2878 chars)
 20:07:25 package:ground_improvement_plan.json: start, 3 min
+20:10:12 package:ground_improvement_plan.json: done (474 chars)
+20:10:14 package:ground_improvement_plan.json: incomplete (the file /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json is still the empty starting file: fill it with the real content), resuming
+20:10:14 package:ground_improvement_plan.json+1: same conversation, 4 min
+20:11:48 package:ground_improvement_plan.json+1: done (1943 chars)
+20:11:49 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+20:11:50 package:foundation_schedule.xlsx: start, 3 min
+20:14:41 package:foundation_schedule.xlsx: done (1277 chars)
+20:14:43 package:foundation_schedule.xlsx: incomplete (the file /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx is still the empty starting file: fill it with the real content), resuming
+20:14:44 package:foundation_schedule.xlsx+1: same conversation, 4 min
