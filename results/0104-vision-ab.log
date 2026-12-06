@@ -1,0 +1,2 @@
+git -C ~/ple-harness checkout -q main && git -C ~/ple-harness pull -q
+bash ~/chain_vision.sh
