@@ -6,3 +6,7 @@
 09:06:15 deliverables: ['/app/files/output/', '/app/files/output/CFDME-2025-041_E119_validation_memo.docx']
 09:06:16 skeleton: []
 09:06:16 build: start, 86 min
+09:58:04 build: failed: InternalServerError: Error code: 503 - {'message': 'router policy class "default" queue max_wait_ms limit reached (current=15000, limit=15000)', 'type': 'Overloaded', 'code': 503, 'details': {'policy_class': 'default', 'limit_kind': 'max_wait_ms', 'current': 15000, 'limit': 15000}}
+09:58:04 build: done (0 chars)
+09:58:05 build: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/output/CFDME-2025-041_E119_v), resuming
+09:58:06 build+1: same conversation, 34 min
