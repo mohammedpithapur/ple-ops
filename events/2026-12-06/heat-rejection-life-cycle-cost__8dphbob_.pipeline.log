@@ -51,3 +51,7 @@
 08:05:26 verify0: done (814 chars)
 08:05:27 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 08:05:27 verify0+1: same conversation, 4 min
+08:10:08 verify0+1: done (0 chars)
+08:10:09 checks: no checks.py
+08:10:13 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | 1. **[MISSING]** No deliverable was produced. `/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip` is missing, so none of the required DXF schedules, XLSX workbooks, `constraint_register.csv`, or `design_basis.md` were delivered.
+08:10:13 fix0: start, 9 min

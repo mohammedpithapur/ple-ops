@@ -20,3 +20,7 @@
 08:05:42 verify0: done (1254 chars)
 08:05:42 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 08:05:42 verify0+1: same conversation, 4 min
+08:10:23 verify0+1: done (0 chars)
+08:11:05 checks: 4 FAIL
+08:11:18 defects0: 1. [HARD] `output/solution.py` does not satisfy the requirement to rebuild and route **exactly as drawn**. Its rack, column, CRAH, PDU, sprinkler, service-entry, and elevation literals remain unverified; `output/reconciliation.json` explicitly marks the model `"status": "provisional"` and states that exact coordinates and entries are pending extraction. Replace these assumptions with con
+08:11:18 fix0: start, 7 min
