@@ -1,0 +1,15 @@
+Sun Dec  6 06:48:03 UTC 2026
+2026-12-06T06:29:45Z flood re-grade done
+2026-12-06T06:47:59Z flood splice done: 6 registers flooded
+frame-extension-method: REQSCAN 396 candidates kept of 396 found in 32 documents; 7 flagged superseded
+  constraint_register.csv: REGFLOOD added 82 rows to /tmp/flood-frame-extension-method-3uhmig4i/constraint_register.csv (35 already; 81 from cited documents, 1 of 1 from uncited ones)
+foundation-strategy: REQSCAN 600 candidates kept of 6255 found in 48 documents; 6 flagged superseded
+  constraint_register.xlsx[CONSTRAINT REGISTER]: REGFLOOD added 309 rows to /tmp/flood-foundation-strategy-tei2_a2_/constraint_register.xlsx (31 already; 207 from cited documents, 102 of 295 from uncited ones)
+lv-cable-sizing: REQSCAN 600 candidates kept of 656 found in 31 documents; 4 flagged superseded
+  constraint_register.xlsx[constraint_register]: REGFLOOD added 573 rows to /tmp/flood-lv-cable-sizing-sxkxq1we/constraint_register.xlsx (511 already; 571 from cited documents, 2 of 2 from uncited ones)
+heat-rejection-life-cycle-cost: REQSCAN 600 candidates kept of 8089 found in 43 documents; 5 flagged superseded
+  constraint_register.csv: REGFLOOD added 16 rows to /tmp/flood-heat-rejection-life-cycle-cost-u859pijt/constraint_register.csv (38 already; 0 from cited documents, 16 of 52 from uncited ones)
+mv-conveyance-study: REQSCAN 600 candidates kept of 8274 found in 64 documents; 7 flagged superseded
+  conveyance_study.xlsx[Register]: REGFLOOD added 10 rows to /tmp/flood-mv-conveyance-study-vad2_hpk/conveyance_study.xlsx (24 already; 0 from cited documents, 10 of 558 from uncited ones)
+wind-diaphragm-shear: REQSCAN 600 candidates kept of 949 found in 32 documents; 6 flagged superseded
+  constraint_register.xlsx[Register]: REGFLOOD added 27 rows to /tmp/flood-wind-diaphragm-shear-00xybj7e/constraint_register.xlsx (40 already; 7 from cited documents, 20 of 570 from uncited ones)
