@@ -14,3 +14,5 @@
 19:02:34 skeleton: []
 19:02:48 register: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx']
 19:04:48 reqscan: REQSCAN 600 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+19:07:36 regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+19:07:37 register: start, 11 min

@@ -9,3 +9,7 @@
 19:00:37 recon: done (2451 chars)
 19:00:44 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
 19:00:48 recon+1: same conversation, 4 min
+19:05:07 recon+1: done (3277 chars)
+19:05:16 deliverables: ['/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip']
+19:05:22 skeleton: []
+19:05:30 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
