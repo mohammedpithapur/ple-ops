@@ -1,0 +1,2 @@
+9:uv run python eval/run.py ~/ple-dev-kimi --env-file ~/secrets/local.env --trials 6 --out $F \
+14:wait
