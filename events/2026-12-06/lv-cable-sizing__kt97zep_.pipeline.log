@@ -42,3 +42,5 @@
 02:07:51 checks: 42 FAIL
 02:07:55 defects0: ## Final summary — state of work |  | **Nothing was delivered to disk.** None of the five required files exists, and no `submission.zip` was created. All work remains in scratch space under `/tmp/ple_work/`. |  | ### What exists (scratch only) | - `/tmp/ple_work/build_size.py` — sizing engine with Cascadia CU/AL XHHW-2 90°C tables (cmil, OD, Rac75, X, ampacities 60/75/90), price list (ma
 02:07:55 fix0: start, 20 min
+02:25:15 fix0: done (3607 chars)
+02:25:27 verify1: start, 6 min
