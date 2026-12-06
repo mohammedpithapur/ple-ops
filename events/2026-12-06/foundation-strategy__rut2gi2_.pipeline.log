@@ -23,3 +23,7 @@
 19:35:33 package:foundation_geometry.json: done (0 chars)
 19:35:34 package:foundation_geometry.json: incomplete (the file /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json is still the empty starting file: fill it with the real content), resuming
 19:35:34 package:foundation_geometry.json+1: same conversation, 4 min
+19:38:14 package:foundation_geometry.json+1: done (1568 chars)
+19:38:14 package:ground_improvement_plan.json: start, 10 min
+19:41:31 package:ground_improvement_plan.json: done (2222 chars)
+19:41:32 package:foundation_schedule.xlsx: start, 12 min

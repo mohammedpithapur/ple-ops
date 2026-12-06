@@ -19,3 +19,6 @@
 19:36:32 checks-first: 194 FAIL on the skeleton, lenient: ['R-303', 'R-175', 'S1-register-recall', 'S2-register-value-agreement', 'S3-register-clean']
 19:36:32 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['R-303', 'R-175', 'S1-register-recall', 'S2-register-value-agreement', 'S3-register-), resuming
 19:36:32 checks-first+1: same conversation, 4 min
+19:40:18 checks-first: 199 FAIL on the skeleton, lenient: []
+19:40:18 checks-first+1: done (678 chars)
+19:40:18 facts: start, 12 min
