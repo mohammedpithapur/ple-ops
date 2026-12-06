@@ -57,3 +57,10 @@
 09:42:31 fix0: start, 34 min
 10:14:23 fix0: done (5430 chars)
 10:14:30 verify1: start, 10 min
+10:22:30 verify1: done (4573 chars)
+10:22:33 checks: 17 FAIL
+10:22:38 defects1: I was interrupted during analysis and did **not** write a corrected submission. Here is the verified state of the work. |  | ## What was confirmed from source documents (all read directly) |  | | Item | Value | Source | | |---|---|---| | | AFI 100-yr F-days | 556 (°F-days) at USC00444909, 1981–2010 normals; >500 → min frost depth 42 in → bearing depth 45 in (nearest 3 in, rounded up) | N
+10:22:38 verify1: no progress on 20 objective failure(s), stopping
+10:22:43 verification: not passed
+10:22:48 gate: ["[FORMAT] /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip!foundation_geometry.json lacks key(s) ['foundations']", '[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 1 of 27 rows break the one-requirement-per-row rule or lack a source (4%; graders score register precision): row 20: lists several values (one req
+10:22:49 gate-fix: start, 67 min
