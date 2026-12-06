@@ -70,3 +70,7 @@
 21:18:24 verification: not passed
 21:18:33 gate: ["[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip!lateral_schedule.xlsx sheet 'DeckZones' has a header but no data rows", "[MISSING] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip!lateral_schedule.xlsx sheet 'ChordSchedule' has a header but no data rows", "[MISSING] /filesystem/final_batch4__
 21:18:34 gate-fix: start, 8 min
+21:26:18 gate-fix: done (840 chars)
+21:26:37 rollback: gate-fix left 31 defect(s), best was 16; restored
+21:26:54 regflood (final): REGFLOOD added 150 rows to /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (0 already; 861 from cited documents, 0 of 0 from uncited ones, cap 150)
+21:26:55 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
