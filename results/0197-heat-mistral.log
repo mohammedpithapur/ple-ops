@@ -1,0 +1,30 @@
+== lad-glm53 heat
+['"combined_score": 0.0', '"valid": 0.0', '"exec_status": "ok"']
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+harness: [pipeline] gate-fix: done (4070 chars)
+harness: [pipeline] rollback: gate-fix left 28 defect(s), best was 24; restored
+harness: [pipeline] regflood (final): no scan, skipped
+     29 errors=
+     12 Error: 
+      5 Error: name 
+== lad-glm53 frame
+['"exec_status": "ok"', '"valid": 1.0', '"judge_status": null', '"combined_score": 0.203', '"valid": 1.0', '"exec_status": "ok"']
+harness: [pipeline] register-complete: done (353 chars)
+harness: [pipeline] regflood (final): REGFLOOD added 324 rows to /filesystem/field_eng__constructability_4d__blind/output/constraint_registe
+harness: [pipeline] packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+     18 Error: 
+      6 Error: \
+      5 errors=
+== lad-mistral heat
+['"combined_score": 0.0', '"valid": 0.0', '"exec_status": "ok"']
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+harness: [pipeline] gate-fix: start, 10 min
+harness: [pipeline] gate-fix: done (0 chars)
+harness: [pipeline] regflood (final): no scan, skipped
+== lad-mistral frame
+['"exec_status": "ok"', '"valid": 1.0', '"judge_status": null', '"combined_score": 0.0', '"valid": 1.0', '"exec_status": "ok"']
+harness: [pipeline] gate-fix: done (0 chars)
+harness: [pipeline] regflood (final): REGFLOOD added 324 rows to /filesystem/field_eng__constructability_4d__blind/output/constraint_registe
+harness: [pipeline] packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+      1 Error: [Errno 2] No such file or directory: \
+      1 Error)
