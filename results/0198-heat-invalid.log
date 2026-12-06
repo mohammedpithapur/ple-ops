@@ -1,0 +1,36 @@
+artifacts.json
+client_metrics.json
+metrics.json
+paper_score.json
+paper_score.log
+reward.delivered.txt
+reward.txt
+test-stdout.txt
+verifier.log
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+{'combined_score': 0.0, 'valid': 0.0, 'exec_status': 'ok', 'split': 'heldout', 'hard_pass_rate': 0.0, 'mean_O': 0.0, 'harbor_adapter_version': 'corrino-b4-code-v1', 'harbor_reward': 0.0}
+['combined_score', 'valid', 'exec_status', 'split', 'hard_pass_rate', 'mean_O', 'harbor_adapter_version', 'harbor_reward']
+== full2 heat valid:
+{'combined_score': 0.098342, 'valid': 1.0, 'exec_status': 'ok', 'split': 'heldout', 'hard_pass_rate': 0.0, 'mean_O': 0.0, 'harbor_adapter_version': 'corrino-b4-code-v1', 'harbor_reward': 0.098342}
+== deliverables glm vs full2
+/home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G//artifacts:
+filesystem
+logs
+manifest.json
+
+/home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G//artifacts/filesystem:
+final_batch4__mechanical_task3_ct_heat_lcc__blind
+
+/home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G//artifacts/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind:
+output
+
+/home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G//artifacts/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output:
+submission.zip
+
+/home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G//artifacts/logs:
+artifacts
+
+/home/ple/ple/runs/lad-glm53/attempt1/jobs/dev/heat-rejection-life-cycle-cost__BsKDT3G//artifacts/logs/artifacts:
+filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+/home/ple/ple-dev-lad-glm53/artifacts/heat-rejection-life-cycle-cost/final_message.md
+/home/ple/ple-dev-lad-glm53/artifacts/heat-rejection-life-cycle-cost/trajectory.json
