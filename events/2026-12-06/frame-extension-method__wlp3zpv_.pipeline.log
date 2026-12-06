@@ -23,3 +23,8 @@
 09:34:26 checks-first: 1 FAIL on the skeleton, lenient: ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H8', 'H9', 'H10', 'H11', 'H13', 'H14', 'H14b', 'H15', 'H17', 'H21', 'H25', 'H26', 'H29', 'H30', 'H31', 'H33', 'H34', 'H35', 'H37', 'H39', 'H43', 'H44', 'H45', 'H46', 'H47', 'H48', 'S1', 'S2']
 09:34:42 checks-first+1: done (1578 chars)
 09:34:42 facts: start, 14 min
+09:45:52 facts: done (2969 chars)
+09:45:52 facts: incomplete (/tmp/ple_work/facts.json), resuming
+09:45:53 facts+1: same conversation, 4 min
+09:46:45 facts+1: done (2424 chars)
+09:46:46 package:construction_sequence.csv: start, 4 min
