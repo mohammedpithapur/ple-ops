@@ -23,3 +23,12 @@
 10:37:09 checks: 17 FAIL
 10:37:09 defects1: 1. **[MISSING]** `/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx` does not exist. Consequently, the required Callaway addressee, Max Braddock signature block, 10/31/2026 date, committed dispositions, revised C-9 requirements, overflow route, calculations, units, and source citations are all absent. Independent verification was delivered in `/tmp/ple_work/checks.py`; its output is 
 10:37:09 fix1: start, 13 min
+10:48:04 fix1: done (2584 chars)
+10:48:05 verify2: start, 4 min
+10:49:45 verify2: done (2258 chars)
+10:49:46 checks: 17 FAIL
+10:49:47 defects2: 1. **[MISSING][FORMAT]** The required deliverable does not exist at `/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx`. Therefore no valid DOCX memo was available to validate, and none of the required content was delivered: addressee Callaway, date 10/31/2026, Max Braddock signature block, committed dispositions, revised C-9 requirements, overflow route, calculations, units, and cit
+10:49:47 verify2: no progress on 17 objective failure(s), stopping
+10:49:47 verification: not passed
+10:49:48 gate: ['[HARD] checks.py: FAIL C9-CREST-DETAIL C-9 detail states 0.71 ft but 2858.50 ft - 2857.91 ft = 0.59 ft (DSR_Ph3_Improvement_Plans_C1-C9.pdf, C-9 Emergency Spillway detail)', '[HARD] checks.py: FAIL C9-CREST-NOTE C-9 basin note states 0.60 ft but 2858.50 ft - 2857.91 ft = 0.59 ft (DSR_Ph3_Improvement_Plans_C1-C9.pdf, C-9 Basin Notes)', '[HARD] checks.py: FAIL PRELIM-STORAGE current C-9 top-
+10:49:48 gate-fix: start, 50 min

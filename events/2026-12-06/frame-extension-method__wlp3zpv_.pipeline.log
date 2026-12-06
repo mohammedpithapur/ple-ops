@@ -46,3 +46,11 @@
 10:29:00 checks: 0 FAIL
 10:29:03 defects0: [HARD] traceability: 7 of 22 HARD requirements have no check that reads the delivered value: no check ['H7', 'H12', 'H16', 'H18', 'H19', 'H20', 'H22'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each
 10:29:03 fix0: start, 22 min
+10:45:11 fix0: done (1983 chars)
+10:45:15 best: 0 defect(s) after round1, snapshot kept
+10:45:16 verify1: start, 8 min
+10:45:35 verify1: done (4 chars)
+10:45:36 checks: 0 FAIL
+10:45:39 defects1: PASS
+10:45:41 verification: PASS
+10:45:42 register-complete: start, 10 min

@@ -43,3 +43,8 @@
 10:43:37 verify0: done (3177 chars)
 10:43:38 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 10:43:38 verify0+1: same conversation, 4 min
+10:46:06 verify0+1: done (2885 chars)
+10:46:09 checks: 74 FAIL
+10:46:14 defects0: I found real hard defects in the delivered package plus the checks.py tool reads xlsx as CSV (tool artifact). Here is the verdict: |  | **Delivered:** `/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip` — exactly 5 members at archive root (lateral_schedule.xlsx with 9 sheets/exact headers, diaphragm_plan.dxf with all 9 layers, constraint_registe
+10:46:14 fix0: hard-first, 80 lower-priority defect(s) deferred
+10:46:14 fix0: start, 16 min
