@@ -48,3 +48,11 @@
 10:46:14 defects0: I found real hard defects in the delivered package plus the checks.py tool reads xlsx as CSV (tool artifact). Here is the verdict: |  | **Delivered:** `/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip` — exactly 5 members at archive root (lateral_schedule.xlsx with 9 sheets/exact headers, diaphragm_plan.dxf with all 9 layers, constraint_registe
 10:46:14 fix0: hard-first, 80 lower-priority defect(s) deferred
 10:46:14 fix0: start, 16 min
+11:00:28 fix0: done (2868 chars)
+11:00:38 best: 75 defect(s) after round1, snapshot kept
+11:00:41 verify1: skipped, 74 failing check(s) to fix first
+11:00:44 checks: 74 FAIL
+11:00:48 defects1: [HARD] checks.py: FAIL ZIP_EXISTS: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL ZIP_FIVE_MEMBERS: cannot read the delivered value: AttributeError: module 'zipfile' has no attribute 'Zip' | [HARD] checks.py: FAIL ZIP_NO_SUBFOLDER: cannot read the delivered value: AttributeError: module 'zipfile' has no attribute 'Zip' | [HARD] che
+11:00:48 verify1: no progress on 76 objective failure(s), stopping
+11:00:56 verification: not passed
+11:00:56 register-complete: start, 10 min
