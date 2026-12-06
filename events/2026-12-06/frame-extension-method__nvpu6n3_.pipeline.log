@@ -33,3 +33,6 @@
 12:53:31 checks-first: 11 FAIL on the skeleton, lenient: ['REQ_SEQ_ALL_ACT', 'REQ_SEQ_NO_EXTRA', 'REQ_SEQ_DUR_MATCH', 'REQ_SEQ_FINISH_EQ', 'REQ_SEQ_DEADLINE', 'REQ_SEQ_START_NONNEG', 'REQ_SEQ_PREDS', 'REQ_SEQ_CRANE_DAILY', 'REQ_SEQ_GANGS_DAILY', 'REQ_STAB_ROW_COUNT', 'REQ_STAB_LAT_SYS', 'REQ_STAB_VERDICT_PASS', 'REQ_STAB_CAP_GE_DEM', 'REQ_OCC_ROW_COUNT', 'REQ_OCC_DAYS_MATCH', 'REQ_OCC_CRANE_HOURS', 'REQ_OC
 12:53:43 checks-first+1: done (294 chars)
 12:53:44 facts: start, 11 min
+13:02:16 facts: done (0 chars)
+13:02:16 facts: incomplete (/tmp/ple_work/facts.json), resuming
+13:02:17 facts+1: same conversation, 4 min

@@ -122,3 +122,7 @@
 12:56:23 [facts] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv"}
 12:56:25 [facts] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_rev_B_SUPERSEDED.md"}
 12:56:31 [facts] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/29_CFR_1926_451.md"}
+12:58:41 [facts] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+12:58:43 [facts] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+13:01:20 [facts] CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"}
+13:02:22 [facts] CALLS bash: {"command": "mkdir -p /tmp/ple_work"}
