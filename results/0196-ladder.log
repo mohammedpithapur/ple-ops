@@ -1,0 +1,23 @@
+Sun Dec  6 22:46:16 UTC 2026
+DEV-ENTRY-READY at /home/ple/ple-dev-missing (model nvidia/nemotron-3.5-super-vl-120b-a12b, mode pipeline, bud
+2026-12-06T18:48:39Z missing start (backfeed-energization-reply,emergency-spillway-check,engineers-estimate-ch
+2026-12-06T21:30:34Z ladder mistral graded
+2026-12-06T21:37:04Z ladder step5 graded
+2026-12-06T21:43:30Z ladder glm53 graded
+2026-12-06T21:43:30Z ladder done
+missing: 1 windows (creat
+ 22:46:16 up  4:19,  0 user,  load average: 10.46, 12.61, 13.48
+/dev/root       495G  390G  106G  79% /
+envs 2
+lad-mistral: errors=0 graded=4
+lad-step5: errors=0 graded=4
+lad-glm53: errors=0 graded=4
+missing: errors=0 graded=1
+full2        {'frame': 0.303, 'foundation': 0.128, 'wind': 0.075, 'heat': 0.179}  mean=0.171 n=4 nonzero=4  mean_p={'frame': 0.78, 'foundation': 0.32, 'wind': 0.19, 'heat': None}
+mainflood    {'frame': 0.249, 'foundation': 0.138, 'wind': 0.054, 'heat': None}  mean=0.147 n=3 nonzero=3  mean_p={'frame': 0.61, 'foundation': 0.34, 'wind': 0.13, 'heat': None}
+kimi1        {'frame': 0.316, 'foundation': 0.0, 'wind': 0.13, 'heat': 0.0}  mean=0.112 n=4 nonzero=2  mean_p={'frame': 0.82, 'foundation': 0.0, 'wind': 0.33, 'heat': None}
+ultra        {'frame': 0.214, 'foundation': 0.0, 'wind': 0.054, 'heat': None}  mean=0.089 n=3 nonzero=2  mean_p={'frame': 0.55, 'foundation': 0.0, 'wind': 0.13, 'heat': None}
+ultrasingle  {'frame': 0.262, 'foundation': 0.141, 'wind': 0.0, 'heat': None}  mean=0.134 n=3 nonzero=2  mean_p={'frame': 0.68, 'foundation': 0.35, 'wind': 0.0, 'heat': None}
+lad-mistral  {'frame': 0.0, 'foundation': 0.0, 'wind': 0.0, 'heat': 0.0}  mean=0.0 n=4 nonzero=0  mean_p={'frame': 0.0, 'foundation': 0.0, 'wind': None, 'heat': None}
+lad-step5    {'frame': 0.339, 'foundation': 0.0, 'wind': 0.0, 'heat': 0.0}  mean=0.085 n=4 nonzero=1  mean_p={'frame': 0.84, 'foundation': 0.0, 'wind': None, 'heat': None}
+lad-glm53    {'frame': 0.362, 'foundation': 0.266, 'wind': 0.143, 'heat': 0.0}  mean=0.193 n=4 nonzero=3  mean_p={'frame': 0.9, 'foundation': 0.66, 'wind': 0.36, 'heat': None}
