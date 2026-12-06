@@ -57,3 +57,10 @@
 13:49:31 defects0: Now I understand the full scope. Let me write a comprehensive build script to fix all the issues. | [HARD] checks.py: FAIL REQ_SEQ_WORKSPACE_VOL: 1 value(s) == 0 count; violations: ['workspace_vol_violations=72'] | [HARD] checks.py: FAIL REQ_STAB_DEMAND: 1 value(s) == 0 count; violations: ['demand_violations=28'] | [HARD] checks.py: FAIL REQ_OCC_SHORED_DAYS: 1 value(s) == 0 count; violat
 13:49:31 fix0: hard-first, 8 lower-priority defect(s) deferred
 13:49:32 fix0: start, 17 min
+14:06:48 fix0: done (0 chars)
+14:06:52 verify1: skipped, 11 failing check(s) to fix first
+14:06:53 checks: 11 FAIL
+14:06:55 defects1: [HARD] checks.py: FAIL REQ_SEQ_WORKSPACE_VOL: 1 value(s) == 0 count; violations: ['workspace_vol_violations=72'] | [HARD] checks.py: FAIL REQ_STAB_DEMAND: 1 value(s) == 0 count; violations: ['demand_violations=28'] | [HARD] checks.py: FAIL REQ_OCC_SHORED_DAYS: 1 value(s) == 0 count; violations: ['shored_day_mismatch=42'] | [HARD] checks.py: FAIL REQ_TW_TIE_INTERVALS: 1 value(s) == 0 coun
+14:06:55 verify1: no progress on 11 objective failure(s), stopping
+14:06:58 verification: not passed
+14:06:58 register-complete: start, 10 min
