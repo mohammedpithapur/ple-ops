@@ -56,3 +56,8 @@
 17:00:17 fix0: hard-first, 42 lower-priority defect(s) deferred
 17:00:17 fix0: start, 10 min
 17:08:19 fix0: done (133 chars)
+17:08:20 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+17:08:20 fix0+1: same conversation, 4 min
+17:13:02 fix0+1: done (106 chars)
+17:13:08 verification: not passed
+17:13:08 register-complete: start, 10 min
