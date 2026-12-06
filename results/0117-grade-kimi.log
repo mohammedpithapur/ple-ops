@@ -1,0 +1,93 @@
+task_id str frame-extension-method
+judge_model str claude-opus-5-5
+score_key str combined_score
+reward float 0.3333
+exec_status str ok
+valid float 1.0
+judge_status NoneType None
+judge_calls int 0
+judge_call_log list len=0
+metrics dict len=11
+  combined_score float 0.1858
+  valid float 1.0
+  split str heldout
+  exec_status str ok
+  task str grader
+  field_eng dict len=17
+    score float 0.1858
+    status str ok
+    split str heldout
+    n_items int 31
+    mean_p float 0.8621
+    frac_gated int 0
+    frac_full_compliance int 0
+    mean_O float 0.6232
+    per_family_pass_rate dict len=29
+    hard_families list len=14
+    soft_families list len=15
+    items list len=31
+    O_prime float 0.293
+    O_base_named_baseline str zone-by-zone sequential baseline: take the zones one at a time in label order, complete ea
+    register dict len=12
+    programme dict len=15
+    parse dict len=6
+  n_items int 31
+  mean_p float 0.8621
+  mean_O float 0.6232
+  frac_gated int 0
+  frac_full_compliance int 0
+artifacts dict len=4
+  returncode int 0
+  stderr_tail str 
+  per_family_pass_rate dict len=29
+    F01_precedence_logic float 1.0
+    F02_strength_gain float 1.0
+    F03_shoring_capacity float 1.0
+    F04_reshoring float 1.0
+    F05_stage_stability float 1.0
+    F06_scaffold_capacity float 0.0
+    F07_platform_width float 0.0
+    F08_guardrail_height float 1.0
+    F09_tie_and_ratio float 1.0
+    F10_crane_single_shift float 1.0
+    F11_yard_stock float 1.0
+    F12_workspace_exclusive float 1.0
+    F13_programme_deadline float 1.0
+    F14_occupancy_agrees float 1.0
+    F15_gang_cap float 1.0
+    F16_laydown_capacity float 1.0
+    F17_egress_two_means float 1.0
+    F18_crane_capacity float 1.0
+    F19_power_line_clearance float 1.0
+    F20_scaffold_foundation float 1.0
+    F21_scaffold_access float 1.0
+    F22_platform_front_edge float 1.0
+    F23_fall_protection float 1.0
+    F24_design_record float 1.0
+    F25_register_recall float 0.0
+  per_item NoneType None
+container_log str 
+grader_reward float 0.1858
+scoring str final scoring rule: 0.4 p + 0.6 [h=1] O'
+paper_score dict len=3
+  grader_rule_rebuilt float 0.1858
+  items int 31
+  note str 31 items, 31 present; register_hard fails on 31 (B8 forfeit); mean h=0.800
+== kimi
+plebench-serve-3e73349d58cc Up 9 minutes
+plebench-egress-3e73349d58cc Up 9 minutes
+emergency-spillway-check__kywzxsh__env-main-1 Up 10 minutes
+emergency-spillway-check__kywzxsh__env-harbor-docker-egress-control-sidecar-1 Up 10 minutes (healthy)
+plebench-serve-f936bcc98d17 Up 30 minutes
+plebench-serve-0020a7d8be92 Up 30 minutes
+plebench-serve-c37566c6bded Up 30 minutes
+plebench-egress-f936bcc98d17 Up 30 minutes
+plebench-egress-0020a7d8be92 Up 30 minutes
+plebench-egress-c37566c6bded Up 30 minutes
+wind-diaphragm-shear__vlmp3gj__env-main-1 Up 30 minutes
+mv-conveyance-study__qjdusfu__env-main-1 Up 30 minutes
+/home/ple/ple/runs/kimi1/attempt1/jobs/dev/data-hall-mep-routing__TTwFDZn/agent/:
+
+/home/ple/ple/runs/kimi1/attempt1/jobs/dev/frame-extension-method__Raofvpe/agent/:
+  lines; last: 
+bash: /home/ple/vm_status.sh: No such file or directory
