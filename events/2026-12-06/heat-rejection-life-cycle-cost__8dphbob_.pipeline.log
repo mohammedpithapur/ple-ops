@@ -1,0 +1,7 @@
+05:45:30 tools: plekit.py installed
+05:45:32 tools: reqscan.py installed
+05:45:35 tools: drawkit installed
+05:45:36 contract: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip'] includes {'/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip': ['CT_SCHEDULE_P.dxf', 'CT_CALC_P.xlsx', 'constraint_register.csv', 'design_basis.md']}
+05:45:38 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (header)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis
+05:45:40 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+05:45:40 recon: start, 26 min
