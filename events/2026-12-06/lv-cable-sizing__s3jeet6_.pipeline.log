@@ -1,0 +1,7 @@
+11:35:32 tools: plekit.py installed
+11:35:37 tools: reqscan.py installed
+11:35:48 tools: drawkit installed
+11:35:50 contract: ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip'] includes {'/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip': ['wire_schedule.csv', 'E-621_wire_schedule.dxf', 'calc_book.xlsx', 'design_basis.md', 'constraint_register.xlsx']}
+11:35:54 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
+11:36:00 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+11:36:02 recon: start, 26 min
