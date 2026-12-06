@@ -1,0 +1,7 @@
+2026-12-06T05:32:09Z kimi1 code ba26a39 Margin flag (council: flag only, no prompt rule): pl
+DEV-ENTRY-READY at /home/ple/ple-dev-kimi (model moonshotai/kimi-k3.1-pro, mode pipeline, budget 10800)
+2026-12-06T05:32:12Z kimi1 start
+note: model_api openai-compatible/moonshotai/kimi-k3.1-pro is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> model
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+/dev/root       247G  166G   82G  68% /
