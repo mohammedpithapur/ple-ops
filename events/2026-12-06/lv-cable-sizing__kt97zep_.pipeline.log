@@ -35,3 +35,6 @@
 01:35:48 package:calc_book.xlsx: start, 14 min
 01:47:21 package:calc_book.xlsx: done (2154 chars)
 01:47:22 package:design_basis.md: start, 14 min
+01:49:25 package:design_basis.md: done (1865 chars)
+01:49:35 best: 42 defect(s) after round0, snapshot kept
+01:49:39 verify0: start, 20 min
