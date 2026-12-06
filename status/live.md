@@ -1,4 +1,4 @@
-# Live tasks — 2026-12-06T08:25Z
+# Live tasks — 2026-12-06T08:30Z
 
 8 task container(s) running. Finished since watcher start: foundation-strategy__xh4psmv_ @05:19, frame-extension-method__mmty5ud_ @05:19, emergency-spillway-check__kywzxsh_ @06:32, wind-diaphragm-shear__hz5hscw_ @07:29
 
@@ -6,6 +6,7 @@
 - phase: 08:22:35 gate-fix: start, 18 min
 - turns 64, calls {'write': 17, 'read': 108, 'run': 9}, first write at turn 1, reads since write 9
 - **FLAG** long read streak earlier (32)
+- **FLAG** STALL: no new turn for 10 min
 - outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep; 18176 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx; 95073 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip; 24527 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx; 39525 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf; 21483 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md; 139765 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf
 - recent errors:
   - `08:03:15 best: 0 defect(s) after round0, snapshot kept`
@@ -43,7 +44,7 @@
 
 ### heat-rejection-life-cycle-cost__8dphbob_  (3 hours ago)
 - phase: 08:22:53 gate-fix: start, 18 min
-- turns 53, calls {'read': 101, 'write': 16, 'run': 5}, first write at turn 1, reads since write 7
+- turns 56, calls {'read': 109, 'write': 16, 'run': 5}, first write at turn 1, reads since write 15
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 15267 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf; 8631 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 4784 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 49 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 15 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md
 - recent errors:
   - `07:51:06 write-now: failed: InternalServerError: Error code: 503 - {'message': 'Service temporarily overloaded', 'type': 'Overloaded', 'code': 503}`
@@ -52,16 +53,17 @@
   - `08:22:53 gate: ['[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip!constraint_register.csv has a header but no data rows', '[MISSING] /filesystem/final_batc`
   - `08:22:53 gate-fix: start, 18 min`
 - last turns:
-  - `08:06:36 [verify0] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS bash: {"command": "ls -la /tmp/ple_work; printf '\\nOUTPUT\\n'; ls -la /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output 2>&1; printf '\\nTASK HEAD\\n'; sed -n '1,100p' /filesystem/`
-  - `08:07:32 [verify0] CALLS bash: {"command": "python3 - <<'PY'\nfrom zipfile import ZipFile\np='/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip'\nwith ZipFile(p) as z:\n print(z.namelist())\n for n in z.namelist():\n  print(n, z.getinfo(n).file_s`
-  - `08:20:31 [fix0] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && printf '%s\n' '--- notes ---' && sed -n '1,260p' /tmp/ple_work/notes.md && printf '%s\n' '--- scripts ---' && ls -l /tmp/ple_work/{untouched.py,reglint.py,skeleton.py,chec`
   - `08:23:13 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/notes.md"}`
   - `08:23:23 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && find . -maxdepth 2 -type f | sort | head -120; echo TMP; find /tmp/ple_work -maxdepth 2 -type f | sort | head -80; echo OUT; find output -maxdepth 2 -type f -ls", "tim`
   - `08:23:40 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/candidates.json"} || CALLS read_file: {"path": "/tmp/ple_work/facts.json"} || CALLS read_file: {"path": "/tmp/ple_work/skeleton.py"} || CALLS read_file: {"path": "/tmp/ple_work/DC-02_Mechanical_Design_Criteria_Memorandu`
+  - `08:25:55 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'PY'\nimport openpyxl,glob\nfor f in glob.glob('schedules/*.xlsx')+glob.glob('vendor_data/*.xlsx'):\n print('\\n###',f)\n w=openpyxl.load_workbook(f,data_o`
+  - `08:26:17 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/VD-01_Cooling_Tower_Submittal_CTX_Series_C.txt"} || CALLS read_file: {"path": "/tmp/ple_work/VD-03_Chiller_Submittal_Condenser_Side.txt"} || CALLS read_file: {"path": "/tmp/ple_work/VD-04_Drift_Eliminator_and_Fill_Optio`
+  - `08:27:26 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'PY'\nimport ezdxf\nfor f in ['drawings/M-401_ROOF_MECHANICAL_RevC.dxf','drawings/S-501_ROOF_FRAMING_RevB.dxf']:\n d=ezdxf.readfile(f);print('\\n',f)\n for`
 
 ### data-hall-mep-routing__ttwfdzn_  (3 hours ago)
 - phase: 08:18:49 gate-fix: start, 19 min
 - turns 69, calls {'write': 32, 'read': 53, 'run': 24}, first write at turn 1, reads since write 4
+- **FLAG** STALL: no new turn for 10 min
 - outputs: 15213 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 29719 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 7119 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 699245 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc; 15213 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 29719 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 7119 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 699245 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/model.ifc
 - recent errors:
   - `07:55:51 best: 0 defect(s) after round0, snapshot kept`
@@ -80,7 +82,7 @@
 
 ### lv-cable-sizing__kuyloht_  (3 hours ago)
 - phase: 08:23:50 gate-fix: start, 14 min
-- turns 44, calls {'read': 107, 'write': 15, 'run': 7}, first write at turn 1, reads since write 13
+- turns 45, calls {'read': 109, 'write': 16, 'run': 7}, first write at turn 1, reads since write 0
 - **FLAG** long read streak earlier (43)
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 4784 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 10522 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 20756 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 15265 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 293 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 4981 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
@@ -91,16 +93,16 @@
   - `08:23:50 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!wire_schedule.csv has a header but no data rows', '[MISSING] /filesystem/electrical__lv_cable_sizing__bl`
   - `08:23:50 gate-fix: start, 14 min`
 - last turns:
-  - `07:54:32 [write-now] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && sed -n '1,240p' /tmp/ple_work/text/Cascadia_Wire_engineering_data_2026.txt && printf '\\n---EDS---\\n' && grep -n -A18 -B4 -E '^4\\.6|^5\\.2|^5\\.3|^5\\.4|Voltage drop|voltage drop|`
   - `08:00:35 [verify0] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS read_file: {"path": "/tmp/ple_work/checks.py"} || CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && ls -l output && file output/* 2>/dev/null", "timeout_sec": 120}`
   - `08:01:11 [verify0] CALLS bash: {"command": "python3 /tmp/ple_work/checks.py", "timeout_sec": 120} || CALLS read_file: {"path": "/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md"} || CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind &&`
   - `08:18:06 [fix0] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS bash: {"command": "ls -la /tmp/ple_work && echo '---OUTPUT---' && ls -la /filesystem/electrical__lv_cable_sizing__blind/output && echo '---CHECKS---' && sed -n '1,260p' /tmp/ple_work/checks.py", "timeout`
   - `08:24:18 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS read_file: {"path": "/tmp/ple_work/checks.py"} || CALLS read_file: {"path": "/filesystem/electrical__lv_cable_sizing__blind/task.md"} || CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_s`
   - `08:25:06 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/build_calc_book.py"} || CALLS read_file: {"path": "/tmp/ple_work/facts.json"} || CALLS read_file: {"path": "/tmp/ple_work/candidates.json"} || CALLS bash: {"command": "tar -tvf /tmp/ple_work/snap_best.tar; tail -80 /tmp`
+  - `08:25:55 [gate-fix] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && cat /tmp/ple_work/text/*EDS*rev4*.txt && cat /tmp/ple_work/text/*Cascadia*engineering*.txt && cat project/vendor/Cascadia_Wire_price_list_2026.csv", "timeout_sec": 120} || CALLS read`
 
 ### frame-extension-method__raofvpe_  (3 hours ago)
 - phase: 08:11:51 gate-fix: start, 25 min
-- turns 60, calls {'read': 97, 'run': 9, 'write': 21}, first write at turn 3, reads since write 2
+- turns 63, calls {'read': 97, 'run': 9, 'write': 24}, first write at turn 3, reads since write 0
 - outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2382 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 22070 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 13610 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 6196 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 61537 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 12106 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1790 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
   - `07:50:37 best: 1 defect(s) after round0, snapshot kept`
@@ -110,42 +112,43 @@
   - `08:11:51 gate: ['[HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 55 of 78 rows read as inputs, assumptions or notes, not requirements (no shall/must/l`
   - `08:11:51 gate-fix: start, 25 min`
 - last turns:
-  - `08:19:40 [gate-fix] SAYS: I’ll inspect the current archive, the checker failures, and the governing schedule logic first. Then I’ll correct the register to contain only enforceable requirements, remove the lift overlaps, rerun the full checker, and repackage the six deliverables.`
-  - `08:20:06 [gate-fix] CALLS bash: {"command": "python3 /tmp/ple_work/checks.py", "timeout_sec": 120} || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && sed -n '1,240p' rules/TWP-09_temporary_works_procedure.md && printf '\\n--- parameters ---\\n' &&`
-  - `08:22:14 [gate-fix] SAYS: The register defect is real: many rows name a property without stating an operative limit. The overlap defect is also real in the archived programme, although the current builder already contains the correct lower-lift-before-upper-lift rule. I’m rebuild`
   - `08:22:43 [gate-fix] CALLS apply_patch: {"input": "*** Begin Patch\n*** Update File: /tmp/ple_work/build_submission.py\n@@\n-for a in A:\n-    aid=a['activity_id'];s=sched[aid]\n+for aid in A:\n+    a=A[aid];s=sched[aid]\n*** End Patch"}`
   - `08:23:17 [gate-fix] CALLS bash: {"command": "python3 /tmp/ple_work/build_submission.py && python3 /tmp/ple_work/checks.py", "timeout_sec": 120}`
   - `08:24:15 [gate-fix] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && python3 - <<'PY'\nimport csv,re,zipfile\np='constraint_register.csv'; rows=list(csv.DictReader(open(p)))\npat=re.compile(r'\\b(shall|must|limit|maximum|minimum)\\b|not exce`
+  - `08:28:43 [gate-fix] SAYS: The rebuilt programme now finishes on day 200 and all 28 overlap failures are gone: every upper lift starts no earlier than the lower lift’s finish. The register now has 78 operative requirement rows and zero rows failing the checker’s requirement-wordin`
+  - `08:29:10 [gate-fix] CALLS bash: {"command": "cat >> /tmp/ple_work/notes.md <<'EOF'\n\n## Independent-checker fixes (final)\n- Both reported defects were real. Rebuilt with `/tmp/ple_work/build_submission.py`; fixed its final assertion loop (`for aid in A: a=A[aid]`) which had rai`
+  - `08:29:40 [gate-fix] CALLS bash: {"command": "set -e\nROOT=/filesystem/field_eng__constructability_4d__blind\nFRESH=$(mktemp -d /tmp/ple_work/final_readback.XXXXXX)\ncd \"$FRESH\"\nunzip -q \"$ROOT/output/submission.zip\"\npython3 - <<'PY'\nimport csv,json,re,zipfile,pathlib\np=pa`
 
 ### foundation-strategy__t6wt6ak_  (3 hours ago)
 - phase: 08:23:41 package:foundation_schedule.xlsx: start, 11 min
-- turns 567, calls {'read': 389, 'write': 182, 'run': 85}, first write at turn 3, reads since write 0
+- turns 576, calls {'read': 389, 'write': 190, 'run': 86}, first write at turn 3, reads since write 0
 - **FLAG** long read streak earlier (34)
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 9181 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 4784 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 3 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 13608 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 32 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 3 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 15 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
   - `07:25:01 checks-first: 24 FAIL on the skeleton, lenient: ['H21b', 'H19']`
 - last turns:
-  - `08:24:48 [package:foundation_schedule.xlsx] SAYS: Let me get the UFGS sulfate/freeze table values precisely, plus the UFC settlement table and load combination memo. || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/criteria && pdftotext`
-  - `08:24:53 [package:foundation_schedule.xlsx] SAYS: Got the freeze/thaw table. Now the sulfate table and load combination memo. || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/criteria && pdftotext -layout UFGS_03_30_00_Cast-in-Place_Con`
-  - `08:24:58 [package:foundation_schedule.xlsx] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/criteria && pdftotext UFGS_03_30_00_Cast-in-Place_Concrete.pdf - 2>/dev/null | grep -i -A25 \"Sulfate Resistance\" | head -60", "timeout_sec": 15}`
-  - `08:25:13 [package:foundation_schedule.xlsx] SAYS: I have all governing values confirmed. Let me verify the column grid DXF stations and the AFI value, then build. || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/structural && python3 -c`
-  - `08:25:18 [package:foundation_schedule.xlsx] SAYS: AFI = 556 F-days confirmed (>500 → 42 in min). Let me quickly verify the column grid stations via text, then build. || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/structural && python3`
-  - `08:25:33 [package:foundation_schedule.xlsx] SAYS: All stations and AFI confirmed. Now let me read the full base reactions and geotech stratum properties to drive calculations. || CALLS read_file: {"path": "/filesystem/dc_structural__foundation_strategy__blind/project/structural/A`
+  - `08:27:42 [package:foundation_schedule.xlsx] CALLS edit_file: {"path": "/tmp/ple_work/build/build_all.py", "old_text": "rec[(row[\"pad\"],row[\"foundation_tag\"],row[\"load_case\"])=(float(row[\"P_kips\"]),float(row[\"Hx_kips\"]),float(row[\"My_kipft\"]))", "new_text": "rec[(row[\`
+  - `08:28:36 [package:foundation_schedule.xlsx] CALLS edit_file: {"path": "/tmp/ple_work/build/build_all.py", "old_text": "rec[(row[\"pad\"],row[\"foundation_tag\"],row[\"load_case\"]]=(float(row[\"P_kips\"]),float(row[\"Hx_kips\"]),float(row[\"My_kipft\"]))", "new_text": "rec[(row[\`
+  - `08:29:07 [package:foundation_schedule.xlsx] CALLS bash: {"command": "python3 /tmp/ple_work/build/build_all.py", "timeout_sec": 30}`
+  - `08:29:17 [package:foundation_schedule.xlsx] SAYS: The CSV has comment lines. Let me fix the reader to skip them. || CALLS edit_file: {"path": "/tmp/ple_work/build/build_all.py", "old_text": "def load_reactions():\n    rec={}\n    with open(PROJ+\"/project/structural/AV-CR-2604_ba`
+  - `08:29:48 [package:foundation_schedule.xlsx] CALLS write_file: {"path": "/tmp/ple_work/build/build_all.py", "content": "# -*- coding: utf-8 -*-\n\"\"\"Cattail Run Data Campus - Phase 1 foundation strategy solver (complete).\nWrites all 6 deliverables + zips output/submission.zip.\`
+  - `08:30:38 [package:foundation_schedule.xlsx] CALLS write_file: {"path": "/tmp/ple_work/build/build_all.py", "content": "# -*- coding: utf-8 -*-\nimport json, math, csv, os, io, zipfile\nimport openpyxl\nPROJ=\"/filesystem/dc_structural__foundation_strategy__blind\"; OUT=PROJ+\"/ou`
 
 ### frame-extension-method__zrvi8av_  (3 hours ago)
-- phase: 08:20:59 fix0: start, 68 min
-- turns 497, calls {'read': 324, 'write': 184, 'run': 73}, first write at turn 9, reads since write 0
+- phase: 08:30:30 best: 0 defect(s) after round1, snapshot kept
+- turns 512, calls {'read': 327, 'write': 192, 'run': 76}, first write at turn 9, reads since write 0
 - **FLAG** long read streak earlier (40)
-- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2340 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 22182 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 13117 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 4069 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 62148 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 51 /filesystem/field_eng__constructability_4d__blind/output/_build_report.txt; 5456 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1845 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
+- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2424 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 22204 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 14245 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 4069 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 62148 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 51 /filesystem/field_eng__constructability_4d__blind/output/_build_report.txt; 9302 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1850 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
   - `06:22:28 checks-first: 189 FAIL on the skeleton, lenient: []`
   - `07:56:17 best: 190 defect(s) after round0, snapshot kept`
   - `08:20:56 checks: 0 FAIL`
   - `08:20:58 defects0: All verifiable facts confirmed. The deliverable is compliant with every hard requirement; the only checks.py FAIL is the soft 62-day *objective* (not a hard limit — the hard deadlin`
+  - `08:30:30 best: 0 defect(s) after round1, snapshot kept`
 - last turns:
-  - `08:23:51 [fix0] CALLS read_file: {"path": "/tmp/ple_work/verify.py"} || CALLS bash: {"command": "cat /filesystem/field_eng__constructability_4d__blind/output/_build_report.txt; echo \"=== register.json facts ===\"; cat /tmp/ple_work/register.json 2>/dev/null | head -50; echo \"==`
-  - `08:23:56 [fix0] SAYS: Let me read the full register.json facts to rebuild the constraint register properly. || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nregs=json.load(open('register.json'))\nprint('count:', len(regs))\nfor r in regs:\n    print(r['`
-  - `08:24:41 [fix0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && python3 -c \"\nimport csv\nzs={r['zone_lift']:r for r in csv.DictReader(open('programme/zone_work_schedule.csv'))}\nstrikes={'M40-PUMP':7,'M50-HE':4}\ntotal_full=0.0; total_resh=0.0\n`
-  - `08:25:04 [fix0] SAYS: Day 62 is physically impossible (yard lower bound ≈108 days for shoring alone, ≈166 combined). The real target is the hard deadline day 250, met at 209, but I can improve toward ~140-160 with parallel execution. Let me write a parallel scheduler. || CALLS wr`
-  - `08:25:26 [fix0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && python3 /tmp/ple_work/build_sequence_parallel.py"}`
-  - `08:25:32 [fix0] CALLS edit_file: {"path": "/tmp/ple_work/build_sequence_parallel.py", "old_string": "CORES = {z for z in ZIDS if ZONES[z.split('-')[1]]['stair_core'] == 'yes'}", "new_string": "CORES = {z for z in ZIDS if ZONES['-'.join(z.split('-')[1:])]['stair_core'] == 'yes'}"}`
+  - `08:27:07 [fix0] SAYS: Verify passes all checks. Now run checks.py (the register precision checker). || CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -40"}`
+  - `08:28:33 [fix0] SAYS: All checks pass except the soft day-62 objective (physically impossible — yard lower bound ≥108 days; hard deadline day 250 met at 186). Before zipping, let me check method_note.md for any stale day references. || CALLS bash: {"command": "cd /filesystem/fiel`
+  - `08:28:36 [fix0] SAYS: method_note.md is consistent (references day-250 contract date, not stale numbers). Let me confirm it covers strike/reshoring and per-zone constraints. || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && grep -n -i -E \"strike`
+  - `08:28:41 [fix0] SAYS: method_note.md is complete (governing docs, strike/reshoring, per-zone constraints, margins, 666 words). Now rebuild the zip (register + temp works changed since last zip) and confirm members at archive root. || CALLS bash: {"command": "cd /filesystem/field_`
+  - `08:28:48 [fix0] SAYS: All six files are at archive root in `submission.zip`. Let me run one final end-to-end verification against the deliverable folder and confirm the completion day. || CALLS bash: {"command": "cd /tmp/ple_work && python3 verify.py 2>&1 | tail -6 && echo \"=== `
+  - `08:29:07 [fix0] SAYS: The submission is complete and fully verified. The last artifact on disk is `output/submission.zip` (rebuilt after every deliverable change), containing all six files at archive root. **Paths** — all six deliverables live in `/filesystem/field_eng__construct`
