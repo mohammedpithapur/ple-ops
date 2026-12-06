@@ -64,3 +64,8 @@
 14:21:22 verify0: done (0 chars)
 14:21:23 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 14:21:23 verify0+1: same conversation, 4 min
+14:26:04 verify0+1: done (100 chars)
+14:26:05 checks: 25 FAIL
+14:26:09 defects0: [MISSING] deliverable not found or empty: /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip | Now I have all the data. Let me build the complete design computation and generate all deliverables. | [HARD] checks.py: FAIL H2_settlement: cannot read the delivered value: FileNotFoundError: [Errno 2] No such file or directory: 'output/submission.zip/foundation_schedu
+14:26:10 fix0: hard-first, 32 lower-priority defect(s) deferred
+14:26:10 fix0: start, 5 min

@@ -74,3 +74,6 @@
 14:18:40 fix0+1: done (2177 chars)
 14:18:46 verification: not passed
 14:18:46 register-complete: start, 10 min
+14:27:04 register-complete: done (3526 chars)
+14:27:15 gate: ['[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/dc_s
+14:27:15 gate-fix: start, 9 min
