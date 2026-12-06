@@ -56,3 +56,6 @@
 07:58:32 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 07:58:39 best: 48 defect(s) after round0, snapshot kept
 07:58:40 verify0: start, 10 min
+08:08:28 verify0: done (0 chars)
+08:08:28 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+08:08:29 verify0+1: same conversation, 4 min
