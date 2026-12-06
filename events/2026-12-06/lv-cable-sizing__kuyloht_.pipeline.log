@@ -47,3 +47,8 @@
 07:32:34 package:design_basis.md+1: done (549 chars)
 07:32:35 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 07:32:35 write-now: start, 26 min
+07:53:15 write-now: failed: InternalServerError: Error code: 503 - {'message': 'router policy class "default" queue max_wait_ms limit reached (current=15001, limit=15000)', 'type': 'Overloaded', 'code': 503, 'details': {'policy_class': 'default', 'limit_kind': 'max_wait_ms', 'current': 15001, 'limit': 15000}}
+07:53:15 write-now: done (0 chars)
+07:53:16 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+07:53:18 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/electrical__lv_cable_sizing), resuming
+07:53:18 write-now+1: same conversation, 5 min
