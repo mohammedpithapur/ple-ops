@@ -24,3 +24,6 @@
 12:41:40 checks-first: done (2933 chars)
 12:41:41 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
 12:41:41 checks-first+1: same conversation, 4 min
+12:43:20 checks-first: 197 FAIL on the skeleton, lenient: []
+12:43:20 checks-first+1: done (684 chars)
+12:43:20 facts: start, 11 min
