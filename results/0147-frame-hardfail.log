@@ -1,0 +1,10 @@
+item keys: ['item_id', 'P', 'p', 'G', 'A', 'O', 'objective_raw', 'score', 'failed_families', 'forfeited_by', 'details']
+===== F03_shoring_capacity
+L2-Z-A-S "ok"
+L2-Z-B-N "ok"
+===== F06_scaffold_capacity
+L2-Z-A-S "declared platform capacity 4000.0 against 4500; the SF-3 leg carries 6000 lb against 6098 lb required"
+L2-Z-B-N "declared platform capacity 4000.0 against 4500; the SF-3 leg carries 6000 lb against 6098 lb required"
+===== F07_platform_width
+L2-Z-A-S "28.5 in"
+L2-Z-B-N "28.5 in"
