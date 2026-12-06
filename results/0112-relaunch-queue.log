@@ -1,0 +1,7 @@
+ba26a39 Margin flag (council: flag only, no prompt
+day2: 1 windows (created Sun Dec  6 05:32:09 2026)
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+14
+done
+git -C ~/ple-harness checkout -q main && git -C ~/ple-harness pull -q
+bash ~/chain_vision.sh
