@@ -47,3 +47,10 @@
 16:35:48 defects0: [HARD] checks.py: FAIL mil L2-Z-A-N | [HARD] checks.py: FAIL mil L2-Z-A-S | [HARD] checks.py: FAIL mil L2-Z-B-N | [HARD] checks.py: FAIL mil L2-Z-B-S | [HARD] checks.py: FAIL mil L2-Z-C-N | [HARD] checks.py: FAIL mil L2-Z-C-S | [HARD] checks.py: FAIL mil L2-Z-D-N | [HARD] checks.py: FAIL mil L2-Z-D-S | [HARD] checks.py: FAIL mil L2-Z-E-N | [HARD] checks.py: FAIL mil L2-Z-E-S | [HARD] che
 16:35:48 fix0: hard-first, 43 lower-priority defect(s) deferred
 16:35:48 fix0: start, 17 min
+16:50:39 fix0: done (146 chars)
+16:50:44 best: 45 defect(s) after round1, snapshot kept
+16:50:44 verify1: skipped, 43 failing check(s) to fix first
+16:50:45 checks: 43 FAIL
+16:50:48 defects1: [HARD] checks.py: FAIL mil L2-Z-A-N | [HARD] checks.py: FAIL mil L2-Z-A-S | [HARD] checks.py: FAIL mil L2-Z-B-N | [HARD] checks.py: FAIL mil L2-Z-B-S | [HARD] checks.py: FAIL mil L2-Z-C-N | [HARD] checks.py: FAIL mil L2-Z-C-S | [HARD] checks.py: FAIL mil L2-Z-D-N | [HARD] checks.py: FAIL mil L2-Z-D-S | [HARD] checks.py: FAIL mil L2-Z-E-N | [HARD] checks.py: FAIL mil L2-Z-E-S | [HARD] che
+16:50:48 fix1: hard-first, 43 lower-priority defect(s) deferred
+16:50:48 fix1: start, 8 min

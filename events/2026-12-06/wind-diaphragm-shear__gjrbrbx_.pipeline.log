@@ -44,3 +44,9 @@
 16:23:23 package:calculations.pdf: skipped, no time
 16:23:24 package:design_basis.md: skipped, no time
 16:23:25 write-now: start, 27 min
+16:48:10 write-now: done (2394 chars)
+16:48:12 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+16:48:12 write-now+1: same conversation, 4 min
+16:52:02 write-now+1: done (52 chars)
+16:52:09 best: 40 defect(s) after round0, snapshot kept
+16:52:11 verify0: start, 10 min
