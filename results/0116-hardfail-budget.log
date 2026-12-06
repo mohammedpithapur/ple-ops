@@ -1,0 +1,10 @@
+4
+ 06:14:32 up 1 day,  2:16,  0 user,  load average: 2.21, 3.50, 5.77
+== layout of one trial: /home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p/
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier/test-stdout.txt
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier/grade.log
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier/grade.json
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier/submission
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier/submission/submission.zip
+/home/ple/ple/runs/all29/attempt1/jobs/dev/frame-extension-method__iwodz9p//verifier/reward.json
