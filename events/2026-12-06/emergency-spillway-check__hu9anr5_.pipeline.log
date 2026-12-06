@@ -19,3 +19,7 @@
 10:25:44 fix0: failed: InternalServerError: Error code: 503 - {'message': 'router policy class "default" queue max_wait_ms limit reached (current=15000, limit=15000)', 'type': 'Overloaded', 'code': 503, 'details': {'policy_class': 'default', 'limit_kind': 'max_wait_ms', 'current': 15000, 'limit': 15000}}
 10:25:44 fix0: done (0 chars)
 10:25:45 verify1: start, 13 min
+10:37:08 verify1: done (2422 chars)
+10:37:09 checks: 17 FAIL
+10:37:09 defects1: 1. **[MISSING]** `/filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx` does not exist. Consequently, the required Callaway addressee, Max Braddock signature block, 10/31/2026 date, committed dispositions, revised C-9 requirements, overflow route, calculations, units, and source citations are all absent. Independent verification was delivered in `/tmp/ple_work/checks.py`; its output is 
+10:37:09 fix1: start, 13 min
