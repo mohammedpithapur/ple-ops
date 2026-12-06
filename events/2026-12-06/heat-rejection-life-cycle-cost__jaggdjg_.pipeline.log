@@ -18,3 +18,5 @@
 19:22:54 register: skipped, no time
 19:22:56 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
 19:22:56 register+1: start, 4 min
+19:27:37 register+1: done (0 chars)
+19:27:38 checks-first: start, 12 min

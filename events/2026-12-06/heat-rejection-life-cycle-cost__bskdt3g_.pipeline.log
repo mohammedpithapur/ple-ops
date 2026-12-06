@@ -13,3 +13,8 @@
 19:10:58 reqscan: did not run
 19:21:00 regflood scan: no output
 19:21:01 register: start, 8 min
+19:27:44 register: done (2700 chars)
+19:27:45 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
+19:27:46 register+1: same conversation, 4 min
+19:31:38 register+1: done (159 chars)
+19:31:39 checks-first: start, 12 min

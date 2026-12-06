@@ -18,3 +18,5 @@
 19:23:39 checks-first: done (2071 chars)
 19:23:44 checks-first: 60 FAIL on the skeleton, lenient: []
 19:23:44 facts: start, 16 min
+19:27:35 facts: done (2204 chars)
+19:27:36 package:foundation_geometry.json: start, 10 min

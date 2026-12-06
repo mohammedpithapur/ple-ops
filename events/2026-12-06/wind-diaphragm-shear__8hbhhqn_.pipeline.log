@@ -15,3 +15,7 @@
 18:56:42 register: start, 32 min
 19:18:29 register: done (2454 chars)
 19:18:34 checks-first: start, 12 min
+19:28:34 checks-first: done (2437 chars)
+19:28:42 checks-first: 77 FAIL on the skeleton, lenient: ['R10', 'R13', 'R42', 'R45', 'R53', 'R60', 'X01']
+19:28:43 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['R10', 'R13', 'R42', 'R45', 'R53', 'R60', 'X01']. Rewrite each to read the delivered), resuming
+19:28:43 checks-first+1: same conversation, 4 min

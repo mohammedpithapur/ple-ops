@@ -18,3 +18,5 @@
 19:22:57 register: skipped, no time
 19:22:59 register: incomplete (the register file(s) /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
 19:22:59 register+1: start, 4 min
+19:27:40 register+1: done (0 chars)
+19:27:41 checks-first: start, 12 min

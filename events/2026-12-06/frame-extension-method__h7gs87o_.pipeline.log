@@ -16,3 +16,5 @@
 19:23:53 register: done (16660 chars)
 19:23:56 register: incomplete (the register file(s) /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
 19:23:56 register+1: same conversation, 4 min
+19:28:37 register+1: done (3443 chars)
+19:28:38 checks-first: start, 12 min
