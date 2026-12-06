@@ -69,3 +69,10 @@
 14:26:09 defects0: [MISSING] deliverable not found or empty: /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip | Now I have all the data. Let me build the complete design computation and generate all deliverables. | [HARD] checks.py: FAIL H2_settlement: cannot read the delivered value: FileNotFoundError: [Errno 2] No such file or directory: 'output/submission.zip/foundation_schedu
 14:26:10 fix0: hard-first, 32 lower-priority defect(s) deferred
 14:26:10 fix0: start, 5 min
+14:30:16 fix0: done (0 chars)
+14:30:17 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/dc_structural__foundation_s), resuming
+14:30:17 fix0+1: same conversation, 4 min
+14:34:59 fix0+1: done (104 chars)
+14:35:04 verification: not passed
+14:35:09 gate: ['[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip!foundation_feasibility_matrix.md has 4 words, below the 500 required', '[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip!design_basis.md has 3 words, below the 1000 required', '[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.j
+14:35:09 gate-fix: start, 11 min

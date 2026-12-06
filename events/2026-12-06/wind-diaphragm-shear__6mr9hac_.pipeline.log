@@ -60,3 +60,6 @@
 14:24:06 best: 29 defect(s) after verify, snapshot kept
 14:24:06 verification: not passed
 14:24:06 register-complete: start, 10 min
+14:34:24 register-complete: done (0 chars)
+14:34:46 gate: ['[CHECK] register /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 of 101 rows break the one-requirement-per-row rule or lack a source (1%; graders score register precision): row 23: no clause', '[HARD] register /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 81 of 101 rows read 
+14:34:46 gate-fix: start, 12 min
