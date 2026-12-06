@@ -1,0 +1,28 @@
+chain_day2 rewritten (running bash reads the file lazily; kimi still in progress)
+not-found
+ple-autostop.service                                                          enabled         enabled
+ple-ops.service                                                               enabled         enabled
+ple-watch.service                                                             enabled         enabled
+boot-complete.target                                                          static          -
+first-boot-complete.target                                                    static          -
+NAME     SIZE TYPE MOUNTPOINT
+sda      256G disk 
+├─sda1   255G part /
+├─sda14    4M part 
+├─sda15  106M part /boot/efi
+└─sda16  913M part /boot
+sdb      150G disk 
+└─sdb1   150G part /mnt
+1
+config.json
+data-hall-mep-routing__TTwFDZn
+frame-extension-method__Raofvpe
+heat-rejection-life-cycle-cost__8DPhbob
+job.log
+lock.json
+lv-cable-sizing__kuYLoht
+mv-conveyance-study__qJdUsFU
+result.json
+wind-diaphragm-shear__VLMP3gJ
+building verify-gated-engineer ...
+attempt 1: 9 task(s), 6 at a time; Harbor writes /home/ple/ple/runs/kimi1/attempt1/harbor.log (tail -f it to follow)
