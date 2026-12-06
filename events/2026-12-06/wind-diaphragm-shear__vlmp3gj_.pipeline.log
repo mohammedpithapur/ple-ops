@@ -41,3 +41,5 @@
 07:36:37 package:design_basis.md: skipped, no time
 07:36:38 package:design_basis.md: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md is still the empty starting file: fill it with the real content), resuming
 07:36:38 package:design_basis.md+1: start, 4 min
+07:41:02 package:design_basis.md+1: done (530 chars)
+07:41:04 write-now: start, 24 min
