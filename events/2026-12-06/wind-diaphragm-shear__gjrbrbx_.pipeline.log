@@ -6,3 +6,6 @@
 14:36:05 skeleton: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (template)', '/filesystem/final_batch4__structural_task5_win
 14:36:06 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 14:36:06 recon: start, 26 min
+15:00:12 recon: done (3759 chars)
+15:00:13 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+15:00:13 recon+1: same conversation, 4 min
