@@ -1,0 +1,8 @@
+18:30:51 tools: plekit.py installed
+18:30:53 tools: reqscan.py installed
+18:30:55 tools: regflood.py installed
+18:30:57 tools: drawkit installed
+18:30:58 contract: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip'] includes {'/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip': ['lateral_schedule.xlsx', 'diaphragm_plan.dxf', 'constraint_register.xlsx', 'calculations.pdf', 'design_basis.md']}
+18:30:58 skeleton: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (template)', '/filesystem/final_batch4__structural_task5_win
+18:30:59 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+18:31:00 recon: start, 26 min
