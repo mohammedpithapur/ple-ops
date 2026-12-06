@@ -38,3 +38,7 @@
 20:16:28 package:diaphragm_plan.dxf: skipped, no time
 20:16:29 package:diaphragm_plan.dxf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf is still the empty starting file: fill it with the real content), resuming
 20:16:30 package:diaphragm_plan.dxf+1: start, 4 min
+20:21:11 package:diaphragm_plan.dxf+1: done (3673 chars)
+20:21:11 package:calculations.pdf: skipped, no time
+20:21:12 package:calculations.pdf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf does not exist yet), resuming
+20:21:12 package:calculations.pdf+1: start, 4 min
