@@ -1,0 +1,17 @@
+harness: read_file {
+harness: context: cut 2 old tool results
+harness: write_file {
+harness: context: cut 1 old tool results
+harness: edit_file {
+harness: context: cut 1 old tool results
+harness: edit_file {
+harness: context: cut 1 old tool results
+harness: edit_file {
+harness: context: cut 1 old tool results
+harness: [pipeline] gate-fix: done (72 chars)
+harness: [pipeline] regflood (final): REGFLOOD added 0 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (0 already; 0 from cited documents, 0 of 2262 from uncited ones)
+parseable_rate
+parseable ```json basis block in design_basis.md
+parseable_rate\
+Error: Couldn't open file 'project/criteria/EM_1110-2-2000_Concrete_for_Civil_Works_Structures.pdf': No such file or directory.
+Error: Couldn't find trailer dictionary
