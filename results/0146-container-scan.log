@@ -1,0 +1,16 @@
+harness: [pipeline] reqscan: REQSCAN 600 candidates kept of 3436 found in 50 documents; 1 flagged superseded
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '21:59:00 reqscan: REQSCAN 600 candidates kept of 3436 found in 50 documents; 1 flagged superseded' >> /tmp/ple_work/pipeline.log", "timeout_
+harness: [pipeline] reqscan: REQSCAN 600 candidates kept of 3545 found in 20 documents; 2 flagged superseded
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '21:40:25 reqscan: REQSCAN 600 candidates kept of 3545 found in 20 documents; 2 flagged superseded' >> /tmp/ple_work/pipeline.log", "timeout_
+harness: [pipeline] reqscan: REQSCAN 600 candidates kept of 1638 found in 89 documents; 9 flagged superseded
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '19:21:28 reqscan: REQSCAN 600 candidates kept of 1638 found in 89 documents; 9 flagged superseded' >> /tmp/ple_work/pipeline.log", "timeout_
+harness: [pipeline] reqscan: REQSCAN 418 candidates kept of 418 found in 40 documents; 0 flagged superseded
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '18:57:37 reqscan: REQSCAN 418 candidates kept of 418 found in 40 documents; 0 flagged superseded' >> /tmp/ple_work/pipeline.log", "timeout_s
+harness: [pipeline] reqscan: did not run
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '19:26:44 reqscan: did not run' >> /tmp/ple_work/pipeline.log", "timeout_sec": 30} -> 'exit_code=0\n' (0.7s)
+harness: [pipeline] reqscan: REQSCAN 396 candidates kept of 396 found in 32 documents; 7 flagged superseded
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '20:06:29 reqscan: REQSCAN 396 candidates kept of 396 found in 32 documents; 7 flagged superseded' >> /tmp/ple_work/pipeline.log", "timeout_s
+exec {"command": "mkdir -p /tmp/ple_work && : > /tmp/ple_work/reqscan.py.b64", "timeout_sec": 30} -> 'exit_code=0\n' (0.6s)
+exec {"command": "printf '%s' IiIicmVxc2NhbjogZmluZCByZXF1aXJlbWVudCBjYW5kaWRhdGVzIGluIGEgdGFzaydzIGRvY3VtZW50cyB3aXRoIGNvZGUgKG5vIG1vZGVsIGNhbGxzKS4KCiAgcHl0aG9uMyByZXFzY2FuLnB5IDxwcm9qZWN0X3Jvb3Q+ID
+--
+exec {"command": "base64 -d /tmp/ple_work/reqscan.py.b64 > /tmp/ple_work/reqscan.py && rm /tmp/ple_work/reqscan.py.b64 && cd /tmp/ple_work && python3 -c 'import reqscan' && echo TOOL-OK", "timeout_sec
