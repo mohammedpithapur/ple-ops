@@ -1,0 +1,37 @@
+36 /home/ple/hard_inventory.txt
+### frame-extension-method  (flood4-graded, 31 item lists)
+    31  F06_scaffold_capacity              declared platform capacity 4000.0 against 4500; the SF-3 leg carries 6000 lb against 6098 lb required
+    31  F20_scaffold_foundation            no base plates and mud sills declared (29 CFR 1926.451(c)(2))
+    31  F28_note_revision_conflict         the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A
+    27  F03_shoring_capacity               declared design load 4748.1 against 4564 lb
+    13  F07_platform_width                 28.5 in
+### mv-conveyance-study  (flood4-graded, 5 item lists)
+     5  S01_takeoff                        EX-MACH: 442.2092 vs 621.21
+     5  S02_labor_hours                    CEDB REBAR MH 14.4553 vs 20.61
+     5  S03_labor_rates                    loaded rate GROUNDMAN
+     5  S04_equipment                      equipment rate H25CA040
+     5  S05_material                       CEDB SPACER material $
+     5  S06_rollup                         markup jooh_pct: 0.095 vs 9.5000
+     5  S07_alternatives                   CEDB clause
+     5  S08_recommendation                 Items totals
+     5  S09_report                         recommendation / cost per LF not in report
+     5  S11_find_wage_mod                  finding reported but its correction is not applied
+     5  S12_find_swbp                      
+     5  S13_find_soil_type                 
+     5  S16_find_acf                       
+     5  S17_find_tree_survey               
+### wind-diaphragm-shear  (flood4-graded, 7 item lists)
+     7  G1_FOOTPRINT                       
+     7  G3_PIERS                           
+     7  G4_ZONE_ASSIGN                     
+     7  G5_TYPE_CAP                        
+     7  G6_CATALOGUE                       
+     7  G7_CHORD_ASSIGN                    
+     7  G8_SPAN_FACTOR                     
+     7  G9_ASD_CAPACITY                    
+     7  G10_CAP                            
+     7  G11_EMBED_SPACING                  
+     7  G12_DXF                            
+     7  G13_PDF                            
+     7  F1_DECK_CAPACITY                   
+     7  F4_PIER_BASE                       
