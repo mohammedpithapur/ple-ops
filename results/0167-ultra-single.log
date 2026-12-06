@@ -1,0 +1,14 @@
+3:sleep 60; while pgrep -f "eval/run.py /home/ple/ple-dev-kimi" >/dev/null || pgrep -f "eval/run.py /home/ple/ple-dev-6h" >/dev/null; do sleep 120; do
+5:rm -rf ~/ple-ults && git clone -q https://github.com/mohammedpithapur/ple-harness ~/ple-ults; log "ultrasingle code $(git -C ~/ple-ults log --onelin
+6:MIN_INTERVAL=6 bash ~/ple-ults/dev/make_dev_entry.sh ~/ple-dev-ultrasingle nvidia/nemotron-3-ultra-550b-a55b single 10800 >> ~/plan.log 2>&1
+7:F=/home/ple/ple/runs/ultrasingle; rm -rf $F; log "ultrasingle start"
+8:uv run python eval/run.py ~/ple-dev-ultrasingle --env-file ~/secrets/local.env --trials 3 --out $F \
+9:  --tasks frame-extension-method,foundation-strategy,wind-diaphragm-shear > ~/ultrasingle.log 2>&1
+10:log "ultrasingle graded"
+1
+day2: 1 windows (created Sun Dec  6 05:32:09 2026)
+hygiene: 1 windows (created Sun Dec  6 09:05:40 2026)
+mainflood: 1 windows (created Sun Dec  6 08:37:50 2026)
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+ultra: 1 windows (created Sun Dec  6 09:05:40 2026)
+ultrasingle: 1 windows (created Sun Dec  6 10:09:32 2026)
