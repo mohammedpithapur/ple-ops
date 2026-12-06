@@ -44,3 +44,10 @@
 02:07:55 fix0: start, 20 min
 02:25:15 fix0: done (3607 chars)
 02:25:27 verify1: start, 6 min
+02:30:29 verify1: done (4087 chars)
+02:30:37 checks: 42 FAIL
+02:30:40 defects1: Nothing was delivered to the graded path in this run. No `wire_schedule.csv`, `calc_book.xlsx`, `design_basis.md`, or `constraint_register.xlsx` was written or verified at `/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip`. All work remains in scratch space under `/tmp/ple_work/` and the project folder under `/filesystem/electrical__lv_cable_sizing__blind/`. |  | ## W
+02:30:41 verify1: no progress on 42 objective failure(s), stopping
+02:30:48 verification: not passed
+02:30:55 gate: ["[HARD] checks.py: FAIL F-08-governing: cannot read the delivered value: ValueError: no number in 'Ampacity+termination+VD; tray solar+bundle'", "[HARD] checks.py: FAIL F-09-size-valid: 1 value(s) >= 0.5; violations: ['F-09.size=0']", "[HARD] checks.py: FAIL F-09-material: cannot read the delivered value: ValueError: no number in 'CU'", "[HARD] checks.py: FAIL F-09-egc-valid: 1 value(s) >= 
+02:30:56 gate-fix: start, 38 min
