@@ -1,0 +1,1 @@
+de25b6e PLE_LEAN (off by default): lean variant for an A/B against the full pipeline: 3 model steps (understand: survey + register + brief; deliver: build + own checks.py; gate-fix) instead of 12, shared prompt 300 words instead of 946; same code gates, contract, skeleton, rollback, final
