@@ -1,0 +1,14 @@
+full2: 10 rollbacks in 3 trials
+all29: 18 rollbacks in 5 trials
+mainflood: 2 rollbacks in 1 trials
+hygiene: 0 rollbacks in 0 trials
+ultra: 4 rollbacks in 1 trials
+lad-glm53: 12 rollbacks in 3 trials
+lad-step5: 10 rollbacks in 2 trials
+lad-mistral: 4 rollbacks in 1 trials
+missing: 0 rollbacks in 0 trials
+     56 round0
+     14 round1
+      8 gate-fix
+      6 verify
+      6 round2
