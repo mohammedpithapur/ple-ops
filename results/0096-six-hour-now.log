@@ -1,0 +1,9 @@
+chain3: 1 windows (created Sat Dec  5 11:54:58 2026)
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+#!/usr/bin/env bash
+bash ~/chain_ab.sh
+uv run python eval/run.py ~/ple-dev-6h --env-file ~/secrets/local.env --trials 3 --out $F \
+  --tasks frame-extension-method,foundation-strategy,emergency-spillway-check > ~/six-hour.log 2>&1
+python3 ~/ple-harness/dev/report.py $F > ~/six-hour_report.txt 2>&1; log "six-hour graded"
+Mem:              31           2           7           0          21          28
+ 04:08:46 up 1 day, 11 min,  0 user,  load average: 20.73, 24.23, 19.14
