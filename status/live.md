@@ -1,90 +1,113 @@
-# Live tasks — 2026-12-06T23:34Z
+# Live tasks — 2026-12-06T23:40Z
 
-13 task container(s) running. Finished since watcher start: frame-extension-method__woawvis_ @21:12, foundation-strategy__dvzyaxi_ @21:28, heat-rejection-life-cycle-cost__jaggdjg_ @21:28, frame-extension-method__oznajpc_ @21:28, frame-extension-method__h7gs87o_ @21:28, emergency-spillway-check__h8pjmcz_ @21:28, wind-diaphragm-shear__n4ms4zy_ @21:33, heat-rejection-life-cycle-cost__p7lkwoc_ @21:33, wind-diaphragm-shear__cddtscf_ @21:33, foundation-strategy__rnwpgum_ @21:38, foundation-strategy__rut2gi2_ @21:43, heat-rejection-life-cycle-cost__bskdt3g_ @21:43, wind-diaphragm-shear__8hbhhqn_ @21:43, permission-to-operate-memo__rnvnxb5_ @22:50, les-mesh-resolution__grdxaas_ @23:00, backfeed-energization-reply__z4jh6u7_ @23:22, fire-solve-convergence__kcf8ycp_ @23:22, fire-solve-convergence__vkkzu5i_ @23:34
+16 task container(s) running. Finished since watcher start: frame-extension-method__woawvis_ @21:12, foundation-strategy__dvzyaxi_ @21:28, heat-rejection-life-cycle-cost__jaggdjg_ @21:28, frame-extension-method__oznajpc_ @21:28, frame-extension-method__h7gs87o_ @21:28, emergency-spillway-check__h8pjmcz_ @21:28, wind-diaphragm-shear__n4ms4zy_ @21:33, heat-rejection-life-cycle-cost__p7lkwoc_ @21:33, wind-diaphragm-shear__cddtscf_ @21:33, foundation-strategy__rnwpgum_ @21:38, foundation-strategy__rut2gi2_ @21:43, heat-rejection-life-cycle-cost__bskdt3g_ @21:43, wind-diaphragm-shear__8hbhhqn_ @21:43, permission-to-operate-memo__rnvnxb5_ @22:50, les-mesh-resolution__grdxaas_ @23:00, backfeed-energization-reply__z4jh6u7_ @23:22, fire-solve-convergence__kcf8ycp_ @23:22, fire-solve-convergence__vkkzu5i_ @23:34
 
-### cooling-water-flush-plan__gitzcgm_  (26 seconds ago)
+### mv-conveyance-study__jdas5y8_  (4 minutes ago)
+- phase: 23:36:43 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+- turns 0, calls {}, first write at turn None, reads since write 0
+- outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 26 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 10574 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 9299 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+- recent errors:
+- last turns:
+
+### fire-solve-convergence__8otbu5t_  (6 minutes ago)
+- phase: ?
+- turns 0, calls {}, first write at turn None, reads since write 0
+- outputs: none
+- recent errors:
+- last turns:
+
+### heat-rejection-life-cycle-cost__va7idz9_  (6 minutes ago)
+- phase: ?
+- turns 0, calls {}, first write at turn None, reads since write 0
+- outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep
+- recent errors:
+- last turns:
+
+### cooling-water-flush-plan__gitzcgm_  (6 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep
 - recent errors:
 - last turns:
 
-### fire-test-validation-memo__furt9wb_  (26 seconds ago)
+### fire-test-validation-memo__furt9wb_  (6 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
 - outputs: none
 - recent errors:
 - last turns:
 
-### data-hall-mep-routing__zbwwtqo_  (37 seconds ago)
+### data-hall-mep-routing__zbwwtqo_  (6 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
 - outputs: 536 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 536 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py
 - recent errors:
 - last turns:
 
-### permission-to-operate-memo__9ygezwc_  (7 minutes ago)
+### permission-to-operate-memo__9ygezwc_  (13 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
+- **FLAG** STALL: no new turn for 12 min
 - outputs: none
 - recent errors:
 - last turns:
 
-### cooling-water-flush-plan__judxsya_  (14 minutes ago)
+### cooling-water-flush-plan__judxsya_  (20 minutes ago)
 - phase: 23:19:41 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
-- turns 8, calls {'write': 6, 'read': 5}, first write at turn 1, reads since write 1
+- turns 24, calls {'write': 11, 'read': 15, 'run': 1}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 93 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 362 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 179 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 108 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 1308 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 6 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/MOP.md; 49 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv; 3 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json
 - recent errors:
 - last turns:
-  - `23:29:02 [understand] CALLS bash: {"command": "cat /tmp/ple_work/skeleton.json 2>/dev/null | head -50; echo ===; head -30 /tmp/ple_work/contract.json 2>/dev/null; echo ===; python3 -c \"import sys; sys.path.insert(0,'/tmp/ple_work'); from plekit import *; print('plekit ok')\""} |`
-  - `23:29:11 [understand] CALLS bash: {"command": "mkdir -p /tmp/ple_work/scratch && cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nimport glob\nfor f in sorted(glo`
-  - `23:29:34 [understand] SAYS: The spec text is extracting char-by-char. Let me write a proper reader and dump all documents to scratch files. || CALLS bash: {"command": "python3 -c \"import docx; print('python-docx ok')\" 2>&1; python3 -c \"import openpyxl; print('openpyxl ok')\" 2`
-  - `23:30:05 [understand] CALLS write_file: {"path": "/tmp/ple_work/dump.py", "content": "#!/usr/bin/env python3\n\"\"\"Dump every document in the project library to /tmp/ple_work/scratch/ as readable text.\"\"\"\nimport sys, os, glob, zipfile, re\nimport docx, openpyxl\n\nBASE = \"/`
-  - `23:31:10 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 dump.py 2>&1 | grep -v \"standards\\|drawkit\" | sort", "timeout_sec": 180}`
-  - `23:33:02 [understand] CALLS bash: {"command": "cat /tmp/ple_work/scratch/specs__23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt"}`
+  - `23:37:44 [understand] CALLS bash: {"command": "which tesseract; python3 -c \"import pytesseract; print('pytesseract ok')\" 2>&1 | tail -1; python3 -c \"import PIL; print('PIL ok')\" 2>&1 | tail -1; python3 -c \"import easyocr; print('easyocr ok')\" 2>&1 | tail -1; pip list 2>/dev`
+  - `23:38:02 [understand] CALLS write_file: {"path": "/tmp/ple_work/ocr.py", "content": "#!/usr/bin/env python3\n\"\"\"Render scanned PDFs to PNG and extract glyph clusters for manual labelling.\"\"\"\nimport sys, os, subprocess\nimport pymupdf\n\nBASE = \"/filesystem/final_batch4__m`
+  - `23:38:26 [understand] CALLS write_file: {"path": "/tmp/ple_work/glyph.py", "content": "#!/usr/bin/env python3\n\"\"\"Extract glyphs from a rendered PNG page: connected components clustered by shape,\ngrouped into text lines. No OCR engine - pure pixel work with PIL.\"\"\"\nimport`
+  - `23:38:35 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 ocr.py site/SW-02_Municipal_Water_Analysis_Lab_Report.pdf commissioning/TR-0412_Hydrostatic_Pressure_Chart.pdf site/SW-03_Sanitary_Sewer_Discharge_Authorization_RevB.pdf site/SW-03_Sanitary_Sewer_Discharge`
+  - `23:38:58 [understand] CALLS bash: {"command": "cd /tmp/ple_work && timeout 200 python3 glyph.py scan/SW-02_Municipal_Water_Analysis_Lab_Report_p0.png 2>&1 | head -40", "timeout_sec": 240}`
+  - `23:39:36 [understand] SAYS: The scanned PDFs need glyph-level OCR. Let me build a clustering pipeline that I can label by eye. || CALLS write_file: {"path": "/tmp/ple_work/ocr2.py", "content": "#!/usr/bin/env python3\n\"\"\"Glyph OCR: extract, merge, cluster glyph bitmaps across `
 
-### data-hall-mep-routing__hvqvnjq_  (14 minutes ago)
+### data-hall-mep-routing__hvqvnjq_  (20 minutes ago)
 - phase: ?
-- turns 26, calls {'write': 14, 'read': 8, 'run': 7}, first write at turn 1, reads since write 0
+- turns 35, calls {'write': 16, 'read': 14, 'run': 8}, first write at turn 1, reads since write 1
 - outputs: 536 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 536 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py
 - recent errors:
 - last turns:
-  - `23:30:30 [understand] CALLS bash: {"command": "cd /tmp/ple_work && timeout 60 python3 ocr.py SAMPLE 0 1 2 3 4 5 6 7 8 9"}`
-  - `23:30:49 [understand] SAYS: The exemplars are readable. Let me label the obvious ones and test READ on the A-101 title block. || CALLS bash: {"command": "cd /tmp/ple_work && timeout 60 python3 ocr.py LABEL 0 - 1 E 2 I 3 O 4 T 5 S 6 L 7 , 8 . 9 r && timeout 120 python3 ocr.py READ`
-  - `23:30:55 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport json\natlas = json.load(open('ocr_atlas.json'))\nlabels = json.load(open('ocr_labels.json'))\nn = 0\nfor i, e in enumerate(atlas):\n    if str(i) in labels: continue\n    if e['n'] < 8: c`
-  - `23:31:30 [understand] CALLS bash: {"command": "cd /tmp/ple_work && timeout 60 python3 ocr.py LABEL 10 - 11 E 12 2 14 L 15 H 16 N 17 P 18 C 19 1 20 C 21 R 22 B 23 A 25 P 26 Z 27 C 28 8 30 N 31 U 36 K 37 S && python3 - <<'EOF'\nimport json\natlas = json.load(open('ocr_atlas.json'))`
-  - `23:31:50 [understand] CALLS bash: {"command": "cd /tmp/ple_work && timeout 60 python3 ocr.py LABEL 40 V 41 E 43 3 47 G 53 J 54 Y 52 M 46 5 44 E && timeout 120 python3 ocr.py READ /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png 1080 90 1340 270"}`
-  - `23:32:03 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport json\natlas = json.load(open('ocr_atlas.json'))\nlabels = json.load(open('ocr_labels.json'))\nn = 0\nfor i, e in enumerate(atlas):\n    if str(i) in labels: continue\n    if e['n'] < 4: c`
+  - `23:35:45 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport sys, json\nsys.path.insert(0, '/tmp/ple_work')\nimport ocr\n# grab a glyph from title block region\ncomps, w = ocr.glyphs('/app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.`
+  - `23:35:57 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport sys, json\nsys.path.insert(0, '/tmp/ple_work')\nimport ocr\ncomps, w = ocr.glyphs('/app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png', (1080,90,1340,270))\ncomps = [c fo`
+  - `23:36:09 [understand] SAYS: Found it: READ compares COM-centered query sets against bbox-based exemplar sets. Storing exemplar pixel sets directly in the atlas: || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nsrc = open('ocr.py').read()\nsrc = src.replace('''  `
+  - `23:36:16 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\n# rebuild atlas (labels were stale anyway after v3 rebuild)\nimport json, sys, os\nsys.path.insert(0, '/tmp/ple_work')\nos.chdir('/app/files/dc_model__hall_seed000_d000__mep_routing/input')\nimp`
+  - `23:37:06 [understand] CALLS bash: {"command": "cd /tmp/ple_work && timeout 60 python3 ocr.py LABEL 1 I 2 E 4 T 5 O 6 L 7 S 8 N 10 1 11 E 12 2 13 P 14 H 15 C 16 C 18 R 19 Z 20 P 21 A 22 8 23 2 24 C 25 - 26 U 27 B 28 K 29 E 30 D 33 E 35 3 36 O 38 L 39 J >/dev/null && timeout 120 py`
+  - `23:37:33 [understand] SAYS: Mislabels from binary threshold instability. Quick fix: raise threshold to catch antialiased edge pixels (stable shape), then re-read: || CALLS bash: {"command": "cd /tmp/ple_work && sed -i 's/THRESH = 150/THRESH = 215/' ocr.py && python3 - <<'EOF'\nim`
 
-### fire-test-validation-memo__ec5hngd_  (14 minutes ago)
+### fire-test-validation-memo__ec5hngd_  (20 minutes ago)
 - phase: ?
-- turns 25, calls {'write': 8, 'read': 29, 'run': 1}, first write at turn 1, reads since write 2
+- turns 34, calls {'write': 12, 'read': 35, 'run': 1}, first write at turn 1, reads since write 2
 - outputs: none
 - recent errors:
 - last turns:
-  - `23:26:38 [understand] CALLS bash: {"command": "cat /tmp/ple_work/src/phase1.txt"}`
-  - `23:26:56 [understand] CALLS bash: {"command": "cat /tmp/ple_work/src/checklist.txt; echo =====SCOPING; sed -n '/5.1/,/6\\./p' /tmp/ple_work/src/scoping.txt | head -30"} || CALLS bash: {"command": "cd /app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Correspondence && sed -n '1,200p`
-  - `23:27:04 [understand] CALLS bash: {"command": "cat /tmp/ple_work/src/sow.txt"}`
-  - `23:27:18 [understand] CALLS bash: {"command": "cd /app/files/Firm/Ops && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_table\nimport glob\nfor f in glob.glob('/app/files/Firm/Ops/*.xlsx'):\n    print(\"=\"*10, f)\n    try:\n        imp`
-  - `23:27:32 [understand] CALLS bash: {"command": "find /app/files -type f | sort"}`
-  - `23:29:51 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport openpyxl\nfor f in ['/app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Contracts/CFDME-2025-041_change_order_log.xlsx',\n          '/app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Deliverab`
+  - `23:35:37 [understand] CALLS bash: {"command": "python3 -c \"import docx; print('python-docx OK', docx.__version__ if hasattr(docx,'__version__') else '')\" 2>&1; grep -n \"def write_md\" -A 25 /tmp/ple_work/plekit.py | head -40"}`
+  - `23:36:11 [understand] CALLS write_file: {"path": "/tmp/ple_work/notes.md", "content": "# CFDME-2025-041 Ocotillo \u2014 validation memo step (recon notes)\n\n## Deliverable\n- `output/CFDME-2025-041_validation_memo_revA.docx` \u2014 Word memo (SOW \u00a74 convention: revision let`
+  - `23:36:38 [understand] CALLS bash: {"command": "mkdir -p /tmp/ple_work && cd /tmp/ple_work && cat > facts.py <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import fact_set\nRB=\"RedButte_E119_test_report_20250924.pdf (RBFMT-25-0918)\"\nIW=\"Ironwood_certifica`
+  - `23:38:11 [understand] CALLS write_file: {"path": "/tmp/ple_work/build_memo.py", "content": "#!/usr/bin/env python3\n\"\"\"Build the Ocotillo E119 companion-sim validation memo (Word) from recorded facts.\"\"\"\nimport sys, os\nsys.path.insert(0, \"/tmp/ple_work\")\nfrom plekit im`
+  - `23:38:23 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 build_memo.py && python3 - <<'EOF'\nfrom docx import Document\nd = Document(\"/app/files/output/CFDME-2025-041_validation_memo_revA.docx\")\nparas = [p.text for p in d.paragraphs if p.text.strip()]\nprint(`
+  - `23:39:36 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nfrom docx import Document\nd = Document(\"/app/files/output/CFDME-2025-041_validation_memo_revA.docx\")\ntxt = \"\\n\".join(p.text for p in d.paragraphs) + \"\\n\" + \"\\n\".join(c.text for t in`
 
-### heat-rejection-life-cycle-cost__6nldjhg_  (14 minutes ago)
+### heat-rejection-life-cycle-cost__6nldjhg_  (20 minutes ago)
 - phase: 23:19:41 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
-- turns 13, calls {'write': 11, 'read': 6, 'run': 1}, first write at turn 1, reads since write 0
+- turns 33, calls {'write': 15, 'read': 25, 'run': 8}, first write at turn 1, reads since write 11
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 15267 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf; 8631 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 4783 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 49 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 15 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `23:31:50 [understand] CALLS bash: {"command": "cat > /tmp/ple_work/readxlsx.py <<'EOF'\nimport sys, openpyxl\nfor path in sys.argv[1:]:\n    print('='*90); print('FILE:', path); print('='*90)\n    wb = openpyxl.load_workbook(path, data_only=True)\n    for ws in wb.worksheets:\n  `
-  - `23:32:00 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 /tmp/ple_work/readxlsx.py schedules/E-601_PANEL_SCHEDULE_MCC-R_RevC.xlsx vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx > /tmp/ple_work/sched2.txt 2>&1; cat`
-  - `23:32:15 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 -c \"\nimport pdfplumber\nfor f in ['vendor_data/VD-01_Cooling_Tower_Submittal_CTX_Series_C.pdf']:\n    print('='*100); print(f)\n    with pdfplumber.open(f)`
-  - `23:32:41 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 -c \"\nimport pdfplumber\nfor f in ['vendor_data/VD-03_Chiller_Submittal_Condenser_Side.pdf','vendor_data/VD-04_Drift_Eliminator_and_Fill_Options.pdf']:\n   `
-  - `23:32:56 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && ls drawings/ vendor_data/ standards/ economics/ climate/ correspondence/ && python3 -c \"\nimport ezdxf\nd = ezdxf.readfile('drawings/M-401_ROOF_MECHANICAL_PLAN_RevC`
-  - `23:33:20 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && cat > /tmp/ple_work/readdxf.py <<'EOF'\nimport sys, ezdxf\nfor path in sys.argv[1:]:\n    print('='*100); print('FILE:', path); print('='*100)\n    d = ezdxf.readfil`
+  - `23:37:51 [understand] CALLS bash: {"command": "sed -n '/For determining the life cycle/,/replacement of/p' /tmp/ple_work/cfr436.txt | head -30; grep -n -B3 -A6 \"436.16(c)\\|begin to accrue after\\|discount rate specified in\" /tmp/ple_work/cfr436.txt | head -40"}`
+  - `23:38:13 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"Version:\\|ObjectType\\|Name,\" vendor_data/EnergyPlus_datasets_PerfCurves.idf | head; python3 - <<'EOF'\nimport re\ntxt = open('vendor_data/EnergyPlus_dat`
+  - `23:38:37 [understand] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n '/CoolingTowerPerformance:YorkCalc/,/;/p' vendor_data/EnergyPlus_datasets_PerfCurves.idf | head -40; echo ====CHILLER-CURVES; grep -n \"Curve:Biquadratic\\|Cu`
+  - `23:38:52 [understand] CALLS bash: {"command": "cat /tmp/ple_work/vd01.txt"}`
+  - `23:39:12 [understand] CALLS bash: {"command": "cat /tmp/ple_work/vd05.txt; echo ===VD02; cat /tmp/ple_work/sched2.txt | sed -n '/VD-02/,$p' | head -50"} || CALLS bash: {"command": "sed -n '/WT-01/,$p' /tmp/ple_work/site.txt"}`
+  - `23:39:38 [understand] CALLS bash: {"command": "sed -n '/9. Design basis content/,$p' /tmp/ple_work/dc02_full.txt"}`
 
-### cooling-water-flush-plan__oxypbml_  (30 minutes ago)
+### cooling-water-flush-plan__oxypbml_  (36 minutes ago)
 - phase: 23:22:18 register: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv']
 - turns 48, calls {'read': 26, 'write': 19, 'run': 5}, first write at turn 1, reads since write 0
+- **FLAG** STALL: no new turn for 12 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 93 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 362 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 179 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 108 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 1308 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 6 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/MOP.md; 49 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv; 3 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json
 - recent errors:
 - last turns:
@@ -95,51 +118,51 @@
   - `23:20:15 [recon] CALLS bash: {"command": "cat >> /tmp/ple_work/notes.md <<'EOF'\n== C-101 / E-701 / 1910.1200 ==\nC-101: skid pads at each tie-in (MER-1 40x26, MER-2 32x22, L3-N/S/W 26x18, ROOF 22x16, YARD 60x34). Tanker standing YARD pad only.\nSV-2 softened water outlet: water `
   - `23:22:03 [recon] SAYS: ## Submittal specification (verbatim) From `task.md` (Tull Creek Data Hall PCW turnover package, `/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/`): > Produce `output/submission.zip` containing the seven files below. **The schema is a contr`
 
-### data-hall-mep-routing__len9dyl_  (33 minutes ago)
+### data-hall-mep-routing__len9dyl_  (40 minutes ago)
 - phase: 23:16:38 build: start, 91 min
-- turns 76, calls {'write': 50, 'read': 26, 'run': 8}, first write at turn 1, reads since write 0
-- outputs: 536 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 3 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 536 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 3 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json
+- turns 81, calls {'write': 52, 'read': 27, 'run': 10}, first write at turn 1, reads since write 0
+- outputs: 13270 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 16581 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 3 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 13270 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 16581 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 3 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json
 - recent errors:
 - last turns:
-  - `23:28:23 [build] CALLS bash: {"command": "cd /tmp/ple_work && cat > showbatch.py <<'EOF'\nimport sys, json, ocr\np=sys.argv[1]; keys=sys.argv[2].split(\",\")\nitems,reps=ocr.glyphs(p,None)\nfor r in reps:\n    if r[\"key\"] in keys:\n        print(\"==\",r[\"key\"],\"n=%d\"%r[\"n`
-  - `23:29:23 [build] CALLS bash: {"command": "cd /tmp/ple_work && timeout 110 python3 showbatch.py /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png C078,C051,C140,C029,C052,C099,C154,C017,C161,C041,C077,C127,C131 2>/dev/null"}`
-  - `23:30:33 [build] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"setmap\" ocr.py | head -3 && sed -n \"$(grep -n 'setmap' ocr.py | head -1 | cut -d: -f1),+12p\" ocr.py && cat ocr_labels.json"}`
-  - `23:30:39 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 ocr.py setmap C000=. C014=E C009=T C024=L C040=1 C041=1 C043=H C072=C C052=B C078=F C158=J C127=E C099=r C029=J C064=r C050=r C030=, C032=, C131=, C140=x C161=x C017=x 2>&1 | tail -2; python3 ocr.py text /app/f`
-  - `23:32:30 [build] CALLS bash: {"command": "cd /tmp/ple_work && cat > rd.py <<'EOF'\nimport sys, numpy as np, ocr\np=sys.argv[1]\nfor spec in sys.argv[2:]:\n    x0,y0,x1,y1=map(int,spec.split(\",\"))\n    lum,ox,oy=ocr.load_gray(p,(x0,y0,x1,y1))\n    m=lum<215\n    print(\"== box\"`
   - `23:32:48 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 rd.py /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png 495,120,800,172"}`
+  - `23:34:12 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 rd.py /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png 560,146,600,168 670,146,710,168 780,146,820,168"}`
+  - `23:34:30 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 rd.py /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png 568,149,581,162 678,149,691,162 788,149,801,162"}`
+  - `23:35:12 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport drawkit\np=\"/app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png\"\nw,h,rgb=drawkit.load(p)\nm=drawkit.mask(w,h,rgb,[\"111111\",\"1e2a3a\",\"4a4a4a\",\"8d949f\"],60,(100,140,15`
+  - `23:35:21 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 drawkit.py ascii /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png --box 0 0 1599 1099 --width 150"}`
+  - `23:39:33 [build] SAYS: The watchdog is right — I need deliverables on disk. Let me write the solution script skeleton now (machinery complete, take-off data provisional), then continue reading sheets and refine. || CALLS write_file: {"path": "/app/files/dc_model__hall_seed000_d00`
 
-### fire-test-validation-memo__kxdjrvx_  (33 minutes ago)
+### fire-test-validation-memo__kxdjrvx_  (40 minutes ago)
 - phase: 23:20:22 build: start, 87 min
-- turns 75, calls {'write': 44, 'read': 54, 'run': 8}, first write at turn 1, reads since write 1
+- turns 85, calls {'write': 48, 'read': 60, 'run': 10}, first write at turn 1, reads since write 0
 - outputs: none
 - recent errors:
   - `23:20:09 checks-first: 21 FAIL on the skeleton, lenient: []`
   - `23:20:20 checks-first: 21 FAIL on the skeleton, lenient: []`
 - last turns:
-  - `23:30:48 [build] SAYS: All source facts verified. Now I write the memo build script with the full memo content. || CALLS write_file: {"path": "/tmp/ple_work/build_memo.py", "content": "#!/usr/bin/env python3\n\"\"\"Build output/CFDME-2025-041_validation_memo.docx \u2014 validatio`
-  - `23:30:58 [build] CALLS bash: {"command": "cd /app/files && python3 /tmp/ple_work/build_memo.py && python3 /tmp/ple_work/checks.py 2>&1 | tail -35"}`
-  - `23:31:12 [build] SAYS: 20/21 pass. H5 needs one more phrase — let me see which needle is missing. || CALLS bash: {"command": "grep -n -A6 \"h5\\|H5\" /tmp/ple_work/checks.py | head -20; python3 - <<'EOF'\nimport re, docx\nd=docx.Document('/app/files/output/CFDME-2025-041_validati`
-  - `23:31:45 [build] SAYS: The check wants the "§1.2" token. I'll switch external clause citations to "§" notation (matching how the register and client refer to clauses). First, exact checklist item texts so my quotes are verbatim. || CALLS bash: {"command": "python3 - <<'EOF'\nimpo`
-  - `23:32:53 [build] SAYS: Checklist verbatim text captured. Now I update the build script: external clause citations switch to "§" notation and checklist quotes go verbatim. || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\np = \"build_memo.py\"\ns = open(p).read()\`
-  - `23:33:31 [build] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"section 3\\\\\\\\u20135\\|section 3\u20135\\|rev 2 section\\|rev 2 \\\\\\\\u00a7\" build_memo.py | head; echo ---; grep -n \"Validation Procedure section\\|Procedure rev 2 section\\|per section\\|judged again`
+  - `23:36:37 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\np = \"build_memo.py\"\ns = open(p).read()\ns = s.replace(r\"rev 2 section 3\\u20135\\u201d\", r\"rev 2 \\u00a73\\u2013\\u00a75\\u201d\")\nopen(p, \"w\").write(s)\nEOF\ngrep -n \"rev 2 section\\|rev 4`
+  - `23:37:15 [build] SAYS: All 21 checks pass. Now a full audit: re-open the docx, scan for placeholders, verify the S/D/E/u_val order and stamp, and check the register. || CALLS bash: {"command": "cd /app/files && python3 - <<'EOF'\nimport re, docx\nd = docx.Document('output/CFDME-2`
+  - `23:37:39 [build] SAYS: Audit clean. Now verify the register contents and read the PNG drawing dimensions to ground the identity claim. || CALLS bash: {"command": "cd /app/files && python3 - <<'EOF'\nimport csv\nrows = list(csv.DictReader(open('output/constraint_register.csv')))\n`
+  - `23:37:52 [build] CALLS bash: {"command": "cd /app/files && python3 - <<'EOF'\nimport csv\nrows = list(csv.DictReader(open('output/constraint_register.csv')))\nids = [r['req_id'] for r in rows]\nmissing = [i for i in [f\"H{i}\" for i in range(1,19)] + [\"S1\",\"S2\",\"S3\"] if i n`
+  - `23:38:16 [build] SAYS: The register is complete. Let me try reading the drawing's title-block text with narrower windows. || CALLS bash: {"command": "cd /tmp/ple_work && python3 pxdump.py /app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS_wall_assembly_section.png 95 16`
+  - `23:39:12 [build] CALLS bash: {"command": "cd /tmp/ple_work && python3 pxdump.py /app/files/Projects/CFDME-2025-041_Ocotillo_WUI/Geometry/OAS_wall_assembly_section.png 340 168 700 190 2>/dev/null"}`
 
-### fire-solve-convergence__bt6uzpm_  (33 minutes ago)
+### fire-solve-convergence__bt6uzpm_  (40 minutes ago)
 - phase: 23:15:44 build: start, 93 min
-- turns 51, calls {'write': 12, 'read': 51, 'other': 1, 'run': 12}, first write at turn 1, reads since write 18
+- turns 52, calls {'write': 12, 'read': 52, 'other': 1, 'run': 12}, first write at turn 1, reads since write 19
 - outputs: none
 - recent errors:
 - last turns:
-  - `23:25:19 [build] CALLS bash: {"command": "cat /filesystem/Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt"}`
   - `23:25:26 [build] SAYS: Fine grid = 11,196,000 cells in the study. The spec says attempt 3 ran on 11,214,862 — let me confirm from the attempt-3 log header, plus the log's plateau band and narrative: || CALLS bash: {"command": "sed -n '1,124p' /filesystem/Projects/CFDME-2025-041_O`
   - `23:25:34 [build] CALLS bash: {"command": "sed -n '124,175p' /filesystem/Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt; echo ....; sed -n '/ExecutionTime = 24060/,$p' /filesystem/Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_att`
   - `23:27:12 [build] SAYS: Mesh confirmed: 11,214,862 cells, non-orth 58.34°, skew 2.14, 64 cores. Let me check the tail of the narrative and the probe oscillation data, plus the Falk email and reference dictionary in full: || CALLS bash: {"command": "grep -n \"1150\\|115\\|recommend`
   - `23:29:49 [build] SAYS: All key facts verified. Let me view the log's autocorrelation note (line ~536) and confirm the standards' clause texts for citations: || CALLS bash: {"command": "sed -n '505,545p' /filesystem/Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009`
   - `23:32:13 [build] SAYS: The log confirms the operator's autocorrelation claim (≈1150 outer iterations ≈ "1.15 s") — internally inconsistent at deltaT 0.01 s/outer-iteration (that's 11.50 s). Let me extract probe-0 spans and the p band, then confirm std §4/QA clause wording: || CAL`
+  - `23:35:45 [build] SAYS: Standard §4 confirmed verbatim. Probe spans: T 1157.4–1259.1 K, Uz 4.49–6.24 m/s. Now let me confirm SOW/QA/Units/checklist clause wording, then finalize: || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport sys\nsys.path.insert(0, \"/t`
 
-### heat-rejection-life-cycle-cost__bqvw7d9_  (33 minutes ago)
+### heat-rejection-life-cycle-cost__bqvw7d9_  (40 minutes ago)
 - phase: 23:19:52 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
 - turns 50, calls {'read': 36, 'write': 11, 'run': 5}, first write at turn 1, reads since write 0
-- **FLAG** STALL: no new turn for 11 min
+- **FLAG** STALL: no new turn for 17 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 15265 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf; 4783 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_LAB.xlsx; 15265 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf; 8628 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 15265 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf; 49 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 15 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md; 4783 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx; 4783 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx
 - recent errors:
 - last turns:
