@@ -16,3 +16,9 @@
 15:06:44 register: done (2836 chars)
 15:06:44 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 15:06:45 checks-first: start, 12 min
+15:16:22 checks-first: done (78 chars)
+15:16:23 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+15:16:23 checks-first+1: same conversation, 4 min
+15:19:41 checks-first: 198 FAIL on the skeleton, lenient: []
+15:19:42 checks-first+1: done (879 chars)
+15:19:42 facts: start, 16 min
