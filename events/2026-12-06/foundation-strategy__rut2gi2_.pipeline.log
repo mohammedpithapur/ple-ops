@@ -38,3 +38,6 @@
 20:16:00 checks: 0 FAIL
 20:16:09 defects0: **PASS** — verification complete, checks.py: 60 PASS, 0 FAIL, no HARD requirement without a check. |  | ## What verification found and fixed |  | 1. **[HARD] Bearing capacity computed on the wrong stratum — all 36 foundations.** `build_foundation_geometry.py` passed `"Stratum I"` into `phi_c_gam()`, which only matched bare `"I"`/`"II"`, so every bearing capacity and every sliding frictio
 20:16:09 fix0: start, 27 min
+20:34:50 fix0: done (3421 chars)
+20:35:08 best: 0 defect(s) after round1, snapshot kept
+20:35:13 verify1: start, 10 min
