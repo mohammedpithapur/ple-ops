@@ -118,3 +118,6 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - 317de3d: PLE_REGFLOOD ON by default; uncited cap 0.20. 600b602: wrapped lines joined into sentences + clause-column CSVs (frame's 3 missing: platform width 18 in, tie intervals, guardrail height, all values on the next wrapped line). Round 4 running (~08:35Z).
 - Note: earlier "full2 R" figures for heat/mv/wind are rewards (reward.txt), not the corrino combined_score in metrics.json; compare rewards.
 - Disk 79% at 08:05Z (Kimi building); watch for > 90%.
+- 08:45Z ROUND 4 (600b602, sentences + clause-column CSVs), rewards vs full2: frame 0.303 -> 0.343 (matched 52/60, recall 0.87, UNREGISTERED HARD 0, register forfeits 31 -> 0 items, 0 wrong rows), foundation 0.128 -> 0.153 (precision 0.71), heat 0.179 -> 0.193, wind 0.075 -> 0.095 (precision 0.85, 6 wrong), mv/lv unchanged. Sum +0.100 over 9 tasks (+0.011 mean); no task lower.
+- Frame objective now blocked only by engineering hard fails F03 shoring capacity, F06 scaffold capacity, F07 platform width (frac_gated 0, O' 0.20). NEXT LEVER: hard-requirement engineering failures.
+- In-container reqscan finds 396-3545 candidates (all29 logs), same order as offline; one task "did not run" (find which).
