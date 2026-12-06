@@ -1,37 +1,38 @@
-# Live tasks — 2026-12-06T07:44Z
+# Live tasks — 2026-12-06T07:49Z
 
 8 task container(s) running. Finished since watcher start: foundation-strategy__xh4psmv_ @05:19, frame-extension-method__mmty5ud_ @05:19, emergency-spillway-check__kywzxsh_ @06:32, wind-diaphragm-shear__hz5hscw_ @07:29
 
 ### wind-diaphragm-shear__vlmp3gj_  (2 hours ago)
 - phase: 07:41:02 package:design_basis.md+1: done (530 chars)
-- turns 41, calls {'write': 13, 'read': 80, 'run': 7}, first write at turn 1, reads since write 9
+- turns 47, calls {'write': 14, 'read': 88, 'run': 7}, first write at turn 1, reads since write 8
 - **FLAG** long read streak earlier (32)
-- outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep; 5034 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx; 34191 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip; 24535 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx; 15 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md; 36647 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf
+- outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep; 5034 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx; 34191 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip; 24535 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx; 21483 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md; 139765 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf
 - recent errors:
 - last turns:
-  - `07:24:57 [package:diaphragm_plan.dxf] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && sed -n '1,180p' /tmp/ple_work/build_lateral_schedule.py && python3 - <<'PY'\nimport openpyxl\nw=openpyxl.load_workbook('output/lateral_sched`
-  - `07:29:07 [package:diaphragm_plan.dxf] CALLS write_file: {"path": "/tmp/ple_work/build_diaphragm_plan.py", "content": "import os, math, openpyxl, ezdxf\nfrom collections import defaultdict\nROOT='/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind'\nSRC=ROOT+'/t`
-  - `07:32:31 [package:calculations.pdf+1] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS read_file: {"path": "/tmp/ple_work/facts.json"} || CALLS bash: {"command": "ls -l /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output /tmp/ple_work | head `
-  - `07:32:59 [package:calculations.pdf+1] CALLS read_file: {"path": "/tmp/ple_work/lateral_summary.json"} || CALLS read_file: {"path": "/tmp/ple_work/build_lateral_schedule.py"} || CALLS bash: {"command": "grep -n -E '9\\.8|11\\.1|11\\.2|11\\.3|11\\.4|11\\.5|11\\.6|VE1|Verification E`
-  - `07:34:01 [package:calculations.pdf+1] CALLS bash: {"command": "sed -n '1,260p' /tmp/ple_work/criteria.txt; sed -n '1,180p' /tmp/ple_work/project_extracts.txt", "timeout_sec": 20}`
-  - `07:40:08 [package:design_basis.md+1] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS read_file: {"path": "/tmp/ple_work/facts.json"} || CALLS read_file: {"path": "/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md"}`
+  - `07:45:37 [write-now] SAYS: I’m completing the package from the established workbook and source extracts, starting with the missing narrative and then generating and independently reopening every archive member. Values that cannot be substantiated from the completed analysis will `
+  - `07:45:56 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && printf '%s\\n' '---OUTPUT---' && ls -l output && printf '%s\\n' '---SCRATCH---' && find /tmp/ple_work -maxdepth 1 -type f -printf '%f %s\\n' | sort && printf`
+  - `07:47:30 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && python3 - <<'PY'\nimport json,openpyxl,zipfile,os,ezdxf\nprint(open('/tmp/ple_work/lateral_summary.json').read())\nwb=openpyxl.load_workbook('output/lateral_`
+  - `07:48:03 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && python3 /tmp/ple_work/build_diaphragm_plan.py && python3 /tmp/ple_work/build_register.py && ls -lh output/diaphragm_plan.dxf output/constraint_register.xlsx"`
+  - `07:48:36 [write-now] CALLS bash: {"command": "sed -n '1,180p' /tmp/ple_work/plekit.py; cat /tmp/ple_work/superseded.json; cat /tmp/ple_work/doc_index.json | head -c 2500; printf '\\n---FILES---\\n'; find /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/proje`
+  - `07:49:20 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && pdftotext -layout project/00_admin/Spec_01_33_00_Submittal_Procedures.pdf - | sed -n '1,240p'; printf '\\n---AHJ---\\n'; pdftotext -layout project/00_admin/N`
 
 ### mv-conveyance-study__qjdusfu_  (2 hours ago)
 - phase: 07:31:01 package:conveyance_study_report.md: done (1212 chars)
-- turns 40, calls {'write': 12, 'read': 39, 'run': 2}, first write at turn 1, reads since write 2
+- turns 42, calls {'write': 13, 'read': 40, 'run': 2}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 40287 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 39030 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 48638 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
 - last turns:
-  - `07:32:16 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && mkdir -p output && if [ -f output/conveyance_study.xlsx ] && [ -f output/conveyance_study_report.md ]; then (cd output && zip -q -FS submission.zip conveyance_s`
-  - `07:33:19 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'PY'\nimport json,openpyxl,zipfile,os\np='/tmp/ple_work/candidates.json'; d=json.load(open(p)); print('CANDIDATES TYPE',type(d).__name__)\nif isinst`
   - `07:34:09 [write-now] CALLS bash: {"command": "python3 - <<'PY'\nimport json,pprint\nD=json.load(open('/tmp/ple_work/candidates.json')); print('N',len(D))\nfor d in D:\n print('\\n',d.keys()); print('ITEM',d.get('item_id'),d.get('type'))\n for k,v in d.items():\n  if isinstance(v,`
   - `07:40:58 [write-now] CALLS write_file: {"path": "/tmp/ple_work/build_workbook.py", "content": "import sys, runpy, math, zipfile, json\nfrom pathlib import Path\nimport openpyxl\nfrom openpyxl.styles import Font, PatternFill, Alignment\nfrom openpyxl.utils import get_column_letter`
   - `07:43:59 [write-now] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 /tmp/ple_work/build_workbook.py && python3 - <<'PY'\nimport openpyxl,zipfile,os,collections\np='output/conveyance_study.xlsx';w=openpyxl.load_workbook(p`
   - `07:44:20 [write-now] CALLS bash: {"command": "python3 - <<'PY'\nimport openpyxl\nw=openpyxl.load_workbook('/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx',data_only=False)\nfor r in w['Pulls'].iter_rows(values_only=True):print(r)\`
+  - `07:47:09 [write-now] CALLS bash: {"command": "python3 - <<'PY'\nimport json\nD=json.load(open('/tmp/ple_work/facts.json'))\nfor k,v in D['tables'].items():\n if any(x in k.lower() for x in ['labor','crew']):\n  print('\\nTABLE',k,type(v).__name__)\n  s=str(v)\n  for term in ['MH-`
+  - `07:48:49 [write-now] CALLS apply_patch: {"input": "*** Begin Patch\n*** Update File: /tmp/ple_work/build_conveyance_study_report.md.py\n@@\n rec_rows['C05']=alts[-4]\n+# Pulling-point manholes required to keep terminal-elbow SWBP below the approved\n+# 600 lb/ft. Coordinates are `
 
 ### heat-rejection-life-cycle-cost__8dphbob_  (2 hours ago)
 - phase: 07:36:24 package:design_basis.md+1: done (0 chars)
 - turns 44, calls {'read': 83, 'write': 14, 'run': 5}, first write at turn 1, reads since write 0
+- **FLAG** STALL: no new turn for 10 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 15267 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf; 8631 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 4784 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 49 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 15 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md
 - recent errors:
 - last turns:
@@ -44,16 +45,16 @@
 
 ### data-hall-mep-routing__ttwfdzn_  (2 hours ago)
 - phase: 07:32:40 build+1: done (0 chars)
-- turns 53, calls {'write': 23, 'read': 36, 'run': 21}, first write at turn 1, reads since write 0
-- outputs: 15122 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 29673 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 5130 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 963498 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc; 15122 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 29673 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 5130 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 963498 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/model.ifc
+- turns 59, calls {'write': 30, 'read': 38, 'run': 22}, first write at turn 1, reads since write 1
+- outputs: 15213 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 29719 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 5130 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 699245 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc; 15213 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 29719 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 5130 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 699245 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/model.ifc
 - recent errors:
 - last turns:
-  - `07:39:20 [write-now] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS read_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py"} || CALLS bash: {"command": "ls -la output /tmp/ple_work && python3 -m json.tool output/reconciliation.js`
-  - `07:41:02 [write-now] CALLS read_file: {"path": "/tmp/ple_work/pipeline.log"} || CALLS bash: {"command": "tail -n 100 /tmp/ple_work/transcript.log; python3 - <<'PY'\nimport ifcopenshell\nf=ifcopenshell.open('output/model.ifc')\nprint(f.schema,len(list(f)))\nfor e in list(f)[:5]: p`
-  - `07:41:33 [write-now] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && rm -rf /tmp/ple_work/finalrun && mkdir -p /tmp/ple_work/finalrun && TIMEFORMAT='ELAPSED=%R'; time python3 output/solution.py /tmp/ple_work/finalrun/model.ifc", "timeout_sec": 3`
-  - `07:42:32 [write-now] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "    return f.createIfcShapeRepresentation(ctx,\"Body\",\"SweptSolid\",[solid])\n\ndef rep_circle(r,depth):", "new_text": "    shape=f.createIfcSha`
-  - `07:43:31 [write-now] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "    return f.createIfcShapeRepresentation(ctx,\"Body\",\"SweptSolid\",[solid])\n\ndef product(cls,key,name,objtype,rep,place,container=storey,pre=`
-  - `07:44:12 [write-now] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && rm -rf /tmp/ple_work/finalrun && mkdir -p /tmp/ple_work/finalrun && TIMEFORMAT='ELAPSED=%R'; time python3 output/solution.py /tmp/ple_work/finalrun/model.ifc", "timeout_sec": 3`
+  - `07:44:29 [write-now] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "f.createIfcRelContainedInSpatialStructure(gid(\"space-contain\"),None,None,None,[space],storey)", "new_text": "f.createIfcRelAggregates(gid(\"spac`
+  - `07:44:37 [write-now] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && rm -rf /tmp/ple_work/finalrun && mkdir -p /tmp/ple_work/finalrun && TIMEFORMAT='ELAPSED=%R'; time python3 output/solution.py /tmp/ple_work/finalrun/model.ifc", "timeout_sec": 3`
+  - `07:45:46 [write-now] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && head -n 12 /tmp/ple_work/finalrun/model.ifc && python3 output/solution.py output/model.ifc && cp output/model.ifc /tmp/ple_work/run1.ifc && sleep 1 && python3 output/solution.p`
+  - `07:48:24 [write-now] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "f = ifcopenshell.file(schema=\"IFC4\")", "new_text": "f = ifcopenshell.file(schema=\"IFC4\")\n# Fixed header timestamp makes repeated headless bui`
+  - `07:48:36 [write-now] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && rm -f output/model.ifc && TIMEFORMAT='ELAPSED=%R'; time python3 output/solution.py && cp output/model.ifc /tmp/ple_work/run1.ifc && sleep 1 && python3 output/solution.py /tmp/p`
+  - `07:49:32 [write-now] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && python3 - <<'PY'\nimport ifcopenshell, ifcopenshell.geom, numpy as np\nf=ifcopenshell.open('output/model.ifc'); s=ifcopenshell.geom.settings()\nfor e in [f.by_type('IfcFurnitur`
 
 ### lv-cable-sizing__kuyloht_  (2 hours ago)
 - phase: 07:32:34 package:design_basis.md+1: done (549 chars)
@@ -85,30 +86,30 @@
 
 ### foundation-strategy__t6wt6ak_  (2 hours ago)
 - phase: 07:28:55 facts: start, 25 min
-- turns 416, calls {'read': 286, 'write': 106, 'run': 68}, first write at turn 3, reads since write 1
+- turns 431, calls {'read': 289, 'write': 117, 'run': 69}, first write at turn 3, reads since write 1
 - **FLAG** long read streak earlier (34)
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 9181 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 4784 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 3 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 13608 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 32 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 3 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 15 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
   - `07:25:01 checks-first: 24 FAIL on the skeleton, lenient: ['H21b', 'H19']`
 - last turns:
-  - `07:43:49 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 solve2.py 2>&1 | head -80"}`
-  - `07:43:53 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && sed -n '88,100p' solve.py"}`
-  - `07:44:01 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 -c \"\nimport csv\nlines = [ln for ln in open('/filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_base_reactions.csv') if not ln.lstrip().startswith('#')]\nr = list(csv.Di`
-  - `07:44:07 [facts] SAYS: CSV lines are quote-wrapped. Fixing the comment filter. || CALLS edit_file: {"path": "/tmp/ple_work/build/solve.py", "old_text": "    lines = [ln for ln in f if not ln.lstrip().startswith(\"#\")]\n    for row in csv.DictReader(lines):", "new_text": "    lin`
-  - `07:44:11 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 solve2.py 2>&1 | head -80"}`
-  - `07:44:18 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 -c \"\nimport csv\nlines = [ln for ln in open('/filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_base_reactions.csv') if not ln.lstrip().lstrip('\\\"').startswith('#')]\n`
+  - `07:47:36 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 solve2.py 2>&1 | head -120"}`
+  - `07:48:02 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 solve2.py 2>&1 | sed -n '4,20p' && grep -n \"days\\|dewater\\|def solve_spread\\|def cost_spread\\|print(CR-P\" solve2.py | head -40"}`
+  - `07:48:04 [facts] CALLS read_file: {"path": "/tmp/ple_work/build/solve2.py"}`
+  - `07:48:22 [facts] SAYS: Let me write a detailed diagnostic script to verify every check for the chosen solutions. || CALLS write_file: {"path": "/tmp/ple_work/build/diag.py", "content": "#!/usr/bin/env python3\n\"\"\"Diagnostics: print full check results for chosen spread solution`
+  - `07:48:24 [facts] CALLS bash: {"command": "cd /tmp/ple_work/build && python3 diag.py 2>&1 | tail -75"}`
+  - `07:48:40 [facts] SAYS: Several serious bugs: bearing ratios >1.0, absurd thicknesses (201 in), rho=0, nonsense spacing. Let me read solve.py to find the issues. || CALLS read_file: {"path": "/tmp/ple_work/build/solve.py"}`
 
 ### frame-extension-method__zrvi8av_  (2 hours ago)
 - phase: 07:13:08 package:method_note.md: start, 117 min
-- turns 385, calls {'read': 250, 'write': 155, 'run': 52}, first write at turn 9, reads since write 1
+- turns 416, calls {'read': 264, 'write': 161, 'run': 63}, first write at turn 9, reads since write 6
 - **FLAG** long read streak earlier (40)
-- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2508 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 20696 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 13420 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 4069 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 62155 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 51 /filesystem/field_eng__constructability_4d__blind/output/_build_report.txt; 5456 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1822 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
+- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2508 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 22123 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 13420 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 4069 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 62145 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 51 /filesystem/field_eng__constructability_4d__blind/output/_build_report.txt; 5456 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1824 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
   - `06:22:28 checks-first: 189 FAIL on the skeleton, lenient: []`
 - last turns:
-  - `07:43:04 [package:method_note.md] CALLS write_file: {"path": "/tmp/ple_work/verify_sequence.py", "content": "#!/usr/bin/env python3\n\"\"\"Independent re-simulation of the declared programme, mimicking the verifier:\n- issued durations kept, finish = start + duration\n- issued pr`
-  - `07:43:26 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && timeout 60 python3 /tmp/ple_work/verify_sequence.py"}`
-  - `07:43:35 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && head -8 programme/activity_list.csv && cut -d, -f1 programme/activity_list.csv | head -8 && cut -d, -f1 programme/activity_list.csv | grep -c '\\.'"}`
-  - `07:43:56 [package:method_note.md] SAYS: Issued `activity_id` includes the activity suffix (e.g. `L2-Z-A-N.COL`). Fixing: || CALLS edit_file: {"path": "/tmp/ple_work/build_sequence.py", "old_text": "    for t, a0, a1 in win:\n        rows.append((zid, z['zone'], z['level'], t,", "`
-  - `07:44:03 [package:method_note.md] CALLS edit_file: {"path": "/tmp/ple_work/build_sequence.py", "old_text": "    for (zid, zone, level, t, pred, dur, s0, f0, crew, ch, _) in all_rows:\n        vol = workspace_volume(zid, t, int(s0), int(f0))", "new_text": "    for (aid, zone, leve`
-  - `07:44:18 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && grep -n -A 12 \"write construction_sequence\" /tmp/ple_work/build_sequence.py | head -20"}`
+  - `07:48:34 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && timeout 120 python3 /tmp/ple_work/build_sequence.py && timeout 60 python3 /tmp/ple_work/verify_sequence.py"}`
+  - `07:48:48 [package:method_note.md] SAYS: Builder still misses day-17 overload — greedy commit can't foresee later commitments? No, it checks current state... Let me instrument: find which zone-lifts contribute to day-17 yard load per verify's model: || CALLS bash: {"command": "cd `
+  - `07:48:58 [package:method_note.md] SAYS: Per-verify model day 17 = 2411.6 (fine), but builder's own arrays say 4053.725 — the builder double-counts somewhere. Let me review the full can_commit/commit: || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind`
+  - `07:49:03 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && sed -n '230,300p' /tmp/ple_work/build_sequence.py"}`
+  - `07:49:06 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && sed -n '150,230p' /tmp/ple_work/build_sequence.py"}`
+  - `07:49:31 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && grep -n \"violation\\|shore\\b\\|resh\\b\" /tmp/ple_work/build_sequence.py | sed -n '1,40p'"}`
