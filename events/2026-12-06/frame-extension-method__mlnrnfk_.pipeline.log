@@ -57,3 +57,6 @@
 16:57:31 fix1: done (2210 chars)
 16:57:35 verification: not passed
 16:57:35 register-complete: start, 10 min
+17:05:49 register-complete: done (2390 chars)
+17:05:55 gate: ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 13 of 42 rows break the one-requirement-per-row rule or lack a source (31%; graders score register precision): row 20: lists several values (one requirement per row); row 22: lists several values (one requirement per row); row 24: lists several values (one requirement per row); row 25: lists 
+17:05:55 gate-fix: start, 26 min
