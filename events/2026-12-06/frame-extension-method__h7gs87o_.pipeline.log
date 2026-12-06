@@ -56,3 +56,12 @@
 20:52:00 defects0: I built `/tmp/ple_work/checks.py` from scratch (no prior version existed on disk) and ran it: **1945 PASS, 7 FAIL**. Two defect families remain, both HARD. |  | **1. [HARD] Shoring design load ignores the +15 psf protective deck in the six occupied L2 zone-lifts — 2 % tolerance breach and a latent over-capacity.** | `L2-Z-A-N`, `L2-Z-A-S`, `L2-Z-B-N`, `L2-Z-B-S`, `L2-Z-C-N`, `L2-Z-C-S` (
 20:52:00 fix0: hard-first, 9 lower-priority defect(s) deferred
 20:52:01 fix0: start, 13 min
+21:03:26 fix0: done (2805 chars)
+21:03:35 rollback: round1 left 3 defect(s), best was 1; restored
+21:03:35 verify1: skipped, 2 failing check(s) to fix first
+21:03:36 checks: 2 FAIL
+21:03:43 defects1: [HARD] checks.py: FAIL H22-ZONE one zone-lift at a time in each zone (found 27 vs 0) (TWP-09 7.2) | [HARD] checks.py: FAILED IDS: ['H15-POST L2-Z-A-N', 'H15-POST L2-Z-A-S', 'H15-POST L2-Z-B-N', 'H15-POST L2-Z-B-S', 'H15-POST L2-Z-C-N', 'H15-POST L2-Z-C-S', 'H22-ZONE'] | [CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 6 of 34 rows break t
+21:03:44 verify1: no progress on 4 objective failure(s), stopping
+21:03:49 rollback: verify left 3 defect(s), best was 1; restored
+21:03:49 verification: not passed
+21:03:50 register-complete: start, 10 min

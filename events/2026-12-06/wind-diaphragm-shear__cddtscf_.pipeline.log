@@ -51,3 +51,6 @@
 20:59:27 write-now+1: done (2049 chars)
 20:59:41 best: 13 defect(s) after round0, snapshot kept
 20:59:42 verify0: start, 8 min
+21:06:32 verify0: done (3673 chars)
+21:06:33 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
+21:06:34 verify0+1: same conversation, 4 min

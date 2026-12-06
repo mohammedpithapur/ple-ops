@@ -54,3 +54,8 @@
 21:01:20 verify0: done (1638 chars)
 21:01:24 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 21:01:26 verify0+1: same conversation, 4 min
+21:06:05 verify0+1: done (1638 chars)
+21:06:08 checks: no checks.py
+21:06:17 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | 1. [MISSING] `output/submission.zip` does not contain the required per-plant members: it holds only `CT_CALC_P.xlsx`, `CT_SCHEDULE_P.dxf`, `constraint_register.csv`, `design_basis.md` (single generic placeholders) — no `CT_SCHEDULE_CUP.dxf` / `CT_CALC_CUP.xlsx` 
+21:06:18 fix0: hard-first, 6 lower-priority defect(s) deferred
+21:06:19 fix0: start, 5 min

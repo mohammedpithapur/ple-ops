@@ -46,3 +46,8 @@
 20:46:48 fix0: start, 16 min
 21:00:16 fix0: done (3618 chars)
 21:01:32 best: 1 defect(s) after round1, snapshot kept
+21:02:35 verify1: skipped, 1 failing check(s) to fix first
+21:03:17 checks: 1 FAIL
+21:03:24 defects1: [HARD] checks.py: FAIL R63: 1 value(s) == 1; violations: ['B1_all_ok design fact=0'] | [CHECK] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['Register!C43']
+21:03:24 fix1: hard-first, 1 lower-priority defect(s) deferred
+21:03:25 fix1: start, 6 min
