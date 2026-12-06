@@ -11,3 +11,5 @@
 23:22:13 skeleton: []
 23:22:18 register: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv']
 23:31:35 reqscan: REQSCAN 600 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+23:40:58 regflood scan: REQSCAN 2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+23:40:59 register: start, 10 min
