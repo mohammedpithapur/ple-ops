@@ -1,0 +1,6 @@
+      1 EnvironmentStartTimeoutError │     5 │
+      3 RuntimeError('Event loop is closed')
+      3 RuntimeError: Event loop is closed
+ 23:57:46 up  5:30,  0 user,  load average: 11.95, 16.52, 24.07
+/dev/root       495G  411G   85G  83% /
+envs 15
