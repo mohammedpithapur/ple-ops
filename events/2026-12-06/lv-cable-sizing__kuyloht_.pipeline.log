@@ -11,3 +11,6 @@
 06:08:50 register: ['/filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx']
 06:09:27 reqscan: REQSCAN 600 candidates kept of 656 found in 31 documents; 4 flagged superseded
 06:09:27 register: start, 21 min
+06:29:30 register: done (430 chars)
+06:29:31 register: incomplete (the register file(s) /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+06:29:31 register+1: same conversation, 4 min

@@ -14,3 +14,6 @@
 06:16:42 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
 06:24:01 reqscan: REQSCAN 600 candidates kept of 8089 found in 42 documents; 5 flagged superseded
 06:24:02 register: start, 10 min
+06:32:00 register: done (281 chars)
+06:32:01 register: incomplete (the register file(s) /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
+06:32:02 register+1: same conversation, 4 min
