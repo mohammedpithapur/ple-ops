@@ -1,0 +1,9 @@
+2026-12-06T06:27:36Z flood re-grade done
+2026-12-06T06:29:45Z flood splice done: 0 registers flooded
+2026-12-06T06:29:45Z flood re-grade done
+day2: 1 windows (created Sun Dec  6 05:32:09 2026)
+flood: 1 windows (created Sun Dec  6 06:33:26 2026)
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+  missing  backfeed-energization-reply
+  missing  lv-cable-sizing
+the server would refuse these artifacts when you submit: fix the REFUSED lines above
