@@ -1,0 +1,11 @@
+# PLE paper (arXiv 2610.30537v2, read in full Dec 6) — facts that change our plan
+- 85 tasks: 44 expert-authored (rubric, judged by Opus 5.5, ~21 items, load-bearing numbers weight 10, 1.1 deliverables, 77.6% .docx memos/reports), 41 co-authored (eq. 1, ~30 constraints, 4.9 deliverables, CAD/BIM). Public dev = 29 tasks; hidden = 56.
+- Opus 5.5 by harness: CC 50.6 ($17.18), OpenHands 49.9 ($14.82), Codex 49.3 ($35.15), Hermes 48.6, Antigravity 48.4, OpenCode 47.4 ($12.53), Pi 47.3 ($13.33). Spread across harnesses for a fixed model 0.7-12.1, median 3.0. Model spread 50 points.
+- Opus CC by discipline: electrical 50.7, civil 69.9, mechanical 40.5, structural 46.6; expert 53.1, co-authored 48.0. Hidden mix: mech 23, elec 18, civil 9, struct 6 -> mechanical (hardest) is 41% of Stage 2.
+- Zero-score runs of Opus (of 255): OpenHands 6, Antigravity 7, Hermes 8, CC 11, OpenCode 12, Codex 15, Pi 16. Robustness differs between harnesses.
+- Opus on co-authored: 91% of constraints met per item, only 41.3% of items fully hard-compliant -> main loss.
+- Tokens/time (Opus CC): co-authored 39.3M tok / 97 min, expert 15.6M / 31 min; budget 6 h never the limit for Opus.
+- Variance: set-level SD 0.3-1.8 pts; per task-harness cell mean range 15.4 pts over 3 runs; 105/595 cells span >= 30 pts. => our 3-task A/B arms cannot resolve a few points; evaluate on many tasks.
+- Proxy pins each model's highest reasoning effort.
+- Cheap frontier points: GPT 6 Astra 48.3 at $9.15; Gemini 4 Argon 43.2 at $8.21; Gemini 3.8 Flash 28.2 at $2.55 (CC), 26.4 (Antigravity).
+- Zero runs overall (all pairs): 25.3% no gradable deliverable, 4.3% budget/agent error, 70.4% files scored 0 (incl. all-or-nothing site-design / MEP gates).
