@@ -9,3 +9,7 @@
 06:18:50 build: done (5459 chars)
 06:18:56 best: 0 defect(s) after round0, snapshot kept
 06:18:57 verify0: start, 89 min
+06:27:15 verify0: done (4 chars)
+06:27:17 checks: 0 FAIL
+06:27:18 defects0: PASS
+06:27:20 verification: PASS

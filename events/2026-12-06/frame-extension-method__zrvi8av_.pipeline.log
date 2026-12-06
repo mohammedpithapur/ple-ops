@@ -14,3 +14,5 @@
 06:09:13 register: done (1539 chars)
 06:09:15 checks-first: start, 14 min
 06:21:27 checks-first: done (2360 chars)
+06:22:28 checks-first: 189 FAIL on the skeleton, lenient: []
+06:22:29 facts: start, 41 min

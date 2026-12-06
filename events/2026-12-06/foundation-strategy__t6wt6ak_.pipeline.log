@@ -5,3 +5,10 @@
 05:34:31 skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx (sheets)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.m
 05:34:33 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
 05:34:33 recon: start, 53 min
+06:25:29 recon: done (4186 chars)
+06:25:30 recon: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+06:25:30 recon+1: same conversation, 4 min
+06:26:20 recon+1: done (23012 chars)
+06:26:20 deliverables: ['/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip']
+06:26:21 skeleton: []
+06:26:22 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
