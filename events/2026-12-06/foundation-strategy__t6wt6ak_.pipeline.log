@@ -55,3 +55,5 @@
 09:42:27 checks: 17 FAIL
 09:42:31 defects0: # Final Summary — Defect List (no file calls possible at cutoff) |  | ## State of work | The solver `/tmp/ple_work/build/solve.py` is now essentially functional: it parses the base-reactions CSV (robust header detection), computes strata by linear interpolation between borings, bearing capacity via EM 1110-1-1905 Meyerhof / FS, settlement by 2:1 strain integration (Es units fixed: ksf), 
 09:42:31 fix0: start, 34 min
+10:14:23 fix0: done (5430 chars)
+10:14:30 verify1: start, 10 min
