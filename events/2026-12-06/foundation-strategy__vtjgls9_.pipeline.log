@@ -77,3 +77,6 @@
 11:15:04 fix1: done (3121 chars)
 11:15:12 verification: not passed
 11:15:12 register-complete: start, 10 min
+11:23:23 register-complete: done (2065 chars)
+11:23:34 gate: ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 26 of 81 rows break the one-requirement-per-row rule or lack a source (32%; graders score register precision): row 2: cites several clauses (one requirement per row); row 3: cites several clauses (one requirement per row); row 4: cites several clauses (one requirement per row); row 5: ci
+11:23:34 gate-fix: start, 15 min
