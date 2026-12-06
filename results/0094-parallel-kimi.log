@@ -1,0 +1,3 @@
+3:bash ~/chain_missing.sh &
+10:uv run python eval/run.py ~/ple-dev-kimi --env-file ~/secrets/local.env --trials 4 --out $F \
+15:wait
