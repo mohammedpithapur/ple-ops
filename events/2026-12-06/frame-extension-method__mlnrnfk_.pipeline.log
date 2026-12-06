@@ -54,3 +54,6 @@
 16:50:48 defects1: [HARD] checks.py: FAIL mil L2-Z-A-N | [HARD] checks.py: FAIL mil L2-Z-A-S | [HARD] checks.py: FAIL mil L2-Z-B-N | [HARD] checks.py: FAIL mil L2-Z-B-S | [HARD] checks.py: FAIL mil L2-Z-C-N | [HARD] checks.py: FAIL mil L2-Z-C-S | [HARD] checks.py: FAIL mil L2-Z-D-N | [HARD] checks.py: FAIL mil L2-Z-D-S | [HARD] checks.py: FAIL mil L2-Z-E-N | [HARD] checks.py: FAIL mil L2-Z-E-S | [HARD] che
 16:50:48 fix1: hard-first, 43 lower-priority defect(s) deferred
 16:50:48 fix1: start, 8 min
+16:57:31 fix1: done (2210 chars)
+16:57:35 verification: not passed
+16:57:35 register-complete: start, 10 min
