@@ -27,3 +27,8 @@
 15:35:28 checks-first+1: same conversation, 4 min
 15:39:16 checks-first+1: done (1265 chars)
 15:39:16 facts: start, 11 min
+15:47:55 facts: done (3898 chars)
+15:47:56 facts: incomplete (/tmp/ple_work/facts.json), resuming
+15:47:56 facts+1: same conversation, 4 min
+15:49:44 facts+1: done (1998 chars)
+15:49:44 package:lateral_schedule.xlsx: start, 25 min
