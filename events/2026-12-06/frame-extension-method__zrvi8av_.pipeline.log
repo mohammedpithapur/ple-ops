@@ -16,3 +16,5 @@
 06:21:27 checks-first: done (2360 chars)
 06:22:28 checks-first: 189 FAIL on the skeleton, lenient: []
 06:22:29 facts: start, 41 min
+06:56:12 facts: done (2490 chars)
+06:56:13 package:construction_sequence.csv: start, 13 min
