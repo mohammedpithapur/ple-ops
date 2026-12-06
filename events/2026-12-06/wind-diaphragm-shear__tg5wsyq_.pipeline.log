@@ -2,3 +2,8 @@
 17:33:46 tools: reqscan.py installed
 17:33:47 tools: regflood.py installed
 17:33:50 tools: drawkit installed
+17:33:50 skeleton: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (template)', '/filesystem/final_batch4__structural_task5_win
+17:33:51 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+17:34:27 regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+17:34:27 requirements brief: 61 lines
+17:34:28 understand: start, 44 min
