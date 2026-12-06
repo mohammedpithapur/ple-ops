@@ -21,3 +21,6 @@
 12:27:35 register+1: same conversation, 4 min
 12:31:53 register+1: done (94 chars)
 12:31:53 checks-first: start, 12 min
+12:41:40 checks-first: done (2933 chars)
+12:41:41 checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+12:41:41 checks-first+1: same conversation, 4 min

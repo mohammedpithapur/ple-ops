@@ -16,3 +16,9 @@
 12:25:57 reqscan: REQSCAN 600 candidates kept of 7129 found in 48 documents; 7 flagged superseded
 12:31:25 regflood scan: REQSCAN 3000 candidates kept of 7129 found in 48 documents; 7 flagged superseded
 12:31:25 register: start, 8 min
+12:38:25 register: done (1547 chars)
+12:38:25 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+12:38:26 register: incomplete (600 of 600 candidates in /tmp/ple_work/candidates.json have no decision in /tmp/ple_work/decisions.json yet (e.g. C0001 C0002 C0003 C0004 C0005 C0006 C0007 C0008 C0009 C0010 C0011 C0012 C0013 C0014 C0), resuming
+12:38:26 register+1: same conversation, 4 min
+12:42:28 register+1: done (1408 chars)
+12:42:29 checks-first: start, 12 min
