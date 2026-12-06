@@ -14,3 +14,6 @@
 00:41:34 register: ['/filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx']
 00:42:12 reqscan: REQSCAN 600 candidates kept of 656 found in 31 documents; 4 flagged superseded
 00:42:12 register: start, 19 min
+00:55:07 register: done (2490 chars)
+00:55:07 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+00:55:14 checks-first: start, 12 min
