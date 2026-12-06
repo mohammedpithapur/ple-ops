@@ -1,0 +1,70 @@
+## heat-rejection full2
+   combined_score = 0.098342
+## heat-rejection flood2-graded
+   combined_score = 0.098342
+## mv-conveyance full2
+   combined_score = 0.017252859662383473
+   mean_p = 0.28158
+   objective_raw = 0.0
+   objective_calibrated = 0.0
+   mean_objective = 0.0
+   register_recall_hard = 0.07692307692307693
+   register_wrong_rows = 0
+   register_wrong_row_kinds = ['(n=0)']
+   register_rows_filed = 24
+   per_item.C01.score = 0.006378
+   per_item.C02.score = 0.0125
+   per_item.C04.score = 0.009877
+   per_item.C05.score = 0.032
+   per_item.C06.score = 0.02551
+## mv-conveyance flood2-graded
+   combined_score = 0.017252859662383473
+   mean_p = 0.28158
+   objective_raw = 0.0
+   objective_calibrated = 0.0
+   mean_objective = 0.0
+   register_recall_hard = 0.15384615384615385
+   register_wrong_rows = 0
+   register_wrong_row_kinds = ['(n=0)']
+   register_rows_filed = 34
+   per_item.C01.score = 0.006378
+   per_item.C02.score = 0.0125
+   per_item.C04.score = 0.009877
+   per_item.C05.score = 0.032
+   per_item.C06.score = 0.02551
+## wind-diaphragm full2
+   combined_score = 0.013977072310405644
+   register.wrong_rows = 0
+   register.recall_hard = 0.45454545454545453
+   register.recall_all = 0.5
+   register.precision = 1.0
+   register.precision_floor = 0.6
+   objective_raw = 0.0
+   objective_paid = 0.0
+   mean_p = 0.1865079365079365
+   mean_objective = 0.0
+   scenarios.W02.unregistered = ['G2_PARAPET_HEIGHT', 'F2_CHORD_CAPACITY', 'D2_KZT', '(n=5)']
+   scenarios.W03.unregistered = ['G2_PARAPET_HEIGHT', 'F2_CHORD_CAPACITY', 'D2_KZT', '(n=5)']
+   scenarios.W05.unregistered = ['G2_PARAPET_HEIGHT', 'F2_CHORD_CAPACITY', 'D2_KZT', '(n=5)']
+   scenarios.W06.unregistered = ['G2_PARAPET_HEIGHT', 'F2_CHORD_CAPACITY', 'D2_KZT', '(n=5)']
+   scenarios.W08.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W10.unregistered = ['G2_PARAPET_HEIGHT', 'F2_CHORD_CAPACITY', 'D2_KZT', '(n=5)']
+   scenarios.W11.unregistered = ['G2_PARAPET_HEIGHT', 'F2_CHORD_CAPACITY', 'D2_KZT', '(n=5)']
+## wind-diaphragm flood2-graded
+   combined_score = 0.017857142857142856
+   register.wrong_rows = 11
+   register.recall_hard = 0.5757575757575758
+   register.recall_all = 0.5769230769230769
+   register.precision = 0.7317073170731707
+   register.precision_floor = 0.6
+   objective_raw = 0.0
+   objective_paid = 0.0
+   mean_p = 0.2103174603174603
+   mean_objective = 0.0
+   scenarios.W02.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W03.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W05.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W06.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W08.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W10.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
+   scenarios.W11.unregistered = ['G2_PARAPET_HEIGHT', 'D2_KZT', 'D3_KE', '(n=4)']
