@@ -1,0 +1,8 @@
+eor-review-corrections             R=0.075 judge=nvidia/nemotron-3-ultra-550b-a55b calls=2 {'mean_p': 0.186, 'mean_p_squared': 0.037, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.294, 'register_recall_all': 0.3}
+fill-compaction-acceptance         R=0.093 judge=nvidia/nemotron-3-ultra-550b-a55b calls=None {}
+fire-test-validation-memo          R=0.332 judge=nvidia/nemotron-3-ultra-550b-a55b calls=None {}
+foundation-strategy                R=0.106 judge=nvidia/nemotron-3-ultra-550b-a55b calls=1 {'mean_p': 0.266, 'mean_p_squared': 0.071, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.455, 'register_recall_all': 0.531}
+frame-extension-method             R=0.333 judge=claude-opus-5-5 calls=0 {'mean_p': 0.862, 'frac_gated': 0, 'F25_register_recall': 0.0, 'O_prime': 0.293, 'n_expected': 60, 'n_matched': 13, 'recall': 0.217, 'recall_floor': 0.55, 'recall_floor_met': False, 'unregistered_hard': 'len11'}
+landscape-sheet-revision           R=0.234 judge=nvidia/nemotron-3-ultra-550b-a55b calls=None {}
+lv-cable-sizing                    R=0.091 judge=nvidia/nemotron-3-ultra-550b-a55b calls=1 {'mean_p': 0.229, 'mean_p_squared': 0.053, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.52, 'register_recall_all': 0.371}
+shoring-design-verification        R=0.246 judge=nvidia/nemotron-3-ultra-550b-a55b calls=None {}
