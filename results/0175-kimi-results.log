@@ -1,0 +1,10 @@
+frame-extension-method             nemotron(full2)=0.303 kimi=0.316
+foundation-strategy                nemotron(full2)=0.128 kimi=None
+wind-diaphragm-shear               nemotron(full2)=0.075 kimi=0.13
+heat-rejection-life-cycle-cost     nemotron(full2)=0.179 kimi=0.0
+mv-conveyance-study                nemotron(full2)=0.109 kimi=0.16
+lv-cable-sizing                    nemotron(full2)=0.046 kimi=0.0
+data-hall-mep-routing              nemotron(full2)=0.0 kimi=0.0
+fire-test-validation-memo          nemotron(full2)=0.394 kimi=None
+emergency-spillway-check           nemotron(full2)=0.514 kimi=None
+mean over 6 tasks: nemotron 0.119 kimi 0.101
