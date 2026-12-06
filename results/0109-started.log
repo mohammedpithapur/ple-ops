@@ -1,0 +1,8 @@
+env-main containers:
+foundation-strategy  Up 44 minutes
+frame-extension-method  Up 44 minutes
+image builds running: 9
+itness-test-package (evaluator: EnvironmentStartTimeoutError), fire-solve-convergence (evaluator: EnvironmentStartTimeoutError), les-mesh-resolution (evaluator: EnvironmentStartTimeoutError), emergenc
+attempt 3: 8 task(s), 8 at a time; Harbor writes /home/ple/ple/runs/all29/attempt3/harbor.log (tail -f it to follow)
+/dev/root       247G  244G  3.6G  99% /
+ 05:09:37 up 1 day,  1:11,  0 user,  load average: 23.31, 27.07, 26.22
