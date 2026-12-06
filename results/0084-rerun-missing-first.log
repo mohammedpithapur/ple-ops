@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -u
+bash ~/chain_missing.sh
+log() { echo "$(date -u +%FT%TZ) $*" >> ~/plan.log; }
+while tmux has-session -t chain2 2>/dev/null; do sleep 60; done
