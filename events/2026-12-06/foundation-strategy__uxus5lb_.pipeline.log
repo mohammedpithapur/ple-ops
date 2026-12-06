@@ -58,3 +58,6 @@
 14:08:15 write-now: done (120 chars)
 14:08:17 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/dc_structural__foundation_s), resuming
 14:08:17 write-now+1: same conversation, 4 min
+14:12:58 write-now+1: done (120 chars)
+14:13:03 best: 34 defect(s) after round0, snapshot kept
+14:13:04 verify0: start, 8 min
