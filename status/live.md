@@ -1,29 +1,36 @@
-# Live tasks — 2026-12-06T05:35Z
+# Live tasks — 2026-12-06T05:40Z
 
-2 task container(s) running. Finished since watcher start: foundation-strategy__xh4psmv_ @05:19, frame-extension-method__mmty5ud_ @05:19
+3 task container(s) running. Finished since watcher start: foundation-strategy__xh4psmv_ @05:19, frame-extension-method__mmty5ud_ @05:19
 
-### foundation-strategy__t6wt6ak_  (About a minute ago)
+### frame-extension-method__raofvpe_  (10 seconds ago)
+- phase: ?
+- turns 0, calls {}, first write at turn None, reads since write 0
+- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep
+- recent errors:
+- last turns:
+
+### foundation-strategy__t6wt6ak_  (6 minutes ago)
 - phase: 05:34:33 recon: start, 53 min
-- turns 6, calls {'read': 7, 'write': 3}, first write at turn 3, reads since write 0
+- turns 45, calls {'read': 43, 'write': 9, 'run': 5}, first write at turn 3, reads since write 0
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 5647 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 4784 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 3 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 10062 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 32 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 3 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 15 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `05:34:35 [recon] SAYS: I'll start by exploring the project structure and reading the task document, then survey all materials systematically while taking notes. || CALLS bash: {"command": "find /filesystem -type f | sort", "timeout_sec": 60} || CALLS bash: {"command": "ls -la /fi`
-  - `05:34:40 [recon] SAYS: There are starter files already in output/. Let me read task.md fully first. || CALLS read_file: {"path": "/filesystem/dc_structural__foundation_strategy__blind/task.md"}`
-  - `05:34:49 [recon] SAYS: Let me set up notes and read the key governing documents — starting with the BIM parameter standard and templates which define the deliverable shapes. || CALLS bash: {"command": "mkdir -p /tmp/ple_work && cd /filesystem/dc_structural__foundation_strategy__b`
-  - `05:34:54 [recon] SAYS: The BIM standard defines the exact JSON shapes. Let me check library availability and read the templates next. || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"import ezdxf; print('ezdxf ok')\"; python3 -c`
-  - `05:35:00 [recon] SAYS: Now the constraint register template and the Basis of Design (governing Rev3 vs superseded Rev1). || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/owner && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbo`
-  - `05:35:08 [recon] CALLS bash: {"command": "cd /tmp/ple_work && for f in /filesystem/dc_structural__foundation_strategy__blind/project/criteria/*.pdf; do b=$(basename \"$f\" .pdf); pdftotext -layout \"$f\" \"$b.txt\" 2>/dev/null; done; wc -l *.txt", "timeout_sec": 120}`
+  - `05:39:29 [recon] SAYS: UFGS sulfate table captured: S0=2500psi, S1=0.50/4000psi, S2=0.45/4500psi. Now EM 1110-2-2000 sulfate thresholds and checking UFC_3-220-20 status. || CALLS bash: {"command": "cd /tmp/ple_work && grep -n -i \"0.10\\|0.20\\|negligible\\|moderate\\|severe\\|ve`
+  - `05:39:34 [recon] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1,60p' UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt | grep -v \"^$\" | head -40 && echo ---- && sed -n '770,800p' EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt", "timeout_sec": 30}`
+  - `05:39:39 [recon] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"Table 2-2\" EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head -5 && sed -n '/Table 2-2/,+12p' EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head -40", "timeout_sec": 30}`
+  - `05:39:47 [recon] SAYS: Sulfate table confirmed: Moderate 0.10–0.20%, Severe >0.20% (soil). Now checking whether UFC 3-220-20 supersedes UFC 3-220-01. || CALLS bash: {"command": "cd /tmp/ple_work && grep -n -i \"supersede\\|cancels\\|rescind\\|3-220-01\\|3-220-1N\\|obsolete\" UFC_`
+  - `05:40:40 [recon] SAYS: UFC 3-220-20 is a companion, not a replacement — UFC 3-220-01 (c3) governs. Now the key reference manuals for bearing capacity, RC footing design, sliding, and aggregate piers. || CALLS bash: {"command": "cd /tmp/ple_work && ls /filesystem/dc_structural__fo`
+  - `05:40:51 [recon] CALLS bash: {"command": "cd /tmp/ple_work && grep -n -i \"q_n\\|net allowable\\|factor of safety\\|F_S\\|FS =\\|bearing capacity equation\\|Meyerhof\\|Hansen\\|Vesic\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -20", "timeout_sec": 30} || CALLS bash: {"c`
 
-### frame-extension-method__zrvi8av_  (About a minute ago)
+### frame-extension-method__zrvi8av_  (6 minutes ago)
 - phase: 05:34:33 recon: start, 53 min
-- turns 9, calls {'read': 8, 'write': 1}, first write at turn 9, reads since write 0
+- turns 15, calls {'read': 13, 'write': 2}, first write at turn 9, reads since write 0
 - outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 65 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 122 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 1022 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 14 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 3 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 51 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 117 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
 - last turns:
-  - `05:34:53 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in model/storey_schedule.csv model/grid_schedule.csv model/column_schedule.csv model/slab_schedule.csv model/zone_schedule.csv; do echo \"=== $f ===\"; cat \"$f\"; echo; done",`
-  - `05:34:59 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in programme/activity_list.csv programme/precedence_index.csv programme/zone_work_schedule.csv programme/SUPERSEDED_baseline_programme_revA.csv; do echo \"=== $f ===\"; cat \"$`
-  - `05:35:07 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat programme/zone_work_schedule.csv", "timeout_sec": 30}`
-  - `05:35:11 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in catalogue/shoring_catalogue.csv catalogue/shoring_grid_options.csv catalogue/scaffold_catalogue.csv catalogue/scaffold_components.csv catalogue/scaffold_duty_classes.csv cat`
-  - `05:35:19 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in site/site_plan.csv site/crane_chart.csv site/standing_positions.csv site/overhead_services.csv site/occupied_areas.csv; do echo \"=== $f ===\"; cat \"$f\"; echo; done", "tim`
-  - `05:35:24 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && ls -la site/ rules/ handover/ programme/ catalogue/ model/ archive/ 2>/dev/null; echo \"---\"; for f in site/*; do echo \"=== $f ===\"; cat \"$f\"; echo; done", "timeout_sec": 30}`
+  - `05:35:30 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat rules/TWP-09_temporary_works_procedure.md", "timeout_sec": 30}`
+  - `05:35:37 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat rules/TWP-09_parameters.csv && echo \"=====INSTRUCTION=====\" && cat handover/instruction_to_engineer.md && echo \"=====SUPERSEDED=====\" && cat rules/TWP-09_rev_B_SUPERSEDED.md"`
+  - `05:35:42 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat model/storey_schedule.csv model/slab_schedule.csv model/grid_schedule.csv model/zone_schedule.csv model/column_schedule.csv", "timeout_sec": 30}`
+  - `05:35:49 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat rules/29_CFR_1926_451.md rules/29_CFR_1926_703.md", "timeout_sec": 30}`
+  - `05:39:02 [recon] SAYS: I have the core rules. Now let me check the remaining files — the two programme files' differences, method_statements, archive, and the other CFR docs. || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && ls -la && echo \"=== `
+  - `05:39:21 [recon] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && ls -la output/ && head -3 programme/precedence_index.csv && head -2 programme/SUPERSEDED_baseline_programme_revA.csv && python3 -c \"\nimport csv\nal={}\nwith open('programme/activit`
