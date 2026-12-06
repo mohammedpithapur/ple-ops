@@ -16,3 +16,8 @@
 15:02:19 reqscan: REQSCAN 600 candidates kept of 1038 found in 31 documents; 6 flagged superseded
 15:02:52 regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
 15:02:52 register: start, 21 min
+15:21:41 register: done (2567 chars)
+15:21:42 register: incomplete (the register file(s) /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+15:21:42 register+1: same conversation, 4 min
+15:25:34 register+1: done (2081 chars)
+15:25:34 checks-first: start, 12 min
