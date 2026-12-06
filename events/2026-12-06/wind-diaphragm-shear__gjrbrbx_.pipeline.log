@@ -21,3 +21,7 @@
 15:21:42 register+1: same conversation, 4 min
 15:25:34 register+1: done (2081 chars)
 15:25:34 checks-first: start, 12 min
+15:35:24 checks-first: done (2993 chars)
+15:35:27 checks-first: 26 FAIL on the skeleton, lenient: ['H4', 'H5a', 'H5b', 'H7a', 'H7b', 'S1', 'S2', 'S4', 'S6', 'S7a', 'S7b']
+15:35:27 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H4', 'H5a', 'H5b', 'H7a', 'H7b', 'S1', 'S2', 'S4', 'S6', 'S7a', 'S7b']. Rewrite eac), resuming
+15:35:28 checks-first+1: same conversation, 4 min
