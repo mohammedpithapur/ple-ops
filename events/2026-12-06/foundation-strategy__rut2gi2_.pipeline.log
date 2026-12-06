@@ -41,3 +41,7 @@
 20:34:50 fix0: done (3421 chars)
 20:35:08 best: 0 defect(s) after round1, snapshot kept
 20:35:13 verify1: start, 10 min
+20:43:58 verify1: done (3119 chars)
+20:44:06 checks: 0 FAIL
+20:44:14 defects1: **No PASS.** All six deliverables exist at the exact paths in `output/submission.zip` (6 root members, all parse: JSON complete, schedule 36 rows on template, register 9 cols × 46 rows, design_basis opens with the required fenced JSON; GW depths, sulfate→concrete, frost 556 °F-days/42 in, kg, mobilisation, and bearing capacity all independently verified OK — reported q_allow conservative
+20:44:14 fix1: start, 10 min
