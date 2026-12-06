@@ -34,3 +34,4 @@
 07:01:47 [build] CALLS bash: {"command": "time python3 output/solution.py output/model.ifc", "timeout_sec": 120}
 07:02:38 [build] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "owner = f.createIfcOwnerHistory(pao,app,None,None,None,None,0)", "new_text": "owner = f.createIfcOwnerHistory(pao,app,None,None,None,None,None,0)"}
 07:04:36 [build] CALLS bash: {"command": "time python3 output/solution.py output/model.ifc", "timeout_sec": 120}
+07:13:32 [build] CALLS bash: {"command": "python3 - <<'PY'\np='output/solution.py';s=open(p).read()\ns=s.replace('route(\"Tray\",\"Trunk\",600,100,(19000,2400,2700),(19000,13600,2700))','''for ya,yb in zip([2400,3600,6600,9000,11400],[3600,6600,9000,11400,13600]):\n route(\"Tray\",\"Trunk\",600,100,(19000,ya,2700),(19000,yb,2700))''')\ns=s.replace('route(\"Busway\",\"Trunk\",250,150,(22000,2400,3000),(22000,13600,3000))','''f
