@@ -1,0 +1,26 @@
+=================== data-center-site-model
+eval.stderr.txt eval.stdout.txt grader_deps.log metrics.json reward.json test-stdout.txt 
+.combined_score = 0.0
+.valid = 0.0
+.verdict = EXTRACTION_FAILED
+.gate_errors = ["file:no_buildings"]
+.report.instance = p6_002
+.report.verdict = EXTRACTION_FAILED
+.report.gate_errors list 1 [{"item": "file", "code": "no_buildings", "detail": "no IfcBuilding entities"}]
+=================== data-hall-mep-routing-offset
+artifacts.json eval.stderr.txt eval.stdout.txt metrics.json reward.json test-stdout.txt 
+.combined_score = 0.0
+.valid = 0.0
+.script_seconds = 7.3
+.exec_status = ERR_EXEC
+.reason = script exited 1: 
+=================== data-hall-mep-routing
+artifacts.json eval.stderr.txt eval.stdout.txt metrics.json reward.json test-stdout.txt 
+.combined_score = 0.0
+.valid = 1.0
+.script_seconds = 0.8
+.violation_rate = None
+.clash_count = None
+.objective = None
+.exec_status = ERR_VALIDATE
+.reason = 321 schema/EXPRESS violations, first: Attribute not optional
