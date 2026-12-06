@@ -6,3 +6,6 @@
 18:31:04 skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx (sheets)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.m
 18:31:04 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
 18:31:05 recon: start, 26 min
+18:57:23 recon: done (0 chars)
+18:57:24 recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+18:57:24 recon+1: same conversation, 4 min
