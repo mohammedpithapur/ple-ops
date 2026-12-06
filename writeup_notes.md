@@ -12,3 +12,4 @@
 - Ideas in test: lean variant (3 steps, 300-word prompt vs 12 steps, 946 words), hard-first fix loop, register
   completion, vision (view_image). Results pending.
 - Cost: 7-39 M input tokens per task, 40-55% cached; VM about $7/day.
+- Dec 6 (all29 attempt 1, 19 graded): the reading watchdog fired on 16 of 19 tasks; the write-path guard (poka-yoke) refused 0 writes; keep-best rollback restored an earlier version on 6 tasks. Disk (247 GB) is a real operational limit: 29 tasks' images do not fit; 8 tasks never ran.
