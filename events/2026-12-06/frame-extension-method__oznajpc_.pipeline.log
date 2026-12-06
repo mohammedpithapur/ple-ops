@@ -29,3 +29,8 @@
 19:49:38 facts: done (0 chars)
 19:49:39 facts: incomplete (/tmp/ple_work/facts.json), resuming
 19:49:39 facts+1: same conversation, 4 min
+19:54:20 facts+1: done (0 chars)
+19:54:21 package:construction_sequence.csv: start, 2 min
+19:56:39 package:construction_sequence.csv: done (0 chars)
+19:56:40 package:construction_sequence.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv is still the empty starting file: fill it with the real content), resuming
+19:56:40 package:construction_sequence.csv+1: same conversation, 4 min

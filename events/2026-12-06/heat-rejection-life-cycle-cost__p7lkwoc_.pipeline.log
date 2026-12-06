@@ -23,3 +23,10 @@
 19:40:46 checks-first+1: same conversation, 4 min
 19:44:56 checks-first+1: done (1797 chars)
 19:44:56 facts: start, 9 min
+19:52:58 facts: done (2952 chars)
+19:52:59 facts: incomplete (/tmp/ple_work/facts.json), resuming
+19:52:59 facts+1: same conversation, 4 min
+19:57:08 facts+1: done (2059 chars)
+19:57:09 package:CT_SCHEDULE_CUP.dxf: skipped, no time
+19:57:10 package:CT_SCHEDULE_CUP.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf is still the empty starting file: fill it with the real content), resuming
+19:57:10 package:CT_SCHEDULE_CUP.dxf+1: start, 4 min

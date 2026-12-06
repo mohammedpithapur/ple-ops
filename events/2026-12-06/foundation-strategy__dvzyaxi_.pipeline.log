@@ -25,3 +25,8 @@
 19:39:48 checks-first+1: same conversation, 4 min
 19:44:29 checks-first+1: done (1705 chars)
 19:44:29 facts: start, 8 min
+19:52:35 facts: done (157 chars)
+19:52:36 facts: incomplete (/tmp/ple_work/facts.json), resuming
+19:52:36 facts+1: same conversation, 4 min
+19:57:17 facts+1: done (157 chars)
+19:57:18 package:foundation_geometry.json: start, 3 min
