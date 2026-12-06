@@ -51,3 +51,5 @@
 00:19:47 verification: not passed
 00:19:55 gate: ['[CHECK] register /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/constraint_register.xlsx: 18 of 27 rows break the one-requirement-per-row rule or lack a source (67%; graders score register precision): row 2: lists several values (one requirement per row); row 4: lists several values (one requirement per row); row 5: cites several clauses (one requirement per row)
 00:19:56 gate-fix: start, 28 min
+00:46:05 gate-fix: done (2826 chars)
+00:46:20 best: 5 defect(s) after gate-fix, snapshot kept
