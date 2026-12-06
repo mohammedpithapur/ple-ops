@@ -1,0 +1,16 @@
+eor-review-corrections             reward=0.07450980392156864 (no field_eng: judged or other)
+task                               reward=0.09259259259259259 (no field_eng: judged or other)
+task                               reward=0.3317307692307692 (no field_eng: judged or other)
+foundation-strategy                reward=0.10625000000000001 (no field_eng: judged or other)
+frame-extension-method             reward=0.3333 p=0.86 O'=0.293 gated=0 regfam=[0.0, 0.0] hardfail=['F06_scaffold_capacity', 'F07_platform_width']
+    register: {'n_expected': 60, 'n_matched': 13, 'recall': 0.2167, 'value_agreement': 0.2167, 'n_rows_submitted': 53, 'n_wrong_rows': 0, 'wrong_rows': 'len0', 'recall_floor': 0.55, 'recall_floor_met': False, 'unregistered_hard': 'len11', 'forfeits_by_item': 'len31', 'matched': 'len13'}
+    note: 31 items, 31 present; register_hard fails on 31 (B8 forfeit); mean h=0.800
+task                               reward=0.23376623376623376 (no field_eng: judged or other)
+lv-cable-sizing                    reward=0.09142857142857143 (no field_eng: judged or other)
+task                               reward=0.2459016393442623 (no field_eng: judged or other)
+foundation-strategy  0.00% 29.28MiB / 8GiB
+frame-extension-method  0.00% 1.391MiB / 8GiB
+runs: day2 sixh 
+uptime this boot: 26.3 h  ~ $7.63 at $0.29/h; running 24 h a day costs ~ $6.96/day
+kept awake for 39.7 more h  ~ $11.52 more
+Azure credit balance: Azure portal > Subscriptions > Azure for Students > Cost analysis (or microsoftazuresponsorships.com)
