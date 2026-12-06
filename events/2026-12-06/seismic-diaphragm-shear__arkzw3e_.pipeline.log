@@ -52,3 +52,9 @@
 00:09:39 fix0: start, 21 min
 00:14:59 fix0: done (4782 chars)
 00:15:12 verify1: start, 11 min
+00:24:10 verify1: done (4 chars)
+00:24:14 checks: 0 FAIL
+00:24:23 defects1: PASS
+00:24:32 gate: ["[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip lacks required entry 'task.md'; it holds: ['constraint_register.xlsx', 'design_basis.md', 'design_record.json', 'diaphragm_plan.dxf', 'seismic_calculations.xlsx']"]
+00:24:33 gate-fix: start, 20 min
+00:25:39 gate-fix: done (5098 chars)
