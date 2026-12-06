@@ -1,40 +1,40 @@
-# Live tasks — 2026-12-06T16:22Z
+# Live tasks — 2026-12-06T16:27Z
 
 3 task container(s) running. Finished since watcher start: foundation-strategy__xh4psmv_ @05:19, frame-extension-method__mmty5ud_ @05:19, emergency-spillway-check__kywzxsh_ @06:32, wind-diaphragm-shear__hz5hscw_ @07:29, frame-extension-method__raofvpe_ @08:35, heat-rejection-life-cycle-cost__8dphbob_ @08:40, data-hall-mep-routing__ttwfdzn_ @08:40, lv-cable-sizing__kuyloht_ @08:40, wind-diaphragm-shear__vlmp3gj_ @08:46, mv-conveyance-study__qjdusfu_ @08:46, foundation-strategy__zjcwcc3_ @09:07, frame-extension-method__z5enaeg_ @09:07, wind-diaphragm-shear__zvzs5l8_ @09:07, frame-extension-method__zrvi8av_ @09:27, frame-extension-method__wlp3zpv_ @11:05, fire-test-validation-memo__ce8sh8a_ @11:15, emergency-spillway-check__hu9anr5_ @11:15, foundation-strategy__t6wt6ak_ @11:30, foundation-strategy__ukuqr2y_ @11:36, wind-diaphragm-shear__v98znu6_ @11:36, foundation-strategy__vtjgls9_ @11:41, frame-extension-method__tfcmhkh_ @11:41, lv-cable-sizing__vwcuawe_ @11:51, lv-cable-sizing__s3jeet6_ @11:51, mv-conveyance-study__utry6lk_ @11:51, wind-diaphragm-shear__e6npuqg_ @11:51, wind-diaphragm-shear__bzegk7p_ @11:51, mv-conveyance-study__kv45imr_ @11:51, lv-cable-sizing__jqyutdk_ @11:51, mv-conveyance-study__apkhmu6_ @11:51, wind-diaphragm-shear__abya6vx_ @11:51, heat-rejection-life-cycle-cost__wdvmqns_ @12:17, wind-diaphragm-shear__omym9zz_ @14:25, foundation-strategy__a9cwcf8_ @14:35, wind-diaphragm-shear__6mr9hac_ @14:45, foundation-strategy__uxus5lb_ @14:50, frame-extension-method__nvpu6n3_ @14:50, frame-extension-method__wvhpucl_ @14:50
 
 ### frame-extension-method__mlnrnfk_  (2 hours ago)
 - phase: 16:16:23 verify0: start, 19 min
-- turns 356, calls {'read': 264, 'write': 136, 'run': 48}, first write at turn 18, reads since write 14
+- turns 361, calls {'read': 268, 'write': 137, 'run': 48}, first write at turn 18, reads since write 1
 - outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2382 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 21821 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 13988 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 4788 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 53254 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 8303 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1799 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
   - `15:19:41 checks-first: 198 FAIL on the skeleton, lenient: []`
   - `16:16:21 best: 200 defect(s) after round0, snapshot kept`
 - last turns:
-  - `16:19:08 [verify0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in site/shoring_catalogue.csv site/scaffold_catalogue.csv site/scaffold_components.csv site/scaffold_duty_classes.csv site/shoring_grid_options.pdf site/concrete_mix_schedule`
-  - `16:19:15 [verify0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && find . -type f | sort"}`
-  - `16:19:37 [verify0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat rules/TWP-09_temporary_works_procedure.md"}`
-  - `16:19:49 [verify0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && cat rules/TWP-09_parameters.csv && echo === && cat catalogue/shoring_catalogue.csv && echo === && cat catalogue/scaffold_catalogue.csv && echo === && cat catalogue/scaffold_compone`
-  - `16:20:23 [verify0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in model/slab_schedule.csv model/storey_schedule.csv model/zone_schedule.csv model/grid_schedule.csv model/column_schedule.csv; do echo \"== $f ==\"; cat \"$f\"; done"}`
   - `16:20:31 [verify0] SAYS: Now let me inspect the existing deliverables to see what state they're in. || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && for f in construction_sequence.csv stability_check.csv occupancy_report.csv constraint_re`
+  - `16:22:51 [verify0] SAYS: I have the full picture now. Let me check whether activity_list.csv includes the cross-level predecessors, then look at the existing temporary_works.json scaffold block in full. || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__bl`
+  - `16:23:03 [verify0] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && head -1 programme/activity_list.csv | tr ',' '\\n' | nl && echo --- && head -2 programme/activity_list.csv | tail -1 | tr ',' '\\n' | nl"}`
+  - `16:24:45 [verify0] SAYS: I have all source data. Let me see the full zone work schedule (heaviest picks) and the existing JSON scaffold block, then write the build script. || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && python3 -c \"\nimport cs`
+  - `16:27:10 [verify0] SAYS: All source data is clear. Now I'll write the build script that designs the temporary works, schedules with resource constraints, and writes all six deliverables. || CALLS bash: {"command": "mkdir -p /tmp/ple_work && cat > /tmp/ple_work/build.py << 'EOF'\n`
+  - `16:27:22 [verify0] CALLS bash: {"command": "cd /tmp/ple_work && python3 - << 'EOF'\n# Patch build.py: fix eligibility and sort keys\nsrc = open('build.py').read()\n\nold_elig = \"\"\"    eligible = [a for a in ALL_ACTS if a not in start and all(finish[p] <= day for p in preds[a])`
 
 ### wind-diaphragm-shear__gjrbrbx_  (2 hours ago)
-- phase: 16:19:26 package:diaphragm_plan.dxf+1: same conversation, 4 min
-- turns 263, calls {'read': 198, 'write': 101, 'run': 25}, first write at turn 10, reads since write 1
+- phase: 16:23:24 package:design_basis.md: skipped, no time
+- turns 285, calls {'read': 221, 'write': 109, 'run': 27}, first write at turn 10, reads since write 2
 - outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep; 7613 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx; 23906 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip; 9596 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx; 1942 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/calculations.pdf; 1409 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/design_basis.md; 36647 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf
 - recent errors:
   - `15:35:27 checks-first: 26 FAIL on the skeleton, lenient: ['H4', 'H5a', 'H5b', 'H7a', 'H7b', 'S1', 'S2', 'S4', 'S6', 'S7a', 'S7b']`
 - last turns:
-  - `16:20:58 [package:diaphragm_plan.dxf] SAYS: The pipeline computes `design.json` but doesn't write deliverables yet. Let me wait for it and check progress. || CALLS bash: {"command": "sleep 45; tail -20 /tmp/ple_work/build.log; echo ===; ls -la /tmp/ple_work/results/", "timeout_se`
-  - `16:22:01 [package:diaphragm_plan.dxf] SAYS: IndexError: `springs_v` got clobbered to L3 springs before drift uses them. Let me patch to use L2 springs and rerun in background. || CALLS edit_file: {"path": "/tmp/ple_work/build_all.py", "old_string": "# drift computation\ndrift_row`
-  - `16:22:05 [package:diaphragm_plan.dxf] CALLS edit_file: {"path": "/tmp/ple_work/build_all.py", "old_text": "# drift computation\ndrift_rows = []\nfor (scen, azi, case, e) in SCENARIOS:\n    res = final_scen[scen]\n    u = res['u']\n    for direc in ('X', 'Y'):\n        dof = 0 if `
-  - `16:22:09 [package:diaphragm_plan.dxf] CALLS bash: {"command": "cd /tmp/ple_work && nohup python3 -u build_all.py > /tmp/ple_work/build.log 2>&1 & echo STARTED $!"}`
-  - `16:22:19 [package:diaphragm_plan.dxf] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1,130p' analysis.py"}`
-  - `16:22:21 [package:diaphragm_plan.dxf] CALLS bash: {"command": "sleep 50; tail -25 /tmp/ple_work/build.log; echo ===RESULTS===; ls -la /tmp/ple_work/results/", "timeout_sec": 70}`
+  - `16:26:50 [write-now] SAYS: Let me check what scratch work/scripts exist from the previous attempt. || CALLS bash: {"command": "ls -la /tmp/ple_work/ && echo \"=== plekit ===\" && head -60 /tmp/ple_work/plekit.py 2>/dev/null"} || CALLS bash: {"command": "cd /tmp/ple_work && ls *.p`
+  - `16:26:55 [write-now] CALLS bash: {"command": "ls -la /tmp/ple_work/results/ && echo \"=== build.log ===\" && cat /tmp/ple_work/build.log && echo \"=== pipeline.log ===\" && cat /tmp/ple_work/pipeline.log"} || CALLS read_file: {"path": "/tmp/ple_work/analysis.py"}`
+  - `16:27:05 [write-now] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport json\nG = json.load(open('results/geometry.json'))\nprint(list(G.keys()))\nprint('n panels:', len(G['panels']), 'n legs:', len(G['legs']))\nprint('sample panel:')\nimport pprint\nk = sorted`
+  - `16:27:12 [write-now] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport json\nG = json.load(open('results/geometry.json'))\npanels = G['panels']; legs = G['legs']\nmarks = sorted(panels)\nfor m in marks[:3]:\n    print(m, panels[m], 'leg:', legs[marks.index(m)]`
+  - `16:27:17 [write-now] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport json\nG = json.load(open('results/geometry.json'))\nprint(type(G['legs']))\nif isinstance(G['legs'], dict):\n    for k in list(G['legs'])[:5]: print(k, '->', G['legs'][k])\nelse:\n    print`
+  - `16:27:29 [write-now] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport json\nG = json.load(open('results/geometry.json'))\nprint('openings:', len(G['openings']))\nfor o in G['openings']: print(o)\nEOF"} || CALLS read_file: {"path": "/tmp/ple_work/full.py"}`
 
 ### foundation-strategy__vuh8rfj_  (2 hours ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 112 min
-- outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 7974 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 1414 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 17991 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json
+- **FLAG** STALL: no new turn for 117 min
+- outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 9164 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 7975 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 1414 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 23273 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 6886 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 17991 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 10036 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
 - last turns:

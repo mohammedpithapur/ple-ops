@@ -40,3 +40,7 @@
 16:19:25 package:diaphragm_plan.dxf: done (179 chars)
 16:19:26 package:diaphragm_plan.dxf: incomplete (the file /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf is still the empty starting file: fill it with the real content), resuming
 16:19:26 package:diaphragm_plan.dxf+1: same conversation, 4 min
+16:23:23 package:diaphragm_plan.dxf+1: done (131 chars)
+16:23:23 package:calculations.pdf: skipped, no time
+16:23:24 package:design_basis.md: skipped, no time
+16:23:25 write-now: start, 27 min
