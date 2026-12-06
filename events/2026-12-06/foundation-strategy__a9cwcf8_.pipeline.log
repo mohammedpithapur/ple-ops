@@ -27,3 +27,8 @@
 12:43:20 checks-first: 197 FAIL on the skeleton, lenient: []
 12:43:20 checks-first+1: done (684 chars)
 12:43:20 facts: start, 11 min
+12:52:05 facts: done (2448 chars)
+12:52:06 facts: incomplete (/tmp/ple_work/facts.json), resuming
+12:52:06 facts+1: same conversation, 4 min
+12:52:51 facts+1: done (2641 chars)
+12:52:52 package:foundation_geometry.json: start, 6 min

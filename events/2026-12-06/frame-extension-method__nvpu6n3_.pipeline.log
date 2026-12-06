@@ -23,3 +23,9 @@
 12:40:45 register+1: done (158 chars)
 12:40:45 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 12:40:45 checks-first: start, 12 min
+12:50:34 checks-first: done (204 chars)
+12:50:35 checks-first: 11 FAIL on the skeleton, lenient: ['REQ_SEQ_ALL_ACT', 'REQ_SEQ_NO_EXTRA', 'REQ_SEQ_DUR_MATCH', 'REQ_SEQ_FINISH_EQ', 'REQ_SEQ_DEADLINE', 'REQ_SEQ_START_NONNEG', 'REQ_SEQ_PREDS', 'REQ_SEQ_CRANE_DAILY', 'REQ_SEQ_GANGS_DAILY', 'REQ_STAB_ROW_COUNT', 'REQ_STAB_LAT_SYS', 'REQ_STAB_VERDICT_PASS', 'REQ_STAB_CAP_GE_DEM', 'REQ_OCC_ROW_COUNT', 'REQ_OCC_DAYS_MATCH', 'REQ_OCC_CRANE_HOURS', 'REQ_OC
+12:50:35 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['REQ_SEQ_ALL_ACT', 'REQ_SEQ_NO_EXTRA', 'REQ_SEQ_DUR_MATCH', 'REQ_SEQ_FINISH_EQ', 'RE), resuming
+12:50:36 checks-first+1: same conversation, 4 min
+12:52:32 checks-first: 11 FAIL on the skeleton, lenient: ['REQ_SEQ_ALL_ACT', 'REQ_SEQ_NO_EXTRA', 'REQ_SEQ_DUR_MATCH', 'REQ_SEQ_FINISH_EQ', 'REQ_SEQ_DEADLINE', 'REQ_SEQ_START_NONNEG', 'REQ_SEQ_PREDS', 'REQ_SEQ_CRANE_DAILY', 'REQ_SEQ_GANGS_DAILY', 'REQ_STAB_ROW_COUNT', 'REQ_STAB_LAT_SYS', 'REQ_STAB_VERDICT_PASS', 'REQ_STAB_CAP_GE_DEM', 'REQ_OCC_ROW_COUNT', 'REQ_OCC_DAYS_MATCH', 'REQ_OCC_CRANE_HOURS', 'REQ_OC
+12:52:52 checks-first: 11 FAIL on the skeleton, lenient: ['REQ_SEQ_ALL_ACT', 'REQ_SEQ_NO_EXTRA', 'REQ_SEQ_DUR_MATCH', 'REQ_SEQ_FINISH_EQ', 'REQ_SEQ_DEADLINE', 'REQ_SEQ_START_NONNEG', 'REQ_SEQ_PREDS', 'REQ_SEQ_CRANE_DAILY', 'REQ_SEQ_GANGS_DAILY', 'REQ_STAB_ROW_COUNT', 'REQ_STAB_LAT_SYS', 'REQ_STAB_VERDICT_PASS', 'REQ_STAB_CAP_GE_DEM', 'REQ_OCC_ROW_COUNT', 'REQ_OCC_DAYS_MATCH', 'REQ_OCC_CRANE_HOURS', 'REQ_OC
