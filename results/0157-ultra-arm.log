@@ -1,0 +1,7 @@
+while tmux has-session -t sixh 2>/dev/null || tmux has-session -t mainflood 2>/dev/null || tmux has-session -t hygiene 2>/dev/null || tmux has-session -t ultra 2>/dev/null; do sleep 120; done
+date -u +%FT%TZ > ~/READY_FOR_RESIZE; echo "$(date -u +%FT%TZ) READY_FOR_RESIZE (kimi, regrep, six-hour, mainflood, hygiene, ultra done)" >> ~/plan.log
+day2: 1 windows (created Sun Dec  6 05:32:09 2026)
+hygiene: 1 windows (created Sun Dec  6 08:43:19 2026)
+mainflood: 1 windows (created Sun Dec  6 08:37:50 2026)
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+ultra: 1 windows (created Sun Dec  6 09:01:03 2026)
