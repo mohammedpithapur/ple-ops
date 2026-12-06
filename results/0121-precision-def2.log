@@ -1,0 +1,91 @@
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/seismic-diaphragm-shear/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/register.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/tests/grading/gradelib/register.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/tests/grading/grade.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/mv-conveyance-study/tests/corrino/electrical_task12_conveyance_study/grading/register.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/mv-conveyance-study/tests/corrino/electrical_task12_conveyance_study/grading/grade.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/wind-diaphragm-shear/tests/corrino/structural_task5_wind_diaphragm_shear/grading/register.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/heat-rejection-life-cycle-cost/tests/corrino/mechanical_task3_ct_heat_lcc/grading/verification/register_check.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/heat-rejection-life-cycle-cost/tests/corrino/mechanical_task3_ct_heat_lcc/grading/verification/grader.py
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/frame-extension-method/tests/grading/gradelib/register.py
+16-B11 Precision penalises WRONG rows, not EXTRA rows. A solver that applies and
+17-    cites more genuine requirements than the map happens to index must not be
+18:    punished for thoroughness, so precision counts only rows that should not have
+19-    been filed -- distractors, superseded documents, fabricated clauses -- and
+20-    extra correct rows are neutral. Any floor or row cap is disclosed in the
+21-    instruction; an undisclosed threshold is a cliff the solver cannot aim for.
+22-"""
+23-
+24-from __future__ import annotations
+25-
+26-import json
+27-import re
+28-from dataclasses import dataclass, field
+29-from pathlib import Path
+30-from typing import Any
+31-
+32-VALUE_FROM = "value_from"
+33-
+34-
+35-def norm_key(v: Any) -> str:
+36-    """Fold case, punctuation and whitespace so 'UFC 3-520-01' == 'ufc3_520_01'.
+37-
+38-    Takes any cell value, not just a string: values read out of a CSV may be
+--
+251-class Distractor:
+252-    """A row that should NOT be filed: a superseded revision, an unrelated sheet,
+253:    a clause that does not exist. Only these count against precision (B11)."""
+254-
+255-    label: str
+256-    documents: list[str]
+257-    clauses: list[str] = field(default_factory=list)
+258-
+259-    def doc_specificity(self, doc: str) -> tuple[int, int] | None:
+260-        return _doc_specificity(_norm(doc), self.documents)
+261-
+262-    def clause_ok(self, clause: str) -> bool:
+263-        if not self.clauses:
+264-            return True
+265-        c = _norm_clause(clause)
+266-        return any(_norm_clause(a) == c for a in self.clauses)
+267-
+268-    def matches(self, doc: str, clause: str) -> bool:
+269-        """True if doc and clause both match at all, regardless of how
+270-        specifically. Kept for convenience/back-compat; score_register uses
+271-        doc_specificity directly to resolve entry/distractor ambiguity."""
+272-        return self.doc_specificity(doc) is not None and self.clause_ok(clause)
+273-
+--
+297-        # list is checked first" resolves that correctly in general -- collect
+298-        # every candidate from BOTH lists and let the most SPECIFIC alias
+299:        # match win (B8/B11). A genuine tie goes to the entry: precision
+300-        # penalises what the solver got wrong, not an ambiguous citation.
+301-        # Two entry rankings are needed, not one. `best_entry` is the entry the
+302-        # row is credited to and needs BOTH document and clause to relate, and
+303-        # ranks on the pair so that a sub-clause entry beats the parent-clause
+304-        # entry that merely prefixes it. `best_entry_doc` is the strongest
+305-        # DOCUMENT match over every entry whether or not its clause relates,
+306-        # and exists because the clause gate must not hand the row to a
+307-        # distractor: clause 8 of CTP-04 is real and citable (the map's own
+308-        # family_sources sends solvers there) but no entry indexes it, and
+309-        # dropping those entries from the pool would let the superseded-revision
+310-        # distractor claim an exact "CTP-04" citation by forfeit -- penalising
+311-        # exactly the thoroughness B11 exists to protect.
+312-        best_entry: tuple[tuple[tuple[int, int], tuple[int, int]], MapEntry] | None = None
+313-        best_entry_doc: tuple[int, int] | None = None
+314-        for e in entries:
+315-            spec = e.doc_specificity(doc)
+316-            if spec is None:
+317-                continue
+318-            if best_entry_doc is None or spec > best_entry_doc:
+319-                best_entry_doc = spec
+--
+361-        "value_agreement": round(value_agreement, 4),
+362-        "n_rows_submitted": len(rows),
+363:        "n_wrong_rows": len(wrong_rows),
+364-        "wrong_rows": wrong_rows[:20],
+365-        "recall_floor": recall_floor,
+366-        "recall_floor_met": recall >= recall_floor,
+367-        "unregistered_hard": [e.req_id for e in unregistered_hard],
+368-        "forfeits_by_item": forfeits,
+369-        "matched": sorted(matched),
+370-    }
