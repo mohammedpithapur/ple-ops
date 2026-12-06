@@ -174,3 +174,37 @@
 13:16:29 [package:temporary_works.json] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"} || CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/storey_schedule.csv"}
 13:16:44 [package:temporary_works.json] SAYS: Now I have a comprehensive understanding of the project data. Let me create a build script to compute all the temporary works parameters and write the `temporary_works.json` file. || CALLS bash: {"command": "mkdir -p /tmp/ple_work"}
 13:18:34 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/task.md"}
+13:18:40 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/handover/instruction_to_engineer.md"}
+13:18:46 [package:method_note.md] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*.md\" -o -name \"*.csv\" -o -name \"*.json\" -o -name \"*.ifc\" -o -name \"*.xlsx\" | head -100"}
+13:18:52 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_temporary_works_procedure.md"}
+13:18:58 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/rules/TWP-09_parameters.csv"}
+13:19:02 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+13:19:10 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+13:19:18 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/storey_schedule.csv"}
+13:19:22 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"}
+13:19:27 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/zone_schedule.csv"}
+13:19:35 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/column_schedule.csv"}
+13:19:39 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/grid_schedule.csv"}
+13:19:45 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
+13:19:52 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_catalogue.csv"}
+13:19:58 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv"}
+13:20:05 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv"}
+13:20:10 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/crane_catalogue.csv"}
+13:20:15 [package:method_note.md] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f -name \"*crane*\" -o -name \"*site*\""}
+13:20:21 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/crane_chart.csv"}
+13:20:27 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/crane_standing_positions.csv"}
+13:20:34 [package:method_note.md] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind/site -type f"}
+13:20:44 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/existing_occupation.csv"}
+13:20:47 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/overhead_services.csv"}
+13:20:53 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/power_line_clearance_table_A.csv"}
+13:20:59 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv"}
+13:21:11 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv"}
+13:21:15 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv"}
+13:21:20 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json"}
+13:21:26 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
+13:21:51 [package:method_note.md] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/method_note.md"}
+13:22:02 [package:method_note.md] CALLS bash: {"command": "ls -la /filesystem/field_eng__constructability_4d__blind/output/"}
+13:22:07 [package:method_note.md] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && unzip -l submission.zip"}
+13:22:31 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv"}
+13:22:39 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+13:22:52 [package:method_note.md] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv"}
