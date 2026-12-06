@@ -24,3 +24,8 @@
 08:11:05 checks: 4 FAIL
 08:11:18 defects0: 1. [HARD] `output/solution.py` does not satisfy the requirement to rebuild and route **exactly as drawn**. Its rack, column, CRAH, PDU, sprinkler, service-entry, and elevation literals remain unverified; `output/reconciliation.json` explicitly marks the model `"status": "provisional"` and states that exact coordinates and entries are pending extraction. Replace these assumptions with con
 08:11:18 fix0: start, 7 min
+08:17:03 fix0: done (2386 chars)
+08:17:56 rollback: verify left 4 defect(s), best was 0; restored
+08:17:56 verification: not passed
+08:18:48 gate: ['[HARD] checks.py: FAIL H30 drawing transcription complete provisional vs verified coordinates/elevations from seven sheets (A-101/A-301/A-601/A-602/M-101/E-101/F-101 and reconciliation.json)', "[HARD] checks.py: FAIL H13 all-pairs rack solid clashes 120 clashes; first ('Rack A01', 'Rack A02', (450.0, 750.0, 2200.0)) vs 0 overlaps >2 mm (IFC rack placements and A-601 dimensions)", '[HARD] c
+08:18:49 gate-fix: start, 19 min

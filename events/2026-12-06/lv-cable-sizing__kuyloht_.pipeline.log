@@ -63,3 +63,6 @@
 08:13:01 checks: 44 FAIL
 08:13:07 defects0: [MISSING] deliverable not found or empty: /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip | [HARD] checks.py: FAIL H04-COUNT: 1 value(s) == 32 circuits; violations: ['wire_schedule.csv:data rows=0'] | [HARD] checks.py: FAIL H04-COMPLETE: 1 value(s) == 0 violations; violations: ['wire_schedule.csv:missing or incomplete circuit cells=832'] | [HARD] checks.py: FAIL H08:
 08:13:07 fix0: start, 6 min
+08:19:28 fix0: done (327 chars)
+08:19:30 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/electrical__lv_cable_sizing), resuming
+08:19:31 fix0+1: same conversation, 4 min

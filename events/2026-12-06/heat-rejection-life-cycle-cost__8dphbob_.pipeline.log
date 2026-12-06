@@ -55,3 +55,6 @@
 08:10:09 checks: no checks.py
 08:10:13 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | 1. **[MISSING]** No deliverable was produced. `/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip` is missing, so none of the required DXF schedules, XLSX workbooks, `constraint_register.csv`, or `design_basis.md` were delivered.
 08:10:13 fix0: start, 9 min
+08:19:29 fix0: done (608 chars)
+08:19:32 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+08:19:32 fix0+1: same conversation, 4 min

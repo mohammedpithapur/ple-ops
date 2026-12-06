@@ -41,3 +41,6 @@
 08:12:32 checks: 14 FAIL
 08:12:39 defects0: 1. [HARD] `output/submission.zip → conveyance_study.xlsx → Pulls`: every underground pull exceeds the approved **600 lb/ft sidewall-pressure limit**: C01 1,847.68; C02 1,898.76; C03 876.82; C04 1,402.12; C06 2,089.24; C07 766.27 lb/ft. Add pull points/manholes or otherwise redesign the pulls. Source: Approved SUB-33 71 02-07, Item 1. |  | 2. [HARD] The same sheet exceeds approved pulling
 08:12:39 fix0: start, 8 min
+08:20:09 fix0: done (1545 chars)
+08:20:18 rollback: verify left 15 defect(s), best was 1; restored
+08:20:18 verification: not passed

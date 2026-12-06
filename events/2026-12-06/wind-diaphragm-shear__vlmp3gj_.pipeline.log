@@ -49,3 +49,7 @@
 08:11:34 verify0: done (2385 chars)
 08:11:34 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 08:11:35 verify0+1: same conversation, 4 min
+08:16:16 verify0+1: done (0 chars)
+08:16:19 checks: 5 FAIL
+08:16:24 defects0: 1. **[HARD] Diaphragm drift exceeds the acceptance limit.** `lateral_schedule.xlsx`, sheet `Drift`: W01-Y = **2.7 in**, W02-Y = **2.4 in**, W04-Y = **2.4 in**, W05-Y = **2.5 in**, W06-Y = **2.4 in**, W08-Y = **2.6 in**, and W09-Y = **2.3 in**, versus **0.55 in maximum**. Source: OBD Rev3 §4.4 and criteria Rev2 §8.2. The PDF expressly identifies the package as provisional and not accepted
+08:16:24 fix0: start, 7 min
