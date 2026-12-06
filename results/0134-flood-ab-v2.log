@@ -1,0 +1,32 @@
+== why heat/mv/wind had no grade in round 1:
+attempt1
+results.json
+tasks
+9063c79 reqscan: US-regulation paragraph paths ((a)(1)(i), w
+O=/home/ple/flood-entry2; rm -rf $O
+log "flood2 splice done: $(grep -c REGFLOOD ~/flood-splice2.txt) registers flooded"
+G=/home/ple/ple/runs/flood2-graded; rm -rf $G
+log "flood2 re-grade done"
+Sun Dec  6 07:24:49 UTC 2026
+frame-extension-method: REQSCAN 396 candidates kept of 396 found in 32 documents; 7 flagged superseded
+  constraint_register.csv: REGFLOOD added 355 rows to /tmp/flood-frame-extension-method-9krng6e1/constraint_register.csv (35 already; 354 from cited documents, 1 of 1 from uncited ones)
+foundation-strategy: REQSCAN 3000 candidates kept of 6255 found in 48 documents; 6 flagged superseded
+  constraint_register.xlsx[CONSTRAINT REGISTER]: REGFLOOD added 1594 rows to /tmp/flood-foundation-strategy-db8tq626/constraint_register.xlsx (31 already; 1106 from cited documents, 488 of 1685 from uncited ones)
+lv-cable-sizing: REQSCAN 656 candidates kept of 656 found in 31 documents; 4 flagged superseded
+  constraint_register.xlsx[constraint_register]: REGFLOOD added 617 rows to /tmp/flood-lv-cable-sizing-7lvezrvq/constraint_register.xlsx (511 already; 600 from cited documents, 17 of 17 from uncited ones)
+heat-rejection-life-cycle-cost: REQSCAN 3000 candidates kept of 8089 found in 43 documents; 5 flagged superseded
+  constraint_register.csv: REGFLOOD added 16 rows to /tmp/flood-heat-rejection-life-cycle-cost-fsnobd93/constraint_register.csv (38 already; 0 from cited documents, 16 of 1416 from uncited ones)
+mv-conveyance-study: REQSCAN 3000 candidates kept of 8274 found in 64 documents; 7 flagged superseded
+  conveyance_study.xlsx[Register]: REGFLOOD added 10 rows to /tmp/flood-mv-conveyance-study-77cx5rr3/conveyance_study.xlsx (24 already; 0 from cited documents, 10 of 2648 from uncited ones)
+wind-diaphragm-shear: REQSCAN 949 candidates kept of 949 found in 32 documents; 6 flagged superseded
+  constraint_register.xlsx[Register]: REGFLOOD added 47 rows to /tmp/flood-wind-diaphragm-shear-cud4yz_7/constraint_register.xlsx (40 already; 21 from cited documents, 26 of 894 from uncited ones)
+===== full2
+emergency-spillway-check         attempt1 R=0.514 {}
+fire-test-validation-memo        attempt1 R=0.394 {}
+foundation-strategy              attempt1 R=0.128 {'mean_p': 0.32, 'mean_p_squared': 0.103, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.545, 'register_recall_all': 0.531, 'register_precision': 0.935}
+frame-extension-method           attempt1 R=0.303 {'mean_p': 0.783, 'F25_register_recall': 0.0, 'O_prime': 0.2, 'n_expected': 60, 'n_matched': 14, 'recall': 0.233, 'n_rows_submitted': 35, 'n_wrong_rows': 0, 'recall_floor': 0.55, 'recall_floor_met': False, 'unregistered_hard': 9}
+lv-cable-sizing                  attempt1 R=0.046 {'mean_p': 0.114, 'mean_p_squared': 0.014, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0}
+===== flood2-graded
+foundation-strategy              attempt1 R=0.166 {'mean_p': 0.414, 'mean_p_squared': 0.172, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.636, 'register_recall_all': 0.625, 'register_precision': 0.714}
+frame-extension-method           attempt1 R=0.330 {'mean_p': 0.852, 'F25_register_recall': 1.0, 'O_prime': 0.2, 'n_expected': 60, 'n_matched': 43, 'recall': 0.717, 'n_rows_submitted': 390, 'n_wrong_rows': 0, 'recall_floor': 0.55, 'recall_floor_met': True, 'unregistered_hard': 3}
+lv-cable-sizing                  attempt1 R=0.046 {'mean_p': 0.114, 'mean_p_squared': 0.014, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0}
