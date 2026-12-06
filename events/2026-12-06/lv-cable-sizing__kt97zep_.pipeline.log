@@ -23,3 +23,5 @@
 01:16:20 facts: done (3862 chars)
 01:16:21 facts: incomplete (/tmp/ple_work/facts.json), resuming
 01:16:21 facts+1: same conversation, 4 min
+01:20:10 facts+1: done (75 chars)
+01:20:11 package:wire_schedule.csv: start, 13 min
