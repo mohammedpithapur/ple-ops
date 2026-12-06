@@ -1,0 +1,18 @@
+Sun Dec  6 11:12:50 UTC 2026
+2026-12-06T09:01:04Z ultra code a46c672 Two switches for hard engineering failures (off unti
+DEV-ENTRY-READY at /home/ple/ple-dev-ultra (model nvidia/nemotron-3-ultra-550b-a55b, mode pipeline, budget 108
+2026-12-06T09:01:05Z ultra start
+2026-12-06T09:05:05Z stopped hygiene + ultra (started early on a stale kimi1 line); requeued after Kimi's eval
+day2: 1 windows (created Sun D
+hygiene: 1 windows (created Su
+mainflood: 1 windows (created 
+sixh: 1 windows (created Sun D
+ultra: 1 windows (created Sun 
+ultrasingle: 1 windows (create
+ultrastrong: 1 windows (create
+/dev/root       247G  202G   46G  82% /
+ 11:12:50 up 1 day,  7:15,  0 user,  load average: 0.82, 1.32, 1.62
+kimi running
+attempt 1: 9 task(s), 6 at a time; Harbor writes /home/ple/ple/runs/kimi1/attempt1/harbor.log (tail -f it to follow)
+9
+1
