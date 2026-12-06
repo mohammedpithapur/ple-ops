@@ -1,0 +1,12 @@
+ls: cannot access '/home/ple/ple-dev-all29/artifacts': No such file or directory
+
+uv run --no-project --with openpyxl --with pdfplumber --with python-docx --with ezdxf python ~/ple-flood/dev/flood_splice.py /home/ple/ple-dev-all29 $C /home/ple/ple-dev-all29 $O $T > ~/flood-splice.t
+Traceback (most recent call last):
+  File "/home/ple/ple-flood/dev/flood_splice.py", line 76, in <module>
+    main(*sys.argv[1:])
+  File "/home/ple/ple-flood/dev/flood_splice.py", line 45, in main
+    shutil.copytree(os.path.join(base, "artifacts"), os.path.join(out, "artifacts"))
+  File "/usr/lib/python3.12/shutil.py", line 598, in copytree
+    with os.scandir(src) as itr:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ple/ple-dev-all29/artifacts'
