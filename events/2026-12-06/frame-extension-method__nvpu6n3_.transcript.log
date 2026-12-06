@@ -26,3 +26,26 @@
 12:22:10 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/slab_schedule.csv"}
 12:22:15 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/column_schedule.csv"}
 12:22:22 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/grid_schedule.csv"}
+12:22:29 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+12:22:35 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+12:22:44 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_catalogue.csv"}
+12:22:48 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/shoring_grid_options.csv"}
+12:22:54 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_catalogue.csv"}
+12:23:02 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_components.csv"}
+12:23:06 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/scaffold_duty_classes.csv"}
+12:23:12 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/model/concrete_mix_schedule.csv"}
+12:23:17 [register] CALLS bash: {"command": "find /filesystem/field_eng__constructability_4d__blind -type f | sort"}
+12:23:23 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/catalogue/concrete_mix_schedule.csv"}
+12:23:29 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/crane_chart.csv"}
+12:23:36 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/crane_standing_positions.csv"}
+12:23:41 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/existing_occupation.csv"}
+12:23:46 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/overhead_services.csv"}
+12:23:53 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/site/power_line_clearance_table_A.csv"}
+12:23:59 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/SUPERSEDED_baseline_programme_revA.csv"}
+12:24:25 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/precedence_index.csv"}
+12:24:29 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
+12:24:34 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv"}
+12:24:46 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv"}
+12:25:23 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv"}
+12:25:29 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json"}
+12:25:48 [register] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/method_note.md"}
