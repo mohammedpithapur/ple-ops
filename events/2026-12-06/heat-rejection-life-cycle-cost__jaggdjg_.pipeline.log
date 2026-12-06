@@ -59,3 +59,6 @@
 21:06:17 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | 1. [MISSING] `output/submission.zip` does not contain the required per-plant members: it holds only `CT_CALC_P.xlsx`, `CT_SCHEDULE_P.dxf`, `constraint_register.csv`, `design_basis.md` (single generic placeholders) — no `CT_SCHEDULE_CUP.dxf` / `CT_CALC_CUP.xlsx` 
 21:06:18 fix0: hard-first, 6 lower-priority defect(s) deferred
 21:06:19 fix0: start, 5 min
+21:11:11 fix0: done (0 chars)
+21:11:15 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+21:11:15 fix0+1: same conversation, 4 min

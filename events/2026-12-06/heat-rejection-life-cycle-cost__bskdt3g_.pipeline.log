@@ -64,3 +64,8 @@
 21:00:03 write-now+1: done (71 chars)
 21:00:35 best: 24 defect(s) after round0, snapshot kept
 21:00:47 verify0: start, 9 min
+21:08:54 verify0: done (3831 chars)
+21:09:03 checks: 13 FAIL
+21:09:10 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | FAIL — verification found and partly fixed defects; the remaining ones block the submission. Defects, most-severe first: |  | 1. **[MISSING] `output/submission.zip` is stale and incomplete.** `FMT-DB.zip` fails: members `CT_CALC_ANNEX.xlsx`, `CT_CALC_CUP.xlsx`, 
+21:09:11 fix0: hard-first, 24 lower-priority defect(s) deferred
+21:09:11 fix0: start, 8 min

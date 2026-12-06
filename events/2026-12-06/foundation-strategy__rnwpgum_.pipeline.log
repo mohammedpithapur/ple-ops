@@ -64,3 +64,8 @@
 21:03:46 verify0: done (3465 chars)
 21:03:47 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 21:03:47 verify0+1: same conversation, 4 min
+21:08:23 verify0+1: done (5625 chars)
+21:08:26 checks: 20 FAIL
+21:08:39 defects0: [MISSING] deliverable not found or empty: /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip | **Status: NOT DELIVERED — submission contains only stubs. Verdict below.** |  | **Delivered so far (nothing valid):** | - `/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip` — exists but contains stub/placeholder files only (foundation_geometry
+21:08:39 fix0: hard-first, 41 lower-priority defect(s) deferred
+21:08:40 fix0: start, 6 min

@@ -67,3 +67,6 @@
 21:06:22 defects0: [MISSING] deliverable not found or empty: /filesystem/field_eng__constructability_4d__blind/output/submission.zip | ## Final summary |  | **Status: reconnaissance completed only — the deliverables on disk are still empty header stubs. I ran out of time before any real content was written, so `output/sub | [MISSING] /filesystem/field_eng__constructability_4d__blind/output/construction_seq
 21:06:23 fix0: hard-first, 5 lower-priority defect(s) deferred
 21:06:23 fix0: start, 5 min
+21:11:14 fix0: done (1306 chars)
+21:11:18 fix0: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/field_eng__constructability), resuming
+21:11:19 fix0+1: same conversation, 4 min

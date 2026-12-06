@@ -51,3 +51,6 @@
 21:03:24 defects1: [HARD] checks.py: FAIL R63: 1 value(s) == 1; violations: ['B1_all_ok design fact=0'] | [CHECK] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['Register!C43']
 21:03:24 fix1: hard-first, 1 lower-priority defect(s) deferred
 21:03:25 fix1: start, 6 min
+21:07:47 fix1: done (2631 chars)
+21:08:40 verification: not passed
+21:08:41 register-complete: start, 10 min

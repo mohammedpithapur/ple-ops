@@ -66,3 +66,8 @@
 21:05:29 verify0: done (2840 chars)
 21:05:30 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
 21:05:30 verify0+1: same conversation, 4 min
+21:09:58 verify0+1: done (3383 chars)
+21:10:01 checks: 1 FAIL
+21:10:08 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | I finished writing the partial checks script and established the verdict — the deliverables are essentially empty stubs, so the package fails outright. No valid `submission.zip` content exists. |  | **What I did (all scratch, no project files changed)** | - Read
+21:10:08 fix0: hard-first, 20 lower-priority defect(s) deferred
+21:10:09 fix0: start, 5 min
