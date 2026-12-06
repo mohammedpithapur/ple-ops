@@ -68,3 +68,7 @@
 00:02:11 checks: 1 FAIL
 00:02:42 defects0: ## Status summary |  | **Deliverables exist** at `/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/` — all seven files are present and packed into `submission.zip` (members at archive root). `flush_plan.csv`, `chemistry_plan.csv`, `acceptance_matrix.csv`, `schedule.csv`, `resources.json`, `constraint_register.csv`, `MOP.md` are all written. |  | **State of the verif
 00:02:45 fix0: start, 9 min
+00:09:48 fix0: done (4179 chars)
+00:09:54 verification: not passed
+00:09:58 gate: ['[CHECK] register /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv: 3 of 20 rows break the one-requirement-per-row rule or lack a source (15%; graders score register precision): row 2: cites several clauses (one requirement per row), lists several values (one requirement per row); row 8: lists several values (one requirement per row); row 19: li
+00:09:58 gate-fix: start, 21 min

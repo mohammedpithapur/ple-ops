@@ -46,3 +46,7 @@
 23:37:08 optimise: start, 40 min
 23:54:15 optimise: done (3142 chars)
 23:54:39 verify0: start, 20 min
+00:09:31 verify0: done (4 chars)
+00:09:34 checks: 0 FAIL
+00:09:39 defects0: [CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 1 of 38 rows break the one-requirement-per-row rule or lack a source (3%; graders score register precision): row 38: lists several values (one requirement per row)
+00:09:39 fix0: start, 21 min
