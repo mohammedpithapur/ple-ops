@@ -1,0 +1,4 @@
+mistralai/mistral-large-4-1t-a52b: OK tool-call run_bash {"command": "python3 -c 'print(6*7)'"} (4.1s)
+stepfun-ai/step-5-preview: OK tool-call run_bash {"command":"python3 -c 'print(6*7)'"} (2.5s)
+z-ai/glm-5.3-flash: OK tool-call run_bash {"command":"python3 -c 'print(6*7)'"} (1.9s)
+minimaxai/minimax-m3.1-flash: OK tool-call run_bash {"command":"python3 -c 'print(6*7)'"} (15.3s)
