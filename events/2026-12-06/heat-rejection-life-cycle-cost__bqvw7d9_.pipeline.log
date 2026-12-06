@@ -6,3 +6,7 @@
 23:00:33 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (header)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis
 23:00:36 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 23:00:37 recon: start, 26 min
+23:19:30 recon: done (16784 chars)
+23:19:37 deliverables: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']
+23:19:47 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct
+23:19:52 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']

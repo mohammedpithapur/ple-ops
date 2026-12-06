@@ -3,3 +3,7 @@
 22:59:55 tools: regflood.py installed
 23:00:02 tools: drawkit installed
 23:00:02 recon: start, 26 min
+23:16:35 recon: done (11314 chars)
+23:16:36 deliverables: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json']
+23:16:37 skeleton: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json (empty)']
+23:16:38 build: start, 91 min
