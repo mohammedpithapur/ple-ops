@@ -1,0 +1,9 @@
+/home/ple/chain_hygiene.sh:3:sleep 60; while pgrep -f "eval/run.py /home/ple/ple-dev-kimi" >/dev/null || pgrep -f "eval/run.py ~/ple-dev-kimi" >/dev/null || tmu
+/home/ple/chain_ultra.sh:3:sleep 60; while pgrep -f "eval/run.py /home/ple/ple-dev-kimi" >/dev/null || pgrep -f "eval/run.py ~/ple-dev-kimi" >/dev/null || tmux 
+29915 tmux new-session -d -s full1 cd ~/ple && source ~/.local/bin/env && uv run python eval/run.py ~/ple-dev-full --env-file ~/secrets/local.env --tr
+537264 uv run python eval/run.py /home/ple/ple-dev-6h --env-file /home/ple/secrets/local.env --trials 3 --out /home/ple/ple/runs/six-hour --tasks fram
+537272 /home/ple/ple/.venv/bin/python eval/run.py /home/ple/ple-dev-6h --env-file /home/ple/secrets/local.env --trials 3 --out /home/ple/ple/runs/six-
+794734 uv run python eval/run.py /home/ple/ple-dev-kimi --env-file /home/ple/secrets/local.env --trials 6 --out /home/ple/ple/runs/kimi1 --tasks data-
+794737 /home/ple/ple/.venv/bin/python eval/run.py /home/ple/ple-dev-kimi --env-file /home/ple/secrets/local.env --trials 6 --out /home/ple/ple/runs/ki
+2709642 uv run python eval/run.py /home/ple/ple-dev-mainflood --env-file /home/ple/secrets/local.env --trials 3 --out /home/ple/ple/runs/mainflood --t
+2709645 /home/ple/ple/.venv/bin/python eval/run.py /home/ple/ple-dev-mainflood --env-file /home/ple/secrets/local.env --trials 3 --out /home/ple/ple/r
