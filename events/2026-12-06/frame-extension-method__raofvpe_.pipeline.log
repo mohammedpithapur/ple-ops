@@ -40,3 +40,6 @@
 07:13:18 package:stability_check.csv+1: done (609 chars)
 07:13:18 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 07:13:19 package:occupancy_report.csv: start, 2 min
+07:15:13 package:occupancy_report.csv: done (0 chars)
+07:15:14 package:occupancy_report.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv is still the empty starting file: fill it with the real content), resuming
+07:15:15 package:occupancy_report.csv+1: same conversation, 4 min
