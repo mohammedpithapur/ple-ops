@@ -54,3 +54,6 @@
 20:54:15 checks: 0 FAIL
 20:54:19 defects2: **Final summary — independent verification step (no project files modified)** |  | **What was verified, where:** | - Deliverables: `/filesystem/field_eng__constructability_4d__blind/output/` — all six files present; `submission.zip` rebuilt with the six members at archive root, byte-identical (sha256) to the loose files. | - Shipped harness: `/tmp/ple_work/checks.py` — **315 PASS / 0 FAI
 20:54:19 fix2: start, 8 min
+21:00:48 fix2: done (3828 chars)
+21:01:31 verification: not passed
+21:01:32 register-complete: start, 10 min

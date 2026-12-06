@@ -59,3 +59,6 @@
 20:53:00 write-now+1: done (0 chars)
 20:53:12 best: 12 defect(s) after round0, snapshot kept
 20:53:13 verify0: start, 8 min
+21:01:26 verify0: done (184 chars)
+21:01:28 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+21:01:29 verify0+1: same conversation, 4 min

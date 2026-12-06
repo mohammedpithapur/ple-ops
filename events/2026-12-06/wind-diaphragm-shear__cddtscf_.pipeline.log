@@ -48,3 +48,6 @@
 20:54:52 write-now: done (2462 chars)
 20:54:56 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
 20:54:57 write-now+1: same conversation, 4 min
+20:59:27 write-now+1: done (2049 chars)
+20:59:41 best: 13 defect(s) after round0, snapshot kept
+20:59:42 verify0: start, 8 min
