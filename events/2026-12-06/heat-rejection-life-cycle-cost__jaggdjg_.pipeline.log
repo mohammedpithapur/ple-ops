@@ -33,3 +33,8 @@
 19:59:48 package:CT_SCHEDULE_P.dxf: done (0 chars)
 19:59:50 package:CT_SCHEDULE_P.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf is still the empty starting file: fill it with the real content), resuming
 19:59:50 package:CT_SCHEDULE_P.dxf+1: same conversation, 4 min
+20:04:31 package:CT_SCHEDULE_P.dxf+1: done (0 chars)
+20:04:32 package:CT_CALC_P.xlsx: start, 2 min
+20:06:27 package:CT_CALC_P.xlsx: done (0 chars)
+20:06:29 package:CT_CALC_P.xlsx: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx is still the empty starting file: fill it with the real content), resuming
+20:06:29 package:CT_CALC_P.xlsx+1: same conversation, 4 min

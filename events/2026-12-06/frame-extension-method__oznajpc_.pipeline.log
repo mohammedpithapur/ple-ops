@@ -38,3 +38,7 @@
 20:01:29 package:stability_check.csv: skipped, no time
 20:01:34 package:stability_check.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv is still the empty starting file: fill it with the real content), resuming
 20:01:36 package:stability_check.csv+1: start, 4 min
+20:06:16 package:stability_check.csv+1: done (0 chars)
+20:06:18 package:occupancy_report.csv: skipped, no time
+20:06:19 package:occupancy_report.csv: incomplete (the file /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv is still the empty starting file: fill it with the real content), resuming
+20:06:19 package:occupancy_report.csv+1: start, 4 min
