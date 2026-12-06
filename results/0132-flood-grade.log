@@ -1,0 +1,13 @@
+Sun Dec  6 06:56:38 UTC 2026
+2026-12-06T06:47:59Z flood splice done: 6 registers flooded
+2026-12-06T06:56:32Z flood re-grade done
+===== full2
+emergency-spillway-check         R=0.514 {}
+fire-test-validation-memo        R=0.394 {}
+foundation-strategy              R=0.128 {'mean_p': 0.32, 'mean_p_squared': 0.103, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.545, 'register_recall_all': 0.531, 'register_precision': 0.935}
+frame-extension-method           R=0.303 {'mean_p': 0.783, 'F25_register_recall': 0.0, 'O_prime': 0.2, 'n_expected': 60, 'n_matched': 14, 'recall': 0.233, 'n_rows_submitted': 35, 'n_wrong_rows': 0, 'recall_floor': 0.55, 'recall_floor_met': False, 'unregistered_hard': 9}
+lv-cable-sizing                  R=0.046 {'mean_p': 0.114, 'mean_p_squared': 0.014, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0}
+===== flood-graded
+foundation-strategy              R=0.166 {'mean_p': 0.414, 'mean_p_squared': 0.172, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.636, 'register_recall_all': 0.625, 'register_precision': 0.847}
+frame-extension-method           R=0.303 {'mean_p': 0.783, 'F25_register_recall': 0.0, 'O_prime': 0.2, 'n_expected': 60, 'n_matched': 16, 'recall': 0.267, 'n_rows_submitted': 117, 'n_wrong_rows': 0, 'recall_floor': 0.55, 'recall_floor_met': False, 'unregistered_hard': 9}
+lv-cable-sizing                  R=0.046 {'mean_p': 0.114, 'mean_p_squared': 0.014, 'mean_gated_objective': 0.0, 'register_recall_hard': 0.36, 'register_recall_all': 0.257, 'register_precision': 1.0}
