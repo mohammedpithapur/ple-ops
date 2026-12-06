@@ -228,3 +228,16 @@
 06:40:46 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '10990,11280p' gec13.txt", "timeout_sec": 30}
 06:41:25 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '11440,11870p' gec13.txt", "timeout_sec": 30}
 06:42:12 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '1,200p' kettleridge.txt", "timeout_sec": 30}
+06:43:22 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n \"2-4.8.5\\|FROST\\|frost\" ufc220.txt | head -20 && sed -n '/2-4.8.5/,/2-4.9/p' ufc220.txt | head -60", "timeout_sec": 30}
+06:43:59 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '860,905p' ufc220.txt && echo ===== && sed -n '540,620p' ufc220.txt", "timeout_sec": 30}
+06:44:19 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n -i \"minimum width\\|min width\\|footings shall not be less\\|spread footing.*width\\|continuous footing.*width\\|18 inches\\|24 inches\" ufc220.txt | head -30", "timeout_sec": 30}
+06:44:25 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n -i \"angular distortion\\|1/500\\|total settlement\\|settlement.*inches\\|differential\" ufc220.txt | head -20", "timeout_sec": 30}
+06:44:28 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '760,810p' ufc220.txt", "timeout_sec": 30}
+06:44:35 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n \"Table 2-2\\|Table 2-3\\|2-2\\b\\|2-3\\b\" ufc220.txt | head && sed -n '/Table 2-2/,/Table 2-4/p' ufc220.txt | head -80", "timeout_sec": 30}
+06:44:40 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '640,700p' ufc220.txt", "timeout_sec": 30}
+06:44:47 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n \"Eq 1-6\\|Equation 1-6\\|1-6\\|groundwater\" em1905.txt | head -20 && sed -n '/Eq 1-6/,+12p' em1905.txt | head -30", "timeout_sec": 30}
+06:44:52 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '670,730p' em1905.txt", "timeout_sec": 30}
+06:44:59 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n \"q_u = c N_c\\|q_u=\\|N_q\\|Table 4-3\\|4-3\" em1905.txt | head -20", "timeout_sec": 30}
+06:45:05 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && grep -n \"Eq 5-12\\|5-12\\|Eq 5-13\\|5-13\\|stress concentration\\|n_s\\|ns =\\|75\u2013360\\|75-360\\|pci\" gec13.txt | head -30", "timeout_sec": 30}
+06:45:11 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '11070,11560p' gec13.txt", "timeout_sec": 30}
+06:47:23 [register] CALLS bash: {"command": "cd /tmp/ple_work/extract && sed -n '1985,2090p' em1905.txt", "timeout_sec": 30}

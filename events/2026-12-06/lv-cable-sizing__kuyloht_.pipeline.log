@@ -16,3 +16,9 @@
 06:29:31 register+1: same conversation, 4 min
 06:33:48 register+1: done (397 chars)
 06:33:49 checks-first: start, 12 min
+06:44:08 checks-first: done (321 chars)
+06:44:11 checks-first: 78 FAIL on the skeleton, lenient: ['H05-AMPACITY', 'H11', 'H12', 'H19', 'H20', 'H33', 'COST-ADD', 'ZIP-ROOT']
+06:44:11 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H05-AMPACITY', 'H11', 'H12', 'H19', 'H20', 'H33', 'COST-ADD', 'ZIP-ROOT']. Rewrite ), resuming
+06:44:12 checks-first+1: same conversation, 4 min
+06:47:46 checks-first+1: done (231 chars)
+06:47:46 facts: start, 10 min
