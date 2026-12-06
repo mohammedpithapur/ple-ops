@@ -1,0 +1,24 @@
+Sun Dec  6 11:43:14 UTC 2026
+2026-12-06T11:32:42Z ultra start
+2026-12-06T11:33:38Z ultrastrong code 0bc2f49 PLE_LEAN strong-model mode: lean variant (understand
+DEV-ENTRY-READY at /home/ple/ple-dev-ultrastrong (model nvidia/nemotron-3-ultra-550b-a55b, mode pipeline, budg
+2026-12-06T11:33:39Z ultrastrong start
+2026-12-06T11:40:43Z mainflood graded
+2026-12-06T11:40:50Z ultra graded
+day2: 1 windows (created 
+hygiene: 1 windows (creat
+ultrasingle: 1 windows (c
+ultrastrong: 1 windows (c
+/dev/root       247G  198G   50G  81% /
+ 11:43:14 up 1 day,  7:45,  0 user,  load average: 8.08, 10.12, 6.90
+12
+commit them with the harness: git -C /home/ple/ple-dev-6h add -A && git -C /home/ple/ple-dev-6h commit -m 'dev artifacts'
+six-hour {'frame': 0.308, 'foundation': 0.156, 'wind': None, 'emergency': 0.297, 'fire': None, 'heat': None, 'lv': None}
+mainflood {'frame': 0.249, 'foundation': 0.138, 'wind': 0.054, 'emergency': None, 'fire': None, 'heat': None, 'lv': None}
+kimi1 {'frame': 0.316, 'foundation': 0.0, 'wind': 0.13, 'emergency': 0.0, 'fire': 0.394, 'heat': 0.0, 'lv': 0.0}
+regflood
+regflood (final): REGFLOOD added 1493 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (81 already; 1231 from cited documen
+regflood (final): REGFLOOD added 309 rows to /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv (34 already; 252 from cited documents, 57 
+regflood (final): REGFLOOD added 47 rows to /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (50 already; 31 from 
+regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+regflood scan: REQSCAN 3000 candidates kept of 7129 found in 48 documents; 7 flagged superseded
