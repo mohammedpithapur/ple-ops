@@ -38,3 +38,12 @@
 16:16:16 package:method_note.md: done (2436 chars)
 16:16:21 best: 200 defect(s) after round0, snapshot kept
 16:16:23 verify0: start, 19 min
+16:33:09 verify0: done (2832 chars)
+16:33:09 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+16:33:10 verify0: incomplete (the verdict: the single word PASS, or a numbered list of tagged defects), resuming
+16:33:10 verify0+1: same conversation, 4 min
+16:35:44 verify0+1: done (4 chars)
+16:35:45 checks: 43 FAIL
+16:35:48 defects0: [HARD] checks.py: FAIL mil L2-Z-A-N | [HARD] checks.py: FAIL mil L2-Z-A-S | [HARD] checks.py: FAIL mil L2-Z-B-N | [HARD] checks.py: FAIL mil L2-Z-B-S | [HARD] checks.py: FAIL mil L2-Z-C-N | [HARD] checks.py: FAIL mil L2-Z-C-S | [HARD] checks.py: FAIL mil L2-Z-D-N | [HARD] checks.py: FAIL mil L2-Z-D-S | [HARD] checks.py: FAIL mil L2-Z-E-N | [HARD] checks.py: FAIL mil L2-Z-E-S | [HARD] che
+16:35:48 fix0: hard-first, 43 lower-priority defect(s) deferred
+16:35:48 fix0: start, 17 min
