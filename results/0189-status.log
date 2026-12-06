@@ -1,0 +1,36 @@
+Sun Dec  6 18:15:40 UTC 2026
+/home/ple/READY_FOR_RESIZE
+2026-12-06T12:14:29Z flood round 5 graded
+2026-12-06T14:47:42Z ultra graded (rerun)
+2026-12-06T17:04:56Z ultrasingle graded
+2026-12-06T17:30:17Z hygiene graded
+2026-12-06T17:31:48Z ultrastrong (rerun) start, code 0bc2f49 PLE_LEAN strong-model mode: lean
+2026-12-06T17:31:55Z READY_FOR_RESIZE (kimi, regrep, six-hour, mainflood, hygiene done)
+ultrastrong2: 1 windows (
+envs 3 nets 10
+/dev/root       247G  199G   48G  81% /
+ 18:15:40 up 1 day, 14:17,  0 user,  load average: 0.05, 0.24, 0.41
+hygiene: attempt1 attempt2 
+ultrasingle: attempt1 attempt2 
+ultra: attempt1 
+ultrastrong: attempt1 
+mainflood    {'frame': [0.249], 'foundation': [0.138], 'wind': [0.008, 0.054]}
+     frame      {'mean_p': 0.609, 'n_matched': 53, 'unreg': 0}
+     foundation {'mean_p': 0.344, 'hard_pass_rate': 0.0, 'precision': 0.684, 'recall_hard': 0.591}
+     wind       {'recall_hard': 0.515, 'precision': 0.696, 'mean_p': 0.135}
+hygiene      {'frame': [0.347], 'foundation': [0.0], 'wind': [0.0, 0.0]}
+     frame      {'mean_p': 0.862, 'n_matched': 52, 'unreg': 0}
+     foundation {'mean_p': 0.0, 'hard_pass_rate': 0.0, 'precision': 0.0, 'recall_hard': 0.0}
+ultrasingle  {'frame': [0.262], 'foundation': [0.141], 'wind': [0.0, 0.0]}
+     frame      {'mean_p': 0.677, 'n_matched': 15, 'unreg': 10}
+     foundation {'mean_p': 0.352, 'hard_pass_rate': 0.0, 'precision': 0.98, 'recall_hard': 0.364}
+     wind       {'recall_hard': 0.0, 'precision': 0.0, 'mean_p': 0.0}
+ultra        {'frame': [0.214], 'foundation': [0.0], 'wind': [0.008, 0.054]}
+     frame      {'mean_p': 0.553, 'n_matched': 53, 'unreg': 1}
+     foundation {'mean_p': 0.0, 'hard_pass_rate': 0.0, 'precision': 0.678, 'recall_hard': 0.727}
+     wind       {'recall_hard': 0.424, 'precision': 0.667, 'mean_p': 0.135}
+ultrastrong  {'frame': None, 'foundation': None, 'wind': None}
+6 11:33 /home/ple/ple/runs/mainflood/attempt1/jobs/dev/wind-diaphragm-shear__v98znU6/verifier/reward.delivered.txt
+6 11:33 /home/ple/ple/runs/mainflood/attempt1/jobs/dev/wind-diaphragm-shear__v98znU6/verifier/reward.txt
+6 14:45 /home/ple/ple/runs/ultra/attempt1/jobs/dev/wind-diaphragm-shear__6mR9hac/verifier/reward.delivered.txt
+6 14:45 /home/ple/ple/runs/ultra/attempt1/jobs/dev/wind-diaphragm-shear__6mR9hac/verifier/reward.txt
