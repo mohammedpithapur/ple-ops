@@ -329,3 +329,7 @@
 14:18:25 [gate-fix] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv"}
 14:18:32 [gate-fix] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/output/method_note.md"}
 14:19:43 [gate-fix] CALLS read_file: {"path": "/tmp/ple_work/checks.py"}
+14:20:04 [gate-fix] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}
+14:20:19 [gate-fix] CALLS bash: {"command": "wc -l /filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+14:21:18 [gate-fix] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/zone_work_schedule.csv"}
+14:21:40 [gate-fix] CALLS read_file: {"path": "/filesystem/field_eng__constructability_4d__blind/programme/activity_list.csv"}

@@ -56,3 +56,7 @@
 14:17:08 defects0: [HARD] checks.py: FAIL H1: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL H2: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL H3: UNBOUND: actual is not read from a deliverable (use cell/csv_value/csv_column) | [HARD] checks.py: FAIL H4: UNBOUND: actual is not read from a deli
 14:17:08 fix0: hard-first, 46 lower-priority defect(s) deferred
 14:17:08 fix0: start, 8 min
+14:23:56 fix0: done (310 chars)
+14:24:06 best: 29 defect(s) after verify, snapshot kept
+14:24:06 verification: not passed
+14:24:06 register-complete: start, 10 min
