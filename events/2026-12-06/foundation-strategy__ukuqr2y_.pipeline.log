@@ -59,3 +59,7 @@
 11:01:17 verify0: done (2141 chars)
 11:01:18 verify0: incomplete (/tmp/ple_work/checks.py, run and read, then the verdict), resuming
 11:01:18 verify0+1: same conversation, 4 min
+11:05:59 verify0+1: done (0 chars)
+11:06:00 checks: no checks.py
+11:06:05 defects0: [MISSING] deliverable not found or empty: /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip | 1. [MISSING] `output/submission.zip:foundation_geometry.json` contains only `{}`. It must contain `project`, all six pads, and all 36 foundations with the fields required by `AV-CR-2604_BIM_parameter_standard.md`, lines 6–33. Consequently, no bearing, settlement, stabil
+11:06:05 fix0: start, 6 min
