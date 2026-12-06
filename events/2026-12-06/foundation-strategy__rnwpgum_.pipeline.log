@@ -76,3 +76,7 @@
 21:19:16 verification: not passed
 21:19:25 gate: ['[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/dc_struc
 21:19:25 gate-fix: start, 12 min
+21:29:19 gate-fix: done (3449 chars)
+21:29:20 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+21:29:37 best: 22 defect(s) after gate-fix, snapshot kept
+21:29:45 regflood (final): no scan, skipped
