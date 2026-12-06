@@ -77,3 +77,6 @@
 21:21:07 verification: not passed
 21:21:17 gate: ['[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip!constraint_register.csv has a header but no data rows', "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_CUP.dxf'; it holds: ['constraint_register.csv', 'ct_calc_p.xlsx', 'ct_schedule_p.dxf', 'design_basis.md']", "[MIS
 21:21:17 gate-fix: start, 15 min
+21:35:01 gate-fix: done (4070 chars)
+21:35:21 rollback: gate-fix left 28 defect(s), best was 24; restored
+21:35:35 regflood (final): no scan, skipped
