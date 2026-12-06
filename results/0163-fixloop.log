@@ -1,0 +1,63 @@
+== false zip dry-run alarms (all29 + full2):
+      1 frame-extension-method
+== frame phase timeline
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] contract: [
+harness: [pipeline] skeleton: [
+harness: [pipeline] packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+harness: [pipeline] recon: start, 26 min
+harness: [pipeline] recon: done (12101 chars)
+harness: [pipeline] deliverables: [
+harness: [pipeline] skeleton: []
+harness: [pipeline] register: [
+harness: [pipeline] reqscan: REQSCAN 396 candidates kept of 396 found in 32 documents; 7 flagged superseded
+harness: [pipeline] register: start, 28 min
+harness: [pipeline] register: done (1709 chars)
+harness: [pipeline] checks-first: start, 12 min
+harness: [pipeline] checks-first: done (2117 chars)
+harness: [pipeline] checks-first: incomplete (/tmp/ple_work/checks.py does not exist yet), resuming
+harness: [pipeline] checks-first+1: same conversation, 4 min
+harness: [pipeline] checks-first: 199 FAIL on the skeleton, lenient: [
+harness: [pipeline] checks-first: 199 FAIL on the skeleton, lenient: []
+harness: [pipeline] checks-first+1: done (410 chars)
+harness: [pipeline] facts: start, 15 min
+harness: [pipeline] facts: done (2749 chars)
+harness: [pipeline] packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+harness: [pipeline] facts: incomplete (/tmp/ple_work/facts.json), resuming
+harness: [pipeline] facts+1: same conversation, 4 min
+harness: [pipeline] facts+1: done (2633 chars)
+harness: [pipeline] package:construction_sequence.csv: start, 4 min
+harness: [pipeline] package:construction_sequence.csv: done (2909 chars)
+harness: [pipeline] package:stability_check.csv: start, 5 min
+harness: [pipeline] package:stability_check.csv: done (1020 chars)
+harness: [pipeline] package:occupancy_report.csv: start, 5 min
+harness: [pipeline] package:occupancy_report.csv: done (1336 chars)
+harness: [pipeline] package:temporary_works.json: start, 6 min
+harness: [pipeline] package:temporary_works.json: done (2265 chars)
+harness: [pipeline] package:method_note.md: start, 37 min
+harness: [pipeline] package:method_note.md: done (2088 chars)
+harness: [pipeline] best: 201 defect(s) after round0, snapshot kept
+harness: [pipeline] verify0: start, 25 min
+harness: [pipeline] verify0: done (4 chars)
+harness: [pipeline] checks: 0 FAIL
+harness: [pipeline] defects0: [HARD] /filesystem/field_eng__constructability_4d__blind/output/submission.zip crashes when run as the grader runs it (cd output && zip -r s
+harness: [pipeline] fix0: start, 29 min
+harness: [pipeline] fix0: done (93 chars)
+harness: [pipeline] packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+harness: [pipeline] best: 4 defect(s) after round1, snapshot kept
+harness: [pipeline] verify1: start, 8 min
+harness: [pipeline] verify1: done (4 chars)
+harness: [pipeline] checks: 0 FAIL
+harness: [pipeline] defects1: [HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 35 of 35 rows read as inputs, assumptions 
+harness: [pipeline] fix1: start, 11 min
+harness: [pipeline] fix1: done (3037 chars)
+harness: [pipeline] best: 1 defect(s) after round2, snapshot kept
+harness: [pipeline] verify2: start, 5 min
+harness: [pipeline] verify2: done (4 chars)
+harness: [pipeline] checks: 0 FAIL
+harness: [pipeline] defects2: [HARD] /filesystem/field_eng__constructability_4d__blind/output/submission.zip crashes when run as the grader runs it (cd output && zip -r s
+harness: [pipeline] fix2: start, 10 min
+harness: [pipeline] fix2: done (5781 chars)
+harness: [pipeline] verification: not passed
