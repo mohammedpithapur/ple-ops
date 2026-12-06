@@ -1,0 +1,11 @@
+sleep 60; while pgrep -f "eval/run.py /home/ple/ple-dev-kimi" >/dev/null; do sleep 120; done
+sleep 60; while pgrep -f "eval/run.py /home/ple/ple-dev-kimi" >/dev/null; do sleep 120; done
+day2: 1 windows (created Sun Dec  6 05:32:09 2026)
+hygiene: 1 windows (created Sun Dec  6 09:05:40 2026)
+mainflood: 1 windows (created Sun Dec  6 08:37:50 2026)
+sixh: 1 windows (created Sun Dec  6 04:08:43 2026)
+ultra: 1 windows (created Sun Dec  6 09:05:40 2026)
+2026-12-06T09:01:05Z ultra start
+2026-12-06T09:05:05Z stopped hygiene + ultra (started early on a stale kimi1 line); requeued after Kimi's eval exits
+8
+ 09:06:50 up 1 day,  5:09,  0 user,  load average: 6.02, 8.03, 6.59
