@@ -6,3 +6,6 @@
 11:51:06 skeleton: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (template)', '/filesystem/final_batch4__structural_task5_win
 11:51:07 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 11:51:07 recon: start, 26 min
+12:16:24 recon: done (273 chars)
+12:16:25 recon: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+12:16:25 recon+1: same conversation, 4 min
