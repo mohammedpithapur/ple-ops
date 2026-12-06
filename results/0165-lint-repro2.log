@@ -1,0 +1,5 @@
+requirement,document,clause,value,unit,items_bound
+"H1 — The works shall reach practical completion no later than day 250, i.e. every zone-lift finish_day shall be ≤ 250 measured from the first working day",rules/TWP-09_temporary_works_procedure.m
+H2 — One tower crane shall serve the site and shall draw no more than 10 crane hours per shift,rules/TWP-09_temporary_works_procedure.md rev C,8.1,10,crane hours per day,crane resource
+constraint_register.csv: CSV Unicode text, UTF-8 text
+LINT []
