@@ -16,3 +16,6 @@
 19:02:54 reqscan: REQSCAN 449 candidates kept of 449 found in 32 documents; 7 flagged superseded
 19:02:57 regflood scan: REQSCAN 449 candidates kept of 449 found in 32 documents; 7 flagged superseded
 19:02:58 register: start, 16 min
+19:18:57 register: done (0 chars)
+19:19:02 register: incomplete (the register file(s) /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv do not exist yet or are still the empty starting file), resuming
+19:19:03 register+1: same conversation, 4 min

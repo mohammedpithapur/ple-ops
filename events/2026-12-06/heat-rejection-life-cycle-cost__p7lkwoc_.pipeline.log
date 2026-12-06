@@ -11,3 +11,5 @@
 18:58:21 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct
 18:58:22 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
 19:08:14 reqscan: REQSCAN 600 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+19:18:17 regflood scan: no output
+19:18:18 register: start, 6 min
