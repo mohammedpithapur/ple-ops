@@ -20,3 +20,6 @@
 13:32:01 rubric-review: done (798 chars)
 13:32:08 gate: ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > IfcBuildingStorey, linked by IfcRelAggregates, with elements in a storey (IfcRelContainedInSpatialStructure)', '[MISSING] deliverable not found or empty: /tmp/ple_work/build_model.py'
 13:32:08 gate-fix: start, 12 min
+13:42:28 gate-fix: done (3719 chars)
+13:42:36 regflood scan:  14 candidates kept of 14 found in 3 documents; 0 flagged superseded
+13:42:36 regflood (final): REGFLOOD added 0 rows to /tmp/ple_work/constraint_register.csv (20 already; 0 from cited documents, 0 of 0 from uncited ones)

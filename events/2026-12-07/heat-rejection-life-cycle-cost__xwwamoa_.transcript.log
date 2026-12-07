@@ -131,3 +131,4 @@
 13:40:23 [deliver] CALLS bash: {"command": "sed -n '100,165p' /tmp/ple_work/DC02.txt"}
 13:40:40 [deliver] CALLS bash: {"command": "sed -n '165,210p' /tmp/ple_work/DC02.txt"}
 13:41:08 [deliver] CALLS bash: {"command": "ls /tmp/ple_work/*.txt /tmp/ple_work/*.py 2>/dev/null; echo ===; cat /tmp/ple_work/ec01.txt | sed -n '1,80p'"}
+13:41:53 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/VD-01_Cooling_Tower_Submittal_CTX_Series_C.pdf.txt"}
