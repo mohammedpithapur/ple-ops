@@ -62,3 +62,8 @@
 05:53:39 register-complete: done (583 chars)
 05:53:59 gate: ["[HARD] traceability: 52 of 77 HARD requirements have no check that reads the delivered value: no check ['H10b', 'H10c', 'H10d', 'H11b', 'H12b', 'H14b', 'H14c', 'H14d', 'H15b', 'H15c', 'H15d', 'H15e', 'H15f', 'H15g', 'H15h'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", '[HARD] checks.py: FAIL H15.Ra: no deliv
 05:54:00 gate-fix: start, 25 min
+06:17:47 gate-fix: done (4736 chars)
+06:17:47 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+06:17:58 best: 12 defect(s), 109174 bytes after gate-fix (fewer defects), snapshot kept
+06:18:05 regflood (final): REGFLOOD added 1469 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (85 already; 1328 from cited documents, 141 of 585 from uncited ones)
+06:18:05 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip

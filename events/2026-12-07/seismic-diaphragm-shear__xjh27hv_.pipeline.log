@@ -53,3 +53,6 @@
 06:15:05 defects1: **Final summary — Building B seismic diaphragm/shear-wall delegated design (task6, blind variant)** |  | ## Delivered, where |  | - **`/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip`** — 5 members at archive root (no enclosing folder), `testzip`-clean, each byte-identical to the loose copy in `output/`: |   1. `design_record.json` — templa
 06:15:06 fix1: hard-first, 19 lower-priority defect(s) deferred
 06:15:06 fix1: start, 5 min
+06:19:24 fix1: done (4941 chars)
+06:19:32 verification: not passed
+06:19:32 register-complete: start, 10 min
