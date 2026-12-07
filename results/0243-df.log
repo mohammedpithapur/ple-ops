@@ -1,0 +1,7 @@
+/dev/root       495G  309G  187G  63% /
+0
+all29: 1 windows (created Mon 
+batchq: 1 windows (created Mon
+packs29: 1 windows (created Mo
+3082566 timeout 600 docker builder prune -f --filter until=1h
+3082569 docker builder prune -f --filter until=1h
