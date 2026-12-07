@@ -31,3 +31,6 @@
 05:09:59 package:calculations.pdf: start, 4 min
 05:14:04 package:calculations.pdf: done (2798 chars)
 05:14:05 package:design_basis.md: start, 5 min
+05:17:44 package:design_basis.md: done (2016 chars)
+05:17:52 best: 1 defect(s), 174217 bytes after round0 (fewer defects), snapshot kept
+05:17:52 verify0: start, 18 min
