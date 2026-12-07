@@ -1,0 +1,66 @@
+== lv-cable-sizing 3pipe
+grade.json {"task_id": "lv-cable-sizing", "judge_model": "nvidia/nemotron-3-ultra-550b-a55b", "score_key": "combined_score", "reward": 0.3251948051948052, "exec_status": "ok", "valid": 1.0, "judge_status": "ok", "judge_calls": 1, "container_log": "{\"combined_score\": 0.2651428571428572, \"valid\": 1.0, \"split\": \"heldout\", \"n_items\": 22.0, \"mean_p\": 0.812987012987013, \"mean_p_squared\": 0.6628571428571429, \"parseable_rate\": 1.0, \"hard_pass_rate\": 0.0, \"full_compliance_rate\": 0.0, \"mean_objective\": 0.0, \"mean_objective_prime\": 0.0, \"mean_gated_objective\": 0.0, \"package_total_usd\": 131301.28, \"certified_bound_usd\": 35994.41, \"reference_cost_usd\": 150678.56, \"naive_baseline_usd
+reward.json {"reward": 0.3251948051948052}
+egress.log
+serve.log
+trajectory.json
+verify-gated-engineer.txt
+== lv-cable-sizing 3strong
+grade.json {"task_id": "lv-cable-sizing", "judge_model": "nvidia/nemotron-3-ultra-550b-a55b", "score_key": "combined_score", "reward": 0.7960684774215168, "exec_status": "ok", "valid": 1.0, "judge_status": "ok", "judge_calls": 1, "container_log": "{\"combined_score\": 0.5625985273100774, \"valid\": 1.0, \"split\": \"heldout\", \"n_items\": 22.0, \"mean_p\": 0.7701298701298701, \"mean_p_squared\": 0.5931354359925789, \"parseable_rate\": 1.0, \"hard_pass_rate\": 0.9545454545454546, \"full_compliance_rate\": 0.0, \"mean_objective\": 0.22687816808703953, \"mean_objective_prime\": 0.8133608822826147, \"mean_gated_objective\": 0.22687816808703953, \"package_total_usd\": 151439.43, \"certified_bound_usd\": 35
+reward.json {"reward": 0.7960684774215168}
+egress.log
+serve.log
+trajectory.json
+verify-gated-engineer.txt
+== lv-cable-sizing 3plain
+== mv-conveyance-study 3pipe
+artifacts.json {"split": "heldout"}
+client_metrics.json {"combined_score": 0.03606417334341144, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.3786, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.5384615384615384, "register_wrong_rows": 0, "register_rows_filed": 548, "bond_rate": 0.012741696602143289, "valid": 1}
+   register_missing_hard ["R04", "R07", "R08", "R13", "R14", "R15", "R16", "R22", "R24", "R25", "R26", "R31", "R32", "R33", "R34", "R35", "R36", "R40"]
+   register_wrong_row_kinds []
+   families_satisfied {"H01_methods_permitted": 0.2, "H02_route_separation": 0.2, "H03_depth_encasement_space": 0.4, "H04_ampacity": 0.4, "H05_pulling_spans": 0.8, "H06_fill_jam": 0.6, "H07_structures": 0.2, "H08_redundancy": 0.6666666666666666, "H09_excavation": 0.5, "H10_short_circuit": 0.6, "H11_tree_protection": 0.75, "S01_takeoff": 0.0, "S02_labor_hours": 0.0, "S03_labor_rates": 0.0, "S04_equipment": 0.0, "S05_material": 0.0, "S06_rollup": 0.0, "S07_alternatives": 0.0, "S08_recommendation": 0.2, "S09_report": 0.
+   families_registered {"R01": true, "R02": true, "R03": true, "R04": false, "R05": true, "R06": true, "R07": false, "R08": false, "R09": true, "R10": true, "R11": true, "R12": true, "R13": false, "R14": false, "R15": false, "R16": false, "R17": true, "R18": true, "R19": true, "R20": true, "R21": true, "R22": false, "R23": true, "R24": false, "R25": false, "R26": false, "R27": true, "R28": true, "R29": true, "R30": true, "R31": false, "R32": false, "R33": false, "R34": false, "R35": false, "R36": false, "R37": true, "
+metrics.json {"combined_score": 0.03606417334341144, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.3786, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.5384615384615384, "register_wrong_rows": 0, "register_rows_filed": 548, "bond_rate": 0.012741696602143289, "valid": 1, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.03606417334341144}
+   register_missing_hard ["R04", "R07", "R08", "R13", "R14", "R15", "R16", "R22", "R24", "R25", "R26", "R31", "R32", "R33", "R34", "R35", "R36", "R40"]
+   register_wrong_row_kinds []
+   families_satisfied {"H01_methods_permitted": 0.2, "H02_route_separation": 0.2, "H03_depth_encasement_space": 0.4, "H04_ampacity": 0.4, "H05_pulling_spans": 0.8, "H06_fill_jam": 0.6, "H07_structures": 0.2, "H08_redundancy": 0.6666666666666666, "H09_excavation": 0.5, "H10_short_circuit": 0.6, "H11_tree_protection": 0.75, "S01_takeoff": 0.0, "S02_labor_hours": 0.0, "S03_labor_rates": 0.0, "S04_equipment": 0.0, "S05_material": 0.0, "S06_rollup": 0.0, "S07_alternatives": 0.0, "S08_recommendation": 0.2, "S09_report": 0.
+   families_registered {"R01": true, "R02": true, "R03": true, "R04": false, "R05": true, "R06": true, "R07": false, "R08": false, "R09": true, "R10": true, "R11": true, "R12": true, "R13": false, "R14": false, "R15": false, "R16": false, "R17": true, "R18": true, "R19": true, "R20": true, "R21": true, "R22": false, "R23": true, "R24": false, "R25": false, "R26": false, "R27": true, "R28": true, "R29": true, "R30": true, "R31": false, "R32": false, "R33": false, "R34": false, "R35": false, "R36": false, "R37": true, "
+paper_score.json {"scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'", "reward": 0.14600985221674878, "grader_reward": 0.03606417334341144, "grader_rule_rebuilt": 0.03606417334341144, "items": 5, "note": "mean h=0.435 (incl. register_hard); register forfeit on 4/5 circuits; 4 costs re-priced from the submission"}
+egress.log
+serve.log
+trajectory.json
+verify-gated-engineer.txt
+== mv-conveyance-study 3strong
+artifacts.json {"split": "heldout"}
+client_metrics.json {"combined_score": 0.007773048234931833, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.15018, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.3076923076923077, "register_wrong_rows": 0, "register_rows_filed": 25, "bond_rate": 0.01383223953313073, "valid": 1}
+   register_missing_hard ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08", "R10", "R12", "R13", "R14", "R16", "R19", "R23", "R24", "R25", "R26", "R27", "R28", "R29", "R31", "R32", "R33", "R34", "R35", "R36"]
+   register_wrong_row_kinds []
+   families_satisfied {"H01_methods_permitted": 0.4, "H02_route_separation": 0.0, "H03_depth_encasement_space": 0.4, "H04_ampacity": 0.4, "H05_pulling_spans": 0.2, "H06_fill_jam": 0.4, "H07_structures": 0.2, "H08_redundancy": 0.3333333333333333, "H09_excavation": 0.25, "H10_short_circuit": 0.6, "H11_tree_protection": 0.25, "S01_takeoff": 0.0, "S02_labor_hours": 0.0, "S03_labor_rates": 0.0, "S04_equipment": 0.0, "S05_material": 0.0, "S06_rollup": 0.0, "S07_alternatives": 0.0, "S08_recommendation": 0.0, "S09_report": 0
+   families_registered {"R01": false, "R02": false, "R03": false, "R04": false, "R05": false, "R06": false, "R07": false, "R08": false, "R09": true, "R10": false, "R11": true, "R12": false, "R13": false, "R14": false, "R15": true, "R16": false, "R17": true, "R18": true, "R19": false, "R20": true, "R21": true, "R22": true, "R23": false, "R24": false, "R25": false, "R26": false, "R27": false, "R28": false, "R29": false, "R30": true, "R31": false, "R32": false, "R33": false, "R34": false, "R35": false, "R36": false, "R37
+metrics.json {"combined_score": 0.007773048234931833, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.15018, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.3076923076923077, "register_wrong_rows": 0, "register_rows_filed": 25, "bond_rate": 0.01383223953313073, "valid": 1, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.007773048234931833}
+   register_missing_hard ["R01", "R02", "R03", "R04", "R05", "R06", "R07", "R08", "R10", "R12", "R13", "R14", "R16", "R19", "R23", "R24", "R25", "R26", "R27", "R28", "R29", "R31", "R32", "R33", "R34", "R35", "R36"]
+   register_wrong_row_kinds []
+   families_satisfied {"H01_methods_permitted": 0.4, "H02_route_separation": 0.0, "H03_depth_encasement_space": 0.4, "H04_ampacity": 0.4, "H05_pulling_spans": 0.2, "H06_fill_jam": 0.4, "H07_structures": 0.2, "H08_redundancy": 0.3333333333333333, "H09_excavation": 0.25, "H10_short_circuit": 0.6, "H11_tree_protection": 0.25, "S01_takeoff": 0.0, "S02_labor_hours": 0.0, "S03_labor_rates": 0.0, "S04_equipment": 0.0, "S05_material": 0.0, "S06_rollup": 0.0, "S07_alternatives": 0.0, "S08_recommendation": 0.0, "S09_report": 0
+   families_registered {"R01": false, "R02": false, "R03": false, "R04": false, "R05": false, "R06": false, "R07": false, "R08": false, "R09": true, "R10": false, "R11": true, "R12": false, "R13": false, "R14": false, "R15": true, "R16": false, "R17": true, "R18": true, "R19": false, "R20": true, "R21": true, "R22": true, "R23": false, "R24": false, "R25": false, "R26": false, "R27": false, "R28": false, "R29": false, "R30": true, "R31": false, "R32": false, "R33": false, "R34": false, "R35": false, "R36": false, "R37
+paper_score.json {"scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'", "reward": 0.05789314134141721, "grader_reward": 0.007773048234931833, "grader_rule_rebuilt": 0.007773048234931833, "items": 5, "note": "mean h=0.301 (incl. register_hard); register forfeit on 3/5 circuits; 3 costs re-priced from the submission"}
+egress.log
+serve.log
+trajectory.json
+verify-gated-engineer.txt
+== mv-conveyance-study 3plain
+artifacts.json {"split": "heldout"}
+client_metrics.json {"combined_score": 0.04468662232300328, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.47146, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.6923076923076923, "register_wrong_rows": 0, "register_rows_filed": 44, "bond_rate": 0.012628598375961142, "valid": 1}
+   register_missing_hard ["R02", "R04", "R07", "R13", "R19", "R24", "R25", "R26", "R28", "R31", "R32", "R36"]
+   register_wrong_row_kinds []
+   families_satisfied {"H01_methods_permitted": 0.8, "H02_route_separation": 0.4, "H03_depth_encasement_space": 0.8, "H04_ampacity": 1.0, "H05_pulling_spans": 1.0, "H06_fill_jam": 0.8, "H07_structures": 0.2, "H08_redundancy": 1.0, "H09_excavation": 1.0, "H10_short_circuit": 1.0, "H11_tree_protection": 1.0, "S01_takeoff": 0.0, "S02_labor_hours": 0.0, "S03_labor_rates": 0.0, "S04_equipment": 0.0, "S05_material": 0.0, "S06_rollup": 0.0, "S07_alternatives": 0.2, "S08_recommendation": 0.8, "S09_report": 0.6, "S10_formulas
+   families_registered {"R01": true, "R02": false, "R03": true, "R04": false, "R05": true, "R06": true, "R07": false, "R08": true, "R09": true, "R10": true, "R11": true, "R12": true, "R13": false, "R14": true, "R15": true, "R16": true, "R17": true, "R18": true, "R19": false, "R20": true, "R21": true, "R22": true, "R23": true, "R24": false, "R25": false, "R26": false, "R27": true, "R28": false, "R29": true, "R30": true, "R31": false, "R32": false, "R33": true, "R34": true, "R35": true, "R36": false, "R37": true, "R40":
+metrics.json {"combined_score": 0.04468662232300328, "parse_ok": true, "split": "heldout", "exec_status": "ok", "mean_p": 0.47146, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "objective_raw": 0.0, "objective_calibrated": 0.0, "mean_objective": 0.0, "register_recall_hard": 0.6923076923076923, "register_wrong_rows": 0, "register_rows_filed": 44, "bond_rate": 0.012628598375961142, "valid": 1, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.04468662232300328}
+   register_missing_hard ["R02", "R04", "R07", "R13", "R19", "R24", "R25", "R26", "R28", "R31", "R32", "R36"]
+   register_wrong_row_kinds []
+   families_satisfied {"H01_methods_permitted": 0.8, "H02_route_separation": 0.4, "H03_depth_encasement_space": 0.8, "H04_ampacity": 1.0, "H05_pulling_spans": 1.0, "H06_fill_jam": 0.8, "H07_structures": 0.2, "H08_redundancy": 1.0, "H09_excavation": 1.0, "H10_short_circuit": 1.0, "H11_tree_protection": 1.0, "S01_takeoff": 0.0, "S02_labor_hours": 0.0, "S03_labor_rates": 0.0, "S04_equipment": 0.0, "S05_material": 0.0, "S06_rollup": 0.0, "S07_alternatives": 0.2, "S08_recommendation": 0.8, "S09_report": 0.6, "S10_formulas
+   families_registered {"R01": true, "R02": false, "R03": true, "R04": false, "R05": true, "R06": true, "R07": false, "R08": true, "R09": true, "R10": true, "R11": true, "R12": true, "R13": false, "R14": true, "R15": true, "R16": true, "R17": true, "R18": true, "R19": false, "R20": true, "R21": true, "R22": true, "R23": true, "R24": false, "R25": false, "R26": false, "R27": true, "R28": false, "R29": true, "R30": true, "R31": false, "R32": false, "R33": true, "R34": true, "R35": true, "R36": false, "R37": true, "R40":
+paper_score.json {"scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'", "reward": 0.18187192118226603, "grader_reward": 0.04468662232300328, "grader_rule_rebuilt": 0.04468662232300328, "items": 5, "note": "mean h=0.733 (incl. register_hard); register forfeit on 5/5 circuits; 5 costs re-priced from the submission"}
+egress.log
+serve.log
+single-loop-baseline.txt
+trajectory.json
