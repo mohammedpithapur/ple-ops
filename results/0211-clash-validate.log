@@ -1,0 +1,25 @@
+ifcopenshell 0.9.0.post1
+== 3pipe /home/ple/ple/runs/3pipe/attempt1/jobs/dev/data-hall-mep-routing__Len9DyL/
+script /home/ple/ple/runs/3pipe/attempt1/jobs/dev/data-hall-mep-routing__Len9DyL/artifacts/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py
+exit 0
+total route centreline length 232305 mm
+wrote output/model.ifc (1845 entities) clash_free=True
+validation step skipped: No module named '_pytest'
+ifc /tmp/tmp.Iv7Pb9PF1s/output/model.ifc
+IFCCLASH model.ifc: 1695561 hard clashes (solids overlapping by more than 2 mm). IfcCovering x IfcCovering: 1239525 (e.g. FloorTile-07-14 x FloorTile-24-30 at [9, 13, 25] mm); IfcFurniture x IfcCovering: 236250 (e.g. Cabinet-R4-25 x FloorTile-21-15 at [16, 9, 25] mm); IfcCovering x IfcFireSuppressionTerminal: 88200 (e.g. FloorTile-27-06 x Sprinkler-02-01 at [2, 4, 19] mm); IfcPipeSegment x IfcCovering: 25200 (e.g. ChilledWater-Seg04 x FloorTile-25-05 at [11, 3, 27] mm); IfcCovering x IfcElectricDistributionBoard: 18900 (e.g. FloorTile-19-35 x PDU-R2-W at [7, 21, 25] mm); IfcUnitaryEquipment x IfcCovering: 15750 (e.g. CRAH-10 x FloorTile-38-24 at [23, 14, 26] mm)
+
+real	1m49.419s
+user	1m14.911s
+sys	0m2.029s
+== 3strong /home/ple/ple/runs/3strong/attempt1/jobs/dev/data-hall-mep-routing__hVqVnjq/
+script /home/ple/ple/runs/3strong/attempt1/jobs/dev/data-hall-mep-routing__hVqVnjq/artifacts/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py
+exit 1
+  File "/home/ple/clashenv/lib/python3.12/site-packages/ifcopenshell/express/rule_executor.py", line 73, in run
+    from _pytest import assertion
+ModuleNotFoundError: No module named '_pytest'
+ifc /tmp/tmp.mLNlfF0L8m/output/model.ifc
+IFCCLASH model.ifc: 54946 hard clashes (solids overlapping by more than 2 mm). IfcFurniture x IfcFireSuppressionTerminal: 9702 (e.g. Rack-F12 x Sprinkler-66 at [25, 10, 15] mm); IfcFurniture x IfcFurniture: 7875 (e.g. Rack-B16 x Rack-E21 at [23, 10, 1001] mm); IfcBuildingElementProxy x IfcFurniture: 6930 (e.g. Cold-aisle containment roof 1275-2925 x Rack-C12 at [15, 11, 27] mm); IfcBuildingElementProxy x IfcFireSuppressionTerminal: 4235 (e.g. Cold-aisle containment roof 1275-2925 x Sprinkler-20 at [20, 19, 17] mm); IfcFurniture x IfcBuildingElementProxy: 3780 (e.g. Rack-B16 x Tray hanger 25 at [12, 4, 579] mm); IfcBuildingElementProxy x IfcBuildingElementProxy: 3570 (e.g. Tray hanger 11 x Tray hanger 20 at [14, 9, 579] mm)
+
+real	0m7.380s
+user	0m3.819s
+sys	0m0.284s
