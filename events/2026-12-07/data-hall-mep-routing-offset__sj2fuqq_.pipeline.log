@@ -8,3 +8,6 @@
 11:24:20 understand: done (10183 chars)
 11:24:21 skeleton: ['/app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json (empty)']
 11:24:21 deliver: start, 112 min
+13:14:00 deliver: done (3539 chars)
+13:14:06 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed005_d100_), resuming
+13:14:07 deliver+1: same conversation, 4 min
