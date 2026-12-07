@@ -15,3 +15,7 @@
 15:37:27 skeleton: []
 15:37:28 deliver: start, 103 min
 16:09:52 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+17:10:32 deliver: done (4025 chars)
+17:10:39 best: 2 defect(s), 150853 bytes after deliver (fewer defects), snapshot kept
+17:10:45 gate: ["[HARD] traceability: 82 of 82 HARD requirements have no check that reads the delivered value: no check ['H01', 'H02', 'H03', 'H04', 'H05', 'H06', 'H06b', 'H07', 'H08', 'H09', 'H10', 'H11', 'H12', 'H13', 'H14'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", '[HARD] checks.py: FAIL H42b 6.90516901223201 <= 5.0 L
+17:10:45 gate-fix: start, 35 min
