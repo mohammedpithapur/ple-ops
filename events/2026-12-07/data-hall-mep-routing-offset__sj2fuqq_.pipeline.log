@@ -11,3 +11,7 @@
 13:14:00 deliver: done (3539 chars)
 13:14:06 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed005_d100_), resuming
 13:14:07 deliver+1: same conversation, 4 min
+13:18:33 deliver+1: done (2742 chars)
+13:18:36 best: 2 defect(s), 32864 bytes after deliver (fewer defects), snapshot kept
+13:18:41 gate: ['[MISSING] deliverable not found or empty: /app/files/dc_model__hall_seed005_d100__mep_routing/output/model.ifc', '[MISSING] /app/files/dc_model__hall_seed005_d100__mep_routing/output/reconciliation.json is still the empty starting file the harness wrote: fill it with the real content']
+13:18:41 gate-fix: start, 25 min
