@@ -40,3 +40,13 @@
 05:24:30 defects0: Verification complete. `checks.py` (66 checks, at `/tmp/ple_work/checks.py`) re-derived the wind chain from the AHJ letter/TS-2026-02/ALTA-2025-77, recomputed deck capacities, G′, areas and every cost line straight from the CDS-B36/KRS-CH/KRS-CN catalogues and the IFC, validated the zip members, workbook, DXF (layers/labels/ASD note), PDF size/sections, design-basis tables and register (
 05:24:30 fix0: hard-first, 7 lower-priority defect(s) deferred
 05:24:30 fix0: start, 23 min
+05:44:51 fix0: done (303 chars)
+05:44:51 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+05:45:02 rollback: round1 left 3 defect(s), best was 1; restored
+05:45:07 verify1: skipped, 2 failing check(s) to fix first
+05:45:11 checks: 2 FAIL
+05:45:17 defects1: [HARD] checks.py: FAIL COST-ZERO no zero-cost items; ['Base connections B1 (KRS-CN, cast-in)'] | [HARD] checks.py: FAIL H14-CONV5PCT L2->L3 W-line W01 reaction change 6.51% vs <=5% (L2=22.93 L3=21.43) | [CHECK] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['Register!C5
+05:45:17 verify1: no progress on 5 objective failure(s), stopping
+05:45:27 rollback: verify left 3 defect(s), best was 1; restored
+05:45:27 verification: not passed
+05:45:27 register-complete: start, 10 min

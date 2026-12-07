@@ -48,3 +48,11 @@
 05:25:59 defects0: **Time is up — final state of the deliverables.** |  | ## What is on disk (`/filesystem/dc_structural__foundation_strategy__blind/output/`) |  | All six required members exist as loose files (which the harness packs into `submission.zip` after every step); the zip written at 05:08 holds five of them current — the register was rebuilt in the final minutes, so **the loose `output/` files a
 05:25:59 fix0: hard-first, 35 lower-priority defect(s) deferred
 05:26:00 fix0: start, 17 min
+05:41:36 fix0: done (4348 chars)
+05:41:36 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+05:41:47 best: 26 defect(s), 93611 bytes after round1 (fewer defects), snapshot kept
+05:41:51 verify1: skipped, 25 failing check(s) to fix first
+05:41:55 checks: 25 FAIL
+05:42:01 defects1: [HARD] checks.py: FAIL H15.Ra: no delivered values to check | [HARD] checks.py: FAIL H15.dia: no delivered values to check | [HARD] checks.py: FAIL H15.depth: no delivered values to check | [HARD] checks.py: FAIL H15.depth.max: no delivered values to check | [HARD] checks.py: FAIL H15.spread0: no delivered values to check | [HARD] checks.py: FAIL H19.reg: 2 value(s) <= 0 rows; violations
+05:42:01 fix1: hard-first, 22 lower-priority defect(s) deferred
+05:42:02 fix1: start, 7 min
