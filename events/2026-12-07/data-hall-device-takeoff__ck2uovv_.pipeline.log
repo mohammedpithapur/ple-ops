@@ -1,0 +1,9 @@
+10:48:18 tools: plekit.py installed
+10:48:24 tools: reqscan.py installed
+10:48:28 tools: regflood.py installed
+10:48:34 tools: drawkit installed
+10:48:35 skeleton: ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/task.md (template)', '/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/basis.md (title)']
+10:48:37 packed 2 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+10:48:41 regflood scan: started in the background
+10:48:44 requirements brief: 0 lines
+10:48:45 understand: start, 44 min
