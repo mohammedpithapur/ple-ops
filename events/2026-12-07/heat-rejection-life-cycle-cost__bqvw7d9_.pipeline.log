@@ -27,3 +27,8 @@
 00:13:44 package:CT_SCHEDULE_CUP.dxf: done (2291 chars)
 00:13:45 package:CT_SCHEDULE_CUP.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf is still the empty starting file: fill it with the real content), resuming
 00:13:45 package:CT_SCHEDULE_CUP.dxf+1: same conversation, 4 min
+00:18:26 package:CT_SCHEDULE_CUP.dxf+1: done (0 chars)
+00:18:27 package:CT_SCHEDULE_ANNEX.dxf: start, 2 min
+00:20:40 package:CT_SCHEDULE_ANNEX.dxf: done (2333 chars)
+00:20:41 package:CT_SCHEDULE_ANNEX.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf is still the empty starting file: fill it with the real content), resuming
+00:20:41 package:CT_SCHEDULE_ANNEX.dxf+1: same conversation, 4 min

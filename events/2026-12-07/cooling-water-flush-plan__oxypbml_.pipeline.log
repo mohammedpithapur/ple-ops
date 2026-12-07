@@ -28,3 +28,6 @@
 00:16:43 package:flush_plan.csv+1: done (71 chars)
 00:16:43 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 00:16:44 package:chemistry_plan.csv: start, 3 min
+00:19:56 package:chemistry_plan.csv: done (2854 chars)
+00:19:57 package:chemistry_plan.csv: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv is still the empty starting file: fill it with the real content), resuming
+00:19:57 package:chemistry_plan.csv+1: same conversation, 4 min
