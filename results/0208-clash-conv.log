@@ -1,0 +1,5 @@
+task dir: /home/ple/ple-dev-full2/artifacts/data-hall-mep-routing
+/home/ple/ple-dev-full2/artifacts/data-hall-mep-routing:
+files
+final_message.md
+trajectory.json
