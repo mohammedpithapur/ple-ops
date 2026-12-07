@@ -1,0 +1,40 @@
+/dev/root       495G  461G   35G  94% /
+ 20:45:54 up 1 day,  2:18,  0 user,  load average: 0.47, 1.31, 2.79
+8
+all29: 1 windows (created Mon 
+batchq: 1 windows (created Mon
+packs29: 1 windows (created Mo
+DEV-ENTRY-READY at /home/ple/ple-dev-s29 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-07T10:12:33Z all29 strong start
+2026-12-07T10:59:04Z three-way plain graded
+2026-12-07T10:59:04Z three-way done
+tasks 29 graded 20 mean_graded 0.258 nonzero 15
+backfeed-energization-reply            a1 None
+cooling-water-flush-plan               a1 None
+data-center-site-model                 a1 0.0
+data-hall-device-takeoff               a1 0.122
+data-hall-mep-routing                  a1 None
+data-hall-mep-routing-offset           a1 0.0
+division-26-specifications             a1 0.112
+emergency-spillway-check               a2 0.568
+engineers-estimate-check               a1 None
+eor-review-corrections                 a1 0.2
+fill-compaction-acceptance             a1 None
+fire-solve-convergence                 a1 0.279
+fire-test-validation-memo              a1 0.615
+footing-settlement-verification        a1 None
+foundation-strategy                    a1 0.225
+frame-extension-method                 a1 0.323
+heat-rejection-life-cycle-cost         a1 0.193
+landscape-sheet-revision               a1 0.571
+les-mesh-resolution                    a1 0.341
+lv-cable-sizing                        a1 0.25
+mv-conveyance-study                    a1 0.017
+permission-to-operate-memo             a1 None
+pre-application-capacity-respons       a1 1.0
+roof-deck-design                       a1 0.0
+seismic-diaphragm-shear                a1 0.0
+shoring-design-verification            a1 0.336
+solar-supplemental-review              a1 None
+solar-witness-test-package             a1 None
+wind-diaphragm-shear                   a1 0.0
