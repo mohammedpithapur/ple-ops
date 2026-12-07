@@ -54,3 +54,8 @@
 05:54:15 rollback: register-complete left 3 defect(s), best was 1; restored
 05:54:25 gate: ["[CHECK] /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['Register!C51']", "[HARD] traceability: 65 of 65 HARD requirements have no check that reads the delivered value: no check ['W_V', 'W_SEMI', 'W_ASD', 'W_ONLY', 'W_EXP', 'W_QZ', 'W_KZ', 'W_KZT', 'W_KE', 'W_SCEN', 'P_JOI
 05:54:25 gate-fix: start, 33 min
+06:25:27 gate-fix: done (3661 chars)
+06:25:28 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+06:25:38 rollback: gate-fix left 3 defect(s), best was 1; restored
+06:25:44 regflood (final): REGFLOOD added 84 rows to /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (66 already; 88 from cited documents, 15 of 544 from uncited ones, cap 150)
+06:25:45 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
