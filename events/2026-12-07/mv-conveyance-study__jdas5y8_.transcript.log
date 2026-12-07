@@ -65,3 +65,4 @@
 00:32:54 [deliver] SAYS: Full geometry captured. Now let me read the RFP in full and the cable/geotech data: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && pdftotext -layout 00_admin/RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.pdf /tmp/rfp.txt && wc -l /tmp/rfp.txt && sed -n '1,120p' /tmp/rfp.txt"}
 00:32:56 [deliver] CALLS bash: {"command": "sed -n '120,214p' /tmp/rfp.txt"}
 00:34:38 [deliver] SAYS: The RFP 3.7 take-off conventions are detailed. Now let me see how build.py encodes routes and admissibility so I can surgically apply the corrected design: || CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"ROUTE\\|route\\[\\|ROUTES\\|admiss\" build.py | head -40"}
+00:39:47 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '100,160p' build.py && echo \"=== ADMISS ===\" && sed -n '298,335p' build.py"}

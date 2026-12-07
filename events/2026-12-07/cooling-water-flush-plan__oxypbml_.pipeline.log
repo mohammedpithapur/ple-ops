@@ -44,3 +44,5 @@
 00:36:43 package:resources.json: done (0 chars)
 00:36:44 package:resources.json: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json is still the empty starting file: fill it with the real content), resuming
 00:36:44 package:resources.json+1: same conversation, 4 min
+00:41:25 package:resources.json+1: done (0 chars)
+00:41:26 package:MOP.md: start, 9 min
