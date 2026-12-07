@@ -1,0 +1,32 @@
+Mon Dec  7 10:11:56 UTC 2026
+/dev/root       495G  386G  110G  78% /
+ 10:11:56 up 15:44,  0 user,  load average: 0.32, 0.24, 0.28
+envs 1 nets 6
+all29: 1 windows (cr
+three: 1 windows (cr
+3pipe: errors=0 graded=13
+3strong: errors=0 graded=13
+3plain: errors=0 graded=12
+task                               pipe strong  plain
+heat-rejection-life-cycle-cost    0.257  0.257  0.286
+cooling-water-flush-plan          0.217  0.233  0.261
+data-hall-mep-routing               0.0    0.0    0.0
+fire-test-validation-memo         0.413  0.582  0.611
+fire-solve-convergence            0.341  0.202      -
+mv-conveyance-study               0.146  0.058  0.182
+lv-cable-sizing                   0.325  0.796  0.309
+division-26-specifications          0.0   0.15  0.173
+permission-to-operate-memo        0.091  0.091  0.045
+frame-extension-method            0.358  0.355    0.0
+foundation-strategy               0.238  0.259  0.359
+wind-diaphragm-shear                0.0  0.141  0.229
+seismic-diaphragm-shear           0.141   0.19  0.287
+3pipe graded 13 mean 0.194 nonzero 10
+3strong graded 13 mean 0.255 nonzero 12
+3plain graded 12 mean 0.229 nonzero 10
+paired on 12 {'3pipe': 0.182, '3strong': 0.259, '3plain': 0.229}
+all29: 1 windows (created Mon 
+three: 1 windows (created Sun 
+2026-12-06T23:56:46Z missing run stopped (load 26, 7 start errors, pre-rollback-fix code df83b9d; rerun later with GLM +
+2026-12-07T06:53:29Z three-way pipe graded
+2026-12-07T07:44:52Z three-way strong graded
