@@ -20,3 +20,8 @@
 04:15:06 register+1: done (81 chars)
 04:15:07 requirements brief: 72 lines
 04:15:07 checks-first: start, 12 min
+04:23:56 checks-first: 92 FAIL on the skeleton, lenient: ['REG.H1', 'REG.H2', 'REG.H3', 'REG.H4', 'REG.H5', 'REG.H6', 'REG.H7', 'REG.H8', 'REG.H9', 'REG.H10', 'REG.H11', 'REG.H12', 'REG.H13', 'REG.H14', 'REG.H15', 'REG.H16', 'REG.H17', 'REG.H18', 'REG.H19']
+04:24:51 checks-first: done (629 chars)
+04:24:52 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+04:24:57 checks-first: 111 FAIL on the skeleton, lenient: []
+04:24:58 facts: start, 11 min
