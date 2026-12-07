@@ -26,3 +26,8 @@
 00:13:11 fix0: start, 37 min
 00:15:30 fix0: done (5139 chars)
 00:15:34 verify1: start, 24 min
+00:23:37 verify1: done (4 chars)
+00:23:38 checks: 0 FAIL
+00:23:40 defects1: PASS
+00:23:44 verification: PASS
+00:23:45 register-complete: start, 10 min
