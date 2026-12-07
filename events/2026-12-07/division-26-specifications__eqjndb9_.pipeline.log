@@ -71,3 +71,5 @@
 04:21:30 register-complete: start, 10 min
 04:28:09 register-complete: done (478 chars)
 04:28:50 rollback: register-complete left 28 defect(s), best was 8; restored
+04:29:13 gate: ["[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip!design_basis.xlsx sheet 'Sections' has a header but no data rows", "[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip!design_basis.xlsx sheet 'Feeders' has a header but no data rows", "[MISSING] /filesystem/final_batch4__electrical_task8_electr
+04:29:14 gate-fix: start, 26 min
