@@ -179,3 +179,5 @@
 02:10:36 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | grep -E \"^FAIL|HARD COUNT|^ALL\" "}
 02:11:05 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"daymax\\|62000\" checks.py | head -5 && grep -n \"REG-RECALL\" checks.py | head -2 && sed -n \"$(grep -n 'REG-RECALL' checks.py | head -1 | cut -d: -f1),+14p\" checks.py"}
 02:11:19 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '225,240p' checks.py && sed -n '270,300p' checks.py"}
+02:11:31 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '215,225p' checks.py && grep -n 'daymax' checks.py | head && grep -n 'H4' checks.py | head -3 && awk -F, 'NR>1{print $2\" | \"$3}' /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv | sort | uniq -c | sort -rn | head -20"}
+02:11:41 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && python3 -c \"\nimport csv\nrows=list(csv.reader(open('constraint_register.csv')))\nprint(len(rows)); [print(r[0],'|',r[1],'|',r[2]) for r in rows[:6]]\n\" && grep -n '\"H4\"' /tmp/ple_work/checks.py"}

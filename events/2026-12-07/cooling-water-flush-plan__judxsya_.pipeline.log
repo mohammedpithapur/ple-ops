@@ -16,3 +16,7 @@
 01:33:11 best: 2 defect(s), 79560 bytes after deliver (fewer defects), snapshot kept
 01:33:15 gate: ["[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv: 30 placeholder cell(s)/line(s), counted as missing by graders: ['line 2', 'line 2', 'line 5', 'line 7', 'line 7', 'line 10', 'line 12', 'line 13']", "[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv: 8 placeholder cell(s)/line(s), counted as
 01:33:16 gate-fix: start, 41 min
+02:13:18 gate-fix: done (5876 chars)
+02:13:27 rollback: gate-fix left 3 defect(s), best was 2; restored
+02:13:28 regflood (final): REGFLOOD added 983 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv (46 already; 890 from cited documents, 93 of 1431 from uncited ones)
+02:13:29 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip

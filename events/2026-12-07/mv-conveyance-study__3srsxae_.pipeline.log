@@ -30,3 +30,8 @@
 01:53:53 package:conveyance_study_report.md: done (2495 chars)
 01:54:04 best: 55 defect(s), 102093 bytes after round0 (fewer defects), snapshot kept
 01:54:06 verify0: start, 24 min
+02:13:22 verify0: done (4625 chars)
+02:13:28 checks: 10 FAIL
+02:13:34 defects0: Verification complete. Final state: `checks.py` runs clean (one fix applied: the data gate constant 39→34, since the task's type lists give 6 site items × 5 types + C05 × 4 = 34 Alternative rows, which is exactly what's delivered; no requirement check was touched). **45 of 55 checks PASS; 10 FAIL**, and my independent recomputation from the source documents adjudicates them as follows. |
+02:13:34 fix0: hard-first, 20 lower-priority defect(s) deferred
+02:13:35 fix0: start, 25 min
