@@ -1,0 +1,8 @@
+03:24:00 tools: plekit.py installed
+03:24:02 tools: reqscan.py installed
+03:24:03 tools: regflood.py installed
+03:24:05 tools: drawkit installed
+03:24:05 contract: ['/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip'] includes {'/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip': ['foundation_geometry.json', 'ground_improvement_plan.json', 'foundation_schedule.xlsx', 'foundation_feasibility_matrix.md', 'constraint_register.xlsx', 'design_basis.md']}
+03:24:06 skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx (sheets)', '/filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.m
+03:24:07 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+03:24:07 recon: start, 26 min
