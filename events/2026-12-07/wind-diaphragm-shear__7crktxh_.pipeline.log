@@ -13,3 +13,7 @@
 03:45:16 reqscan: REQSCAN 600 candidates kept of 1038 found in 31 documents; 6 flagged superseded
 03:46:57 regflood scan: REQSCAN 1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
 03:46:59 register: start, 33 min
+04:08:45 register: done (1962 chars)
+04:08:46 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+04:08:50 requirements brief: 61 lines
+04:08:51 checks-first: start, 12 min

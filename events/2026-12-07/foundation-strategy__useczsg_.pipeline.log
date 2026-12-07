@@ -13,3 +13,7 @@
 03:47:00 reqscan: did not run
 03:56:31 regflood scan: REQSCAN 3000 candidates kept of 10715 found in 56 documents; 8 flagged superseded
 03:56:32 register: start, 16 min
+04:10:23 register: done (3925 chars)
+04:10:23 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+04:10:24 register: incomplete (the register file(s) /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx do not exist yet or are still the empty starting file), resuming
+04:10:25 register+1: same conversation, 4 min
