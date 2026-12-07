@@ -1,0 +1,11 @@
+== data-center-site-model
+metrics.json {"combined_score": 0.0, "valid": 0.0, "verdict": "EXTRACTION_FAILED"}
+reward.json {"reward": 0.0}
+
+phase footprints
+== data-hall-mep-routing-offset
+artifacts.json {"task": "dc_model__hall_seed005_d100__mep_routing"}
+metrics.json {"combined_score": 0.0, "valid": 0.0, "script_seconds": 1.4, "exec_status": "ERR_EXEC", "reason": "script exited 1: Traceback (most recent call last):\n  File \"/tmp/dcgrade_s246cvtw/solution.py\", line 554, in <module>\n    f, lens = build_ifc(out)\n              ^^^^^^^^^^^^^^\n  File \"/tmp/dcgrade_s246cvtw/solution.py\", line 332, in build_ifc\n    storey = f.createIfcBuildingStorey(ifcopenshell.guid.new(), oh, \"Level 0 - Hall FF\", None, None,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.11/site-pac
+reward.json {"reward": 0.0}
+
+hard clashes >2 mm (incl. insulation) | 0 on routed segments (self-check); drops untested | 
