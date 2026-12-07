@@ -69,3 +69,5 @@
 04:13:47 [checks-first] CALLS bash: {"command": "sed -n 50,70p /tmp/ple_work/xlsx_dump.txt; echo ====; grep -n -E \"C-[SEWN]|K-[NSEW]|O-[NSEW]|Z[1-4][123]\" /tmp/ple_work/xlsx_dump.txt | head -30"}
 04:13:55 [checks-first] CALLS bash: {"command": "grep -n -A6 \"10.1\" /tmp/ple_work/criteria.txt | head -25; echo ====; grep -n -B2 -A8 \"4.5\" /tmp/ple_work/criteria.txt | sed -n 1,30p"}
 04:14:51 [checks-first] CALLS bash: {"command": "grep -n -B2 -A24 \"CDS-B36\" /tmp/ple_work/xlsx_dump.txt | head -60"}
+04:23:08 [checks-first] SAYS: Now I write `checks.py`. One quick look at the line set-out convention first, since station→zone mapping depends on it: || CALLS bash: {"command": "grep -n -B3 -A6 \"start of the line\\|set out\\|4.5 sets\" /tmp/ple_work/criteria.txt | sed -n 1,40p"}
+04:23:12 [checks-first] CALLS bash: {"command": "sed -n 55,75p /tmp/ple_work/criteria.txt"}

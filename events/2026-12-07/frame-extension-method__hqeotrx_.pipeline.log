@@ -61,3 +61,7 @@
 04:16:27 fix2: done (3891 chars)
 04:16:32 verification: not passed
 04:16:33 register-complete: start, 10 min
+04:20:49 register-complete: done (381 chars)
+04:21:01 rollback: register-complete left 1 defect(s), best was 0; restored
+04:21:11 gate: ["[HARD] traceability: 9 of 59 HARD requirements have no check that reads the delivered value: no check ['H-package', 'H-cost10.1', 'H-plankcap', 'H-xb1', 'H-syssys', 'H-postSP16', 'H-tableA10', 'H-cranePOS', 'H-ccby'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", '[HARD] checks.py: FAIL DOC.control: cannot rea
+04:21:11 gate-fix: start, 38 min
