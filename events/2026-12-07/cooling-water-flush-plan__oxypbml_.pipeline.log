@@ -60,3 +60,6 @@
 01:33:46 fix0: done (3685 chars)
 01:33:51 verification: not passed
 01:33:51 register-complete: start, 10 min
+01:39:40 register-complete: done (618 chars)
+01:39:48 gate: ["[HARD] traceability: 58 of 71 HARD requirements have no check that reads the delivered value: no check ['R033', 'R035', 'R036', 'R037', 'R038', 'R040', 'R041', 'R043', 'R048', 'R049', 'R050', 'R053', 'R054', 'R057', 'R058'], literal values ['R011', 'R012', 'R017', 'R019']. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", "[CHECK] t
+01:39:48 gate-fix: start, 19 min

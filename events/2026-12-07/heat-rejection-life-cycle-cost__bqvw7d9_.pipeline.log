@@ -74,3 +74,6 @@
 01:32:33 defects1: [HARD] checks.py: FAIL R01: 1 value(s) == 1; violations: ['design_basis.md station id=0'] | [HARD] checks.py: FAIL R02: limit not established yet (KeyError: "no fact 'wb_design_F'; known: []") | [HARD] checks.py: FAIL R15: limit not established yet (KeyError: "no fact 'wb_design_F'; known: []") | [HARD] checks.py: FAIL R03: limit not established yet (KeyError: "no fact 'hours_year'; know
 01:32:33 fix1: hard-first, 167 lower-priority defect(s) deferred
 01:32:33 fix1: start, 6 min
+01:37:59 fix1: done (4074 chars)
+01:38:11 verification: not passed
+01:38:11 register-complete: start, 10 min
