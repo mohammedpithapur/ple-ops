@@ -54,3 +54,9 @@
 23:31:15 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && grep -n -A12 \"\u00a7 436.16\" 436.txt | sed -n '1,60p' | tr -s ' ' | grep -A12 \"Present value\""}
 23:31:18 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n '370,392p' 436.txt | tr -s ' '"}
 23:31:22 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n '340,370p' 436.txt | tr -s ' '"}
+23:33:00 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n '1,60p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt"}
+23:33:02 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n '60,120p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt"}
+23:33:10 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n '/\\[TABLE 4\\]/,/\\[TABLE 5\\]/p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt"}
+23:35:19 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n '/\\[TABLE 1\\]/,/\\[TABLE 2\\]/p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt | sed -n '8,80p'"}
+23:37:15 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && grep -n \"TABLE\" DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt; grep -n \"5.1\\|5.2\\|5.3\\|6.1\\|6.2\\|6.3\\|6.4\" DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt | head -30"}
+23:37:26 [understand] CALLS bash: {"command": "cd /tmp/ple_work/txt && grep -o -E \"MCC-R[0-9][^.]*|spare[^.]*|retained[^.]*|kW\" RFI-034_Response_Retained_Loads_MCC.txt | head -30; echo =====PW; grep -o -E \"[0-9,]+ (gpd|gallon[a-z]*|%|ppm)\" PW-LTR-014_Reclaimed_Water_Allocation.txt | head; echo ====19; grep -o -E \"[0-9,]+ (gpd|gallon[a-z]*|%)\" PW-LTR-019_Amendment_1_ANNEX_Allocation.txt | head"}
