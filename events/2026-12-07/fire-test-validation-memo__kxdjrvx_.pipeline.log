@@ -31,3 +31,6 @@
 00:23:40 defects1: PASS
 00:23:44 verification: PASS
 00:23:45 register-complete: start, 10 min
+00:32:17 register-complete: done (1243 chars)
+00:32:20 rollback: register-complete left 1 defect(s), best was 0; restored
+00:32:20 rubric-review: start, 12 min

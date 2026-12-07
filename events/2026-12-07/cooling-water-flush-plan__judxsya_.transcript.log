@@ -98,3 +98,5 @@
 00:26:17 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/scratch/vendor_data__VD-01_FlushSkid_FS-600_Datasheet.pdf.txt /tmp/ple_work/scratch/vendor_data__VD-02_FlushSkid_FS-1200_Datasheet.pdf.txt | sed -n '1,200p' | grep -a -v -E \"^$\" | tail -50; echo \"=== VD-06 notes ===\"; grep -a -A30 \"Sheet: Notes\" /tmp/ple_work/scratch/vendor_data__VD-06_Water_Treatment_Chemicals_Quote_RevB.xlsx.txt | head -40"}
 00:26:22 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/scratch/vendor_data__VD-05_Temporary_Strainer_and_Hose_Data.pdf.txt; echo \"=== VD-06 full ===\"; cat /tmp/ple_work/scratch/vendor_data__VD-06_Water_Treatment_Chemicals_Quote_RevB.xlsx.txt"}
 00:27:13 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && timeout 900 python3 digits.py scan/SW-03_Sanitary_Sewer_Discharge_Authorization_p0.png 2>/dev/null | awk '$1>=900'"}
+00:28:09 [deliver] CALLS bash: {"command": "S=/tmp/ple_work/scratch/specs__23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt; sed -n '/^3.4/,/^3.7/p' $S"}
+00:28:19 [deliver] CALLS bash: {"command": "S=/tmp/ple_work/scratch/specs__23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt; sed -n '/^3.7/,$p' $S"}

@@ -36,3 +36,6 @@
 00:26:33 package:acceptance_matrix.csv: done (1903 chars)
 00:26:34 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 00:26:35 package:schedule.csv: start, 3 min
+00:29:26 package:schedule.csv: done (2450 chars)
+00:29:27 package:schedule.csv: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv is still the empty starting file: fill it with the real content), resuming
+00:29:27 package:schedule.csv+1: same conversation, 4 min

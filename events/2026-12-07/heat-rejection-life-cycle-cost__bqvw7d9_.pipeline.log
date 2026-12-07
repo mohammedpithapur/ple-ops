@@ -37,3 +37,7 @@
 00:27:28 package:CT_SCHEDULE_LAB.dxf: done (1566 chars)
 00:27:29 package:CT_SCHEDULE_LAB.dxf: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf is still the empty starting file: fill it with the real content), resuming
 00:27:30 package:CT_SCHEDULE_LAB.dxf+1: same conversation, 4 min
+00:31:38 package:CT_SCHEDULE_LAB.dxf+1: done (1566 chars)
+00:31:39 package:CT_CALC_CUP.xlsx: skipped, no time
+00:31:40 package:CT_CALC_CUP.xlsx: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx is still the empty starting file: fill it with the real content), resuming
+00:31:40 package:CT_CALC_CUP.xlsx+1: start, 4 min
