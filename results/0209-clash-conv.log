@@ -1,0 +1,437 @@
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing:
+environment
+instruction.md
+task.toml
+tests
+
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/filesystem:
+dc_model__hall_seed000_d000__mep_routing
+
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests:
+canary
+evaluator
+test.sh
+1:# Route the overhead MEP of a data hall from its drawing set, clash-free (dc_model `hall_seed000_d000`)
+6:fit-out exactly as drawn, then route the three overhead services through the plenum so that
+7:nothing collides, every row is served, and the routes are as short as practical — the same job a
+13:  `F-101` sprinkler grid.
+21:   — your routes are clash-checked against all of it.
+22:2. **Route three overhead services** from the entries marked on M-101/E-101 — telecom cable
+29:- **Zero hard clashes** — one solid overlapping another by > 2 mm anywhere (a tray through a
+38:  25.4 mm pipe insulation counts in clashes. The under-floor plenum is usable for routing.
+50:clash gate → connectivity gate (each 0 if failed), then
+52:route, discounted by code violations.
+56:In addition to the original modelling, routing, clash, connectivity, and code-compliance
+60:1. **Achieved clearances** — For every sprinkler head, make the vertical clearance from the top
+61:   of each service passing below it measurable. Make the vertical clearance from each PDU top to
+65:3. **Service elevation / tier assignment** — Give every route segment an unambiguous elevation
+71:5. **Service drops / terminations (optional)** — If modelled, use short route segments or distinct
+75:   `output/reconciliation.json` next to the IFC, listing numeric clearance, size, or spacing notes
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/canary/solution.py 5970
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py 1581
+5:    Task A   score = recovery x semantics x (1 - violation_rate)
+8:**Nothing is fused.** Every call returns ``clash_count``,
+53:#: A recovery match tolerates 150 mm of centroid error.
+54:POSITION_TOLERANCE_MM = 150.0
+56:#: Minimum penetration that counts as a hard clash, in metres — the ifcclash /
+57:#: Bonsai default. Anything smaller is joinery tolerance, not a site stoppage.
+58:CLASH_TOLERANCE_M = 0.002
+68:#: The clash tree applies each element's placement itself, so it must be fed
+71:#: a false negative. These are ifcclash's own defaults, deliberately.
+72:_CLASH_SETTINGS = ifcopenshell.geom.settings()
+87:    def to_dict(self) -> dict:
+93:def gate_0(path: str | Path, max_reported: int = 20
+104:        return None, Gate(False, "ERR_PARSE", f"cannot parse as IFC: {exc}")
+108:            False, "ERR_SCHEMA",
+117:            False, "ERR_VALIDATE",
+135:    #: mesh volume / AABB volume. Only a right rectangular prism fills its own
+137:    #: for two boxes, AABB overlap *is* solid interpenetration.
+141:    def is_box(self) -> bool:
+152:def _mesh_volume(verts: np.ndarray, faces: np.ndarray) -> float:
+161:def _world_shapes(model: ifcopenshell.file,
+163:    """World-space AABB + box-ness in mm, keyed by STEP id."""
+189:def _world_bounds_mm(model: ifcopenshell.file,
+191:    """World-space AABBs in mm, keyed by STEP id, for every product with a shape."""
+196:def _facing_from_placement(product) -> str | None:
+208:    ``program.clearance_zones``, ``build.working_space``,
+221:def _psets_of(product) -> dict[str, dict[str, object]]:
+238:def _space_polygon_mm(model: ifcopenshell.file, space
+244:    clearance bands that leave the building as compliant.
+279:def _solid_elements(model: ifcopenshell.file) -> list:
+283:    matter. ifcclash drops them for the same reason — an opening "clashes" with
+290:def build_scene(model: ifcopenshell.file) -> Scene:
+299:    def to_elem(product) -> Elem | None:
+331:def hungarian(cost: Sequence[Sequence[float]]) -> list[tuple[int, int]]:
+385:def _type_key(elem: Elem) -> tuple:
+416:    def score(self) -> float:
+426:    def score_ignoring_facing(self) -> float:
+439:    def to_dict(self) -> dict:
+457:def _distance_mm(a: Elem, b: Elem) -> float:
+461:def _assign_within(gt: list[Elem], agent: list[Elem], tolerance_mm: float
+463:    """Hungarian assignment inside one type group, dropping over-tolerance pairs."""
+466:    big = tolerance_mm * 1.0e6  # finite so the potentials stay well defined
+469:    cost = [[_pair_cost(r, c, tolerance_mm, big) for c in cols] for r in rows]
+478:def _pair_cost(a: Elem, b: Elem, tolerance_mm: float, big: float) -> float:
+480:    return distance if distance <= tolerance_mm else big
+483:def match_elements(gt: Scene, agent: Scene,
+484:                   tolerance_mm: float = POSITION_TOLERANCE_MM) -> Recovery:
+487:    A pair that agrees on type and lands within tolerance is a match *only* if
+503:        for gt_elem, agent_elem in _assign_within(gt_group, agent_group, tolerance_mm):
+528:            if _distance_mm(gt_elem, agent_elem) <= tolerance_mm:
+553:def _resolve_storey(product):
+577:def semantics(agent_model: ifcopenshell.file, gt_model: ifcopenshell.file) -> dict:
+631:def _required_rack_properties(gt_model: ifcopenshell.file) -> set[str]:
+651:def _box_clashes(model: ifcopenshell.file, elements: Sequence,
+652:                 tolerance_mm: float) -> list[tuple[str, str, str]]:
+656:    prisms overlap as solids exactly when their AABBs overlap, so restricting
+671:            if min(overlap) <= tolerance_mm:
+683:def _bvh_worker(ifc_path: str, tolerance_m: float, out_path: str) -> None:
+685:    Any native crash kills only this process; the parent continues with AABB.
+697:            _CLASH_SETTINGS, model, 1, include=elements)
+707:            tree.clash_intersection_many(elements, elements,
+708:                                         tolerance=tolerance_m, check_all=False),
+709:            tree.clash_collision_many(elements, elements, allow_touching=False),
+711:            for clash in results:
+712:                a_id = clash.a.get_argument(0)
+713:                a_name = clash.a.get_argument(2)
+714:                b_id = clash.b.get_argument(0)
+715:                b_name = clash.b.get_argument(2)
+719:                    "a_type": clash.a.is_a(), "b_type": clash.b.is_a(),
+720:                    "clash_type": int(getattr(clash, "clash_type", -1)),
+728:def hard_clashes(model: ifcopenshell.file,
+729:                 tolerance_m: float = CLASH_TOLERANCE_M,
+736:    * ``clash_intersection_many`` — the BVH ``ifcclash`` drives, keyed on
+738:    * ``clash_collision_many`` — catches same-elevation partial overlaps that
+740:    * :func:`_box_clashes` — exact AABB overlap between meshes that are boxes.
+746:    produces no output, the parent continues with the AABB detector alone.
+753:    def excused(a_id: str, b_id: str) -> bool:
+763:            with tempfile.TemporaryDirectory(prefix="dcclash_") as tmp:
+768:                    args=(str(ifc_path), float(tolerance_m), out_file),
+790:                _CLASH_SETTINGS, model, 1, include=elements)
+797:                    tree.clash_intersection_many(elements, elements,
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/__init__.py 28
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/rules.py 1238
+57:BRANCH_LINE_TOL_MM = 150.0
+93:def classify(ifc_class: str, predefined_type: str | None,
+158:def _words(text: str) -> list[str]:
+167:def _spells(words: Sequence[str], token: str) -> bool:
+182:def classify_fallback(ifc_class: str, texts: Sequence[str | None]) -> str:
+198:    def named(tokens: Sequence[str]) -> bool:
+225:def classify_product(product) -> str:
+264:    def centroid_mm(self) -> tuple[float, float, float]:
+268:    def plan_box_mm(self) -> tuple[float, float, float, float]:
+272:    def top_mm(self) -> float:
+276:    def bottom_mm(self) -> float:
+279:    def label(self) -> str:
+289:    for the room-height rule but never a recovery candidate or a clash partner.
+296:    def of_kind(self, *kinds: str) -> list[Elem]:
+301:    def floor_z_mm(self) -> float:
+306:    def ceiling_z_mm(self) -> float | None:
+334:    def to_dict(self) -> dict:
+354:def _overlaps(a: Elem, box_min: Sequence[float], box_max: Sequence[float]) -> bool:
+362:def _plan_overlaps(a: Elem, b: Elem) -> bool:
+369:def _within_plan(inner: Elem, outer: Elem) -> bool:
+385:def _clearance_band(elem: Elem, distance_mm: float, front: bool
+404:def _ray_to_boundary(polygon: Sequence[tuple[float, float]],
+438:def _clearance_rule(scene: Scene, sourced: specs.Sourced, name: str,
+440:    """TIA-942 5.11.7.1 working clearance in front of / behind every cabinet.
+442:    A cabinet needs its stated clearance to get equipment in and out, so the
+451:        band = _clearance_band(rack, distance, front)
+468:            # no usable clearance at all: the band leaves the room, so sort it
+476:                f"{got} clearance {'in front of' if front else 'behind'} a "
+487:def front_clearance(scene: Scene) -> RuleResult:
+488:    return _clearance_rule(scene, specs.FRONT_CLEARANCE, "front_clearance", front=True)
+491:def rear_clearance(scene: Scene) -> RuleResult:
+492:    return _clearance_rule(scene, specs.REAR_CLEARANCE, "rear_clearance", front=False)
+495:def clear_height(scene: Scene) -> RuleResult:
+569:def sprinkler_clearance(scene: Scene) -> RuleResult:
+570:    """TIA-942 5.3.4.3 — 460 mm clearance maintained below every head.
+577:    sourced = specs.SPRINKLER_CLEARANCE
+599:        rule="sprinkler_clearance", source=sourced.ref, gradeable=sourced.gradeable,
+605:def branch_line_band(centres: Sequence[tuple[float, float, float]]) -> float:
+609:    :data:`BRANCH_LINE_TOL_MM`. There is exactly one length scale in a sprinkler
+622:        return BRANCH_LINE_TOL_MM
+633:        return BRANCH_LINE_TOL_MM
+636:    return max(BRANCH_LINE_TOL_MM, median / 2.0)
+639:def sprinkler_protection_area(scene: Scene) -> RuleResult:
+653:      than a fixed tolerance, so a head relocated off an obstruction keeps its
+732:def sprinkler_deflector_position(scene: Scene) -> RuleResult:
+763:def tray_below_tile(scene: Scene) -> RuleResult:
+796:def pdu_working_space(scene: Scene) -> RuleResult:
+801:    obstruction to a floor-level clearance, which is stricter than the code.
+809:        band = _clearance_band(pdu, depth, front=True)
+834:def pdu_dedicated_space(scene: Scene) -> RuleResult:
+866:def power_telecom_separation(scene: Scene) -> RuleResult:
+902:def sprinkler_max_spacing(scene: Scene) -> RuleResult:
+965:def protecting_panel(scene: Scene, head: Elem):
+984:def sprinkler_obstruction_offset(scene: Scene) -> RuleResult:
+1033:def wide_obstruction_needs_sprinkler(scene: Scene) -> RuleResult:
+1066:def tray_stack_headroom(scene: Scene) -> RuleResult:
+1104:def tile_alignment(scene: Scene) -> RuleResult:
+1142:def facing_metadata_consistent(scene: Scene) -> RuleResult:
+1179:    front_clearance,
+1180:    rear_clearance,
+1183:    sprinkler_clearance,
+1192:#: Cabinet clearances are excluded — the agent does not choose where cabinets
+1198:    sprinkler_clearance,
+1210:def run_rules(scene: Scene, task: str = "A") -> dict[str, RuleResult]:
+1219:def compliance(results: dict[str, RuleResult]) -> dict:
+1220:    """``violation_rate`` over element-rule pairs, graded rules only.
+1233:        "violation_rate": rate,
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/__init__.py 0
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/elements.py 291
+45:def _spec(kind: str, name: str, w: float, d: float, h: float,
+70:def cabinet_type_mark(width_mm: float, depth_mm: float) -> str:
+96:    def type_mark(self) -> str:
+99:    def to_spec(self) -> ElementSpec:
+141:    def to_spec(self) -> ElementSpec:
+176:    def to_spec(self) -> ElementSpec:
+208:    def to_spec(self) -> ElementSpec:
+221:    def to_spec(self) -> ElementSpec:
+231:    constrains clearance from the head to anything below it, so the deflector
+241:    def to_spec(self) -> ElementSpec:
+244:        # body-width north-east of the point every clearance check uses.
+272:    def to_spec(self) -> ElementSpec:
+290:    def centreline_length_mm(self) -> float:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/ifc_writer.py 233
+59:    def __init__(self, project_name: str = "DC Model", hall_name: str = "DATA HALL 1",
+93:    def _polyline_profile(self, points_mm: Sequence[tuple[float, float]]):
+117:    def _extrude(self, profile, height_mm: float):
+138:    def box_representation(self, width_mm: float, depth_mm: float, height_mm: float):
+146:    def prism_representation(self, footprint_mm: Sequence[tuple[float, float]], height_mm: float):
+152:    def place(self, product, x_mm: float, y_mm: float, z_mm: float = 0.0,
+182:    def set_hall_geometry(self, footprint_mm: Sequence[tuple[float, float]],
+189:    def add(self, spec: ElementSpec, footprint_mm: Sequence[tuple[float, float]] | None = None):
+222:    def add_all(self, specs: Iterable[ElementSpec]) -> list:
+227:    def write(self, path: str) -> str:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/route.py 647
+6:and the clash gate have something real to be exercised against. A seed whose
+24:  one clashes. This is the constraint agents miss.
+51:#: Clearance held above the TIA-942 room-height minimum before the first tier.
+61:#: :data:`specs.STACKED_TRAY_CLEARANCE` alone would leave 241 mm between a tray branch
+64:TIER_GAP_MM = max(float(specs.STACKED_TRAY_CLEARANCE),
+109:def trunk_lanes(min_x: float) -> dict[str, tuple[float, float]]:
+114:    trunk on the way up, and that is a hard clash in the answer key. The strip
+129:def trunk_top_mm() -> float:
+130:    """Top of every trunk lane: TIA-942-B 8.6.2's clearance below the tile."""
+138:def required_gap_mm(a: str, b: str) -> float:
+166:    def branch_top_mm(self) -> float:
+170:    def spine_top_mm(self) -> float:
+174:def tiers_for(program: HallProgram) -> Tiers:
+214:    ceiling = deflector - max(float(specs.SPRINKLER_CLEARANCE),
+231:def _blocked_intervals(centres: Iterable[float], half_extent_mm: float
+236:def _clear_of(intervals: Sequence[tuple[float, float]],
+241:def nfpa_offset_mm(service: str) -> float:
+242:    """NFPA 13 10.2.7.2.1.3 clearance a run owes a head, for its cross-section.
+252:def _column_keepouts(axis: int, columns: Sequence[Column]
+261:def _head_keepouts(axis: int, sprinklers: Sequence[Sprinkler],
+265:    ``offset_mm`` is the NFPA horizontal clearance, not the head's own width.
+266:    Dodging a head by its 25 mm body satisfies the clash gate and violates the
+277:def _candidates(nominal_mm: float) -> list[float]:
+303:    def l_opt_mm(self) -> float:
+312:def feasible_centres(program: HallProgram,
+345:def _reaches(lanes: dict[str, tuple[float, float]],
+358:def _cover_rows(placements: list[tuple[float, dict[str, tuple[float, float]]]],
+377:        # risers in the same place, which is a hard clash in the answer key
+392:def _row_x_span(racks: Sequence[Rack], row_ids: Sequence[str]
+401:def _serves(run_lo: float, run_hi: float, rows: Sequence[tuple[float, float]],
+408:def corridor_offsets() -> tuple[dict[str, float], float]:
+428:def _lead_gap(service: str) -> float:
+435:def _place_lanes(nominal_mm: float, keepouts: dict[str, list[tuple[float, float]]],
+457:    def spans(centre: float) -> dict[str, tuple[float, float]]:
+480:def plan_route(program: HallProgram, racks: Sequence[Rack],
+592:        # share a corner interpenetrate, and a hard clash in the answer key
+594:        # joint tolerance is satisfied by a zero-overlap touch, and the clash
+618:def _chw_spur(crahs: Sequence[Crah], lane_x: tuple[float, float]
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/build.py 964
+20:    clearance_zones,
+21:    _aabb_overlap,
+30:from .units import box_in_polygon, occupied_aabb, point_in_polygon
+59:    def element_count(self) -> int:
+69:    def perimeter_crahs(self) -> list[Crah]:
+73:    def in_row_crahs(self) -> list[Crah]:
+77:def _blocked_by_column(columns, x: float, y: float, body_mm: float) -> bool:
+83:    real clash the grader catches. The head is a solid object, so test its
+92:#: Clearance held between a relocated head's body and the column it dodged.
+93:HEAD_RELOCATION_CLEARANCE_MM = 50.0
+96:def _place_head(program: HallProgram, columns, x: float, y: float, body_mm: float):
+116:    half = body_mm / 2.0 + HEAD_RELOCATION_CLEARANCE_MM
+136:def sprinkler_grid(program: HallProgram) -> list[Sprinkler]:
+177:#: leaves the head's own body 10 mm clear of the panel, which the clash
+189:def containment_head_line(program: HallProgram,
+241:def _pull_end_heads_to_walls(program: HallProgram, columns,
+291:def _ray_to_wall(polygon, x: float, y: float, axis: int,
+312:def perimeter_crahs(program: HallProgram, count: int,
+341:def working_space(x_mm: float, y_mm: float, width_mm: float, depth_mm: float,
+346:    Same geometry as a cabinet's service clearance, different clause and a
+348:    :func:`program.clearance_zones` — which is pinned to the TIA-942 cabinet
+360:def row_end_pdus(program: HallProgram, racks: list[Rack],
+377:    would otherwise go — a hard clash in the answer key.
+383:    obstacles = column_footprints(program)
+384:    obstacles += [occupied_aabb(r.x_mm, r.y_mm, r.width_mm, r.depth_mm, r.facing)
+386:    obstacles += [(c.x_mm, c.y_mm, c.x_mm + c.width_mm, c.y_mm + c.depth_mm)
+403:            box = occupied_aabb(px, py, width, depth, facing)
+409:            if any(_aabb_overlap(box, o) or _aabb_overlap(zone, o)
+410:                   for o in obstacles):
+412:            if any(_aabb_overlap(box, occupied_aabb(
+422:            obstacles.append(box)
+427:def cold_aisle_containment(program: HallProgram, racks: list[Rack]
+514:def _column_x_bands(program: HallProgram, y0: float, y1: float
+521:def _clear_runs(x0: float, x1: float, blocked: list[tuple[float, float]]
+543:def _solid_boxes(program: HallProgram, racks: list[Rack], crahs: list[Crah],
+547:    """Every emitted element as a 3D world box, for the clash and zone checks."""
+550:    def add(name: str, kind: str, x: float, y: float, z: float,
+552:        x0, y0, x1, y1 = occupied_aabb(x, y, w, d, facing)
+578:        # horizontal slab, inventing clashes and clear-height violations
+586:def _boxes_overlap(a, b, eps_mm: float = 1.0) -> bool:
+591:    crossing over a cabinet as a hard clash.
+597:def _zone_overlaps(zone: tuple[float, float, float, float],
+599:    """Plan overlap between a 2D clearance zone and a 3D solid."""
+604:def self_check(program: HallProgram, racks: list[Rack],
+634:    # TIA-942: front/rear clearance, realised as the cold/hot aisle widths
+635:    if program.cold_aisle_mm < float(specs.FRONT_CLEARANCE):
+637:            f"cold aisle {program.cold_aisle_mm:.0f} < FRONT_CLEARANCE "
+638:            f"{float(specs.FRONT_CLEARANCE):.0f} ({specs.FRONT_CLEARANCE.ref})"
+640:    if program.hot_aisle_mm < float(specs.REAR_CLEARANCE):
+642:            f"hot aisle {program.hot_aisle_mm:.0f} < REAR_CLEARANCE "
+643:            f"{float(specs.REAR_CLEARANCE):.0f} ({specs.REAR_CLEARANCE.ref})"
+664:    standoff = float(specs.SPRINKLER_CLEARANCE)
+680:            f"({specs.SPRINKLER_CLEARANCE.ref})"
+699:    def _under_a_lid(box) -> bool:
+804:    # Hard clash, EVERY emitted pair -- not just racks, and in 3D. Gating only
+806:    # only the plan would read every overhead run crossing a cabinet as a clash.
+807:    clashes: list[str] = []
+811:                clashes.append(f"{n1}~{n2}")
+812:    if clashes:
+814:            f"{len(clashes)} hard clashes in the ground truth, e.g. {clashes[:3]}"
+823:    # cabinet's service clearance while every aisle is nominally wide enough.
+826:        occupied_aabb(c.x_mm, c.y_mm, c.width_mm, c.depth_mm, c.facing) for c in crahs
+830:        front_zone, rear_zone = clearance_zones(
+833:            if _aabb_overlap(front_zone, ob) or _aabb_overlap(rear_zone, ob):
+839:            f"service clearance, e.g. {starved[:3]} ({specs.FRONT_CLEARANCE.ref})"
+881:def build(program: HallProgram, out_path: str,
+942:    # clash with the floor itself -- while TRAY_BELOW_TILE is a graded threshold
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/__init__.py 0
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/program.py 574
+18:so a row's *front* clearance is the cold aisle width and its *rear* clearance is
+30:from .units import TileGrid, box_in_polygon, occupied_aabb, point_in_polygon
+34:MIN_FRONT_CLEARANCE_MM = float(specs.FRONT_CLEARANCE)
+35:MIN_REAR_CLEARANCE_MM = float(specs.REAR_CLEARANCE)
+70:    def placed(self) -> bool:
+93:    def bay_sequence(self) -> tuple[BaySpec, ...]:
+103:    def length_mm(self) -> float:
+155:    def cold_aisle_mm(self) -> float:
+159:    def hot_aisle_mm(self) -> float:
+163:    def ceiling_z_mm(self) -> float:
+167:    def bounds_mm(self) -> tuple[float, float, float, float]:
+172:    def validate(self) -> list[str]:
+175:        if self.cold_aisle_mm < MIN_FRONT_CLEARANCE_MM:
+178:                f"{MIN_FRONT_CLEARANCE_MM:.0f}mm"
+180:        if self.hot_aisle_mm < MIN_REAR_CLEARANCE_MM:
+183:                f"{MIN_REAR_CLEARANCE_MM:.0f}mm"
+197:def _aabb_overlap(a: tuple[float, float, float, float],
+203:def clearance_zones(x_mm: float, y_mm: float, width_mm: float, depth_mm: float,
+206:    """The (front, rear) service-clearance prisms swept off a cabinet's faces.
+213:    front = float(specs.FRONT_CLEARANCE)
+214:    rear = float(specs.REAR_CLEARANCE)
+228:def bay_origins(program: HallProgram, row: RowSpec
+244:def layout_racks(program: HallProgram) -> list[Rack]:
+255:    the grader's own clash gate.
+258:    obstacles = column_footprints(program)
+276:        # 200 mm, which is 1.33 x the recovery tolerance.
+287:            box = occupied_aabb(gx, gy, bay.width_mm, bay.depth_mm, facing)
+288:            if any(_aabb_overlap(box, c) for c in obstacles):
+292:            # A column standing in the service clearance makes the bay unusable
+294:            # 450mm of front clearance against the TIA-942 1000mm minimum.
+295:            front_zone, rear_zone = clearance_zones(
+297:            if any(_aabb_overlap(front_zone, c) or _aabb_overlap(rear_zone, c)
+298:                   for c in obstacles):
+300:            # the clearance has to be inside the building, not merely clear of
+302:            # enough north can have its front clearance run out through the
+340:def substitute_in_row_units(racks: Sequence[Rack]
+435:def rows_of(racks: Sequence[Rack]) -> dict[str, list[Rack]]:
+448:def in_row_units_per_row(racks: Sequence[Rack]) -> int:
+469:def row_extents(program: HallProgram) -> list[tuple[float, float]]:
+481:def aisle_bands(program: HallProgram) -> list[tuple[str, float, float]]:
+513:def hall_depth_required_mm(program: HallProgram) -> float:
+523:def fits_in_hall(program: HallProgram) -> tuple[bool, str]:
+539:def column_footprints(program: HallProgram) -> list[tuple[float, float, float, float]]:
+540:    """Column plan AABBs as ``(x0, y0, x1, y1)``, derived from their CENTRES."""
+548:def column_positions(program: HallProgram) -> list[tuple[float, float]]:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/sampler.py 401
+30:#: tray trunk on the way back up — a hard clash in the answer key.
+45:    #: cannot hold both front and rear clearance
+55:    def level(self) -> int:
+67:def knobs_for(difficulty: float, rng: random.Random) -> Knobs:
+88:def _footprint(rng: random.Random, knobs: Knobs) -> list[tuple[float, float]]:
+111:def row_bays(index: int, n_it: int, depth_mm: float,
+150:def cross_aisle_band(row_start_mm: float, longest_run_mm: float
+171:def split_at_cross_aisle(bays: tuple[BaySpec, ...], row_start_mm: float,
+181:    which is the direction a clearance may err in.
+223:def sample_program(seed: int, difficulty: float = 0.0) -> HallProgram:
+290:    def build_rows(count: int) -> list[RowSpec]:
+344:def manifest(program: HallProgram) -> dict:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/specs.py 534
+50:    def __float__(self) -> float:
+54:    def gradeable(self) -> bool:
+63:FRONT_CLEARANCE = Sourced(
+65:    "'A minimum of 1 m (3 ft) of front clearance shall be provided'; 1.2 m preferable.",
+67:REAR_CLEARANCE = Sourced(
+69:    "'A minimum of 0.6 m (2 ft) of rear clearance shall be provided'; 1 m preferable.",
+76:SPRINKLER_CLEARANCE = Sourced(
+79:    "'A minimum of 460 mm (18 in) clearance shall be maintained from water "
+105:STACKED_TRAY_CLEARANCE = Sourced(
+198:# clearances above; the aisle module comes from vendor/design convention.
+258:    "Insulated OD is what clashes, not bare pipe OD.",
+295:    "2600 mm as an obstruction to a floor-level clearance.",
+362:    "the bottom of the one above. Distinct from STACKED_TRAY_CLEARANCE, which "
+395:CRAH_SERVICE_CLEARANCE = Sourced(
+398:    "installation requirement, not a code clearance — generator honours it.",
+512:    "The insulated envelope is what clashes: 114.3 mm bare OD + 25.4 mm "
+518:def all_constants() -> dict[str, Sourced]:
+527:def gradeable_thresholds() -> dict[str, Sourced]:
+532:def pending() -> dict[str, Sourced]:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/cli.py 139
+20:def parse_seeds(spec: str) -> list[int]:
+49:def generate(out_dir: Path, seeds: list[int], difficulty: float | None,
+113:def main(argv: list[str] | None = None) -> int:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/units.py 210
+36:def mm_to_m(value_mm: float) -> float:
+41:def mm_matrix_to_ifc(matrix_mm: np.ndarray) -> np.ndarray:
+51:def translation_mm(x_mm: float, y_mm: float, z_mm: float = 0.0) -> np.ndarray:
+58:def rotation_z(degrees: float) -> np.ndarray:
+77:#: ``program.clearance_zones`` and ``build.working_space`` all place an
+81:#: east-west unit would have its service clearance checked on its back.
+86:def facing_normal(facing: str) -> np.ndarray:
+110:    def snap(self, x_mm: float, y_mm: float) -> tuple[float, float]:
+116:    def is_on_grid(self, x_mm: float, y_mm: float, tol_mm: float = 1.0) -> bool:
+118:        return abs(gx - x_mm) <= tol_mm and abs(gy - y_mm) <= tol_mm
+120:    def indices(self, x_mm: float, y_mm: float) -> tuple[int, int]:
+126:    def label(self, x_mm: float, y_mm: float) -> str:
+135:    def origin_of(self, col: int, row: int) -> tuple[float, float]:
+143:def occupied_aabb(x_mm: float, y_mm: float, width_mm: float, depth_mm: float,
+145:    """Plan AABB an element actually occupies, accounting for its facing.
+148:    facing swaps width and depth about that centre. Every collision, clearance
+165:def point_in_polygon(polygon: list[tuple[float, float]], x: float, y: float) -> bool:
+187:def box_in_polygon(polygon: list[tuple[float, float]],
+201:def _col_letters(col: int) -> str:
+== /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/evaluate_submission.py 245
+63:def _no_new_privs() -> None:
+68:def _as_sandbox(argv: list[str], **kw) -> subprocess.CompletedProcess:
+73:def _stop_sandbox() -> None:
+80:def _take(src: Path, dst: Path) -> bool:
+96:def _resolve_candidate(candidate: Path) -> tuple[Path | None, str]:
+112:def _write(path: Path, payload: dict) -> None:
+116:def main(argv: list[str] | None = None) -> int:
+130:    def finish(reason: str, status: str, report: dict | None = None) -> int:
+143:                      "ERR_NO_SUBMISSION")
+153:                              "ERR_NO_SUBMISSION")
+165:                                  "sandbox user (--unsandboxed grades by hand)", "ERR_GRADE")
+180:                                  "ERR_GRADE")
+191:                    f"script exceeded {meta['script_timeout_s']}s", "ERR_TIMEOUT")
+198:                              f"{proc.stderr[-1200:]}", "ERR_EXEC")
+202:                              "ERR_NO_OUTPUT")
+207:                                  "the script wrote", "ERR_NO_OUTPUT")
+222:            return finish(f"{type(exc).__name__}: {exc}", "ERR_GRADE")
+229:        for key in ("recovery_confusion", "semantics", "violation_rate",
+230:                    "clash_count", "routed_length", "objective", "gates",
