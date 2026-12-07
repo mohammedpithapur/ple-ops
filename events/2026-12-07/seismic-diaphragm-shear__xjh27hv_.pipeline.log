@@ -45,3 +45,6 @@
 05:52:30 defects0: ## Final summary |  | **Verification step ran, found and fixed one HARD defect; the corrected package is on disk.** |  | ### What was delivered and where | `/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip` — 5 members at archive root, testzip clean (verified by re-reading the zip): | 1. `design_record.json` — full template key set + as-buil
 05:52:30 fix0: hard-first, 31 lower-priority defect(s) deferred
 05:52:30 fix0: start, 18 min
+06:09:31 fix0: done (5087 chars)
+06:09:46 rollback: round1 left 10 defect(s), best was 1; restored
+06:09:48 verify1: start, 5 min
