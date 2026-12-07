@@ -1,0 +1,21 @@
+harbor lines 2
+Collect hook in service 'main' exited with code 1: 'bash /app/tools/snapshot.sh > /logs/agent/snapshot.log 2>&1 || echo "snapshot.sh exited $?" >> /logs/agent/snapshot.log'. stdout: service "main" is 
+ stderr: None
+backfeed-energization-reply | agent  |  | 
+cooling-water-flush-plan | agent  |  | 
+data-hall-mep-routing | agent  |  | 
+emergency-spillway-check | agent  |  | 
+engineers-estimate-check | agent  |  | 
+fill-compaction-acceptance | agent  |  | 
+fire-test-validation-memo | agent 11:57 | GRADER_FAILED.txt candidate grade.failed.json grade.log subm | 
+footing-settlement-verification | agent  |  | 
+lv-cable-sizing | agent  |  | 
+mv-conveyance-study | agent 16:25 |  | 
+permission-to-operate-memo | agent  |  | 
+pre-application-capacity-respons | agent  |  | 
+roof-deck-design | agent  |  | 
+seismic-diaphragm-shear | agent  |  | 
+shoring-design-verification | agent 16:11 | candidate ce01-block-b-excavation-hold-point-verification-6d | 
+solar-supplemental-review | agent  |  | 
+solar-witness-test-package | agent  |  | 
+wind-diaphragm-shear | agent  |  | 
