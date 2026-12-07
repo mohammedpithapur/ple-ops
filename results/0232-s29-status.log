@@ -1,0 +1,18 @@
+Mon Dec  7 18:10:24 UTC 2026
+/dev/root       495G  429G   67G  87% /
+ 18:10:24 up 23:43,  0 user,  load average: 21.00, 32.58, 27.78
+envs 13 nets 13
+all29: 1 windows (created Mon 
+errors=1 lines=9
+trials 41 graded 19 mean 0.241 nonzero 14
+Traceback (most recent call last):
+  File "<stdin>", line 16, in <module>
+TypeError: '<' not supported between instances of 'float' and 'NoneType'
+  the evaluator failed backfeed-energization-reply (evaluator: HealthcheckError), cooling-water-flush-plan (evaluator: InfraError), data-hall-mep-routing (evalu
+attempt 2: 10 task(s), 10 at a time; Harbor writes /home/ple/ple/runs/s29a/attempt2/harbor.log (tail -f it to follow)
+cooling-water-flush-plan__
+data-hall-mep-routing__
+fill-compaction-acceptance__
+permission-to-operate-memo__
+solar-supplemental-review__
+solar-witness-test-package__
