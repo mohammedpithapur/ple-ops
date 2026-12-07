@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/home/ple/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 351, in run
+    await self._prepare()
+  File "/home/ple/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/trial/trial.py", line 386, in _prepare
+    await self.agent_environment.run_healthcheck()
+  File "/home/ple/.local/share/uv/tools/harbor/lib/python3.12/site-packages/harbor/environments/base.py", line 1377, in run_healthcheck
+    raise HealthcheckError(
+harbor.environments.base.HealthcheckError: Healthcheck failed after 24 consecutive retries: bash -c 'mkdir -p /tests && chmod 700 /tests; if [ ! -e /tmp/.apps_started ]; then touch /tmp/.apps_started; nohup /app/tools/start.sh ee-w014-halbray-backfeed-reply-57e00138 >/tmp/apps_start.log 2>&1 </dev/null & fi; grep -qxF -- "Startup complete!" /tmp/apps_start.log && python3 -c "import sys, urllib.request as u, urllib.error as e
+r = u.Request(\"http://127.0.0.1:8000/mcp/\", data=b\"{}\", method=\"POST\", headers={\"Content-Type\": \"application/json\", \"Accept\": \"application/json, text/event-stream\"})
+code = None
+try:
+    code = u.urlopen(r, timeout=5).status
+except e.HTTPError as x:
+    code = x.code
+except Exception:
+    code = None
+sys.exit(0 if code not in (None, 404) else 1)"'
+
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Healthcheck failed (rc=1, in_start_period=False)
+Trial backfeed-energization-reply__8nJTwUC failed: Healthcheck failed after 24 consecutive retries: bash -c 'mkdir -p /tests && chmod 700 /tests; if [ ! -e /tmp/.apps_started ]; then touch /tmp/.apps_started; nohup /app/
+r = u.Request(\"http://127.0.0.1:8000/mcp/\", data=b\"{}\", method=\"POST\", headers={\"Content-Type\": \"application/json\", \"Accept\": \"application/json, text/event-stream\"})
+    code = u.urlopen(r, timeout=5).status
+== backfeed-energization-reply: timeout_sec = 1800.0 collect = [{ command = "L=/app/output/.helpers_cache/db_diff.log; mkdir -p /app/output/.helpers_cache && rm -f -- /app/output/.helpers_cache/db_diff.txt && if [ -d /app/_db_diff_baseline ] && [ ! -e /app/_db_diff_baseline.failed ]; then ba
+== engineers-estimate-check: timeout_sec = 1800.0 cpus = 2 memory_mb = 4096 build_timeout_sec = 600.0 timeout_sec = 21600 build_timeout_sec = 600.0 cpus = 2 memory_mb = 4096 storage_mb = 10240 [[environment.mcp_servers]] url = "http://127.0.0.1:8000/mcp/" command = "bash -c 'mkdir -p /tes
+== fill-compaction-acceptance: timeout_sec = 1800.0 cpus = 2 memory_mb = 8192 build_timeout_sec = 3600.0 timeout_sec = 21600 build_timeout_sec = 3600.0 cpus = 2 memory_mb = 8192 storage_mb = 10240 [[environment.mcp_servers]] url = "http://127.0.0.1:8000/mcp/" command = "bash -c 'mkdir -p /t
+== permission-to-operate-memo: timeout_sec = 1800.0 collect = [{ command = "L=/app/output/.helpers_cache/db_diff.log; mkdir -p /app/output/.helpers_cache && rm -f -- /app/output/.helpers_cache/db_diff.txt && if [ -d /app/_db_diff_baseline ] && [ ! -e /app/_db_diff_baseline.failed ]; then ba
+== solar-supplemental-review: timeout_sec = 1800.0 cpus = 4 memory_mb = 12288 build_timeout_sec = 3600.0 timeout_sec = 21600 build_timeout_sec = 3600.0 cpus = 4 memory_mb = 12288 storage_mb = 10240 [[environment.mcp_servers]] url = "http://127.0.0.1:8000/mcp/" command = "bash -c 'mkdir -p 
+== solar-witness-test-package: timeout_sec = 1800.0 collect = [{ command = "bash /app/tools/snapshot.sh > /logs/agent/snapshot.log 2>&1 || echo \"snapshot.sh exited $?\" >> /logs/agent/snapshot.log", timeout_sec = 1200.0, user = "root" }] cpus = 4 memory_mb = 12288 build_timeout_sec = 3600.
