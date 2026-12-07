@@ -44,3 +44,10 @@
 03:39:40 defects0: All six FAIL lines verified genuine against my own independent recomputation (not the engineer's code); checks.py itself is sound — every failing check traces to a register row with a corpus source, and the RESERVE strictness is the harness-installed acceptance gate (PLE_RESERVE=0.05 in plekit). No project file was changed in this step. The zip was verified intact (6 members at archive r
 03:39:41 fix0: hard-first, 11 lower-priority defect(s) deferred
 03:39:41 fix0: start, 29 min
+03:53:40 fix0: done (4329 chars)
+03:53:57 best: 2 defect(s), 109908 bytes after round1 (fewer defects), snapshot kept
+03:53:58 verify1: skipped, 2 failing check(s) to fix first
+03:53:59 checks: 2 FAIL
+03:54:06 defects1: [HARD] checks.py: FAIL H-reshoretail: 1 value(s) <= 3600 sf; RESERVE: passes by only 0.0%, under the 5% design reserve: the grader recomputes this from its own inputs; pick the next size up or reduce the demand | [HARD] checks.py: FAIL H-yard: 1 value(s) <= 3600 sf; RESERVE: passes by only 0.0%, under the 5% design reserve: the grader recomputes this from its own inputs; pick the next si
+03:54:06 fix1: hard-first, 1 lower-priority defect(s) deferred
+03:54:07 fix1: start, 20 min

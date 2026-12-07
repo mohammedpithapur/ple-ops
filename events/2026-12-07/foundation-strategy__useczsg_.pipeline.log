@@ -11,3 +11,5 @@
 03:36:57 skeleton: []
 03:36:59 register: ['/filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx']
 03:47:00 reqscan: did not run
+03:56:31 regflood scan: REQSCAN 3000 candidates kept of 10715 found in 56 documents; 8 flagged superseded
+03:56:32 register: start, 16 min
