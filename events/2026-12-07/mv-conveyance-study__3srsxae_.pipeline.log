@@ -35,3 +35,11 @@
 02:13:34 defects0: Verification complete. Final state: `checks.py` runs clean (one fix applied: the data gate constant 39→34, since the task's type lists give 6 site items × 5 types + C05 × 4 = 34 Alternative rows, which is exactly what's delivered; no requirement check was touched). **45 of 55 checks PASS; 10 FAIL**, and my independent recomputation from the source documents adjudicates them as follows. |
 02:13:34 fix0: hard-first, 20 lower-priority defect(s) deferred
 02:13:35 fix0: start, 25 min
+02:36:48 fix0: done (3494 chars)
+02:37:05 best: 10 defect(s), 102093 bytes after round1 (fewer defects), snapshot kept
+02:37:11 verify1: skipped, 10 failing check(s) to fix first
+02:37:17 checks: 10 FAIL
+02:37:27 defects1: [HARD] checks.py: FAIL H04: 1 value(s) == 0 segs; violations: ['Segments: HDD segments longer than 50 ft=1'] | [HARD] checks.py: FAIL H14: 1 value(s) == 0 segs; violations: ['Segments C07: open-cut/other method crossing rail band y=1088-1112=1'] | [HARD] checks.py: FAIL H16: 1 value(s) >= 1 rows; violations: ['Takeoff: CONC-3000 rows=0'] | [HARD] checks.py: FAIL H18: 1 value(s) == 0 segs
+02:37:28 verify1: no progress on 11 objective failure(s), stopping
+02:37:41 verification: not passed
+02:37:41 register-complete: start, 10 min

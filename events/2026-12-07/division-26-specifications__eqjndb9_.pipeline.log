@@ -11,3 +11,5 @@
 02:17:56 skeleton: []
 02:17:58 register: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx']
 02:27:59 reqscan: did not run
+02:35:21 regflood scan: REQSCAN 3000 candidates kept of 8446 found in 61 documents; 8 flagged superseded
+02:35:22 register: start, 12 min
