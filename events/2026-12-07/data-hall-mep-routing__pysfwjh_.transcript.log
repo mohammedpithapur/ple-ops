@@ -1,0 +1,1 @@
+18:04:23 [understand] CALLS bash: {"command": "cat /tmp/ple_work/notes.md 2>/dev/null; echo \"---\"; ls -la /tmp/ple_work/ 2>/dev/null"} || CALLS bash: {"command": "pwd; ls -la; find . -type f | head -50"}
