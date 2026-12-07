@@ -17,3 +17,7 @@
 15:08:13 best: 2 defect(s), 194200 bytes after deliver (fewer defects), snapshot kept
 15:08:20 gate: ["[FORMAT] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip!CT_CALC_CUP.xlsx sheet 'DesignPoint' lacks column(s) ['DesignLoad_tons', 'HeatRejection_BTUH', 'CWFlow_gpm', 'Range_F', 'Approach_F', 'CWS_F', 'CWR_F', 'WaterFlowRatio', 'CellsInService', 'RedundancyWetBulb_F', 'RedundancyCapacity_tons', 'DryBulb996_F']", "[FORMAT] /filesystem/final_batch4__mechani
 15:08:20 gate-fix: start, 27 min
+15:33:58 gate-fix: done (4561 chars)
+15:34:07 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+15:34:08 regflood (final): REGFLOOD added 522 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (34 already; 472 from cited documents, 50 of 498 from uncited ones)
+15:34:09 packed 8 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
