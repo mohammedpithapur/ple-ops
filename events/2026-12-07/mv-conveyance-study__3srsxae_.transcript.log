@@ -152,3 +152,8 @@
 02:19:56 [fix0] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 150,300p build.py"}
 02:20:00 [fix0] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 300,535p build.py"}
 02:21:43 [fix0] CALLS bash: {"command": "cd /tmp/ple_work/txt && grep -n \"3-11.6\\|400 ft\\|200 ft\\|pull point\" UFC5500.txt | head -15; echo ===JB===; cat Subcontract_Quote_PJB-8817_Jack_and_Bore.txt | head -30"} || CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"def material\\|def labor_mh\\|WASTE\\|PPI\\|TAX\\|def avg_rate\" build.py | head; sed -n 90,150p build.py"}
+02:23:01 [fix0] CALLS bash: {"command": "cd /tmp/ple_work/txt && sed -n 1305,1340p UFC5500.txt"} || CALLS bash: {"command": "cd /tmp/ple_work && sed -n 71,90p build.py; grep -n \"H16\\|H34\" -A4 checks.py | sed -n 1,20p"}
+02:25:47 [fix0] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 44,62p build.py; echo ===REPORT===; grep -n \"facts\" build_report.py | head -20; echo; ls facts* 2>/dev/null; python3 -c \"import json;d=json.load(open('facts.json'));print(list(d.keys())[:20])\""}
+02:25:57 [fix0] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 1,60p build_report.py; echo ...; sed -n 160,200p build_report.py; ls *.py"}
+02:27:08 [fix0] SAYS: Now I'll patch `build.py` for the four real defects (C04 HDD geometry, C07 JB crossing, CONC-3000 concrete pricing) plus the pull-point and OH-span fixes. || CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"H04\\|H18\\|H22\" register.json | head -6; head -12 mkfacts.py"}
+02:27:18 [fix0] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nfor r in json.load(open('register.json')):\n    if r['req_id'] in ('H04','H18','H22'): print(r['req_id'],'|',r['clause'],'|',r['requirement'],'|',r['value'])\""}

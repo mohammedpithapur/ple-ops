@@ -31,3 +31,6 @@
 02:14:57 package:E-621_wire_schedule.dxf: done (2416 chars)
 02:14:59 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 02:15:01 package:calc_book.xlsx: start, 14 min
+02:26:43 package:calc_book.xlsx: done (2425 chars)
+02:26:44 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+02:26:46 package:design_basis.md: start, 13 min
