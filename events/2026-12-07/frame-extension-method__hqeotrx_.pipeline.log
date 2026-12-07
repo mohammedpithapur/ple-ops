@@ -24,3 +24,5 @@
 02:54:44 checks-first: 10 FAIL on the skeleton, lenient: ['H-250', 'H-4x', 'H-access2', 'H-bays', 'H-crane10', 'H-crane9', 'H-crane9.interp', 'H-crane9.radius', 'H-deck15', 'H-demarc.min', 'H-deps', 'H-designer', 'H-dur', 'H-duty1000', 'H-duty1750', 'H-early', 'H-ext075', 'H-fall10', 'H-front', 'H-gangs8', 'H-grailsides', 'H-grid', 'H-lat', 'H-laydown16', 'H-live', 'H-load10', 'H-mudsill', 'H-plank10', 'H-
 02:54:44 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H-250', 'H-4x', 'H-access2', 'H-bays', 'H-crane10', 'H-crane9', 'H-crane9.interp', ), resuming
 02:54:44 checks-first+1: same conversation, 4 min
+02:59:25 checks-first+1: done (410 chars)
+02:59:26 facts: start, 13 min
