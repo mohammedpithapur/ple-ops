@@ -19,3 +19,6 @@
 01:21:34 register+1: done (2585 chars)
 01:21:35 requirements brief: 67 lines
 01:21:36 checks-first: start, 12 min
+01:31:18 checks-first: done (777 chars)
+01:31:21 checks-first: 55 FAIL on the skeleton, lenient: []
+01:31:21 facts: start, 12 min

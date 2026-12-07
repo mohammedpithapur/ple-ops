@@ -67,3 +67,10 @@
 01:21:47 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | All FAIL lines trace to one root condition — the deliverables were never built — plus a verification-infrastructure gap that must be closed before any limit can be adjudicated. Numbered defects: |  | 1. **[MISSING]** `output/submission.zip` contains only the rec
 01:21:48 fix0: hard-first, 195 lower-priority defect(s) deferred
 01:21:48 fix0: start, 12 min
+01:31:51 fix0: done (2397 chars)
+01:32:11 best: 171 defect(s), 226408 bytes after round1 (fewer defects), snapshot kept
+01:32:17 verify1: skipped, 171 failing check(s) to fix first
+01:32:23 checks: 171 FAIL
+01:32:33 defects1: [HARD] checks.py: FAIL R01: 1 value(s) == 1; violations: ['design_basis.md station id=0'] | [HARD] checks.py: FAIL R02: limit not established yet (KeyError: "no fact 'wb_design_F'; known: []") | [HARD] checks.py: FAIL R15: limit not established yet (KeyError: "no fact 'wb_design_F'; known: []") | [HARD] checks.py: FAIL R03: limit not established yet (KeyError: "no fact 'hours_year'; know
+01:32:33 fix1: hard-first, 167 lower-priority defect(s) deferred
+01:32:33 fix1: start, 6 min
