@@ -77,3 +77,14 @@
 12:01:40 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -45"}
 12:04:26 [deliver] CALLS edit_file: {"path": "/tmp/ple_work/checks.py", "old_text": "add_requirement(\"H2\", \"CFDME_Modeling_Standards_Fire_rev4\", \"\u00a74\",\n    \"No time-invariant solution exists for the puffing plume; the residual plateau is physical, set by the plume puffing frequency of 0.87 Hz (period 1.15 s for D = 3.0 m).\",\n    value=\"0.87\", unit=\"Hz\", kind=\"HARD\", applies_to=\"CFDME-2025-041 attempt-3 dispositi
 12:04:52 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -45"}
+12:07:59 [deliver] CALLS edit_file: {"path": "/tmp/ple_work/checks.py", "old_text": "check_read(\"N1\", _agree_read, \"==\", 0.05, \"%\")\ncheck_read(\"N1b\", _agree_stated, \"==\", _agree_read().__class__ and _agree()[0].value, \"%\")", "new_text": "check_read(\"N1\", _agree_read, \"==\", 0.05, \"%\")"}
+12:08:05 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -45"}
+12:08:50 [deliver] SAYS: All five failures are in my checker (regex groups and rollup IDs), not the deliverable. Fixing the checker: || CALLS apply_patch: {"input": "*** Begin Patch\n*** Update File: /tmp/ple_work/checks.py\n@@\n-check_read(\"H2.1\", lambda: num(r\"f = 1\\.5\u00b7\\(3\\.0\\)\\^\\(\u22121/2\\) = ([\\d.]+) Hz\", para(6)),\n+check_read(\"H2\", lambda: num(r\"f = 1\\.5\u00b7\\(3\\.0\\)\\^\\(\u22121/2\\) = ([\\d.]+) Hz\", para(6)),\n@@\n # ---------------------------------------------------------------- H3 mandatory controlDict + end tim
+12:08:54 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | tail -18"}
+12:09:06 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | grep FAIL"}
+12:09:29 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && sed -i 's|num(r\"\\^0\\\\\\\\.0460\\$\", tcell(3, \"writeInterval\", 1))|num(r\"^(0\\\\\\\\.0460)$\", tcell(3, \"writeInterval\", 1))|g' checks.py && grep -n '0\\\\.0460' checks.py && python3 checks.py 2>&1 | tail -3"}
+12:09:38 [deliver] CALLS edit_file: {"path": "/tmp/ple_work/checks.py", "old_text": "    wi = float(num(r\"^0\\.0460$\", tcell(3, \"writeInterval\", 1)))", "new_text": "    wi = float(num(r\"^(0\\.0460)$\", tcell(3, \"writeInterval\", 1)))"}
+12:09:51 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | grep -E \"FAIL|PASS, |info\""}
+12:10:03 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | grep FAIL"}
+12:11:56 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | grep -i \"fail\" | head"}
+12:12:15 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 checks.py 2>&1 | head -30; echo ---; grep -n \"print(\" /tmp/ple_work/plekit.py | sed -n 1,12p"}
