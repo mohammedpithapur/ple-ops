@@ -40,3 +40,8 @@
 05:35:00 package:design_basis.md: done (2868 chars)
 05:35:08 best: 1 defect(s), 161035 bytes after round0 (fewer defects), snapshot kept
 05:35:10 verify0: start, 19 min
+05:52:21 verify0: done (3562 chars)
+05:52:24 checks: 8 FAIL
+05:52:30 defects0: ## Final summary |  | **Verification step ran, found and fixed one HARD defect; the corrected package is on disk.** |  | ### What was delivered and where | `/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip` — 5 members at archive root, testzip clean (verified by re-reading the zip): | 1. `design_record.json` — full template key set + as-buil
+05:52:30 fix0: hard-first, 31 lower-priority defect(s) deferred
+05:52:30 fix0: start, 18 min
