@@ -52,3 +52,8 @@
 01:14:41 write-now: done (2671 chars)
 01:14:46 best: 13 defect(s), 80648 bytes after round0 (fewer defects), snapshot kept
 01:14:47 verify0: start, 11 min
+01:24:56 verify0: done (3658 chars)
+01:24:57 checks: 12 FAIL
+01:25:01 defects0: **Verification complete — checks.py still prints FAIL, so I cannot return PASS.** I changed no project file (read-only audit). Defects found, in priority order: |  | 1. **[HARD] All 8 `HOLD` rows in `flush_plan.csv` are field-shifted** — worse than the engineer's "skid names retained" note. From `duration_h` onward every value sits one/two columns left: `duration_h` holds the circuit vol
+01:25:01 fix0: hard-first, 19 lower-priority defect(s) deferred
+01:25:02 fix0: start, 11 min
