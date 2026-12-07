@@ -15,3 +15,8 @@
 20:16:26 best: 1 defect(s), 57294 bytes after deliver (fewer defects), snapshot kept
 20:16:31 gate: ["[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv: 96 placeholder cell(s)/line(s), counted as missing by graders: ['line 2', 'line 2', 'line 2', 'line 2', 'line 3', 'line 3', 'line 3', 'line 5']", "[HARD] traceability: 35 of 35 HARD requirements have no check that reads the delivered value: no check ['H01', 'H02', 'H03', 'H04', 'H05', 'H06', 
 20:16:31 gate-fix: start, 41 min
+20:55:18 gate-fix: done (5180 chars)
+20:55:22 rollback: gate-fix left 12 defect(s), best was 1; restored
+20:55:23 regflood scan:  2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+20:55:23 regflood (final): REGFLOOD added 1431 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv (39 already; 1298 from cited documents, 133 of 1070 from uncited ones)
+20:55:24 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
