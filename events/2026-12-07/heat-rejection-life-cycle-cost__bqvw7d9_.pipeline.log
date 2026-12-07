@@ -59,3 +59,11 @@
 01:15:10 write-now: done (3003 chars)
 01:15:12 write-now: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
 01:15:12 write-now+1: same conversation, 4 min
+01:19:53 write-now+1: done (126 chars)
+01:20:05 best: 195 defect(s), 75264 bytes after round0 (fewer defects), snapshot kept
+01:20:07 verify0: start, 9 min
+01:21:38 verify0: done (4294 chars)
+01:21:41 checks: 182 FAIL
+01:21:47 defects0: [MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip | All FAIL lines trace to one root condition — the deliverables were never built — plus a verification-infrastructure gap that must be closed before any limit can be adjudicated. Numbered defects: |  | 1. **[MISSING]** `output/submission.zip` contains only the rec
+01:21:48 fix0: hard-first, 195 lower-priority defect(s) deferred
+01:21:48 fix0: start, 12 min

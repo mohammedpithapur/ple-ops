@@ -13,3 +13,9 @@
 01:05:25 reqscan: REQSCAN 600 candidates kept of 8524 found in 63 documents; 7 flagged superseded
 01:11:24 regflood scan: REQSCAN 3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
 01:11:24 register: start, 11 min
+01:20:06 register: done (2846 chars)
+01:20:08 register: incomplete (the register file(s) /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx do not exist yet or are still the empty starting file), resuming
+01:20:08 register+1: same conversation, 4 min
+01:21:34 register+1: done (2585 chars)
+01:21:35 requirements brief: 67 lines
+01:21:36 checks-first: start, 12 min

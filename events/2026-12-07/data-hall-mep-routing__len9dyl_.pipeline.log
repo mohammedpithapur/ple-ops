@@ -19,3 +19,9 @@
 01:18:35 rollback: round1 left 5 defect(s), best was 0; restored
 01:18:49 verify1: skipped, 5 failing check(s) to fix first
 01:19:02 checks: 5 FAIL
+01:19:28 defects1: [HARD] checks.py: FAIL H1c background vs background clashes >2mm (incl. rack/PDU co-location) | found=18 limit=0 ([('Cabinet-R5-25', 'IfcFurniture', '', 'PDU-R5-E', 'IfcElectricDistributionBoard', '', [200.0, 1200.0, 2000.0]), ('PDU-R1-E', 'IfcElectricDistributionBoard', '', 'Cabinet-R1-24', 'IfcFurniture', '', [400.0, 1200.0, 2000.0]), ('PDU-R1-E', 'IfcElectricDistributionBoard', '', 'C
+01:19:28 verify1: no progress on 5 objective failure(s), stopping
+01:20:13 rollback: verify left 5 defect(s), best was 0; restored
+01:20:13 verification: not passed
+01:20:53 gate: ["[HARD] checks.py: FAIL H1c background vs background clashes >2mm (incl. rack/PDU co-location) | found=18 limit=0 ([('Cabinet-R5-25', 'IfcFurniture', '', 'PDU-R5-E', 'IfcElectricDistributionBoard', '', [200.0, 1200.0, 2000.0]), ('PDU-R1-E', 'IfcElectricDistributionBoard', '', 'Cabinet-R1-24', 'IfcFurniture', '', [400.0, 1200.0, 2000.0]), ('PDU-R1-E', 'IfcElectricDistributionBoard', '', 'Cab
+01:20:53 gate-fix: start, 34 min
