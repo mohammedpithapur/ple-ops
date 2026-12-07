@@ -14,3 +14,6 @@
 13:17:54 deliver: done (102 chars)
 13:18:03 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /tmp/ple_work/build_model.py. Your late), resuming
 13:18:03 deliver+1: same conversation, 4 min
+13:22:44 deliver+1: done (102 chars)
+13:22:48 best: 5 defect(s), 15468 bytes after deliver (fewer defects), snapshot kept
+13:22:48 rubric-review: start, 12 min

@@ -21,3 +21,8 @@
 12:49:27 [deliver] (empty turn)
 12:58:54 [deliver] (empty turn)
 13:09:07 [deliver] (empty turn)
+13:23:02 [rubric-review] CALLS read_file: {"path": "/tmp/ple_work/notes.md"} || CALLS bash: {"command": "ls -la /app/files/frontier__DCBim__p6_002/ 2>/dev/null; echo ---; ls -la /tmp/ple_work/ 2>/dev/null"}
+13:23:24 [rubric-review] CALLS bash: {"command": "cat /tmp/ple_work/pipeline.log; echo ===TRANSCRIPT===; cat /tmp/ple_work/transcript.log; echo ===SUB===; ls -la /app/files/frontier__DCBim__p6_002/submission/; echo ===; head -50 /tmp/ple_work/gate.py"}
+13:24:28 [rubric-review] CALLS bash: {"command": "cat /tmp/ple_work/constraint_register.csv; echo ===TRACE===; cat /tmp/ple_work/trace.py; echo ===GATE-TAIL===; sed -n 50,200p /tmp/ple_work/gate.py"} || CALLS bash: {"command": "tar tf /tmp/ple_work/snap_best.tar | head; echo ===; head -80 /tmp/ple_work/brief.md"}
+13:25:22 [rubric-review] CALLS bash: {"command": "cd /app/files/frontier__DCBim__p6_002 && python3 - <<'EOF'\nimport json,re\nd=json.load(open('agent_view.json'))\nb=d['brief_document']\n# print clauses 2.x verbatim\nfor m in re.finditer(r'\\n(?=\\d\\.\\d|\\n\\S)', b):\n    pass\nidx=b.find('2.5'); print(b[max(0,idx-400):idx+600] if idx>=0 else 'no 2.5')\nprint('=== PROGRAM ===')\nprint(json.dumps(d.get('program') or d.get('buildings
+13:25:42 [rubric-review] CALLS bash: {"command": "cd /app/files/frontier__DCBim__p6_002 && python3 - <<'EOF'\nimport json,re\nd=json.load(open('agent_view.json'))\nb=d['brief_document']\nfor pat in ['15.1','footprint','aspect','Schedule B','28 m','11.8','42.35','13.8']:\n    for m in re.finditer(re.escape(pat),b):\n        s=max(0,m.start()-260); print(f'--- [{pat}] ---'); print(b[s:m.end()+320].replace('\\n',' | ')); break\nEOF"}
