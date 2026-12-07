@@ -14,3 +14,5 @@
 13:05:03 deliver: done (5522 chars)
 13:05:04 packed 7 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
 13:05:13 best: 1 defect(s), 53998 bytes after deliver (fewer defects), snapshot kept
+13:05:24 gate: ['[CHECK] register /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx: 5 of 47 rows break the one-requirement-per-row rule or lack a source (11%; graders score register precision): row 17: lists several values (one requirement per row); row 43: lists several values (one requirement per row); row 46: lists several values (one requirement per row), duplicate row; ro
+13:05:25 gate-fix: start, 38 min
