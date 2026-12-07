@@ -49,3 +49,6 @@
 00:49:03 package:MOP.md: done (2570 chars)
 00:49:03 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 00:49:04 write-now: start, 28 min
+01:14:41 write-now: done (2671 chars)
+01:14:46 best: 13 defect(s), 80648 bytes after round0 (fewer defects), snapshot kept
+01:14:47 verify0: start, 11 min
