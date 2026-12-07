@@ -1,0 +1,31 @@
+file eval/dev_set.yaml
+== lv-cable-sizing
+  deliverables: [/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip, /filesystem/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip]
+  final_message: false
+== foundation-strategy
+  deliverables: [/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip, /filesystem/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip]
+  final_message: false
+  deliverables: [/app/files/]
+  final_message: true
+  deliverables: [/app/files/frontier__DCBim__p6_002/submission/model.ifc]
+  final_message: false
+  deliverables: [/filesystem/, /app/output/, /app/tools/.apps_data/]
+== frame-extension-method
+  deliverables: [/filesystem/field_eng__constructability_4d__blind/output/submission.zip, /filesystem/filesystem/field_eng__constructability_4d__blind/output/submission.zip]
+  final_message: false
+  deliverables: [/filesystem/, /app/output/, /app/tools/.apps_data/]
+  final_message: true
+  deliverables: [/filesystem/, /app/output/, /app/tools/.apps_data/]
+  final_message: true
+  deliverables: [/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip]
+== eor-review-corrections
+  deliverables: [/filesystem/dc_structural__eor_revision__blind/output/submission.zip, /filesystem/filesystem/dc_structural__eor_revision__blind/output/submission.zip]
+  final_message: false
+  deliverables: [/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip, /filesystem/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip]
+  final_message: false
+  deliverables: [/app/files/]
+  final_message: true
+  deliverables: [/app/files/frontier__DCBim__p6_002/submission/model.ifc]
+== lv 3strong artifacts
+artifacts/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+deliverables/files/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
