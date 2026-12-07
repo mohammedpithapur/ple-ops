@@ -17,3 +17,6 @@
 23:20:11 checks-first: done (780 chars)
 23:20:20 checks-first: 21 FAIL on the skeleton, lenient: []
 23:20:22 build: start, 87 min
+00:02:34 build: done (5395 chars)
+00:02:48 best: 0 defect(s), 58195 bytes after round0 (fewer defects), snapshot kept
+00:02:49 verify0: start, 29 min
