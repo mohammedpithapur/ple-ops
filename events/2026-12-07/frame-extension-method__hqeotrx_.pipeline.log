@@ -20,3 +20,7 @@
 02:44:46 register: done (2574 chars)
 02:44:48 requirements brief: 64 lines
 02:44:48 checks-first: start, 12 min
+02:54:42 checks-first: done (1244 chars)
+02:54:44 checks-first: 10 FAIL on the skeleton, lenient: ['H-250', 'H-4x', 'H-access2', 'H-bays', 'H-crane10', 'H-crane9', 'H-crane9.interp', 'H-crane9.radius', 'H-deck15', 'H-demarc.min', 'H-deps', 'H-designer', 'H-dur', 'H-duty1000', 'H-duty1750', 'H-early', 'H-ext075', 'H-fall10', 'H-front', 'H-gangs8', 'H-grailsides', 'H-grid', 'H-lat', 'H-laydown16', 'H-live', 'H-load10', 'H-mudsill', 'H-plank10', 'H-
+02:54:44 checks-first: incomplete (these checks PASS while every deliverable is still an empty starting file, so they cannot detect a wrong delivery: ['H-250', 'H-4x', 'H-access2', 'H-bays', 'H-crane10', 'H-crane9', 'H-crane9.interp', ), resuming
+02:54:44 checks-first+1: same conversation, 4 min
