@@ -10,3 +10,8 @@
 00:45:01 build: done (2956 chars)
 00:45:28 best: 0 defect(s), 1563638 bytes after round0 (fewer defects), snapshot kept
 00:45:28 verify0: start, 18 min
+01:01:16 verify0: done (2896 chars)
+01:01:49 checks: 5 FAIL
+01:02:15 defects0: Verification complete — `checks.py` at `/tmp/ple_work/checks.py` recomputed every gate from `output/model.ifc` geometry (not the builder's literals). Schema, units (mm/metres), classes, Psets, determinism, 14 s runtime, H2/H4/H5/H6/H7/H10 all **PASS**; shipped `model.ifc` is byte-identical to a fresh run; independent express-rules validation is clean. But four hard defects: |  | 1. **[HA
+01:02:16 fix0: hard-first, 8 lower-priority defect(s) deferred
+01:02:16 fix0: start, 17 min
