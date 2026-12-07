@@ -25,3 +25,5 @@
 01:20:13 verification: not passed
 01:20:53 gate: ["[HARD] checks.py: FAIL H1c background vs background clashes >2mm (incl. rack/PDU co-location) | found=18 limit=0 ([('Cabinet-R5-25', 'IfcFurniture', '', 'PDU-R5-E', 'IfcElectricDistributionBoard', '', [200.0, 1200.0, 2000.0]), ('PDU-R1-E', 'IfcElectricDistributionBoard', '', 'Cabinet-R1-24', 'IfcFurniture', '', [400.0, 1200.0, 2000.0]), ('PDU-R1-E', 'IfcElectricDistributionBoard', '', 'Cab
 01:20:53 gate-fix: start, 34 min
+01:53:09 gate-fix: done (3538 chars)
+01:53:48 rollback: gate-fix left 1 defect(s), best was 0; restored

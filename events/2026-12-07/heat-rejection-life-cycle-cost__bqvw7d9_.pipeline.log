@@ -82,3 +82,6 @@
 01:47:02 rollback: register-complete left 172 defect(s), best was 171; restored
 01:47:14 gate: ["[HARD] traceability: 18 of 79 HARD requirements have no check that reads the delivered value: no check ['R62', 'R63', 'R64', 'R65', 'R66', 'R67', 'R68', 'R69', 'R70', 'R71', 'R72', 'R73', 'R74', 'R75', 'R76'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", "[HARD] checks.py: FAIL R01: 1 value(s) == 1; violation
 01:47:14 gate-fix: start, 8 min
+01:54:02 gate-fix: done (4425 chars)
+01:54:15 rollback: gate-fix left 172 defect(s), best was 171; restored
+01:54:22 regflood (final): no scan, skipped

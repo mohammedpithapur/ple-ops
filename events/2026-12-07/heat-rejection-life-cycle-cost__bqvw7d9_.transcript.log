@@ -190,3 +190,10 @@
 01:48:16 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '260,430p' checks.py"} || CALLS bash: {"command": "cd /tmp/ple_work && sed -n '185,300p' plekit.py"}
 01:48:28 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '430,560p' checks.py"}
 01:49:29 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && cat design_summary.json"} || CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nd=json.load(open('facts.json'))['facts'] if 'facts' in json.load(open('facts.json')) else json.load(open('facts.json'))\nfor k,v in d.items():\n    print(k,'=',v.get('value'),'|',v.get('unit'),'|',str(v.get('source'))[:60])\n\" 2>/dev/null | head -80"}
+01:51:02 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"6\\.1\\b\\|6\\.2 \\|6\\.3 \\|6\\.4 \\|6\\.5 \\|6\\.6 \\|6\\.7 \\|6\\.8 \\|6\\.9 \\|6\\.10 \\|6\\.12 \\|6\\.13 \" DC02.txt | head; echo ====; sed -n \"$(grep -n '6\\.1' DC02.txt | head -1 | cut -d: -f1),+80p\" DC02.txt"}
+01:51:54 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n \"$(grep -n '9.1 Documented conflicts' DC02.txt | cut -d: -f1),+16p\" DC02.txt | head -40; echo ===CURBASIS===; cat /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md"}
+01:52:03 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && grep -n -i \"conflict\" DC02.txt | head; echo ===; awk '/=== TABLE/{t=$0} /UFC 3-410-01|PBS-P100|5.1.3|2-4.2.4|SUPERSEDED|Rev B|RevB/{print NR\": \"$0}' DC02.txt | sed -n '1,40p'"}
+01:52:11 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '110,140p' DC02.txt"}
+01:52:38 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && ls *.py; grep -n \"def main\\|cells\\|nch\\|for n_cells\\|for cells\\|choose\\|multiple\" build_all.py | head -30"}
+01:52:41 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1,60p' build_all.py; echo ...; grep -n \"CELLS\\|NC\\|range(\" build_all.py | head -20"}
+01:52:59 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '100,150p' build_all.py; grep -n \"PLANTS\\s*=\\|for P in\\|zip\\|write_workbook\\|emit\\|DXF\" build_all.py | head -20"}
