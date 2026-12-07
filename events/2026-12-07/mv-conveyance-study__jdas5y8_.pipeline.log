@@ -10,3 +10,7 @@
 00:19:09 understand: done (9295 chars)
 00:19:10 skeleton: []
 00:19:10 deliver: start, 105 min
+02:02:49 deliver: done (5950 chars)
+02:03:15 best: 1 defect(s), 83228 bytes after deliver (fewer defects), snapshot kept
+02:03:39 gate: ["[HARD] traceability: 22 of 22 HARD requirements have no check that reads the delivered value: no check ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H8', 'H9', 'H10', 'H11', 'H12', 'H13', 'H14', 'H15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+02:03:40 gate-fix: start, 28 min
