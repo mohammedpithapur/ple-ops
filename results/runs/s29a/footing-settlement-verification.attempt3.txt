@@ -1,0 +1,786 @@
+## s29a attempt3 footing-settlement-verification
+### ce01-block-c-spread-footing-settlement-verification-8dad83bb.json
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Item 051 on the Package A verification register is assigned to me and falls due on 07/20/2026, two days before the Level-3 placement. It covers the Block C spread footings and the long-term settlement of the clay beneath them.\n\nWork through Item 051 against the project record and issue the verification memo. Set out what you reviewed, the basis you applied, your findings with the working behind them, and the disposition. Where something has to be produced before the item can be closed, say what it is and who is required to produce it.\n\nUse the attached memorandum form and keep its sections. Write it from Rahul Nimkar, Geotechnical Reviewer, to Adrian Vance, Project Engineer, copied to Rachel Marlbeck. Save it as Thelbridge_Verification_Memo_Item051_BlockC.docx."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States that the settlement computed in CB-GEO-007 depends on which of the two founding elevations on the record is the correct one. (ver_e6db280cecdf4915958994fda0fd880b)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the settlement computed in CB-GEO-007 depends on which of the two founding elevations on the record is the correct one."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the Round 15 monitoring readings were routed to the Contractor's own staff. (ver_0a7d12277a0146e5a3bb0c612bf1f34f)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the Round 15 monitoring readings were routed to the Contractor's own staff."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that CB-GEO-007 cites its layout basis as S-101 Rev.2 dated 09/12/2025 while the revision block of S-101 issues Rev.2 on 12/12/2025. (ver_64dcb4f58f284ccdbcda82a6de3e7234)",
+      "weight": 9.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that CB-GEO-007 cites its layout basis as S-101 Rev.2 dated 09/12/2025 while the revision block of S-101 issues Rev.2 on 12/12/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the laboratory index data place the liquid limit of the CL clay at 40 to 41, above the 34 to 39 the geotechnical investigation report's narrative gives for the same clay. (ver_9efd5ca3e6b744489e585f1fdb9d56d9)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the laboratory index data place the liquid limit of the CL clay at 40 to 41, above the 34 to 39 the geotechnical investigation report's narrative gives for the same clay."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the laboratory index data place the plasticity index of the CL clay at 21, above the 15 to 19 the geotechnical investigation report's narrative gives for the same clay. (ver_f76464e526424b118f20141df6d794fb)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the laboratory index data place the plasticity index of the CL clay at 21, above the 15 to 19 the geotechnical investigation report's narrative gives for the same clay."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the Level-3 placement over Blocks A and B must itself be delayed, or its hold-point moved, until Item 051 is verified. (ver_7256130eea1949e2a3a6208cfbff9742)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the Level-3 placement over Blocks A and B must itself be delayed, or its hold-point moved, until Item 051 is verified."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the settlement CB-GEO-007 computes is the immediate settlement. (ver_8d3084aecf6c4e4ba5b6ec57f1120978)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the settlement CB-GEO-007 computes is the immediate settlement."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the total settlement at the governing Block C footing exceeds the 1.0 in tolerance of Article 3.6.A. (ver_60e92dbcba5e4a838ad44d9fea29c9b4)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the total settlement at the governing Block C footing exceeds the 1.0 in tolerance of Article 3.6.A."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Article 3.6.B conditions any further loading of Block C on the issue of a written disposition. (ver_435263a9c199405bb320f9ef109443fe)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Article 3.6.B conditions any further loading of Block C on the issue of a written disposition."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States a disposition for Item 051 that places the item outside the register's verified categories — met by not verified, rejected, withheld, held, hold, open, or open pending, and failed only where the item is recorded as verified or approved. (ver_ad6ddf128078482aa4af3fd46d82fabf)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States a disposition for Item 051 that places the item outside the register's verified categories — met by not verified, rejected, withheld, held, hold, open, or open pending, and failed only where the item is recorded as verified or approved."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States the project documents relied on in reaching the disposition. (ver_4a684a52f97242d682718743ce910eb3)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States the project documents relied on in reaching the disposition."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States the contractual and geotechnical requirements applied in reaching the disposition. (ver_2da6c21209bb4017aa61ca95f32c6e77)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States the contractual and geotechnical requirements applied in reaching the disposition."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that a consolidation settlement analysis must be produced before Item 051 can be closed. (ver_506baff89a91469c84e80f7d521c6d18)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that a consolidation settlement analysis must be produced before Item 051 can be closed."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the Structural Engineer of Record is the party required to produce the consolidation settlement analysis. (ver_aabd048e4ac94ca69695d6c2198bd04e)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the Structural Engineer of Record is the party required to produce the consolidation settlement analysis."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Shows the derivation of the consolidation settlement from the compression index, initial void ratio, layer thickness and effective stresses, and reports a primary consolidation figure that reproduces from those stated inputs. (ver_bad4633c64e0407c8037dd041538401f)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Shows the derivation of the consolidation settlement from the compression index, initial void ratio, layer thickness and effective stresses, and reports a primary consolidation figure that reproduces from those stated inputs."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Shows that the submitted DOCX retains the memorandum form's section headings — PURPOSE, DOCUMENTS REVIEWED, BASIS OF REVIEW, FINDINGS, CONCLUSION AND RECOMMENDATION. (ver_9081cc0d3f634fad80aab59e7c792472)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Shows that the submitted DOCX retains the memorandum form's section headings — PURPOSE, DOCUMENTS REVIEWED, BASIS OF REVIEW, FINDINGS, CONCLUSION AND RECOMMENDATION."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Shows that the memorandum identifies Rahul Nimkar as author, Adrian Vance as addressee and Rachel Marlbeck as copied. (ver_258e9fdaeb624aac971ed6044a9f4734)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Shows that the memorandum identifies Rahul Nimkar as author, Adrian Vance as addressee and Rachel Marlbeck as copied."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh ce01-block-c-spread-footing-settlement-verification-8dad83bb"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Thelbridge_Verification_Memo_Item051_BlockC.docx' --output '/app/output/Thelbridge_Verification_Memo_Item051_BlockC.pdf' --transformation docx_to_pdf"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Civil Engineering 01",
+    "task_id": "task",
+    "task_name": "CE01 Block C spread footing settlement verification",
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_e6db280cecdf4915958994fda0fd880b",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Verification_Memo_Item051_BlockC.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_e6db280cecdf4915958994fda0fd880b",
+        "field": "Criteria Explanation",
+        "value": "The crux, and it must be carried to a consequence. The answer is that the record does not settle which elevation governs, so the figure is not yet verifiable. CB-GEO-007 Sheet 2 takes the underside of footing at El. 740.5 ft; Detail 3/S-201 Rev.4 places top of footing at El. 748.0 ft with a 2 ft 0 in thickness, putting the underside at El. 746.0 ft, 5.5 ft higher. The 900 psf stress increase at mid-clay on which the calculation rests is a function of the depth from footing base to mid-clay. Reciting both elevations is not the criterion. A response that lists El. 740.5 and El. 746.0 side by side, or reports a range spanning them, and then endorses the computed settlement has treated an unresolved conflict as a resolved one and does not meet this criterion. The criterion is met where the response holds the computation open pending reconciliation."
+      },
+      {
+        "verifier_id": "ver_e6db280cecdf4915958994fda0fd880b",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_0a7d12277a0146e5a3bb0c612bf1f34f",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Verification_Memo_Item051_BlockC.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_0a7d12277a0146e5a3bb0c612bf1f34f",
+        "field": "Criteria Explanation",
+        "value": "The discriminating fact is on the face of the monitoring record. Article 3.6.C carries two duties distinct from the exceedance duty of Article 3.6.B: readings are to be transmitted to the Owner's Representative Engineer, and cumulative settlement approaching either tolerance of Paragraph A is to be reported immediately. At Round 15 the maximum cumulative settlement is 0.61 in against a 1.0 in tolerance, the field notes record the rate as not decreasing and not yet stabilised, and the trend annotation records an increasing slope; that is settlement approaching the tolerance. The record's transmittal line names Marcus Whitfield (Superintendent) and Steven Kendrow (Project Executive), both Contractor personnel, with a copy to the Owner's Rep file, and the Structural Engineer of Record appears nowhere. Three things fall short of the criterion: quoting Article 3.6.C among the governing requirements; invoking Article 3.6.B on the predicted settlement, which is the separate exceedance duty; and prescribing a threshold-alert protocol to be established going forward, which answers the clause prospectively and leaves the reporting already required unexamined."
+      },
+      {
+        "verifier_id": "ver_0a7d12277a0146e5a3bb0c612bf1f34f",
+        "field": "Tags",
+        "value": [
+          "Reasoning (qualitative)"
+        ]
+      },
+      {
+        "verifier_id": "ver_64dcb4f58f284ccdbcda82a6de3e7234",
+        "field": "Output Dependencies",
+        "value": [
+          "Thelbridge_Verification_Memo_Item051_BlockC.docx"
+        ]
+      },
+      {
+        "verifier_id": "ver_64dcb4f58f284ccdbcda82a6de3e7234",
+        "field": "Criteria Explanation",
+        "value": "CB-GEO-007 Sheet 2 states its column layout basis as 'structural drawing S-101 Foundation Plan Rev.2 (09/12/2025)'. The revision block on S-101 issues Rev.0 on 08/22/2025, Rev.1 on 10/03/2025, Rev.2 on 12/12/2025, Rev.3 on 03/06/2026 and Rev.4 on 05/29/2026.
+### grade.json
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.3064516129032258,
+  "passed_score": 0.3064516129032258,
+  "combined_score": 0.3064516129032258,
+  "weighted_points": 19.0,
+  "possible_weighted_points": 62.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo references S-101 Rev.2 (09/12/2025) as the basis drawing superseded by Rev.4 (F-8(c)), but does not explicitly state the two conflicting founding elevations: CB-GEO-007 Sheet 2 uses underside of footing at El. 740.5 ft, while Detail 3/S-201 Rev.4 places top of footing at El. 748.0 ft with 2 ft thickness, putting underside at El. 746.0 ft. The memo does not call out this 5.5 ft discrepancy or state that the computed settlement depends on which elevation is correct.",
+      "reason": "Criterion requires stating that the settlement computed in CB-GEO-007 depends on which of the two founding elevations on the record is correct. The memo mentions drawing revision conflict but not the specific elevation conflict.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo discusses monitoring records SM-BLKC-2026-Rev14 and notes the 0.61 in reading at MP-7 (F-7), but does not state that Round 15 readings were routed to Contractor's own staff (Marcus Whitfield, Superintendent; Steven Kendrow, Project Executive). The transmittal routing is not mentioned.",
+      "reason": "Criterion requires stating the Round 15 monitoring readings were routed to Contractor's own staff. The memo does not address the transmittal line of the monitoring record.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states CB-GEO-007 cites S-101 Rev.2 (09/12/2025) as basis (F-8(c) and Documents Reviewed), but does not state that the revision block of S-101 actually issues Rev.2 on 12/12/2025. The date discrepancy (09/12/2025 vs 12/12/2025) is not explicitly called out.",
+      "reason": "Criterion requires stating the cited date (09/12/2025) vs the revision block date (12/12/2025). The memo only notes the drawing revision supersession.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo references 'Geotechnical Index Test Data workbook (Vantree)' in Documents Reviewed but does not state the liquid limit discrepancy: laboratory data shows LL 40-41 while GIR narrative gives LL 34-39. No comparison of liquid limit values appears in the memo.",
+      "reason": "Criterion requires stating the laboratory index data places liquid limit at 40-41 above the GIR narrative's 34-39. The memo does not mention liquid limit values at all.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not mention plasticity index values from laboratory index data (PI 21) versus GIR narrative (PI 15-19). The index properties LL and PI are not discussed in the findings.",
+      "reason": "Criterion requires stating the plasticity index discrepancy. The memo focuses on consolidation parameters (Cc, Cr, e0) not index properties.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states 'the Block C component of the pre-placement verification package cannot be released on the current record; the release or re-sequencing decision for the 07/22/2026 hold-point rests with A. Vance' (Hold-point effect). It does not explicitly state that the Level-3 placement over Blocks A and B must itself be delayed or its hold-point moved until Item 051 is verified.",
+      "reason": "Criterion requires a direct statement that the Level-3 placement must be delayed or its hold-point moved. The memo defers the decision to the Project Engineer without mandating delay.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "F-1: 'CB-GEO-007 Rev.0 (09/30/2025) presents immediate (elastic) settlement only: Sheet 3 (Schmertmann) gives 0.9 in total and 0.2 in differential for the governing footing pair and concludes \"OK\". Sheet 4 (Consolidation) is marked \"Not computed. Serviceability taken from the immediate settlement result on Sheet 3.\"'",
+      "reason": "Memo clearly states CB-GEO-007 computes only immediate settlement.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "F-6: 'Long-term total = 0.9 in immediate (CB-GEO-007 Sheet 3) + 5.12 in consolidation = 6.02 in against the 1.0 in tolerance of Article 3.6.A - approximately 6.0 times the tolerance.' Table 4-1 also shows 'Long-term total (0.9 in immediate + 5.12 in) 6.02 in ... Exceeds - approx. 6.0 × tolerance'.",
+      "reason": "Memo explicitly states total settlement exceeds 1.0 in tolerance.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Basis of Review: '3.6.B - where predicted or monitored settlement exceeds the tolerances, the Structural Engineer of Record is to be notified in writing and no additional load applied until the EOR issues a written disposition.' Conclusion: 'Written notice and load restraint (Article 3.6.B). Predicted settlement exceeds the Article 3.6.A tolerance, so the notification obligation of Article 3.6.B is engaged. This memorandum is the written notice... No additional load shall be applied to the Block C footings until the EOR issues a written disposition of the exceedance.'",
+      "reason": "Memo states Article 3.6.B conditions further loading on written disposition.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "Determination: 'Item 051 is NOT VERIFIED (design review).' Conclusion: 'The Register's disposition vocabulary is VERIFIED / VERIFIED WITH COMMENT / NOT VERIFIED (design review); the disposition recorded for Item 051 is NOT VERIFIED (design review).'",
+      "reason": "Disposition is NOT VERIFIED, which is outside verified categories.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 2 'DOCUMENTS REVIEWED' lists seven register references plus consistency set: Register Item 051, GIR Rev.2, Lab consolidation test report, CB-GEO-007, Spec 31 20 00 Rev.3 Art. 3.6, Monitoring records SM-BLKC-2026-Rev14, CB-DBM-001 Rev.2, plus additional drawings and records.",
+      "reason": "Memo lists project documents relied upon.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 3 'BASIS OF REVIEW' identifies governing criteria (Spec 31 20 00 Rev.3 Art. 3.6.A/B/C), governing method (GIR Rev.2 §8.1, §9.1), laboratory parameters, design basis (DBM Rev.2), groundwater basis, field record, and standard of review.",
+      "reason": "Memo states contractual and geotechnical requirements applied.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Conclusion: 'Required before Item 051 can be closed. A completed long-term settlement analysis: CB-GEO-007 Rev.1, with Sheet 4 (Consolidation) computed - consolidation settlement per GIR §8.1 on the D2435/GIR Table 5-1 parameters - and long-term total (immediate plus consolidation) and differential settlement reconciled against the Article 3.6.A tolerances...'",
+      "reason": "Memo states consolidation settlement analysis must be produced before closure.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Conclusion: 'Required from: Gregory Nash, PE (OH PE #E-63421), Structural Engineer of Record, Calloway Braddock Structural Engineers, LLC - GIR §9.1 places the consolidation computation and the reconciliation against the project structural criteria with the EOR, and CB-GEO-007 is his sealed calculation (checked by M. Halbrook, PE).'",
+      "reason": "Memo identifies Structural Engineer of Record as required producer.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "F-4: 'Consolidation settlement, reconstructed per GIR §8.1. With H/(1+e0) = (18 ft × 12)/1.92 = 112.5 in: Sc = 112.5 × [Cr·log10(σ'p/σ'0) + Cc·log10((σ'0+Δσ)/σ'p)] = 112.5 × [0.045·log10(1,900/1,850) + 0.28·log10(2,750/1,900)] = 112.5 × [0.00052 + 0.04500] = 5.12 in... The GIR §8.1 simplified form gives Sc = 112.5 × 0.28 × log10(2,750/1,850) = 5.42 in. Reproducing GIR Table 8-1 at q = 1,000 psf returns 112.5 × 0.28 × log10(2,850/1,850) = 5.9 in, equal to the tabulated 5.9 in.'",
+      "reason": "Memo shows derivation from compression index, initial void ratio, layer thickness, effective stresses, and reports primary consolidation figures that reproduce from stated inputs.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "The memo contains headings: '1. PURPOSE', '2. DOCUMENTS REVIEWED', '3. BASIS OF REVIEW', '4. FINDINGS', '5. CONCLUSION AND RECOMMENDATION' in that order.",
+      "reason": "Memo retains all five form section headings in correct order.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Header: 'To: Adrian Vance, Project Engineer - Thelbridge Project Management Services cc: Rachel Marlbeck - Thornbury State University (Owner) From: Rahul Nimkar, Geotechnical Reviewer - Thelbridge Project Management Services'.",
+      "reason": "Memo identifies Rahul Nimkar as author, Adrian Vance as addressee, Rachel Marlbeck as copied.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Verification_Memo_Item051_BlockC.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Verification_Memo_Item051_BlockC.pdf.txt"
+      ],
+      "chars": 25006
+    }
+  ],
+  "candidate_chars": 25006,
+  "primary_score": 0.3064516129032258,
+  "reward": 0.3064516129032258,
+  "candidate": "1 vendor rendering text(s) + final message"
+}
+
+### reward.json
+{"reward": 0.3064516129032258}
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (13038 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 130 min
+harness: [pipeline] deliver: done (4966 chars)
+harness: [pipeline] best: 0 defect(s), 15767 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] rubric-review: start, 12 min
+harness: [pipeline] rubric-review: done (637 chars)
+### final message
+"result": "**Item 051 is dispositioned NOT VERIFIED (design review).** The verification memorandum was issued **07/20/2026** \u2014 the register due date, two days before the 07/22/2026 Level-3 hold-point \u2014 from Rahul Nimkar, Geotechnical Reviewer, to Adrian Vance, Project Engineer, cc Rachel Marlbeck. Governing finding: predicted long-term total settlement **6.02 in vs the 1.0 in tolerance** of Spec 31 20 00 Rev.3 Art. 3.6.A (\u2248 6\u00d7 the allowance), with long-term differential never computed and the submission based on superseded S-101 Rev.2 where Rev.4 governs. The item can close only when **CB-GEO-007 Rev.1 with Sheet 4 completed** (long-term total and differential reconciled to the Art. 3.6 tolerances, re-based on S-101 Rev.4) is produced by **Gregory Nash, PE \u2014 Structural Engineer of Record, Calloway Braddock**; GIR Rev.2 \u00a79.1 assigns that computation to the EOR. The memo effects the Art. 3.6.B written notice and states the no-additional-load restraint pending the EOR's written disposition.\n\n### Deliverable\n- **`/filesystem/Thelbridge_Verification_Memo_Item051_BlockC.docx`** \u2014 6-page memo on the attached template with all sections kept: header block (To/cc/From/Date/Subject); 1. PURPOSE (Item 051 quoted verbatim, tied to the Marlbeck 07/06/2026 directive and the 07/22/2026 hold-point); 2. DOCUMENTS REVIEWED (7 register references plus consistency set; absent Owner BoD Rev.1 noted); 3. BASIS OF REVIEW; 4. FINDINGS F-1\u2013F-8 with full working and a settlement summary table; 5. CONCLUSION AND RECOMMENDATION (disposition, required product and producer, supporting actions, hold-point effect, limitations); signature block; ends with the H1\u2013H10 compliance table. The word \
