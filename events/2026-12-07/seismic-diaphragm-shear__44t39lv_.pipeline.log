@@ -14,3 +14,7 @@
 16:14:35 deliver: done (4378 chars)
 16:14:36 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
 16:14:36 deliver+1: same conversation, 4 min
+16:18:33 deliver+1: done (92 chars)
+16:18:40 best: 3 defect(s), 110942 bytes after deliver (fewer defects), snapshot kept
+16:18:47 gate: ["[FORMAT] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip!design_record.json lacks key(s) ['seismic_basis.sds', 'seismic_basis.sd1', 'seismic_basis.site_class', 'seismic_basis.risk_category', 'seismic_basis.sdc', 'seismic_basis.ie', 'seismic_basis.R', 'seismic_basis.cd', 'seismic_basis.omega0_collector', 'seismic_basis.T_sec', 'seismic_basis.c
+16:18:47 gate-fix: start, 27 min
