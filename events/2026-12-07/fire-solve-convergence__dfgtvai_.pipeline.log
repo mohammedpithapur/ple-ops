@@ -11,3 +11,6 @@
 12:17:56 deliver: done (5550 chars)
 12:18:11 best: 1 defect(s), 48320 bytes after deliver (fewer defects), snapshot kept
 12:18:12 rubric-review: start, 12 min
+12:22:06 rubric-review: done (780 chars)
+12:22:36 gate: ['[HARD] /filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx crashes when run as the grader runs it (python3 /tmp/ple_work/build_disposition.py  (regenerates the docx; helper only, not grader-executed)), exit 2: sh: 1: Syntax error: "(" unexpected']
+12:22:37 gate-fix: start, 96 min
