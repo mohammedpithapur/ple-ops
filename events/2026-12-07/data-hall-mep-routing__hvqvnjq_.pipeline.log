@@ -11,3 +11,7 @@
 01:42:54 deliver: done (134 chars)
 01:42:56 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed000_d000_), resuming
 01:42:57 deliver+1: same conversation, 4 min
+01:47:08 deliver+1: done (90 chars)
+01:47:15 best: 1 defect(s), 466758 bytes after deliver (fewer defects), snapshot kept
+01:47:19 gate: ['[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 519 IFC schema violation(s), first: Attribute not optional (IfcBuildingElementProxy.GlobalId)', '[MISSING] /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json is still the empty starting file the harness wrote: fill it with the real content']
+01:47:20 gate-fix: start, 27 min

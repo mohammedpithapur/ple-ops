@@ -77,3 +77,8 @@
 01:37:59 fix1: done (4074 chars)
 01:38:11 verification: not passed
 01:38:11 register-complete: start, 10 min
+01:46:52 register-complete: done (2965 chars)
+01:46:52 packed 8 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+01:47:02 rollback: register-complete left 172 defect(s), best was 171; restored
+01:47:14 gate: ["[HARD] traceability: 18 of 79 HARD requirements have no check that reads the delivered value: no check ['R62', 'R63', 'R64', 'R65', 'R66', 'R67', 'R68', 'R69', 'R70', 'R71', 'R72', 'R73', 'R74', 'R75', 'R76'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", "[HARD] checks.py: FAIL R01: 1 value(s) == 1; violation
+01:47:14 gate-fix: start, 8 min
