@@ -101,3 +101,4 @@
 00:28:09 [deliver] CALLS bash: {"command": "S=/tmp/ple_work/scratch/specs__23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt; sed -n '/^3.4/,/^3.7/p' $S"}
 00:28:19 [deliver] CALLS bash: {"command": "S=/tmp/ple_work/scratch/specs__23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt; sed -n '/^3.7/,$p' $S"}
 00:34:40 [deliver] CALLS bash: {"command": "S=/tmp/ple_work/scratch/specs__23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt; sed -n '/^1.5/,/^2.1\\|^3.1/p' $S | head -40"}
+00:44:02 [deliver] SAYS: Now I'll write the main build script that computes everything and emits all deliverables.

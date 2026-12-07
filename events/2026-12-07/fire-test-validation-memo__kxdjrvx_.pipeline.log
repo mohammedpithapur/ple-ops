@@ -38,3 +38,5 @@
 00:35:59 rollback: rubric-review left 1 defect(s), best was 0; restored
 00:36:02 gate: ["[HARD] traceability: 9 of 27 HARD requirements have no check that reads the delivered value: no check ['H19', 'H20', 'H21', 'H24', 'H25', 'H26', 'H27', 'H28', 'H29'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
 00:36:02 gate-fix: start, 79 min
+00:44:26 gate-fix: done (6413 chars)
+00:44:31 regflood (final): REGFLOOD added 114 rows to /app/files/output/constraint_register.csv (33 already; 101 from cited documents, 13 of 152 from uncited ones)
