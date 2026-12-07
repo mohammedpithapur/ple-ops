@@ -1,0 +1,38 @@
+Mon Dec  7 16:25:10 UTC 2026
+/dev/root       495G  419G   77G  85% /
+ 16:25:10 up 21:57,  0 user,  load average: 1.99, 2.21, 2.78
+envs 26 nets 17
+all29: 1 windows (created Mon 
+errors=0 lines=6
+trials 29 graded 11 mean 0.215 nonzero 9
+backfeed-energization-reply              None
+cooling-water-flush-plan                 None
+data-center-site-model                   0.0
+data-hall-device-takeoff                 0.121739
+data-hall-mep-routing                    None
+data-hall-mep-routing-offset             0.0
+division-26-specifications               0.111872
+emergency-spillway-check                 None
+engineers-estimate-check                 None
+eor-review-corrections                   0.2003921568627451
+fill-compaction-acceptance               None
+fire-solve-convergence                   0.27906976744186046
+fire-test-validation-memo                None
+footing-settlement-verification          None
+foundation-strategy                      0.225
+frame-extension-method                   0.3234
+heat-rejection-life-cycle-cost           0.192857
+landscape-sheet-revision                 0.5714285714285714
+les-mesh-resolution                      0.34146341463414637
+lv-cable-sizing                          None
+mv-conveyance-study                      None
+permission-to-operate-memo               None
+pre-application-capacity-respons         None
+roof-deck-design                         None
+seismic-diaphragm-shear                  None
+shoring-design-verification              None
+solar-supplemental-review                None
+solar-witness-test-package               None
+wind-diaphragm-shear                     None
+building solar-supplemental-review's image, which its verifier starts from (up to 60 min) ...
+attempt 1: 29 task(s), 10 at a time; Harbor writes /home/ple/ple/runs/s29a/attempt1/harbor.log (tail -f it to follow)
