@@ -32,3 +32,17 @@
 - Run-to-run variance: same harness and task lv 0.796 vs 0.250; seismic 0.190 vs 0; wind 0.141 vs 0. Swings are discrete (a validity gate either holds or zeroes the item), matching the paper's ~15-point per-task range.
 - Simple beats phased: plain single loop beat strong mode on 8 of 12 tasks; strong only won on mean via fewer zeros. HF minimal Terminus-2 on the same model: 0.273 vs our 0.259/0.229 (single runs). Council decision: thin loop + deterministic gates (code checks as tools; done-gate with measured value + margin per hard requirement; retry cap + submit fallback).
 - Reference board (ple-bench.com): Neon 0.507, Opus 0.46-0.49, Hydrogen 0.29-0.44, 3.8 Flash 0.17-0.28, GLM-5.2 0.22-0.25, gpt-oss-120b ~0.04: model choice dominates; cheap open models can't place.
+
+## FIGURE PLAN (user request Dec 8: include the necessary graphs and charts)
+Built by one script (figures/make_figures.py, to write) straight from results/runs/* evidence packs and changes.md, so every chart can be regenerated after each round. Each figure names its runs and n.
+Required by the rubric/skill:
+1. Architecture diagram: thin loop + deterministic gates (and the old phased design greyed out for contrast).
+2. Score vs cost per task (our runs on GLM; HF Terminus-2/Codex; ple-bench reference points; projected cost on the declared model at the fixed price table).
+3. Failure breakdown on the 29 dev tasks: zero/low causes (stub, stall, script crash, shape, register void, blanks, engineering) before vs after fixes.
+4. Cover image.
+Supporting:
+5. Run-to-run variance: per-task score range across runs (same harness), e.g. lv 0.25-0.80.
+6. Paired before/after dot plot per task for key changes (requirements-brief ablation s29a vs sub10a; thin vs strong).
+7. Change-log waterfall: measured effect of each kept/reverted change on the fixed core.
+8. Cross-model: same harness on GLM vs a second model (and per discipline).
+9. Gate firings vs outcome (how often each code check fired and what followed).
