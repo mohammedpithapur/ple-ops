@@ -86,3 +86,5 @@
 19:06:18 [deliver] (empty turn)
 19:15:57 [deliver] (empty turn)
 19:16:05 [deliver] CALLS bash: {"command": "sed -n '/1.2/,/1.6/p' /tmp/ple_work/survey/23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt | head -80"}
+19:25:26 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/survey/SW-01*.txt 2>/dev/null | head -60; echo ===SI04; cat /tmp/ple_work/survey/SI-04*.txt | head -25; echo ===SI05; cat /tmp/ple_work/survey/SI-05*.txt | head -25"}
+19:25:50 [deliver] CALLS bash: {"command": "sed -n '/3.1 /,/3.3 /p' /tmp/ple_work/survey/23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.docx.txt | head -30; echo ====M601; cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('schedules/M-601_PCW_Pipe_Schedule_RevC.xlsx',data_only=True)\nfor row in wb.worksheets[0].iter_rows(values_only=True): print(
