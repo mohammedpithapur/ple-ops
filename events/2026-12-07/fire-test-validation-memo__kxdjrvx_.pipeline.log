@@ -20,3 +20,9 @@
 00:02:34 build: done (5395 chars)
 00:02:48 best: 0 defect(s), 58195 bytes after round0 (fewer defects), snapshot kept
 00:02:49 verify0: start, 29 min
+00:13:07 verify0: done (1881 chars)
+00:13:08 checks: 0 FAIL
+00:13:11 defects0: Verification complete. All 21 register checks PASS with no FAIL, and I independently recomputed every governing number from the sources (not from the engineer's checks): S = 131 min and 177 min from the CSV (first samples above 202.0 °C and 160.0 °C absolute), D = 118 min from RBFMT-25-0918 §5.3 (independently confirmed by the report's own clock, 09:02→11:00 MDT = 118 min), E = +13 min, 
+00:13:11 fix0: start, 37 min
+00:15:30 fix0: done (5139 chars)
+00:15:34 verify1: start, 24 min
