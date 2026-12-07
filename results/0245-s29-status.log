@@ -1,0 +1,52 @@
+/dev/root       495G  354G  141G  72% /
+ 23:15:52 up 1 day,  4:48,  0 user,  load average: 8.34, 12.36, 11.68
+36
+batchq: 1 windows (created Mon
+2026-12-07T22:55:07Z cleanup: disk 71% used, 149G free, mem 28 G available, containers 0, networks 3
+2026-12-07T22:55:07Z queue: start 0010-sub10-strongfix
+2026-12-07T22:55:08Z sub10-strongfix code 77f0d01 fix:
+DEV-ENTRY-READY at /home/ple/ple-dev-sub (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+tasks 29 graded 23 mean_graded 0.246 nonzero 17
+backfeed-energization-reply            a1 None
+cooling-water-flush-plan               a2 0.203
+data-center-site-model                 a1 0.0
+data-hall-device-takeoff               a1 0.122
+data-hall-mep-routing                  a2 0.0
+data-hall-mep-routing-offset           a1 0.0
+division-26-specifications             a1 0.112
+emergency-spillway-check               a2 0.568
+engineers-estimate-check               a1 None
+eor-review-corrections                 a1 0.2
+fill-compaction-acceptance             a1 None
+fire-solve-convergence                 a1 0.279
+fire-test-validation-memo              a1 0.615
+footing-settlement-verification        a3 0.306
+foundation-strategy                    a1 0.225
+frame-extension-method                 a1 0.323
+heat-rejection-life-cycle-cost         a1 0.193
+landscape-sheet-revision               a1 0.571
+les-mesh-resolution                    a1 0.341
+lv-cable-sizing                        a1 0.25
+mv-conveyance-study                    a1 0.017
+permission-to-operate-memo             a1 None
+pre-application-capacity-respons       a1 1.0
+roof-deck-design                       a1 0.0
+seismic-diaphragm-shear                a1 0.0
+shoring-design-verification            a1 0.336
+solar-supplemental-review              a1 None
+solar-witness-test-package             a1 None
+wind-diaphragm-shear                   a1 0.0
+3381292 uv run python eval/run.py /home/ple/ple-dev-sub --env-file /home/ple/secrets/local.env --trials 10 --out /home/p
+3381295 /home/ple/ple/.venv/bin/python eval/run.py /home/ple/ple-dev-sub --env-file /home/ple/secrets/local.env --trials
+/home/ple/queue:
+0010-sub10-strongfix.log
+0010-sub10-strongfix.sh
+done
+leftover-logs
+
+/home/ple/queue/done:
+fatal: Cannot rebase onto multiple branches.
+2026-12-07T22:55:07Z cleanup: disk 71% used, 149G free, mem 28 G available, containers 0, networks 3
+2026-12-07T22:55:07Z queue: start 0010-sub10-strongfix
+2026-12-07T22:55:08Z sub10-strongfix code 77f0d01 fix:
+DEV-ENTRY-READY at /home/ple/ple-dev-sub (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
