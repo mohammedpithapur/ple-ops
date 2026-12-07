@@ -42,3 +42,9 @@
 05:09:32 package:design_basis.md: done (2527 chars)
 05:09:43 best: 77 defect(s), 83496 bytes after round0 (fewer defects), snapshot kept
 05:09:45 verify0: start, 18 min
+05:25:45 verify0: done (3626 chars)
+05:25:46 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+05:25:52 checks: 25 FAIL
+05:25:59 defects0: **Time is up — final state of the deliverables.** |  | ## What is on disk (`/filesystem/dc_structural__foundation_strategy__blind/output/`) |  | All six required members exist as loose files (which the harness packs into `submission.zip` after every step); the zip written at 05:08 holds five of them current — the register was rebuilt in the final minutes, so **the loose `output/` files a
+05:25:59 fix0: hard-first, 35 lower-priority defect(s) deferred
+05:26:00 fix0: start, 17 min

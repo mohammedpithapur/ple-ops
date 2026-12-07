@@ -34,3 +34,9 @@
 05:17:44 package:design_basis.md: done (2016 chars)
 05:17:52 best: 1 defect(s), 174217 bytes after round0 (fewer defects), snapshot kept
 05:17:52 verify0: start, 18 min
+05:24:15 verify0: done (2985 chars)
+05:24:16 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+05:24:25 checks: 2 FAIL
+05:24:30 defects0: Verification complete. `checks.py` (66 checks, at `/tmp/ple_work/checks.py`) re-derived the wind chain from the AHJ letter/TS-2026-02/ALTA-2025-77, recomputed deck capacities, G′, areas and every cost line straight from the CDS-B36/KRS-CH/KRS-CN catalogues and the IFC, validated the zip members, workbook, DXF (layers/labels/ASD note), PDF size/sections, design-basis tables and register (
+05:24:30 fix0: hard-first, 7 lower-priority defect(s) deferred
+05:24:30 fix0: start, 23 min
