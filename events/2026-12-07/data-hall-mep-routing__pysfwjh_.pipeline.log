@@ -12,3 +12,4 @@
 20:23:43 best: 1 defect(s), 2244061 bytes after deliver (fewer defects), snapshot kept
 20:24:08 gate: ['[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 1 IFC schema violation(s), first: Attribute not optional (IfcOwnerHistory.CreationDate)', '[HARD] wrong scale in model.ifc: the whole model spans only 27 x 21 x 25 mm: lengths are probably in metres while the IFC length unit is millimetres (or a placement drops the unit conversion); every e
 20:24:09 gate-fix: start, 35 min
+20:48:40 gate-fix: done (4874 chars)
