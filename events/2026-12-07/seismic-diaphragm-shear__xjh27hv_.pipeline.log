@@ -60,3 +60,7 @@
 06:27:54 rollback: register-complete left 2 defect(s), best was 1; restored
 06:28:01 gate: ["[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip lacks required entry 'task.md'; it holds: ['constraint_register.xlsx', 'design_basis.md', 'design_record.json', 'diaphragm_plan.dxf', 'seismic_calculations.xlsx']", "[FORMAT] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip!seismic_calcula
 06:28:01 gate-fix: start, 22 min
+06:47:28 gate-fix: done (173 chars)
+06:47:35 rollback: gate-fix left 5 defect(s), best was 1; restored
+06:47:41 regflood (final): REGFLOOD added 853 rows to /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx (32 already; 773 from cited documents, 80 of 179 from uncited ones)
+06:47:42 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
