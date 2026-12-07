@@ -10,3 +10,7 @@
 02:58:34 understand: done (8551 chars)
 02:58:35 skeleton: []
 02:58:36 deliver: start, 106 min
+04:42:10 deliver: done (44 chars)
+04:42:17 best: 3 defect(s), 177999 bytes after deliver (fewer defects), snapshot kept
+04:42:23 gate: ["[FORMAT] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip: '26 05 73 POWER SYSTEM STUDIES.docx' is inside a folder of the zip (specs/26 05 73 POWER SYSTEM STUDIES.docx); graders may read only the zip root: put it at the root", "[FORMAT] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip: '26 20 00 INTERIOR DISTRI
+04:42:23 gate-fix: start, 29 min

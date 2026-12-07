@@ -13,3 +13,6 @@
 04:13:12 reqscan: REQSCAN 600 candidates kept of 1245 found in 36 documents; 6 flagged superseded
 04:15:06 regflood scan: REQSCAN 1245 candidates kept of 1245 found in 36 documents; 6 flagged superseded
 04:15:07 register: start, 27 min
+04:40:03 register: done (2448 chars)
+04:40:05 requirements brief: 63 lines
+04:40:05 checks-first: start, 12 min
