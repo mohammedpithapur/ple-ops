@@ -1,14 +1,1 @@
-18:54:00 tools: plekit.py installed
-18:54:03 tools: reqscan.py installed
-18:54:05 tools: regflood.py installed
-18:54:08 tools: drawkit installed
-18:54:11 regflood scan: started in the background
-18:54:12 requirements brief: 0 lines
-18:54:12 understand: start, 44 min
-19:04:37 understand: done (9999 chars)
-19:04:37 skeleton: []
-19:04:38 deliver: start, 132 min
-19:44:23 deliver: done (4281 chars)
-19:44:29 best: 0 defect(s), 47203 bytes after deliver (fewer defects), snapshot kept
-19:44:29 rubric-review: start, 12 min
-19:49:11 rubric-review: done (697 chars)
+(failed: Command 'docker exec emergency-spillway-check__qulv8ju__env-main-1 sh -c 'tail -c 200000 /tmp/ple_work/pipeline.log 2>/dev/null'' timed out after 60 seconds)
