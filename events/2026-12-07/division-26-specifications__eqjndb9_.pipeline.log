@@ -46,3 +46,12 @@
 03:42:32 package:26 36 23 Automatic Transfer Switches.docx: done (138 chars)
 03:42:35 package:26 36 23 Automatic Transfer Switches.docx: incomplete (the file /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/26 36 23 Automatic Transfer Switches.docx does not exist yet), resuming
 03:42:36 package:26 36 23 Automatic Transfer Switches.docx+1: same conversation, 4 min
+03:46:49 package:26 36 23 Automatic Transfer Switches.docx+1: done (104 chars)
+03:46:51 packed 6 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+03:46:52 package:26 51 00 Interior Lighting.docx: skipped, no time
+03:46:53 package:26 51 00 Interior Lighting.docx: incomplete (the file /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/26 51 00 Interior Lighting.docx does not exist yet), resuming
+03:46:55 package:26 51 00 Interior Lighting.docx+1: start, 4 min
+03:50:36 package:26 51 00 Interior Lighting.docx+1: done (2355 chars)
+03:50:37 packed 7 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+03:51:00 best: 8 defect(s), 216566 bytes after round0 (fewer defects), snapshot kept
+03:51:01 verify0: start, 16 min

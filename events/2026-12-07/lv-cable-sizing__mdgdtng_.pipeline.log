@@ -56,3 +56,8 @@
 03:17:44 rollback: register-complete left 30 defect(s), best was 1; restored
 03:17:52 gate: ["[HARD] traceability: 85 of 85 HARD requirements have no check that reads the delivered value: no check ['R001', 'R002', 'R003', 'R004', 'R005', 'R006', 'R007', 'R008', 'R009', 'R010', 'R011', 'R012', 'R013', 'R014', 'R015'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", "[CHECK] the deliverables never name the
 03:17:53 gate-fix: start, 30 min
+03:46:54 gate-fix: done (199 chars)
+03:46:56 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+03:47:14 rollback: gate-fix left 13 defect(s), best was 1; restored
+03:47:31 regflood (final): REGFLOOD added 17 rows to /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx (91 already; 8 from cited documents, 9 of 418 from uncited ones)
+03:47:33 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip

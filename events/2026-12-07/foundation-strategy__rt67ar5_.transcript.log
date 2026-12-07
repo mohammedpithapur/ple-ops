@@ -59,3 +59,5 @@
 03:30:37 [deliver] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/owner/AV-CR-2604_BIM_parameter_standard.md"}
 03:41:18 [deliver] (empty turn)
 03:46:14 [deliver] SAYS: All inputs are in hand. Let me check the BoD constraints (15-ft cap, thickness) and remaining templates, then write the build script. || CALLS bash: {"command": "cat /tmp/ple_work/dumps/project__owner__AV-CR-2604_Basis_of_Design_Structural_Rev3.docx.txt; echo ===SCHEDTPL===; cat /tmp/ple_work/dumps/project__owner__AV-CR-2604_foundation_schedule_TEMPLATE.xlsx.txt; echo ===BID===; cat /tmp/ple_work/dumps/project__cost__AV-CR-2604_bid_schedule_Rev1.xlsx.txt"}
+03:48:57 [deliver] (empty turn)
+03:49:35 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nrows=json.load(open('register.json'))\nfor r in rows: print(r['req_id'],'|',r['document'].split('/')[-1][:60],'|',r['clause'],'|',r['requirement'][:80],'|',r['value'],r['unit'],'|',r['kind'],'|',r['applies_to'][:40],'|',r['resolution'][:60])\n\""}
