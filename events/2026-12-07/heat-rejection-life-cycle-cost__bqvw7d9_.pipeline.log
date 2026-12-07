@@ -41,3 +41,7 @@
 00:31:39 package:CT_CALC_CUP.xlsx: skipped, no time
 00:31:40 package:CT_CALC_CUP.xlsx: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx is still the empty starting file: fill it with the real content), resuming
 00:31:40 package:CT_CALC_CUP.xlsx+1: start, 4 min
+00:35:39 package:CT_CALC_CUP.xlsx+1: done (2954 chars)
+00:35:40 package:CT_CALC_ANNEX.xlsx: skipped, no time
+00:35:40 package:CT_CALC_ANNEX.xlsx: incomplete (the file /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx is still the empty starting file: fill it with the real content), resuming
+00:35:41 package:CT_CALC_ANNEX.xlsx+1: start, 4 min

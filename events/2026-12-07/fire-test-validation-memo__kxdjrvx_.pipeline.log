@@ -34,3 +34,7 @@
 00:32:17 register-complete: done (1243 chars)
 00:32:20 rollback: register-complete left 1 defect(s), best was 0; restored
 00:32:20 rubric-review: start, 12 min
+00:35:55 rubric-review: done (861 chars)
+00:35:59 rollback: rubric-review left 1 defect(s), best was 0; restored
+00:36:02 gate: ["[HARD] traceability: 9 of 27 HARD requirements have no check that reads the delivered value: no check ['H19', 'H20', 'H21', 'H24', 'H25', 'H26', 'H27', 'H28', 'H29'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+00:36:02 gate-fix: start, 79 min

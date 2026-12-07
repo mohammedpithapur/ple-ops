@@ -39,3 +39,8 @@
 00:29:26 package:schedule.csv: done (2450 chars)
 00:29:27 package:schedule.csv: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv is still the empty starting file: fill it with the real content), resuming
 00:29:27 package:schedule.csv+1: same conversation, 4 min
+00:34:08 package:schedule.csv+1: done (0 chars)
+00:34:09 package:resources.json: start, 2 min
+00:36:43 package:resources.json: done (0 chars)
+00:36:44 package:resources.json: incomplete (the file /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json is still the empty starting file: fill it with the real content), resuming
+00:36:44 package:resources.json+1: same conversation, 4 min
