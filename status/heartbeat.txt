@@ -1,5 +1,5 @@
-2026-12-07T21:45:17Z
- 21:45:17 up 1 day,  3:18,  0 user,  load average: 22.12, 13.25, 15.26
+2026-12-07T21:55:27Z
+ 21:55:27 up 1 day,  3:28,  0 user,  load average: 8.40, 16.58, 18.17
 --- tmux
 all29: 1 windows (created Mon Dec  7 10:12:32 2026)
 batchq: 1 windows (created Mon Dec  7 21:05:25 2026)
@@ -7,5 +7,5 @@ packs29: 1 windows (created Mon Dec  7 19:48:02 2026)
 --- task containers: 1
 --- keep awake until: 1796680800
                total        used        free      shared  buff/cache   available
-Mem:              31           4           1           0          25          26
-/dev/root       495G  330G  166G  67% /
+Mem:              31           5           4           0          22          26
+/dev/root       495G  344G  152G  70% /
