@@ -6,3 +6,7 @@
 01:59:25 skeleton: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx (sheets)']
 01:59:26 packed 1 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
 01:59:26 recon: start, 26 min
+02:17:54 recon: done (12576 chars)
+02:17:55 deliverables: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip']
+02:17:56 skeleton: []
+02:17:58 register: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx']
