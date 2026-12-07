@@ -58,3 +58,4 @@
 14:53:04 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nsrc=open('ifcgeo.py').read()\nsrc=src.replace(\"        p=p.PlacementRelTo\",\"        p=p.PlacementRelTo if p.is_a('IfcLocalPlacement') else None\")\nopen('ifcgeo.py','w').write(src)\nEOF\npython3 ifcgeo.py 2>&1 | head -120"}
 15:06:40 [deliver] (empty turn)
 15:16:06 [deliver] (empty turn)
+15:26:36 [deliver] (empty turn)
