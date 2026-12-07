@@ -1,0 +1,40 @@
+################ s29a roof-deck-design
+## artifacts.json {"split": "heldout"}
+## client_metrics.json {"split": "heldout", "parse_ok": false, "combined_score": 0.0, "exec_status": "ok", "mean_p": 0.0, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "mean_objective": 0.0, "valid": 0}
+   items ["S02", "S03", "S04", "S06", "S08", "S10"]
+   parse_errors ["no usable rows in sheet Zones"]
+   per_item {"S02": 0.0, "S03": 0.0, "S04": 0.0, "S06": 0.0, "S08": 0.0, "S10": 0.0}
+## metrics.json {"split": "heldout", "parse_ok": false, "combined_score": 0.0, "exec_status": "ok", "mean_p": 0.0, "hard_pass_rate": 0.0, "full_compliance_rate": 0.0, "mean_objective": 0.0, "valid": 0, "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.0}
+   items ["S02", "S03", "S04", "S06", "S08", "S10"]
+   parse_errors ["no usable rows in sheet Zones"]
+   per_item {"S02": 0.0, "S03": 0.0, "S04": 0.0, "S06": 0.0, "S08": 0.0, "S10": 0.0}
+## paper_score.json {"scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'", "reward": 0.0, "grader_reward": 0.0, "grader_rule_rebuilt": 0.0, "items": 6, "note": "package did not parse (valid 0): every item 0"}
+## tail test-stdout.txt
+{"exec_status": "ok", "valid": 0, "combined_score": 0.0}
+
+## harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/deck_design.xlsx (template)', '/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/roof_deck_plan.dxf (empty dra
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (15076 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 110 min
+harness: [pipeline] deliver: done (119 chars)
+harness: [pipeline] deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_t
+harness: [pipeline] deliver+1: same conversation, 4 min
+harness: [pipeline] deliver+1: done (119 chars)
+harness: [pipeline] best: 10 defect(s), 40792 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 23 min
+harness: [pipeline] gate-fix: done (4042 chars)
+harness: [pipeline] regflood scan:  1146 candidates kept of 1146 found in 26 documents; 3 flagged superseded
+harness: [pipeline] regflood (final): REGFLOOD added 619 rows to /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/constraint_register.xlsx (0 already; 944 from cited documents, 0 of 0 from uncited ones)
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip
+## final message (tail)
+"result": "# Final message \u2014 DC-2 Helena, Building A roof deck (Task 7)\n\n**Design decision (complete in calculation, not transcribed):** interior minimum **22 gage, 36/5 supports, sidelaps ns \u2265 2/span**; **36/7 with ns \u2265 3 at boundary zones**; **18 gage, 36/9 (no button punch) at the Zone-3 corner uplift regions** (113.4 psf available vs 101.2 psf C&C demand); **16 gage excluded** \u2014 14-week mill order exceeds the 9-week deck release (OBD \u00a75). Deck spans 6 ft across joists @ 6 ft-0 in o.c., three-span continuous over the 240 \u00d7 180 ft roof; RO-1/2/3 remove 1,008 sf \u2192 **42,192 sf** on the 6 ft \u00d7 6 ft cell grid (40 \u00d7 30 cells). Schedule: 2 gages, 3 patterns \u2014 within the \u2264 12-zone / \u2264 14-rectangle limits, boundaries on the 6-ft module.\n\n**Disposition:** the run expired during the population step. `submission.zip` exists with all four files at its root and the exact sheet names/headers required, but **Zones, CalcSummary, Diaphragm, BOM and the constraint Register hold headers only, no data rows** (DesignBasis/Drifts state unconfirmed at expiry), and `roof_deck_plan.dxf` and `design_basis.md` are still starter files. The checker's 10 defects stand; as submitted the 21 hard families cannot be credited and cost credit is withheld. A rerun of the build script from `/tmp/ple_work/notes.md` \u00a77\u2013\u00a79 writes all four files directly.\n\n## Deliverables\n- `/filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip` \u2014 root contains `deck_design.xlsx`, `roof_deck_plan.dxf`, `constraint_register.xlsx`, `design_basis.md`.\n- `deck_design.xlsx` \u2014 sheets Zones, DesignBasis, Drifts, CalcSummary, Diaphragm, BOM with exact specified headers; five sheets header-only.\n- `roof_deck_plan.dxf` \u2014 starter; no S-DECK-ZONE polylines, S-DECK-TEXT labels, S-FRAMING or S-OPENING content.\n- `constraint_register.xlsx` \u2014 Register sheet, required columns, header-only; standalone copy also in `output/`.\n- `design_basis.md` \u2014 starter narrative only.\n- Completed engineering basis on disk: `/tmp/ple_work/notes.md`, `facts.json`, source extracts `eor/lat/nordeck.txt`.\n\n## Key results and governing basis\n- **Snow/drifts:** pg = 63 psf (SNOW-2026-014 T6-1); pf = 0.7\u00b70.9\u00b71.0\u00b71.10\u00b763 = **43.66 psf**; \u03b3 = 22.19 pcf; hb = 1.968 ft (EOR 5.1\u20135.3); drift rule hd = 0.43\u00b7lu^\u2153\u00b7(pg+10)^\u00bc \u2212 1.5, ww = 0.75\u00b7hd, w = 4\u00b

@@ -1,0 +1,34 @@
+################ s29a data-hall-device-takeoff
+## artifacts.json {}
+## client_metrics.json {"combined_score": 0.037051, "valid": 1.0, "exec_status": "OK"}
+## metrics.json {"combined_score": 0.037051, "valid": 1.0, "exec_status": "OK", "harbor_adapter_version": "corrino-b4-code-v1", "harbor_reward": 0.037051}
+## paper_score.json {"scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'", "reward": 0.121739, "grader_reward": 0.037051, "grader_rule_rebuilt": 0.037051, "items": 1, "note": "p=7/23 h=5/14 G=0 A=0 O'=1.0000 (cost below the bound: O'=1)"}
+## tail test-stdout.txt
+{"exec_status": "OK", "valid": 1.0, "combined_score": 0.037051}
+
+## harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/task.md (template)', '/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/basis.md (title)']
+harness: [pipeline] packed 2 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (9796 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 109 min
+harness: [pipeline] deliver: done (3866 chars)
+harness: [pipeline] deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_t
+harness: [pipeline] deliver+1: same conversation, 4 min
+harness: [pipeline] deliver+1: done (3330 chars)
+harness: [pipeline] best: 1 defect(s), 31313 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] gate: ['[MISSING] /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content', '[CHECK] register /filesystem/final_bat
+harness: [pipeline] gate-fix: start, 24 min
+harness: [pipeline] gate-fix: done (3765 chars)
+harness: [pipeline] regflood scan:  3000 candidates kept of 3941 found in 20 documents; 2 flagged superseded
+harness: [pipeline] regflood (final): REGFLOOD added 13 rows to /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv (23 already; 11 from cited documents, 3 of 2507 from uncited ones)
+harness: [pipeline] packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+## final message (tail)
+"result": "# Final message \u2014 Device takeoff & priced BOM, data hall ec_0205_d100\n\n**Disposition: COMPLETE.** `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip` is on disk, valid (`testzip()` clean, 6 members), regenerated and re-checked this round: **23 PASS / 0 FAIL**. Takeoff resolves **83 devices across 10 instance-bearing marks** (17 legend marks total, 7 carried at zero); 7 non-legend plan symbols are unresolved and carried at zero; priced basket total **$3,766.97**.\n\n## Deliverables (in `output/submission.zip`; identical files staged loose in `output/`)\n\n- `task.md` \u2014 project task text, byte-identical to the project copy (refreshed on every build).\n- `takeoff.csv` \u2014 17 marks + header: R1 23, R2 3, R3 0, R4 4, R5 0, R6 0, R7 0, R8 0, J1 29, P1 3, F1 3, F2 1, F3 2, F4 6, F5 9, F6 0, D1 0.\n- `locations.csv` \u2014 70 rows, one per grid bay \u00d7 type \u00d7 sheet (not per device).\n- `bom.csv` \u2014 51 rows: 24 ATTRIBUTION (device count \u00d7 assembly multiplicity per type/condition pair) + 27 PURCHASE (buy quantities); basket total $3,766.97.\n- `register.csv` \u2014 23 requirements, each satisfied against exactly one clause of one document.\n- `basis.md` \u2014 conventions C1\u2013C9 with clauses, counting sheets per mark, governing issue (ADD-02 2026-08-07), 7 unresolved symbols (sheet + pixel + grid bay), condition split, assemblies with permitting clauses, spare-stock/carton method, basket total.\n\n## Key results and governing basis\n\n- **Counts**: assembled from device plans via the symbol legend only (no document states quantities); keyed-note devices counted (manual E-06); match-line devices counted once (E-05); enlarged plans E-231/232/233 censused \u2014 grid bubbles only, no device symbols (E-08).\n- **Governing issue**: ADD-02 (2026-08-07) postdates sheet revisions and governs grid bay A1: **+2 R2, \u22124 R5** (ADD-02 ITEM 02-1).\n- **Conditions**: one per device; E-002 sets (EMERGENCY by branch, IG, CEILING/ACCESS-FLOOR by mounting) take precedence; DAMP from the A-102 hatch; other wall conditions from the nearest A-102 wall centreline; keyed-note devices take the named wall, else DRY-STUD (manual conventions C1\u2013C9).\n- **Assemblies**: catalogue-only items per type/condition pair (26 05 33 Part 2; manual E-12); DAMP receptacles = wet-rated GFCI + while-in-use hood, **no hood line carried** \u2014 catalogue has none (26 20 00 \u00a72.3/\u00a72.5); firestop 1 pad/box, \u22
