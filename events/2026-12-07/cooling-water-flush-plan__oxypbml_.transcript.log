@@ -223,3 +223,4 @@
 01:51:42 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 build_final.py 2>&1 | tail -12"}
 01:53:24 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && grep -E \"^C7,\" flush_plan.csv | cut -c1-110; python3 -c \"\nimport json;d=json.load(open('resources.json'))\nwp=d['water_profile'];dp=d['discharge_profile']\nprint('wp keys:',sorted(wp)[:8]); print('Cmk',wp.get('makeup_conductivity_uS_cm'),wp.get('makeup_ph'),'daily n=',len(wp.get('daily',[])))\nprint('dp:'
 01:55:06 [gate-fix] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && wc -l flush_plan.csv schedule.csv && awk -F, 'NR>1{c[$1]++}END{for(k in c)print k,c[k]}' flush_plan.csv"}
+01:55:40 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 50,96p build_final.py"}

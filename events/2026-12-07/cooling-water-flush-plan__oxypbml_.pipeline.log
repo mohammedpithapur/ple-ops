@@ -63,3 +63,8 @@
 01:39:40 register-complete: done (618 chars)
 01:39:48 gate: ["[HARD] traceability: 58 of 71 HARD requirements have no check that reads the delivered value: no check ['R033', 'R035', 'R036', 'R037', 'R038', 'R040', 'R041', 'R043', 'R048', 'R049', 'R050', 'R053', 'R054', 'R057', 'R058'], literal values ['R011', 'R012', 'R017', 'R019']. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", "[CHECK] t
 01:39:48 gate-fix: start, 19 min
+01:56:47 gate-fix: done (3422 chars)
+01:56:47 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+01:56:52 rollback: gate-fix left 48 defect(s), best was 13; restored
+01:56:56 regflood (final): REGFLOOD added 959 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv (55 already; 867 from cited documents, 92 of 1428 from uncited ones)
+01:56:57 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
