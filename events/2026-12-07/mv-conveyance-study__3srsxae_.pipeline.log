@@ -43,3 +43,6 @@
 02:37:28 verify1: no progress on 11 objective failure(s), stopping
 02:37:41 verification: not passed
 02:37:41 register-complete: start, 10 min
+02:46:04 register-complete: done (1499 chars)
+02:46:22 gate: ["[CHECK] the deliverables never name these superseded documents: ['task.md', '00_admin/Attachment_J-3_Wage_Determination_CA20260022_Mod2.txt']. In the design basis or notes deliverable, state for each that it is superseded, which current document replaces it, and that the design follows the current one (graders check this note)", "[HARD] checks.py: FAIL H04: 1 value(s) == 0 segs; violations
+02:46:23 gate-fix: start, 43 min

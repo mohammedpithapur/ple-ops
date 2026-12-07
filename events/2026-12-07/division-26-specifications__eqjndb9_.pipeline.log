@@ -13,3 +13,6 @@
 02:27:59 reqscan: did not run
 02:35:21 regflood scan: REQSCAN 3000 candidates kept of 8446 found in 61 documents; 8 flagged superseded
 02:35:22 register: start, 12 min
+02:46:35 register: done (62 chars)
+02:46:38 register: incomplete (the register file(s) /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx do not exist yet or are still the empty starting file), resuming
+02:46:38 register+1: same conversation, 4 min
