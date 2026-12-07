@@ -43,3 +43,12 @@
 02:51:47 defects0: **Verification complete.** checks.py (written this step, at `/tmp/ple_work/checks.py`, log at `/tmp/ple_work/checks_output.txt`) recomputes every governing number from the source files (Cascadia engineering-data tables, connected-load schedule, equipment schedule, price list) rather than the engineer's facts, and prints 502 PASS / 23 FAIL. It runs cleanly end-to-end with python3 alone. W
 02:51:47 fix0: hard-first, 34 lower-priority defect(s) deferred
 02:51:47 fix0: start, 19 min
+03:08:35 fix0: done (3875 chars)
+03:08:47 rollback: round1 left 30 defect(s), best was 1; restored
+03:08:50 verify1: skipped, 29 failing check(s) to fix first
+03:08:52 checks: 29 FAIL
+03:08:59 defects1: [HARD] checks.py: FAIL EGC-F-04 4 (41741.0 kcmil) vs >= 66371.0 kcmil (NFPA 70 Table 250.122) | [HARD] checks.py: FAIL TERM-F-07 164.0 vs <= 138 at 60 C lug (EDS-26 Rev 4 5.5; UFC 3-520-01 3-6.3.1) | [HARD] checks.py: FAIL AMPC-F-07 declared 164.0 vs ~ 138.0 (90C col x ka x kg, capped at 60 C lug) (Cascadia 4.5/4.6; EDS-26 5.2/5.5) | [HARD] checks.py: FAIL EGC-F-11 8 (16510.0 kcmil) vs >
+03:08:59 verify1: no progress on 31 objective failure(s), stopping
+03:09:09 rollback: verify left 30 defect(s), best was 1; restored
+03:09:09 verification: not passed
+03:09:10 register-complete: start, 10 min

@@ -10,3 +10,9 @@
 02:48:12 build: done (4150 chars)
 02:48:18 best: 0 defect(s), 43025 bytes after round0 (fewer defects), snapshot kept
 02:48:19 verify0: start, 35 min
+03:04:53 verify0: done (2825 chars)
+03:04:56 checks: 0 FAIL
+03:04:57 defects0: I completed independent verification. checks.py (rewritten to be self-contained — it regenerates all PDF extractions and now passes 44/44 from a fresh directory, exit 0) re-derived every governing number from the sources rather than trusting the build: |  | **Verified clean (independently recomputed):** | - ISA §6.2 four conditions verbatim; §2.4 (700 kW ac), §6.1, §6.3, §7.2 all present
+03:04:58 fix0: start, 43 min
+03:07:10 fix0: done (4421 chars)
+03:07:18 verify1: start, 28 min
