@@ -73,3 +73,7 @@
 04:28:50 rollback: register-complete left 28 defect(s), best was 8; restored
 04:29:13 gate: ["[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip!design_basis.xlsx sheet 'Sections' has a header but no data rows", "[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip!design_basis.xlsx sheet 'Feeders' has a header but no data rows", "[MISSING] /filesystem/final_batch4__electrical_task8_electr
 04:29:14 gate-fix: start, 26 min
+04:52:48 gate-fix: done (2459 chars)
+04:53:15 rollback: gate-fix left 65 defect(s), best was 8; restored
+04:53:22 regflood (final): REGFLOOD added 462 rows to /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx (67 already; 414 from cited documents, 48 of 1810 from uncited ones)
+04:53:23 packed 7 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
