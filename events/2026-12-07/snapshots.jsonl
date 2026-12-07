@@ -115,3 +115,4 @@
 {"t": "2026-12-07T09:52Z", "tasks": {"fire-solve-convergence__8whymph_": {"turns": 0, "kinds": {}, "first_write_turn": null, "read_streak": 0, "flags": ["STALL: no new turn for 25 min"], "phase": "?"}}}
 {"t": "2026-12-07T09:57Z", "tasks": {"fire-solve-convergence__8whymph_": {"turns": 0, "kinds": {}, "first_write_turn": null, "read_streak": 0, "flags": ["STALL: no new turn for 30 min"], "phase": "?"}}}
 {"t": "2026-12-07T10:02Z", "tasks": {"fire-solve-convergence__8whymph_": {"turns": 0, "kinds": {}, "first_write_turn": null, "read_streak": 0, "flags": ["STALL: no new turn for 35 min"], "phase": "?"}}}
+{"t": "2026-12-07T10:07Z", "tasks": {"fire-solve-convergence__8whymph_": {"turns": 0, "kinds": {}, "first_write_turn": null, "read_streak": 0, "flags": ["STALL: no new turn for 40 min"], "phase": "?"}}}
