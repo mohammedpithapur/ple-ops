@@ -16,3 +16,4 @@
 04:40:03 register: done (2448 chars)
 04:40:05 requirements brief: 63 lines
 04:40:05 checks-first: start, 12 min
+04:46:05 checks-first: 0 FAIL on the skeleton, lenient: ['H1', 'H2', 'H3', 'H3b', 'H4', 'H5', 'H6', 'H7', 'H7max', 'H8', 'H9', 'H10', 'H11', 'H12', 'H13', 'H14', 'H15', 'H16', 'H17', 'H17b', 'H18', 'H19', 'H20', 'H20b', 'H21', 'H22', 'H23', 'H24', 'H25', 'H25b', 'H26', 'H27', 'H28', 'H29', 'H30', 'S1', 'S2', 'X1', 'X2', 'X3']
