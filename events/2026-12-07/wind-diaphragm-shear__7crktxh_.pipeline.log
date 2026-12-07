@@ -29,3 +29,5 @@
 05:09:58 package:diaphragm_plan.dxf: done (2166 chars)
 05:09:58 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
 05:09:59 package:calculations.pdf: start, 4 min
+05:14:04 package:calculations.pdf: done (2798 chars)
+05:14:05 package:design_basis.md: start, 5 min
