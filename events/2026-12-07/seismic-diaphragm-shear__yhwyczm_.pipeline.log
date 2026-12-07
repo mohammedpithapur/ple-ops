@@ -20,3 +20,4 @@
 05:39:09 best: 2 defect(s), 149428 bytes after deliver (fewer defects), snapshot kept
 05:39:16 gate: ['[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content', '[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 25 of 61 rows break the one-requirement-per-row rule or lack a source (41%; graders 
 05:39:16 gate-fix: start, 31 min
+06:02:03 gate-fix: done (3963 chars)
