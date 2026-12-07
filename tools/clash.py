@@ -4,6 +4,7 @@
 # exact AABB overlap of box-shaped meshes. Native crashes stay in a child process.
 import json, multiprocessing, os, sys, time
 TOL_M = 0.002
+CAP = 200000  # stop counting pairs here: the count only has to show the model is wrong
 def solid(model):
     return [e for e in model.by_type("IfcElement") if not e.is_a("IfcFeatureElement")]
 def label(e):
@@ -69,8 +70,26 @@ def check(path, budget):
         b = boxes(model)
     except Exception as exc:
         b = {}; print(f"CLASHNOTE AABB failed: {exc}")
+    scale = None
+    if len(b) >= 10:
+        import numpy as np
+        lo = np.min([v[0] for v in b.values()], axis=0); hi = np.max([v[1] for v in b.values()], axis=0)
+        span = hi - lo
+        built = [e for e in els.values() if e.is_a("IfcBuildingElement") or e.is_a("IfcFurnishingElement")
+                 or e.is_a("IfcCovering") or e.is_a("IfcDistributionElement")]
+        if built and max(span[0], span[1]) < 1000.0:
+            # data-hall (3pipe, 3strong): 1,845 entities inside a 30 mm cube, metres written into a millimetre model
+            scale = (f"the whole model spans only {span[0]:.0f} x {span[1]:.0f} x {span[2]:.0f} mm: lengths are probably"
+                     " in metres while the IFC length unit is millimetres (or a placement drops the unit conversion);"
+                     " every element then overlaps every other")
+        elif built and max(span) > 5.0e6:
+            scale = (f"the model spans {span[0]/1000:.0f} x {span[1]/1000:.0f} x {span[2]/1000:.0f} m: lengths are probably"
+                     " in millimetres while the IFC length unit is metres")
     keys = sorted(b, key=lambda k: b[k][0][0]); where = {}
+    capped = False
     for i, a in enumerate(keys):
+        if len(found) >= CAP:
+            capped = True; break
         la, ha, boxa = b[a]
         for c in keys[i + 1:]:
             lc, hc, boxc = b[c]
@@ -87,7 +106,7 @@ def check(path, budget):
         if a in els and c in els:
             key = f"{els[a].is_a()} x {els[c].is_a()}"
             by.setdefault(key, []).append(f"{label(els[a])} x {label(els[c])} at {where.get(pair, '?')} mm")
-    return len(found), by
+    return len(found), by, scale, capped
 if __name__ == "__main__":
     t0 = time.time()
     for root, _, files in os.walk(sys.argv[1]):
@@ -95,9 +114,11 @@ if __name__ == "__main__":
             if f.lower().endswith(".ifc"):
                 p = os.path.join(root, f)
                 try:
-                    n, by = check(p, max(20.0, float(sys.argv[2]) - (time.time() - t0)))
+                    n, by, scale, capped = check(p, max(20.0, float(sys.argv[2]) - (time.time() - t0)))
                 except Exception as exc:
                     print(f"CLASHNOTE {f}: {exc}"); continue
+                if scale:
+                    print(f"IFCSCALE {os.path.relpath(p, sys.argv[1])}: {scale}")
                 if n:
                     kinds = "; ".join(f"{k}: {len(v)} (e.g. {v[0]})" for k, v in sorted(by.items(), key=lambda kv: -len(kv[1]))[:6])
-                    print(f"IFCCLASH {os.path.relpath(p, sys.argv[1])}: {n} hard clashes (solids overlapping by more than 2 mm). {kinds}")
+                    print(f"IFCCLASH {os.path.relpath(p, sys.argv[1])}: {'at least ' if capped else ''}{n} hard clashes (solids overlapping by more than 2 mm). {kinds}")
