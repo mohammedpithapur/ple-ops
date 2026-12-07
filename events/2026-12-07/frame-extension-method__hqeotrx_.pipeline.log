@@ -51,3 +51,6 @@
 03:54:06 defects1: [HARD] checks.py: FAIL H-reshoretail: 1 value(s) <= 3600 sf; RESERVE: passes by only 0.0%, under the 5% design reserve: the grader recomputes this from its own inputs; pick the next size up or reduce the demand | [HARD] checks.py: FAIL H-yard: 1 value(s) <= 3600 sf; RESERVE: passes by only 0.0%, under the 5% design reserve: the grader recomputes this from its own inputs; pick the next si
 03:54:06 fix1: hard-first, 1 lower-priority defect(s) deferred
 03:54:07 fix1: start, 20 min
+03:59:18 fix1: done (3445 chars)
+03:59:31 best: 0 defect(s), 109922 bytes after round2 (fewer defects), snapshot kept
+03:59:33 verify2: start, 11 min
