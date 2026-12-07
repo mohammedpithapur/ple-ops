@@ -118,3 +118,4 @@
 15:39:05 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && nohup timeout 1200 python3 engine.py > engine.log 2>&1 &\necho started"}
 15:40:15 [deliver] SAYS: While the engine runs, I'm writing the deliverable writers now: || CALLS write_file: {"path": "/tmp/ple_work/writers.py", "content": "#!/usr/bin/env python3\n# Write the five P-4210 deliverables from engine outputs.\nimport json, math, csv, os, zipfile\nimport openpyxl\nfrom openpyxl.styles import Font\n\nPROJ = \"/filesystem/electrical__lv_cable_sizing__blind/project\"\nOUT = \"/filesystem/electrical__lv_cable_sizing__blind/output\"\nos.makedirs(OUT, exist_ok=True)\n\ndata = json
 15:40:35 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && tail -6 engine.log; ls -la /tmp/ple_work/sel.json 2>/dev/null"}
+15:41:25 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && grep \"SELECT FAIL\" engine.log | tail -2"}
