@@ -1,0 +1,30 @@
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (0 chars)
+harness: [pipeline] understand: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resumin
+harness: [pipeline] understand+1: same conversation, 4 min
+harness: [pipeline] understand+1: done (9891 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 103 min
+harness: [pipeline] deliver: done (102 chars)
+harness: [pipeline] deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right 
+harness: [pipeline] deliver+1: same conversation, 4 min
+harness: [pipeline] deliver+1: done (102 chars)
+harness: [pipeline] best: 5 defect(s), 15468 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] rubric-review: start, 12 min
+harness: [pipeline] rubric-review: done (798 chars)
+harness: [pipeline] gate: ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUI
+harness: [pipeline] gate-fix: start, 12 min
+harness: [pipeline] gate-fix: done (3719 chars)
+harness: [pipeline] regflood scan:  14 candidates kept of 14 found in 3 documents; 0 flagged superseded
+harness: [pipeline] regflood (final): REGFLOOD added 0 rows to /tmp/ple_work/constraint_register.csv (20 already; 0 from cited documents, 0 of 0 from uncited on
+     12 untouched.py <<'PLE_UNT'\n\nimport hashlib, json, os, sys\ntry:\n    done = json.load(open(sys.argv[1]))\nexcept Exception:\n    done = {}\nleft = [p for p, h in done.it
+     12 untouched.py /tmp/ple_work/skeleton.json
+      2 untouched.py\nskeleton.py\nregflood.py\n' (0.4s)
+      2 untouched.py\nskeleton.py\nregflood.py\n' (0.2s)
+      1 templates(name):\n    # the deliverable's own name, or <stem>_TEMPLATE / <stem>-template / TEMPLATE_<stem> with its extension\n    stem, ext = os.path.splitext(name)\n 
