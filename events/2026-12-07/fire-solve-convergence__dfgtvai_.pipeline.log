@@ -14,3 +14,4 @@
 12:22:06 rubric-review: done (780 chars)
 12:22:36 gate: ['[HARD] /filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx crashes when run as the grader runs it (python3 /tmp/ple_work/build_disposition.py  (regenerates the docx; helper only, not grader-executed)), exit 2: sh: 1: Syntax error: "(" unexpected']
 12:22:37 gate-fix: start, 96 min
+12:33:13 gate-fix: done (6253 chars)
