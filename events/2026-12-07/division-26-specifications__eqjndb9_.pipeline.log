@@ -16,3 +16,7 @@
 02:46:35 register: done (62 chars)
 02:46:38 register: incomplete (the register file(s) /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx do not exist yet or are still the empty starting file), resuming
 02:46:38 register+1: same conversation, 4 min
+02:50:40 register+1: done (2412 chars)
+02:50:41 packed 1 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+02:50:42 requirements brief: 69 lines
+02:50:42 checks-first: start, 12 min
