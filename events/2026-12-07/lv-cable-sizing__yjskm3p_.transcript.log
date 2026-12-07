@@ -46,3 +46,5 @@
 23:33:05 [deliver] (empty turn)
 23:33:08 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/E-619_duct_bank_sections.txt; echo ===G001===; python3 /tmp/ple_work/dxftext.py /filesystem/electrical__lv_cable_sizing__blind/project/drawings/G-001_code_of_record_and_general_notes.dxf | tail -30"} || CALLS bash: {"command": "cat /tmp/ple_work/memo.txt; echo ===GEO===; cat /tmp/ple_work/geo.txt; echo ===SVC===; cat /tmp/ple_work/service.txt"}
 23:42:43 [deliver] (empty turn)
+23:52:28 [deliver] (empty turn)
+23:52:42 [deliver] SAYS: All data is in hand. Let me compute the environment values from the NOAA record, then build the design engine. || CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/site && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('NOAA_daily_normals_1991-2020_USW00003145.csv')))\ndef f2c(f): return (float(f)-32)*5/9\ntmax={}; tavg={}\nfor r in rows:\n    m,d=int(r['month']),int(r['day'])\n    tmax[(m,d)]=f2c(r['DLY-TMAX-NORMAL'])\n    tavg[(m,d)]=f2c(r['DLY-TAVG-NORMAL'])\nmx=max(tmax.
