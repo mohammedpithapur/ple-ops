@@ -5,3 +5,6 @@
 23:00:26 skeleton: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv
 23:00:29 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 23:00:32 regflood scan: started in the background
+23:05:13 regflood scan:  2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+23:05:14 requirements brief: 68 lines
+23:05:15 understand: start, 39 min
