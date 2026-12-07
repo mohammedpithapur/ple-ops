@@ -13,3 +13,7 @@
 15:55:33 deliver: done (4045 chars)
 15:55:34 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/electrical__lv_cable_sizing), resuming
 15:55:35 deliver+1: same conversation, 4 min
+16:00:16 deliver+1: done (95 chars)
+16:00:22 best: 9 defect(s), 35487 bytes after deliver (fewer defects), snapshot kept
+16:00:28 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!wire_schedule.csv has a header but no data rows', "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'front_sheet' has a header but no data rows", "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'duct_assignmen
+16:00:28 gate-fix: start, 26 min
