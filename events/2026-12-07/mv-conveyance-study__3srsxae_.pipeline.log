@@ -22,3 +22,6 @@
 01:31:18 checks-first: done (777 chars)
 01:31:21 checks-first: 55 FAIL on the skeleton, lenient: []
 01:31:21 facts: start, 12 min
+01:43:31 facts: done (2330 chars)
+01:43:32 facts: incomplete (/tmp/ple_work/facts.json), resuming
+01:43:32 facts+1: same conversation, 4 min

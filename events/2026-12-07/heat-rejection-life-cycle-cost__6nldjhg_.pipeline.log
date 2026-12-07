@@ -11,3 +11,7 @@
 23:48:21 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 23:48:29 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct
 23:48:32 deliver: start, 117 min
+01:43:11 deliver: done (4006 chars)
+01:43:18 best: 2 defect(s), 259834 bytes after deliver (fewer defects), snapshot kept
+01:43:25 gate: ['[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: 2 of 40 rows break the one-requirement-per-row rule or lack a source (5%; graders score register precision): row 20: cites several clauses (one requirement per row); row 27: cites several clauses (one requirement per row)', '[HARD] register /filesystem/final_batch4__mechanical_tas
+01:43:25 gate-fix: start, 31 min
