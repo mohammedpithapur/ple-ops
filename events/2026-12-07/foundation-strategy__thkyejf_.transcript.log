@@ -185,3 +185,4 @@
 14:13:37 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 282,290p plekit.py && grep -n \"def add_requirement\" -A 45 plekit.py | head -60"}
 14:14:11 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"def check\" -A 40 plekit.py | sed -n 1,90p && grep -n \"class Value\" -A 8 plekit.py"}
 14:17:53 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"RESERVE\\|_SUPERS\\|SUPERSEDED\" plekit.py | head; grep -n \"def build_register\" -A 25 build_outputs.py"}
+14:19:46 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && echo PLE_RESERVE=[$PLE_RESERVE] && grep -n \"reinforcement\\|rho\\|RHO\\|18000\\|QG\\|qg\" checks.py | head -20 && sed -n 1,60p checks.py"}
