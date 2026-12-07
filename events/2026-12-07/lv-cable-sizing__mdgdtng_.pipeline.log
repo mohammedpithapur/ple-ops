@@ -23,3 +23,6 @@
 01:45:20 facts: start, 13 min
 01:56:21 facts: done (2437 chars)
 01:56:22 package:wire_schedule.csv: start, 14 min
+02:08:07 package:wire_schedule.csv: done (2581 chars)
+02:08:08 package:wire_schedule.csv: incomplete (the file /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv is still the empty starting file: fill it with the real content), resuming
+02:08:09 package:wire_schedule.csv+1: same conversation, 4 min
