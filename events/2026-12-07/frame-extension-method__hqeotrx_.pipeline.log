@@ -39,3 +39,8 @@
 03:30:03 package:method_note.md: done (3181 chars)
 03:30:14 best: 6 defect(s), 108517 bytes after round0 (fewer defects), snapshot kept
 03:30:15 verify0: start, 23 min
+03:39:24 verify0: done (3668 chars)
+03:39:30 checks: 6 FAIL
+03:39:40 defects0: All six FAIL lines verified genuine against my own independent recomputation (not the engineer's code); checks.py itself is sound — every failing check traces to a register row with a corpus source, and the RESERVE strictness is the harness-installed acceptance gate (PLE_RESERVE=0.05 in plekit). No project file was changed in this step. The zip was verified intact (6 members at archive r
+03:39:41 fix0: hard-first, 11 lower-priority defect(s) deferred
+03:39:41 fix0: start, 29 min
