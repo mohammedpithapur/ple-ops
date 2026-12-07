@@ -11,3 +11,7 @@
 18:37:48 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 18:37:50 skeleton: []
 18:37:52 deliver: start, 111 min
+20:16:21 deliver: done (4985 chars)
+20:16:26 best: 1 defect(s), 57294 bytes after deliver (fewer defects), snapshot kept
+20:16:31 gate: ["[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv: 96 placeholder cell(s)/line(s), counted as missing by graders: ['line 2', 'line 2', 'line 2', 'line 2', 'line 3', 'line 3', 'line 3', 'line 5']", "[HARD] traceability: 35 of 35 HARD requirements have no check that reads the delivered value: no check ['H01', 'H02', 'H03', 'H04', 'H05', 'H06', 
+20:16:31 gate-fix: start, 41 min
