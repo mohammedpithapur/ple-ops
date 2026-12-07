@@ -7,3 +7,6 @@
 23:15:43 deliverables: ['/filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx']
 23:15:44 skeleton: []
 23:15:44 build: start, 93 min
+00:10:53 build: done (5318 chars)
+00:10:57 best: 0 defect(s), 48629 bytes after round0 (fewer defects), snapshot kept
+00:10:57 verify0: start, 27 min

@@ -19,3 +19,8 @@
 23:56:16 checks-first: done (1525 chars)
 23:56:34 checks-first: 183 FAIL on the skeleton, lenient: []
 23:56:34 facts: start, 12 min
+00:07:23 facts: done (4219 chars)
+00:07:24 facts: incomplete (/tmp/ple_work/facts.json), resuming
+00:07:24 facts+1: same conversation, 4 min
+00:11:02 facts+1: done (2158 chars)
+00:11:03 package:CT_SCHEDULE_CUP.dxf: start, 3 min

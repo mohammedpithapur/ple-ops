@@ -20,3 +20,5 @@
 23:58:44 checks-first: done (1466 chars)
 23:58:48 checks-first: 21 FAIL on the skeleton, lenient: []
 23:58:48 facts: start, 13 min
+00:07:24 facts: done (2420 chars)
+00:07:25 package:flush_plan.csv: start, 6 min
