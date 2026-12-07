@@ -57,3 +57,6 @@
 06:19:32 verification: not passed
 06:19:32 register-complete: start, 10 min
 06:27:45 register-complete: done (514 chars)
+06:27:54 rollback: register-complete left 2 defect(s), best was 1; restored
+06:28:01 gate: ["[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip lacks required entry 'task.md'; it holds: ['constraint_register.xlsx', 'design_basis.md', 'design_record.json', 'diaphragm_plan.dxf', 'seismic_calculations.xlsx']", "[FORMAT] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip!seismic_calcula
+06:28:01 gate-fix: start, 22 min
