@@ -48,3 +48,8 @@
 01:08:43 [register] CALLS bash: {"command": "cd /tmp/ple_work/dump && cat project_specs_26_05_33_raceways_and_boxes.pdf.txt | sed -n 1,90p"}
 01:08:49 [register] CALLS bash: {"command": "cd /tmp/ple_work/dump && cat project_site_M-501-C_ambient_temperature_coordination_memo.pdf.txt; echo =====GEO; cat project_site_GEO-4210-T_thermal_resistivity_report.pdf.txt | head -50"}
 01:08:55 [register] CALLS bash: {"command": "cd /tmp/ple_work/dump && cat project_site_WRPU_service_availability_letter.pdf.txt | sed -n 1,60p"}
+01:09:02 [register] CALLS bash: {"command": "cd /tmp/ple_work/dump && grep -n -i \"NFPA\\|IBC\\|UFC\\|2023\\|2024\" dxf_text.txt | head -25"} || CALLS bash: {"command": "cd /tmp/ple_work/dump && grep -n -i \"break\\|38,000\\|38000\\|6%\\|discount\" xlsx_csv.txt | head -20"}
+01:09:39 [register] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json\nc=json.load(open('candidates.json'))\nprint(sorted(set(x['doc'] for x in c)))\n\""}
+01:09:42 [register] CALLS bash: {"command": "cd /tmp/ple_work/dump && grep -n -B6 \"Campus quantity break\" xlsx_csv.txt | head -30"}
+01:09:48 [register] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 89,200p plekit.py"}
+01:11:50 [register] SAYS: Now I'll build the register. Writing the script that decides all 600 candidates and registers the in-scope requirements: || CALLS write_file: {"path": "/tmp/ple_work/build_register.py", "content": "import json, sys, re\nsys.path.insert(0, \"/tmp/ple_work\")\nfrom plekit import add_requirement, write_register, requirements\nimport os\nos.makedirs(\"/tmp/ple_work/reg\", exist_ok=True)\nos.environ.setdefault(\"PLEKIT_DIR\", \"/tmp/ple_work/reg\")\n\ncands = json.load(open(\"/tmp/ple_work/candidates.json\"))\n\n# ---------------- candidate 
