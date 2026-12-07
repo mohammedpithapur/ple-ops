@@ -1,0 +1,21 @@
+22:59:47 tools: plekit.py installed
+22:59:50 tools: reqscan.py installed
+22:59:55 tools: regflood.py installed
+23:00:02 tools: drawkit installed
+23:00:02 contract: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip'] includes {'/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip': ['CT_SCHEDULE_P.dxf', 'CT_CALC_P.xlsx', 'constraint_register.csv', 'design_basis.md']}
+23:00:33 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (header)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis
+23:00:36 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+23:00:37 recon: start, 26 min
+23:19:30 recon: done (16784 chars)
+23:19:37 deliverables: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']
+23:19:47 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (removed: not a deliverable)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct
+23:19:52 register: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv']
+23:29:57 reqscan: did not run
+23:40:02 regflood scan: no output
+23:40:04 register: start, 8 min
+23:46:25 register: done (2124 chars)
+23:46:30 requirements brief: 0 lines
+23:46:31 checks-first: start, 12 min
+23:56:16 checks-first: done (1525 chars)
+23:56:34 checks-first: 183 FAIL on the skeleton, lenient: []
+23:56:34 facts: start, 12 min

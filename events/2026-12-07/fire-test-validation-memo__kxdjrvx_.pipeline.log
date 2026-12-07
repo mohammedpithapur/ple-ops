@@ -1,0 +1,19 @@
+22:59:46 tools: plekit.py installed
+22:59:50 tools: reqscan.py installed
+22:59:55 tools: regflood.py installed
+23:00:01 tools: drawkit installed
+23:00:02 recon: start, 26 min
+23:06:12 recon: done (10326 chars)
+23:06:13 deliverables: ['/app/files/output/CFDME-2025-041_validation_memo.docx', '/app/files/output/constraint_register.csv']
+23:06:14 skeleton: []
+23:06:15 register: ['/app/files/output/constraint_register.csv']
+23:06:18 reqscan: REQSCAN 600 candidates kept of 644 found in 40 documents; 0 flagged superseded
+23:06:20 regflood scan: REQSCAN 644 candidates kept of 644 found in 40 documents; 0 flagged superseded
+23:06:21 register: start, 41 min
+23:14:04 register: done (2666 chars)
+23:14:06 requirements brief: 72 lines
+23:14:07 checks-first: start, 12 min
+23:20:09 checks-first: 21 FAIL on the skeleton, lenient: []
+23:20:11 checks-first: done (780 chars)
+23:20:20 checks-first: 21 FAIL on the skeleton, lenient: []
+23:20:22 build: start, 87 min

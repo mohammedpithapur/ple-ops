@@ -1,0 +1,22 @@
+23:03:17 tools: plekit.py installed
+23:03:19 tools: reqscan.py installed
+23:03:21 tools: regflood.py installed
+23:03:23 tools: drawkit installed
+23:03:23 contract: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip'] includes {'/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip': ['flush_plan.csv', 'chemistry_plan.csv', 'acceptance_matrix.csv', 'schedule.csv', 'resources.json', 'constraint_register.csv', 'MOP.md']}
+23:03:24 skeleton: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv
+23:03:25 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+23:03:25 recon: start, 26 min
+23:22:05 recon: done (24512 chars)
+23:22:09 deliverables: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']
+23:22:13 skeleton: []
+23:22:18 register: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv']
+23:31:35 reqscan: REQSCAN 600 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+23:40:58 regflood scan: REQSCAN 2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+23:40:59 register: start, 10 min
+23:48:38 register: done (1647 chars)
+23:48:40 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+23:48:47 requirements brief: 68 lines
+23:48:49 checks-first: start, 12 min
+23:58:44 checks-first: done (1466 chars)
+23:58:48 checks-first: 21 FAIL on the skeleton, lenient: []
+23:58:48 facts: start, 13 min
