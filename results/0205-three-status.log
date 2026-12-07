@@ -1,0 +1,28 @@
+Mon Dec  7 03:39:43 UTC 2026
+/dev/root       495G  386G  110G  78% /
+ 03:39:43 up  9:12,  0 user,  load average: 15.72, 10.63, 7.56
+envs 15
+DEV-ENTRY-READY at /home/ple/ple-dev-3plain (model z-ai/glm-5.3-flash, mode single, budget 10800)
+2026-12-06T23:12:45Z three-way plain start
+2026-12-06T23:56:46Z missing run stopped (load 26, 7 start errors, pre-rollback-fix code df83b9d; re
+3pipe errors=0
+3strong errors=0
+3plain errors=0
+task                               pipe strong  plain
+heat-rejection-life-cycle-cost    0.257  0.257      -
+cooling-water-flush-plan          0.217  0.233      -
+data-hall-mep-routing               0.0    0.0      -
+fire-test-validation-memo         0.413  0.582  0.611
+fire-solve-convergence            0.341      -      -
+mv-conveyance-study               0.146  0.058      -
+lv-cable-sizing                       -  0.796      -
+division-26-specifications            -      -      -
+permission-to-operate-memo        0.091      -      -
+frame-extension-method                -      -      -
+foundation-strategy                   -      -      -
+wind-diaphragm-shear                  -      -      -
+seismic-diaphragm-shear               -      -      -
+3pipe graded 7 mean 0.209 nonzero 6
+3strong graded 6 mean 0.321 nonzero 5
+3plain graded 1 mean 0.611 nonzero 1
+paired on 1 {'3pipe': 0.413, '3strong': 0.582, '3plain': 0.611}
