@@ -1,0 +1,26 @@
+Mon Dec  7 04:02:22 UTC 2026
+/dev/root       495G  387G  109G  79% /
+ 04:02:22 up  9:35,  0 user,  load average: 22.65, 12.73, 10.86
+envs 15 nets 33
+three: 1 windows (cr
+3pipe: errors=0 graded=8
+3strong: errors=0 graded=6
+3plain: errors=0 graded=3
+task                               pipe strong  plain
+heat-rejection-life-cycle-cost    0.257  0.257      -
+cooling-water-flush-plan          0.217  0.233  0.261
+data-hall-mep-routing               0.0    0.0      -
+fire-test-validation-memo         0.413  0.582  0.611
+fire-solve-convergence            0.341      -      -
+mv-conveyance-study               0.146  0.058  0.182
+lv-cable-sizing                   0.325  0.796      -
+division-26-specifications            -      -      -
+permission-to-operate-memo        0.091      -      -
+frame-extension-method                -      -      -
+foundation-strategy                   -      -      -
+wind-diaphragm-shear                  -      -      -
+seismic-diaphragm-shear               -      -      -
+3pipe graded 8 mean 0.224 nonzero 7
+3strong graded 6 mean 0.321 nonzero 5
+3plain graded 3 mean 0.351 nonzero 3
+paired on 3 {'3pipe': 0.259, '3strong': 0.291, '3plain': 0.351}
