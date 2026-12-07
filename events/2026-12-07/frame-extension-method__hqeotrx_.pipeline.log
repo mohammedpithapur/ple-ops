@@ -54,3 +54,7 @@
 03:59:18 fix1: done (3445 chars)
 03:59:31 best: 0 defect(s), 109922 bytes after round2 (fewer defects), snapshot kept
 03:59:33 verify2: start, 11 min
+04:07:16 verify2: done (4 chars)
+04:07:18 checks: 0 FAIL
+04:07:27 defects2: [CHECK] the deliverables never name these superseded documents: ['catalogue/scaffold_catalogue.csv', 'catalogue/scaffold_components.csv', 'catalogue/scaffold_duty_classes.csv', 'handover/instruction_to_engineer.md']. In the design basis or notes deliverable, state for each that it is superseded, which current document replaces it, and that the design follows the current one (graders chec
+04:07:28 fix2: start, 20 min

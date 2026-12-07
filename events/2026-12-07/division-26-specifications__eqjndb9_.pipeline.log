@@ -55,3 +55,8 @@
 03:50:37 packed 7 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
 03:51:00 best: 8 defect(s), 216566 bytes after round0 (fewer defects), snapshot kept
 03:51:01 verify0: start, 16 min
+04:05:31 verify0: done (2830 chars)
+04:06:00 checks: 172 FAIL
+04:06:10 defects0: **NOT PASS.** `/tmp/ple_work/checks.py` is fixed (SyntaxError repaired, now exits 0: **95 PASS / 192 FAIL**, output at `/tmp/ple_work/checks_out.txt`) and the delivered package fails hard requirements. Defects, most severe first: |  | 1. **[HARD] `design_basis.xlsx` — 5 of 7 sheets are empty.** `Sections`, `Feeders`, `ShortCircuit`, `Photometric`, `StepLoad`, `Findings` all have 0 data r
+04:06:11 fix0: hard-first, 176 lower-priority defect(s) deferred
+04:06:11 fix0: start, 15 min
