@@ -17,3 +17,8 @@
 16:00:22 best: 9 defect(s), 35487 bytes after deliver (fewer defects), snapshot kept
 16:00:28 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!wire_schedule.csv has a header but no data rows', "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'front_sheet' has a header but no data rows", "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip!calc_book.xlsx sheet 'duct_assignmen
 16:00:28 gate-fix: start, 26 min
+16:24:55 gate-fix: done (4022 chars)
+16:25:01 best: 1 defect(s), 220185 bytes after gate-fix (fewer defects), snapshot kept
+16:25:01 regflood scan:  600 candidates kept of 600 found in 31 documents; 4 flagged superseded
+16:25:02 regflood (final): REGFLOOD added 464 rows to /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx (21 already; 420 from cited documents, 44 of 91 from uncited ones)
+16:25:03 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
