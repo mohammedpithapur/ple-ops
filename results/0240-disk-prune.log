@@ -1,0 +1,17 @@
+/dev/root       495G  461G   35G  94% /
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          54        5         341.1GB   229.2GB (67%)
+Containers      8         8         72.04MB   0B (0%)
+Local Volumes   0         0         0B        0B
+Build Cache     223       0         164.4GB   33.57GB
+Total:	28.67kB
+Total reclaimed space: 0B
+/dev/root       495G  461G   35G  94% /
+511M	/home/ple/ple/runs/missing
+525M	/home/ple/ple/runs/3plain
+531M	/home/ple/ple/runs/3strong
+550M	/home/ple/ple/runs/3pipe
+1.2G	/home/ple/ple/runs/all29
+1.3G	/home/ple/ple/runs/s29a
+4.0K	/var/lib/docker
+2.3G	/home/ple/.cache
