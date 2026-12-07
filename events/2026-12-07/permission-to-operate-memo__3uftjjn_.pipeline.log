@@ -16,3 +16,9 @@
 03:04:58 fix0: start, 43 min
 03:07:10 fix0: done (4421 chars)
 03:07:18 verify1: start, 28 min
+03:17:18 verify1: done (4 chars)
+03:17:20 checks: 0 FAIL
+03:17:22 defects1: PASS
+03:17:25 verification: PASS
+03:17:25 rubric-review: start, 12 min
+03:20:05 rubric-review: done (533 chars)

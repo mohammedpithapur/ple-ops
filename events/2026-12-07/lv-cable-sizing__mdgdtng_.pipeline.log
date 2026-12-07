@@ -52,3 +52,7 @@
 03:09:09 rollback: verify left 30 defect(s), best was 1; restored
 03:09:09 verification: not passed
 03:09:10 register-complete: start, 10 min
+03:17:36 register-complete: done (154 chars)
+03:17:44 rollback: register-complete left 30 defect(s), best was 1; restored
+03:17:52 gate: ["[HARD] traceability: 85 of 85 HARD requirements have no check that reads the delivered value: no check ['R001', 'R002', 'R003', 'R004', 'R005', 'R006', 'R007', 'R008', 'R009', 'R010', 'R011', 'R012', 'R013', 'R014', 'R015'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each", "[CHECK] the deliverables never name the
+03:17:53 gate-fix: start, 30 min
