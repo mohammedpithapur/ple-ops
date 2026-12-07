@@ -1,0 +1,15 @@
+3strong mv-conveyance-study: regflood scan: no output
+regflood scan: no output' >> /tmp/ple_work/pipeline.log
+3strong heat-rejection-life-cycle-cost: regflood scan: no output
+regflood scan: no output' >> /tmp/ple_work/pipeline.log
+3strong lv-cable-sizing: regflood scan: REQSCAN 600 candidates kept of 600 found in 31 documents; 4 flagged superseded
+regflood scan: REQSCAN 600 candidates kept of 600 found in 31 documents; 4 flagged superseded' >> /tmp/ple_work/pipeline.log
+3pipe mv-conveyance-study: regflood scan: REQSCAN 3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
+regflood scan: REQSCAN 3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded' >> /tmp/ple_work/pipeline.log
+3pipe heat-rejection-life-cycle-cost: regflood scan: no output
+regflood scan: no output' >> /tmp/ple_work/pipeline.log
+3pipe lv-cable-sizing: regflood scan: REQSCAN 600 candidates kept of 600 found in 31 documents; 4 flagged superseded
+regflood scan: REQSCAN 600 candidates kept of 600 found in 31 documents; 4 flagged superseded' >> /tmp/ple_work/pipeline.log
+3plain mv-conveyance-study: 
+3plain heat-rejection-life-cycle-cost: 
+3plain lv-cable-sizing: 
