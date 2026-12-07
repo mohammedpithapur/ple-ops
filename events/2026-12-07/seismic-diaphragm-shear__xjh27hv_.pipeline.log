@@ -10,3 +10,6 @@
 04:11:40 deliverables: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']
 04:11:40 skeleton: []
 04:11:42 register: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx']
+04:13:12 reqscan: REQSCAN 600 candidates kept of 1245 found in 36 documents; 6 flagged superseded
+04:15:06 regflood scan: REQSCAN 1245 candidates kept of 1245 found in 36 documents; 6 flagged superseded
+04:15:07 register: start, 27 min
