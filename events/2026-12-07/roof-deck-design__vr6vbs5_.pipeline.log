@@ -17,3 +17,7 @@
 16:23:11 best: 10 defect(s), 40792 bytes after deliver (fewer defects), snapshot kept
 16:23:16 gate: ["[MISSING] /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip!deck_design.xlsx sheet 'Zones' has a header but no data rows", "[MISSING] /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip!deck_design.xlsx sheet 'CalcSummary' has a header but no data rows", "[MISSING] /filesystem/final_batch4__structural_task7_roof_de
 16:23:16 gate-fix: start, 23 min
+16:44:13 gate-fix: done (4042 chars)
+16:44:19 regflood scan:  1146 candidates kept of 1146 found in 26 documents; 3 flagged superseded
+16:44:20 regflood (final): REGFLOOD added 619 rows to /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/constraint_register.xlsx (0 already; 944 from cited documents, 0 of 0 from uncited ones)
+16:44:20 packed 4 file(s) into /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip
