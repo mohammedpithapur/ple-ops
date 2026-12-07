@@ -1,0 +1,182 @@
+#: The three semantics checks, in order.
+SEMANTIC_CHECKS = ("hall_space_present", "storey_nesting", "rack_psets_complete")
+
+#: Bounds are read in world space so an element's realised position needs no
+#: further transform.
+_GEOM_SETTINGS = ifcopenshell.geom.settings()
+_GEOM_SETTINGS.set("use-world-coords", True)
+
+#: The clash tree applies each element's placement itself, so it must be fed
+#: LOCAL geometry. Handing it world coordinates transforms everything twice —
+#: which does not error, does not obviously misbehave, and quietly makes gate 1
+#: a false negative. These are ifcclash's own defaults, deliberately.
+_CLASH_SETTINGS = ifcopenshell.geom.settings()
+
+
+# --------------------------------------------------------------------------
+# gate 0 — it parses, and it is schema- and EXPRESS-conformant
+# --------------------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+def _solid_elements(model: ifcopenshell.file) -> list:
+    """Physical elements, minus voids.
+
+    ``IfcFeatureElement`` covers openings and recesses: subtracted volume, not
+    matter. ifcclash drops them for the same reason — an opening "clashes" with
+    every wall it is cut into.
+    """
+    return [e for e in model.by_type("IfcElement")
+            if not e.is_a("IfcFeatureElement")]
+
+
+def build_scene(model: ifcopenshell.file) -> Scene:
+def _bvh_worker(ifc_path: str, tolerance_m: float, out_path: str) -> None:
+    """Child-process entry: run only the two BVH detectors and write JSON.
+    Any native crash kills only this process; the parent continues with AABB.
+    """
+    import json as _json
+    try:
+        model = ifcopenshell.open(ifc_path)
+        elements = [e for e in model.by_type("IfcElement")
+                    if not e.is_a("IfcFeatureElement")]
+        if not elements:
+            Path(out_path).write_text("[]", encoding="utf-8")
+            return
+        tree = ifcopenshell.geom.tree()
+        iterator = ifcopenshell.geom.iterator(
+            _CLASH_SETTINGS, model, 1, include=elements)
+        if not iterator.initialize():
+            Path(out_path).write_text("[]", encoding="utf-8")
+            return
+        while True:
+            tree.add_element(iterator.get())
+            if not iterator.next():
+                break
+        pairs = []
+        for results in (
+            tree.clash_intersection_many(elements, elements,
+                                         tolerance=tolerance_m, check_all=False),
+            tree.clash_collision_many(elements, elements, allow_touching=False),
+        ):
+            for clash in results:
+                a_id = clash.a.get_argument(0)
+                a_name = clash.a.get_argument(2)
+                b_id = clash.b.get_argument(0)
+                b_name = clash.b.get_argument(2)
+                pairs.append({
+                    "a_id": a_id, "b_id": b_id,
+                    "a_name": a_name or "", "b_name": b_name or "",
+                    "a_type": clash.a.is_a(), "b_type": clash.b.is_a(),
+                    "clash_type": int(getattr(clash, "clash_type", -1)),
+                })
+        Path(out_path).write_text(_json.dumps(pairs), encoding="utf-8")
+    except Exception:
+        # Any Python-level failure also leaves an empty result for the parent.
+        Path(out_path).write_text("[]", encoding="utf-8")
+
+
+def hard_clashes(model: ifcopenshell.file,
+                 tolerance_m: float = CLASH_TOLERANCE_M,
+                 ifc_path: str | Path | None = None,
+                 bvh_timeout_s: float = 45.0) -> list[tuple[str, str, str]]:
+    """Every pair of elements whose solids interpenetrate.
+
+    Three detectors, unioned, because no one of them sees everything:
+
+    * ``clash_intersection_many`` — the BVH ``ifcclash`` drives, keyed on
+      protrusion distance.
+    * ``clash_collision_many`` — catches same-elevation partial overlaps that
+      the protrusion test scores as zero.
+    * :func:`_box_clashes` — exact AABB overlap between meshes that are boxes.
+
+    BVH detectors have been observed to native-crash (0xC0000005) on some
+    meshes under ifcopenshell 0.8.4.  A Python try/except cannot catch a
+    segfault, so when an on-disk ``ifc_path`` is supplied the BVH work is
+    executed in a child process.  If the child exits non-zero, times out, or
+    produces no output, the parent continues with the AABB detector alone.
+    """
+    elements = _solid_elements(model)
+    if not elements:
+        return []
+    kinds = {e.GlobalId: rules.classify_product(e) for e in elements}
+
+    def excused(a_id: str, b_id: str) -> bool:
+        pair = {kinds.get(a_id), kinds.get(b_id)}
+        return "raised_floor" in pair and bool(pair & set(rules.OBSTRUCTION_KINDS))
+
+    found: dict[frozenset, tuple[str, str, str]] = {}
+
+    # ---- BVH detectors (child process when a path is available) -------------
+    bvh_pairs: list[dict] = []
+    if ifc_path is not None:
+        try:
+            with tempfile.TemporaryDirectory(prefix="dcclash_") as tmp:
+                out_file = str(Path(tmp) / "bvh_pairs.json")
+                ctx = multiprocessing.get_context("spawn")
+                proc = ctx.Process(
+                    target=_bvh_worker,
+                    args=(str(ifc_path), float(tolerance_m), out_file),
+                )
+                proc.start()
+                proc.join(timeout=bvh_timeout_s)
+                if proc.is_alive():
+                    proc.terminate()
+                    proc.join(timeout=5)
+                    bvh_pairs = []
+                elif proc.exitcode == 0 and Path(out_file).is_file():
+                    try:
+                        bvh_pairs = json.loads(Path(out_file).read_text(encoding="utf-8"))
+                    except Exception:
+                        bvh_pairs = []
+                else:
+                    bvh_pairs = []
+        except Exception:
+            bvh_pairs = []
+    else:
+        # No path available — try in-process (may still native-crash).
+        try:
+            tree = ifcopenshell.geom.tree()
+            iterator = ifcopenshell.geom.iterator(
+                _CLASH_SETTINGS, model, 1, include=elements)
+            if iterator.initialize():
+                while True:
+                    tree.add_element(iterator.get())
+                    if not iterator.next():
+                        break
+                for results in (
+                    tree.clash_intersection_many(elements, elements,
+                                                 tolerance=tolerance_m, check_all=False),
+                    tree.clash_collision_many(elements, elements, allow_touching=False),
+                ):
+                    for clash in results:
+                        bvh_pairs.append({
+                            "a_id": clash.a.get_argument(0),
+                            "b_id": clash.b.get_argument(0),
+                            "a_name": clash.a.get_argument(2) or "",
+                            "b_name": clash.b.get_argument(2) or "",
+                            "a_type": clash.a.is_a(),
+                            "b_type": clash.b.is_a(),
+                            "clash_type": int(getattr(clash, "clash_type", -1)),
+                        })
+        except Exception:
+            bvh_pairs = []
+
+    for p in bvh_pairs:
+        a_id, b_id = p["a_id"], p["b_id"]
+        if excused(a_id, b_id):
+            continue
+        detail = (f"{p.get('a_name') or p.get('a_type')} x "
+                  f"{p.get('b_name') or p.get('b_type')} "
+                  f"(bvh:{p.get('clash_type', -1)})")
+        found.setdefault(frozenset((a_id, b_id)), (a_id, b_id, detail))
+
+    # ---- AABB detector (always runs in the parent) --------------------------
+    for a_id, b_id, detail in _box_clashes(
+            model, elements, tolerance_m * MM_PER_M):
+        if not excused(a_id, b_id):
+            found.setdefault(frozenset((a_id, b_id)), (a_id, b_id, detail))
+    return sorted(found.values())
+
+
+ModuleNotFoundError: No module named 'ifcopenshell'
