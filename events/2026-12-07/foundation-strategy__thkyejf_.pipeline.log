@@ -14,3 +14,7 @@
 13:57:31 best: 3 defect(s), 32017 bytes after deliver (fewer defects), snapshot kept
 13:57:39 gate: ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 14 of 55 rows break the one-requirement-per-row rule or lack a source (25%; graders score register precision): row 2: lists several values (one requirement per row); row 3: cites several clauses (one requirement per row); row 4: cites several clauses (one requirement per row); row 5: cit
 13:57:39 gate-fix: start, 39 min
+14:34:37 gate-fix: done (52 chars)
+14:34:45 rollback: gate-fix left 18 defect(s), best was 3; restored
+14:34:45 regflood scan:  3000 candidates kept of 7129 found in 48 documents; 7 flagged superseded
+14:34:47 regflood (final): REGFLOOD added 891 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (55 already; 805 from cited documents, 86 of 693 from uncited ones)
