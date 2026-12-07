@@ -11,3 +11,6 @@
 14:15:20 skeleton: []
 14:15:28 deliver: start, 120 min
 15:57:25 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+16:14:35 deliver: done (4378 chars)
+16:14:36 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+16:14:36 deliver+1: same conversation, 4 min
