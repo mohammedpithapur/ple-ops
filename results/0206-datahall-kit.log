@@ -1,0 +1,12 @@
+== 3pipe
+{'combined_score': 0.0, 'valid': 1.0, 'script_seconds': 17.3, 'violation_rate': 0.6033755274261603, 'clash_count': 1654611, 'objective': None, 'exec_status': 'ERR_CLASH', 'reason': 'ERR_CLASH'}
+   reason = "ERR_CLASH"
+== 3strong
+{'combined_score': 0.0, 'valid': 1.0, 'script_seconds': 34.2, 'violation_rate': 0.6076388888888888, 'clash_count': 54910, 'objective': None, 'exec_status': 'ERR_CLASH', 'reason': 'ERR_CLASH'}
+   notes = [{"sheet": "A-101", "region": "room dimension strings / inner wall faces", "note": "Hall inner clear dimensions 26625 x 20700", "value": [26625.0, 20700.0
+   reason = "ERR_CLASH"
+df4969e keep_best: never roll back to a 
+[PASS] submission.yaml: verify-gated-engineer: google-cloud/gpt-oss-120b, egress none
+[FAIL] model: not set: MODEL_PROXY_URL, MODEL_PROXY_KEY: export them or put NAME=value lines in --env-file (google-cloud models run locally through a model server of your own: see kit/model_proxy)
+
+not ready: fix the FAIL lines above (logs in /home/ple/.cache/plebench/verify-gated-engineer)
