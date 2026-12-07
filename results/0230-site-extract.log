@@ -1,0 +1,28 @@
+-rw-r--r-- 1 ple ple 1098 Dec  7 10:14 /home/ple/ple/runs/s29a/attempt1/jobs/dev/data-center-site-model__GJkTG66//artifacts/app/files/frontier__DCBim__p6_002/submission/model.ifc
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('ViewDefinition[DesignTransferView]'),'2;1');
+FILE_NAME('/dev/null','2026-07-26T23:00:16+00:00',(''),(''),'IfcOpenShell 0.8.5','IfcOpenShell 0.8.5','Nobody');
+FILE_SCHEMA(('IFC4'));
+ENDSEC;
+DATA;
+#1=IFCPROJECT('2vLG6qUZ9DiuzPdT4fiFOV',$,'dcbim_p6_002',$,$,$,$,
+FCRELDEFINESBYPROPERTIES('2nQn0J45zBXAfod1sopW4y',$,$,$,(#11),#13);
+#15=IFCPROPERTYSINGLEVALUE('json',$,IFCLABEL('{"networks": [], "graph": {"nodes": [], "edges": []}}'),$);
+ENDSEC;
+END-ISO-10303-21;
+
+opens: schema IFC4 entities 15 products 1
+units [('LENGTHUNIT', None, 'METRE'), ('AREAUNIT', None, 'SQUARE_METRE'), ('VOLUMEUNIT', None, 'CUBIC_METRE')]
+eval.stderr.txt
+eval.stdout.txt
+grader_deps.log
+metrics.json
+reward.json
+test-stdout.txt
+== test-stdout.txt
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-center-site-model/tests/evaluator/frontier_eval/evaluate.py:38:            "verdict": "EXTRACTION_FAILED",
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-center-site-model/tests/evaluator/frontier_eval/ifc_extract.py:21:L0.5 gate (per-building, verdict EXTRACTION_FAILED
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-center-site-model/tests/evaluator/frontier_eval/ifc_extract.py:150:        return _fail("EXTRACTION_FAILED", errors)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-center-site-model/tests/evaluator/frontier_eval/ifc_extract.py:152:        return _fail("EXTRACTION_FAILED", [{"item
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-center-site-model/tests/evaluator/frontier_eval/ifc_extract.py:174:                    return _fail("EXTRACTION_FAIL
