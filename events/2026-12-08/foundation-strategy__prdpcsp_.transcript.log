@@ -93,3 +93,7 @@
 19:58:16 [work] CALLS bash: {"command": "cat /tmp/txt/xl_AV-CR-2604_RFI_log.txt; echo ====MEMO; cat /tmp/txt/structural_AV-CR-2604_load_combination_memo.txt"}
 19:58:44 [work] CALLS bash: {"command": "grep -n \"2-4.6\\|2-4.7\\|2-4.8\\|1807\\|1808\\|1809\\|safety factor\" /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | sed -n '1,40p'"}
 20:00:00 [work] CALLS bash: {"command": "sed -n '727,920p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+20:00:36 [work] CALLS bash: {"command": "grep -n -A8 \"Table 2-3\\|B-3.7\\|Appendix B-3\" /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | sed -n '1,60p'"}
+20:00:42 [work] CALLS bash: {"command": "sed -n '660,726p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt; echo ====B37; sed -n '1195,1220p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+20:00:57 [work] CALLS bash: {"command": "cat > /tmp/get_tables.py <<'EOF'\nt = open('/tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt').read()\ni = t.find('Table 2-3')\nprint(t[i-2200:i+1500])\nEOF\npython3 /tmp/get_tables.py"}
+20:01:05 [work] CALLS bash: {"command": "cat /tmp/txt/owner_LC-BD-26-0774_Amend3_AHJ_letter.txt"}
