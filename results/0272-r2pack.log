@@ -1,0 +1,1 @@
+14:wait; log "r2 graded"; bash ~/evidence_pack.sh r2a >> ~/plan.log 2>&1; bash ~/evidence_pack.sh r2b >> ~/plan.log 2>&1
