@@ -181,3 +181,9 @@
 04:48:13 [gate-fix] CALLS bash: {"command": "cat /tmp/ple_work/upload_b64.txt"}
 04:48:31 [gate-fix] SAYS: The base64 is stored; rather than pasting it, I'll re-run the tested upload script (it calls the same MCP tool `upload_file` on the Nextcloud server) to do a fresh upload + verification cycle this session. || CALLS bash: {"command": "sed -n 60,140p /tmp/ple_work/upload_nextcloud.py"}
 04:48:37 [gate-fix] CALLS bash: {"command": "sed -n 1,60p /tmp/ple_work/upload_nextcloud.py"}
+04:49:44 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 upload_nextcloud.py"}
+04:50:47 [gate-fix] SAYS: Fresh upload verified byte-identical via the canonical tool. Now let me re-verify the remaining read paths in this session (folder listing, DAV as admin, search index) and re-run the full check suite. || CALLS mcp_call: {"tool": "apps__nextcloud_mcp_search_files", "arguments": {"request": {"query": "ALN-108_PreApplication_Response"}}} || CALLS bash: {"command": "cd /tmp/ple_work && python3 dav_check.py 2>&1 | tail -12"}
+04:52:08 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && timeout 300 python3 checks.py 2>&1 | tail -40", "timeout_sec": 320}
+04:52:56 [gate-fix] SAYS: All 25 PASS. Let me confirm H2's check hit the live Nextcloud store this run (not a cache) and re-verify OpenProject state is intact. || CALLS bash: {"command": "grep -n \"nc_live\\|def h2\\|8107\\|get_file_info\\|OP_\\|openproject\" /tmp/ple_work/checks.py | head -30"}
+04:53:46 [gate-fix] CALLS bash: {"command": "sed -n 100,175p /tmp/ple_work/checks.py"}
+04:54:05 [gate-fix] SAYS: H2 verified live (no fallback note printed). Let me test the last untested read path — `download_file` — to see if a checker relying on it would see an error. || CALLS mcp_call: {"tool": "apps__nextcloud_mcp_download_file", "arguments": {"request": {"path": "/DER_Program/Correspondence/ALN-108_PreApplication_Response.docx"}}}
