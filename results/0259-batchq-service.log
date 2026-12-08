@@ -1,0 +1,15 @@
+sudo ok
+Created symlink /etc/systemd/system/multi-user.target.wants/ple-batchq.service → /etc/systemd/system/ple-batchq.service.
+active
+evidence pack heavy6a pushed
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.sh
+0027-heavy4.sh
+0030-r2-thin.sh
+done
+leftover-logs
+● ple-batchq.service - PLE run queue (independent of the ops job runner)
+     Loaded: loaded (/etc/systemd/system/ple-batchq.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-12-08 06:32:05 UTC; 8s ago
+   Main PID: 1826549 (bash)
