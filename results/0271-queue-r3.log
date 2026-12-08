@@ -1,0 +1,16 @@
+5:rm -rf ~/ple-r3; git clone -q -b main https://github.com/mohammedpithapur/ple-harness ~/ple-r3
+7:W1=heat-rejection-life-cycle-cost,data-hall-mep-routing,mv-conveyance-study,lv-cable-sizing,frame-extension-method,foundation-strategy
+8:W2=data-center-site-model,seismic-diaphragm-shear,division-26-specifications,cooling-water-flush-plan,emergency-spillway-check,fire-test-validation-memo
+10:rm -rf /home/ple/ple/runs/r3a /home/ple/ple/runs/r3b
+11:uv run python eval/run.py ~/ple-dev-r3 --env-file ~/secrets/local.env --trials 6 --out /home/ple/ple/runs/r3a --tasks $W1 > ~/r3a.log 2>&1 &
+13:uv run python eval/run.py ~/ple-dev-r3 --env-file ~/secrets/local.env --trials 6 --out /home/ple/ple/runs/r3b --tasks $W2 > ~/r3b.log 2>&1 &
+14:wait; log "r3 graded"; bash ~/evidence_pack.sh r3a >> ~/plan.log 2>&1; bash ~/evidence_pack.sh r3b >> ~/plan.log 2>&1
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0027-heavy4.sh
+0030-r2-thin.sh
+0040-r3-thin.sh
+done
+leftover-logs
