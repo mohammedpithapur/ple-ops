@@ -1,0 +1,147 @@
+Tue Dec  8 23:30:39 UTC 2026
+/dev/root       495G  363G  133G  74% /
+Mem:              31           4           4           0          22          26
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0050-r4-thin.log
+0050-r4-thin.sh
+done
+leftover-logs
+DEV-ENTRY-READY at /home/ple/ple-dev-r4 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-08T22:46:57Z r4 start code ed23317 PLE_
+== r3a
+data-hall-mep-routing 19:28 21:41 reward=0.0 
+          2 floodnote: 0 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  0 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 0 lines
+          2 thin gate 1: 4 defect
+          2 thin gate 2: 2 defect
+          2 thin gate 3: 2 defect
+foundation-strategy 19:28 21:51 reward=0.328 
+          2 floodnote: 44 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 0 defect
+          4 watchdog: nudge after 
+          2 watchdog: reading paused after 
+frame-extension-method 19:28 21:28 reward=0.352 
+          2 floodnote: 42 new lines sent
+          1 milestone: deliverables complete
+          1 milestone: forced-draft note sent
+          2 regflood scan:  449 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 0 defect
+heat-rejection-life-cycle-cost 19:28 22:30 reward=0.25 
+          2 floodnote: 44 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 34 lines
+          2 thin gate 1: 4 defect
+          2 thin gate 2: 4 defect
+          2 thin gate 3: 4 defect
+          4 watchdog: nudge after 
+          2 watchdog: reading paused after 
+lv-cable-sizing 19:28 22:13 reward=0.807 
+          2 floodnote: 42 new lines sent
+          1 milestone: deliverables complete
+          1 milestone: forced-draft note sent
+          2 regflood scan:  600 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 0 defect
+          4 watchdog: nudge after 
+          1 watchdog: reading paused after 
+mv-conveyance-study 19:28 22:31 reward=0.095 
+          2 floodnote: 46 new lines sent
+          1 milestone: deliverables complete
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 66 lines
+          2 thin gate 1: 6 defect
+          2 thin gate 2: 1 defect
+          2 thin gate 3: 1 defect
+          3 watchdog: nudge after 
+== r3b
+cooling-water-flush-plan 19:42 22:36 reward=0.197 
+          2 floodnote: 43 new lines sent
+          1 milestone: deliverables complete
+          2 regflood scan:  2904 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 68 lines
+          2 thin gate 1: 4 defect
+          2 thin gate 2: 0 defect
+          3 watchdog: nudge after 
+          2 watchdog: reading paused after 
+data-center-site-model 19:42 22:43 reward=0.0 
+          2 floodnote: 0 new lines sent
+          2 regflood scan:  14 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 0 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 2 defect
+division-26-specifications 19:42 22:07 reward=0.107 
+          2 floodnote: 49 new lines sent
+          1 milestone: deliverables complete
+          1 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 76 lines
+          2 thin gate 1: 0 defect
+          1 watchdog: nudge after 
+          1 watchdog: reading paused after 
+emergency-spillway-check 19:42 20:37 reward=0.27 
+          2 floodnote: 46 new lines sent
+          2 regflood scan:  888 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 78 lines
+          2 thin gate 1: 0 defect
+fire-test-validation-memo 19:42 20:36 reward=0.385 
+          2 floodnote: 29 new lines sent
+          2 regflood scan:  644 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 75 lines
+          2 thin gate 1: 0 defect
+seismic-diaphragm-shear 19:42 22:23 reward=0.143 
+          2 floodnote: 43 new lines sent
+          4 milestone: forced-draft note sent
+          2 regflood scan:  1245 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 5 defect
+          2 thin gate 2: 0 defect
+          1 watchdog: nudge after 
+== r4a
+data-hall-mep-routing running
+foundation-strategy running
+heat-rejection-life-cycle-cost running
+les-mesh-resolution running
+lv-cable-sizing running
+mv-conveyance-study running
+== r4b
+data-center-site-model running
+division-26-specifications running
+eor-review-corrections running
+fire-test-validation-memo running
+landscape-sheet-revision running
+          2 floodnote: 46 new lines sent
+          2 regflood scan:  1776 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 86 lines
+          2 thin gate 1: 0 defect
+seismic-diaphragm-shear running
