@@ -61,3 +61,13 @@
 19:43:24 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/criteria/UFC_3-220-01_Geotechnical_Engineering_2012_c3.pdf - | sed -n '860,960p'"}
 19:43:36 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/references/EM_1110-2-2502_Retaining_and_Flood_Walls.pdf - | grep -n -B3 -A25 \"4-17     Sliding Stability Criteria\" | head -60"}
 19:43:42 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/references/EM_1110-2-2502_Retaining_and_Flood_Walls.pdf - | grep -n -i \"factor of safety against sliding\\|FS should\\|1.5\\|1.2\\|middle third\" | head -40"}
+19:43:55 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/references/EM_1110-2-2502_Retaining_and_Flood_Walls.pdf - > /tmp/txt/em2502.txt; grep -n -i \"uplift\\|overturn\" /tmp/txt/em2502.txt | head -30"}
+19:44:05 [work] CALLS bash: {"command": "sed -n '/4-9.   Overturning Stability Criteria/,/4-11/p' /tmp/txt/em2502.txt | head -60; echo ===; sed -n '5640,5700p' /tmp/txt/em2502.txt"}
+19:47:00 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/criteria/UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.pdf - > /tmp/txt/ufc322020.txt; grep -n -i \"factor of safety\" /tmp/txt/ufc322020.txt | head -40"}
+19:47:07 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/references/UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.pdf - > /tmp/txt/ufc322020.txt; grep -n -i \"factor of safety\" /tmp/txt/ufc322020.txt | head -40"}
+19:47:11 [work] CALLS bash: {"command": "sed -n '10790,10890p' /tmp/txt/ufc322020.txt"}
+19:48:29 [work] CALLS bash: {"command": "ls -la /tmp/txt/ 2>/dev/null | head -50; echo ---; ls /tmp/ple_work/ 2>/dev/null"}
+19:48:35 [work] CALLS bash: {"command": "cat /tmp/txt/structural_AV-CR-2604_load_combination_memo.txt; echo =====; cat /tmp/txt/owner_AV-CR-2604_Basis_of_Design_Structural_Rev3.txt"}
+19:48:41 [work] CALLS bash: {"command": "grep -n -i \"factor of safety\" /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -30"}
+19:48:53 [work] CALLS bash: {"command": "sed -n '660,780p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+19:48:58 [work] CALLS bash: {"command": "sed -n '780,900p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
