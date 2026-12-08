@@ -1,9 +1,9 @@
-2026-12-08T06:32:16Z
- 06:32:16 up 1 day, 12:05,  0 user,  load average: 0.48, 0.93, 1.44
+2026-12-08T09:12:49Z
+ 09:12:49 up 1 min,  0 user,  load average: 2.79, 0.78, 0.27
 --- tmux
-no server running on /tmp/tmux-1000/default
+error connecting to /tmp/tmux-1000/default (No such file or directory)
 --- task containers: 0
 --- keep awake until: 1796680800
                total        used        free      shared  buff/cache   available
-Mem:              31           2           5           0          23          28
-/dev/root       495G  360G  136G  73% /
+Mem:              31           0          29           0           1          30
+/dev/root       495G  306G  190G  62% /
