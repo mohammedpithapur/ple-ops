@@ -1,0 +1,25 @@
+total 56
+drwxrwxrwx  5 ple ple 4096 Dec  7 23:11 .
+drwxr-xr-x 12 ple ple 4096 Dec  7 22:57 ..
+drwxrwxrwx  2 ple ple 4096 Dec  7 22:57 agent
+drwxrwxrwx  5 ple ple 4096 Dec  7 23:11 artifacts
+-rw-r--r--  1 ple ple 2857 Dec  7 22:57 config.json
+-rw-r--r--  1 ple ple 1327 Dec  7 23:11 exception.txt
+-rw-r--r--  1 ple ple 3543 Dec  7 22:57 lock.json
+-rw-r--r--  1 ple ple 8200 Dec  7 23:11 result.json
+-rw-r--r--  1 ple ple 9399 Dec  7 23:11 trial.log
+total 8
+drwxrwxrwx 2 ple ple 4096 Dec  7 22:57 .
+drwxrwxrwx 5 ple ple 4096 Dec  7 23:11 ..
+Collect hook in service 'main' completed
+Skipping unscrubbable trial output /home/ple/ple/runs/sub10a/attempt1/jobs/dev/pre-application-capacity-respons__tdRgxV3/artifacts/filesystem/Standards/DPS-07_Rev2_Distribution_Protection_Standard.pdf
+Skipping unscrubbable trial output /home/ple/ple/runs/sub10a/attempt1/jobs/dev/pre-application-capacity-respons__tdRgxV3/artifacts/filesystem/Standards/ERP-9_Engineering_Referral_Procedure.pdf: 'utf-8
+Skipping unscrubbable trial output /home/ple/ple/runs/sub10a/attempt1/jobs/dev/pre-application-capacity-respons__tdRgxV3/artifacts/filesystem/Standards/Tariff_Excerpt_S12_Interconnection.pdf: 'utf-8' 
+Skipping unscrubbable trial output /home/ple/ple/runs/sub10a/attempt1/jobs/dev/pre-application-capacity-respons__tdRgxV3/artifacts/filesystem/Standards/TCS-02_Telemetry_Comms_Standard.pdf: 'utf-8' cod
+plebench-serve-35411d6ecbb9 Up 2 hours
+plebench-egress-35411d6ecbb9 Up 2 hours
+pre-application-capacity-respons__rz4ai8j__env-main-1 Up 2 hours
+pre-application-capacity-respons__rz4ai8j__env-harbor-docker-egress-control-sidecar-1 Up 2 hours (healthy)
+attempt 1: 10 task(s), 10 at a time; Harbor writes /home/ple/ple/runs/sub10a/attempt1/harbor.log (tail -f it to follow)
+  the evaluator failed pre-application-capacity-response (evaluator: HealthcheckError); running again
+attempt 2: 1 task(s), 1 at a time; Harbor writes /home/ple/ple/runs/sub10a/attempt2/harbor.log (tail -f it to follow)
