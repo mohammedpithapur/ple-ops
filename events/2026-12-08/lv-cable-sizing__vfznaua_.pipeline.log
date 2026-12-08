@@ -13,3 +13,7 @@
 21:08:50 work: done (2747 chars)
 21:08:56 thin gate 1: 1 defect(s): ["[HARD] traceability: 63 of 63 HARD requirements have no check that reads the delivered value: no check ['CR-01', 'CR-02', 'CR-03', 'CR-04', 'CR-05', 'CR-06', 'CR-07', 'CR-08', 'CR-09', 'CR-10', 'CR-11', 'CR-12', 'CR-13', 'CR-14', 'CR-15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
 21:08:56 work-gate+1: same conversation, 76 min
+22:05:55 work-gate+1: done (2038 chars)
+22:06:02 thin gate 2: 0 defect(s): []
+22:06:04 regflood (final): REGFLOOD added 535 rows to /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx (67 already; 527 from cited documents, 8 of 8 from uncited ones)
+22:06:05 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
