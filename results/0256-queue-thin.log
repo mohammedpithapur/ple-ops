@@ -1,0 +1,9 @@
+5:rm -rf ~/ple-r2; git clone -q -b main https://github.com/mohammedpithapur/ple-harness ~/ple-r2
+6:EXTRA_ENV="PLE_THIN=1 PLE_REQBRIEF=1" MIN_INTERVAL=6 bash ~/ple-r2/dev/make_dev_entry.sh ~/ple-dev-r2 z-ai/glm-5.3-flash pipeline 10800 >> ~/plan.log 2>&1
+0010-sub10-strongfix.log
+0010-sub10-strongfix.sh
+0020-heavy6.log
+0025-thin-smoke.sh
+0030-r2-thin.sh
+done
+leftover-logs
