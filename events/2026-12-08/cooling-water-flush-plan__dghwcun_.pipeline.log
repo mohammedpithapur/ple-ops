@@ -11,3 +11,6 @@
 09:32:03 work: skipped, no time
 09:32:08 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
 09:32:09 work+1: start, 4 min
+09:36:30 work+1: done (1720 chars)
+09:36:33 thin gate 1: 13 defect(s): ['[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!chemistry_plan.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/outpu
+09:36:33 work-gate+1: same conversation, 21 min
