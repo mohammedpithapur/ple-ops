@@ -125,3 +125,10 @@
 00:02:49 [deliver] CALLS bash: {"command": "sed -n '780,910p' /tmp/ple_work/docdump/ep1110v7.txt | grep -v \"^$\" | head -60"}
 00:02:58 [deliver] CALLS bash: {"command": "grep -n -i \"cost per gallon\\|gallon\" /tmp/ple_work/docdump/ep1110v7.txt | sed -n '1,14p'; sed -n '1360,1400p' /tmp/ple_work/docdump/ep1110v7.txt | head -30"}
 00:03:01 [deliver] CALLS bash: {"command": "sed -n '25035,25080p' /tmp/ple_work/docdump/ep1110v7.txt | grep -v \"^$\" | head -30"}
+00:03:21 [deliver] CALLS bash: {"command": "sed -n '260,300p' /tmp/ple_work/docdump/ep1110v7.txt | grep -v \"^$\""}
+00:04:21 [deliver] (empty turn)
+00:05:22 [deliver] CALLS bash: {"command": "sed -n '/3.6 Roll/,/3.7 Take/p' /tmp/ple_work/docdump/rfp.txt | grep -v \"^$\" | head -30; echo \"=== BOND:\"; cat /tmp/ple_work/docdump/bond.txt; echo \"=== RENTAL:\"; grep -A12 \"Line Item\\|Rate\" /tmp/ple_work/docdump/rental.txt | head -20"}
+00:05:39 [deliver] CALLS bash: {"command": "grep -n -A6 \"11-2.2\\|Size of the Job\\|weights\" /tmp/ple_work/docdump/ufc740.txt | head -40"}
+00:05:55 [deliver] CALLS bash: {"command": "sed -n '2084,2130p' /tmp/ple_work/docdump/ufc740.txt | grep -v \"^$\""}
+00:06:01 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/docdump/hddq.txt | sed -n '8,38p'; echo ===JB===; cat /tmp/ple_work/docdump/jbq.txt | sed -n '8,36p'"}
+00:06:10 [deliver] CALLS bash: {"command": "sed -n '118,146p' /tmp/ple_work/docdump/supplier.txt; echo ===PDS===; sed -n '5,18p' /tmp/ple_work/docdump/pds.txt"}
