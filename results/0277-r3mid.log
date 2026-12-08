@@ -1,0 +1,46 @@
+Tue Dec  8 21:31:02 UTC 2026
+/dev/root       495G  350G  145G  71% /
+Mem:              31           3           9           0          18          27
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0040-r3-thin.sh
+done
+leftover-logs
+DEV-ENTRY-READY at /home/ple/ple-dev-r3 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-08T19:26:39Z r3 start code 0ed29ec thin
+== r3a
+data-hall-mep-routing running
+foundation-strategy running
+frame-extension-method 19:28 21:28 reward=0.352 
+          2 floodnote: 42 new lines sent
+          1 milestone: deliverables complete
+          1 milestone: forced-draft note sent
+          2 regflood scan:  449 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 0 defect
+heat-rejection-life-cycle-cost running
+lv-cable-sizing running
+mv-conveyance-study running
+== r3b
+cooling-water-flush-plan running
+data-center-site-model running
+division-26-specifications running
+emergency-spillway-check 19:42 20:37 reward=0.27 
+          2 floodnote: 46 new lines sent
+          2 regflood scan:  888 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 78 lines
+          2 thin gate 1: 0 defect
+fire-test-validation-memo 19:42 20:36 reward=0.385 
+          2 floodnote: 29 new lines sent
+          2 regflood scan:  644 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 75 lines
+          2 thin gate 1: 0 defect
+seismic-diaphragm-shear running
