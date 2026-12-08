@@ -12,3 +12,6 @@
 22:12:09 work: done (49 chars)
 22:12:11 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/frontier__DCBim__p6_002/subm), resuming
 22:12:11 work+1: same conversation, 4 min
+22:16:52 work+1: done (49 chars)
+22:16:54 thin gate 1: 2 defect(s): ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > IfcBuildingStorey, linked by IfcRelAggregates, with elements in a storey (IfcRelContainedInSpatialStructure). Minimal fix with ifcopenshell.api: f = ifcopenshell.a
+22:16:54 work-gate+1: same conversation, 22 min
