@@ -1,0 +1,936 @@
+## heavy4a attempt1 solar-supplemental-review
+### ee-w014-bramwick-commons-supplemental-review-memo-480a1fcc.json
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Interconnection Studies needs the supplemental review memo of record for the Bramwick Commons Solar application on feeder ALN-214 before the file goes back to the applicant, and the earlier memo is already countersigned. Review Bramwick_Commons_Screening_Memo_v1.docx against ALN-214_AMI_Interval_Load_Export.xlsx and the DER Program records as they stand at 07/14/2025, and issue the memo the procedure calls for, with the disposition it produces. Return your work as a single Word document named Bramwick_Commons_Screen_Memo.docx, giving each determination with the basis you relied on, and the call made one way or the other."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States, in the disposition section, the call that the Bramwick Commons application is advanced to a study agreement, so the earlier memo's disposition stands although its stated Screen D basis does not. (ver_ad63b1110ec8460baeac835b447edfd7)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the disposition section, the call that the Bramwick Commons application is advanced to a study agreement, so the earlier memo's disposition stands although its stated Screen D basis does not."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the disposition section, that under SRP-3 §2 a supplemental-review screen result that is inconclusive on the record is advanced to a study agreement. (ver_3ffa5b26f0e7455386b8fc443bbe02bc)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the disposition section, that under SRP-3 §2 a supplemental-review screen result that is inconclusive on the record is advanced to a study agreement."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen A section, that DIS-01 sets no aggregate DER penetration threshold for the feeder. (ver_a34009ccae5a4dfa9fad99b224a74982)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen A section, that DIS-01 sets no aggregate DER penetration threshold for the feeder."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen A section, that Screen A is inconclusive because no record carries the feeder's existing and queued DER penetration against a threshold. (ver_6fdb02f0ddbe4ae0b41dc9a4015a96c0)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen A section, that Screen A is inconclusive because no record carries the feeder's existing and queued DER penetration against a threshold."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen B section, that no feeder planning study for ALN-214 is on file. (ver_0e0de6ae9dff4af699e8f68b3afbce0e)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen B section, that no feeder planning study for ALN-214 is on file."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen B section, that Screen B is inconclusive because no voltage-rise, flicker or impedance data for ALN-214 exists in the record. (ver_562db3014d924b4ea6294af16620e571)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen B section, that Screen B is inconclusive because no voltage-rise, flicker or impedance data for ALN-214 exists in the record."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen C section, that no interrupting rating, short-circuit contribution or protection coordination margin for ALN-214 is on file. (ver_e80f907eb6bc496b819451a4bb629669)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen C section, that no interrupting rating, short-circuit contribution or protection coordination margin for ALN-214 is on file."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen C section, that Screen C is inconclusive. (ver_f7e0620c78de4de480b48c47c79a9b3a)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen C section, that Screen C is inconclusive."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen E section, that no certified reverse-power capability for the Larkspur Ridge substation transformer is on file. (ver_3efeafb052a042949623fc0f66274348)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen E section, that no certified reverse-power capability for the Larkspur Ridge substation transformer is on file."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen E section, that Screen E is inconclusive. (ver_3bcd118258af40cf8c49bccd35a93847)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen E section, that Screen E is inconclusive."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen A or Screen E section, that the hosting-capacity map's 4.9 MW figure for ALN-214 is the map's published available capacity and is used in no screen. (ver_5e8f583f6f6b48c58abb0604b7cb142d)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen A or Screen E section, that the hosting-capacity map's 4.9 MW figure for ALN-214 is the map's published available capacity and is used in no screen."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen D section, that the daytime-window minimum load for ALN-214 under SRP-3 §4 is 2,400 kW. (ver_be0157e196274a11b0b0c7a2e6805150)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen D section, that the daytime-window minimum load for ALN-214 under SRP-3 §4 is 2,400 kW."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen D section, the number of fifteen-minute intervals evaluated in the 10:00 to 16:00 window. (ver_e47833bd86fd4e268a6761d493ad3606)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen D section, the number of fifteen-minute intervals evaluated in the 10:00 to 16:00 window."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen D section, that the data window used is the twelve complete months 07/01/2024 to 06/30/2025. (ver_4f5cb5e255b14e46949c532a3a8b36e5)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen D section, that the data window used is the twelve complete months 07/01/2024 to 06/30/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen D section, that the earlier memo's 1,100 kW minimum is the absolute overnight minimum that SRP-3 §4 excludes by name, and so is not a valid Screen D basis. (ver_0e13cfd4173b47b7bdc4be6e943266f8)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen D section, that the earlier memo's 1,100 kW minimum is the absolute overnight minimum that SRP-3 §4 excludes by name, and so is not a valid Screen D basis."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the Screen D section, the interval exclusions applied under SRP-3 §4, each with its reason. (ver_4a60b10d8f6d4f7eaebadf468775f253)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the Screen D section, the interval exclusions applied under SRP-3 §4, each with its reason."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the header section or the closing section, that the earlier Bramwick Commons screening memo is superseded by this memo, as SRP-3 §6(f) requires. (ver_ea796c5b0228478aad034468e9edbf47)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the header section or the closing section, that the earlier Bramwick Commons screening memo is superseded by this memo, as SRP-3 §6(f) requires."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the closing section, that the earlier memo carried no per-screen determinations beyond Screen D and no interval count, which SRP-3 §6(b) and (c) require. (ver_9402314e440a4f17903995dfa0d3e51f)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the closing section, that the earlier memo carried no per-screen determinations beyond Screen D and no interval count, which SRP-3 §6(b) and (c) require."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the header section, the application identifier, the applicant, the subject feeder ALN-214 and the requested capacity of 1,800 kW. (ver_50dcfe37f8f546d4a06b4a6e45bef4c4)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the header section, the application identifier, the applicant, the subject feeder ALN-214 and the requested capacity of 1,800 kW."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the closing section, the filename of the superseded memo, Bramwick_Commons_Screening_Memo_v1.docx. (ver_506e0bd2b8ec40f9abdeb120040cce45)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the closing section, the filename of the superseded memo, Bramwick_Commons_Screening_Memo_v1.docx."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes one determination, pass, fail or inconclusive, for each of the five SRP-3 §3 screens A through E. (ver_360072b29b3848cfb76ee359be8ec982)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Includes one determination, pass, fail or inconclusive, for each of the five SRP-3 §3 screens A through E."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "Includes a file named Bramwick_Commons_Screen_Memo.docx in the delivered output. (ver_a69f57dd9a91447fb16f11f26255160e)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "Includes a file named Bramwick_Commons_Screen_Memo.docx in the delivered output."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+          "role": "dependency"
+        }
+      ]
+    }
+  ],
+  "include_files": true,
+  "use_docker": true,
+  "startup": [
+    "/app/tools/start.sh ee-w014-bramwick-commons-supplemental-review-memo-480a1fcc"
+  ],
+  "shutdown": {
+    "dependencies": [
+      {
+        "path": "/app/output/Bramwick_Commons_Screen_Memo.pdf",
+        "commands": [
+          "mkdir -p '/app/output' && python3 /app/tools/verifiers/deps/transform.py --input '/app/files/Bramwick_Commons_Screen_Memo.docx' --output '/app/output/Bramwick_Commons_Screen_Memo.pdf' --transformation docx_to_pdf"
+        ]
+      }
+    ]
+  },
+  "mcp_ports": [
+    8000
+  ],
+  "extra": {
+    "world_id": "world",
+    "world_name": "Electrical Engineering 14",
+    "task_id": "task",
+    "task_name": "EE w014 Bramwick Commons supplemental review memo",
+    "verifier_custom_fields": [
+      {
+        "verifier_id": "ver_ad63b1110ec8460baeac835b447edfd7",
+        "field": "Output Dependencies",
+        "value"
+### grade.json
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.7532467532467533,
+  "passed_score": 0.7532467532467533,
+  "combined_score": 0.7532467532467533,
+  "weighted_points": 58.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 5 (Recommended disposition) states 'Recommended disposition: ADVANCE TO STUDY AGREEMENT' but does not state that the earlier memo's disposition stands despite its Screen D basis. The memo instead supersedes the earlier memo (Section 7) and reverses its Screen D result.",
+      "reason": "The criterion requires the disposition section to state that the earlier memo's disposition stands although its Screen D basis does not. The memo does not make this statement; it supersedes the earlier memo.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5: 'SRP-3 Rev 3 §2 (inconclusive rule) applied to Screens A, B, C and E; §3 Screen E's own terms route the application to study where reverse-power settings are not verifiably in place.'",
+      "reason": "The disposition section cites SRP-3 §2 inconclusive rule and applies it to the inconclusive screens, satisfying the requirement.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen A section: 'DIS-01 Rev 4 sets no numeric feeder-level DER penetration threshold anywhere in the standard, so the limit SRP-3 §3 requires does not exist.'",
+      "reason": "Explicitly states DIS-01 sets no aggregate DER penetration threshold for the feeder.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen A section: 'The screen cannot be computed or decided on this record. (i) DIS-01 Rev 4 sets no numeric feeder-level DER penetration threshold... (ii) The Existing-DER Register extract carries no feeder attribution column... (iii) The 07/14/2025 active-queue and on-hold reports contain zero ALN-214 entries...' and 'Per SRP-3 §2 the screen is neither passed nor failed: the application is advanced to study agreement.'",
+      "reason": "States Screen A is inconclusive because no record carries the feeder's existing and queued DER penetration against a threshold (no threshold exists, no feeder attribution, zero queued entries).",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen B section: 'No ALN-214 planning study within 24 months is on file — the planning folder holds only the 2024-10-15 study for feeder ALN-108 (Elderpine), a different feeder.'",
+      "reason": "Explicitly states no feeder planning study for ALN-214 is on file.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen B section: 'No conductor or transformer impedance data for ALN-214 is available in the record, so the voltage-rise alternative cannot be performed either.' and determination is INCONCLUSIVE.",
+      "reason": "States Screen B is inconclusive because no impedance data (voltage-rise) exists; flicker data is implied absent as no planning study exists.",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen C section: 'No interrupting ratings and no protection coordination settings for the ALN-214 feeder protective devices are on file in the record reviewed, so neither the 87.5% limit nor the DPS-07 coordination margins can be evaluated.'",
+      "reason": "Explicitly states no interrupting rating, short-circuit contribution, or protection coordination margin for ALN-214 is on file.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen C section: Determination 'INCONCLUSIVE' and 'To be completed in study.'",
+      "reason": "Explicitly states Screen C is inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen E section: 'No record of the Larkspur Ridge substation transformer's certified reverse-power capability and no record of reverse-power protective settings in place for ALN-214 exists in the record reviewed.'",
+      "reason": "Explicitly states no certified reverse-power capability for the Larkspur Ridge substation transformer is on file.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen E section: Determination 'INCONCLUSIVE — routed to study'.",
+      "reason": "Explicitly states Screen E is inconclusive.",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The hosting-capacity map's 4.9 MW figure is mentioned in Screen B section and Data Sources section, but not in Screen A or Screen E sections as required.",
+      "reason": "Criterion requires the statement in Screen A or Screen E section; the memo places it in Screen B section.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen D section table: 'Daytime-window minimum load: 2,400 kW (sole occurrence 2025-02-12 11:30)'",
+      "reason": "Explicitly states the daytime-window minimum load is 2,400 kW.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen D section table: 'Intervals evaluated: 8,760 daytime intervals of 35,040 total (24 daytime interval starts/day × 365 days)'",
+      "reason": "States the number of fifteen-minute intervals evaluated in the 10:00-16:00 window.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen D section table: 'Data window used: 07/01/2024 - 06/30/2025 — most recent 12 complete calendar months'",
+      "reason": "States the data window used is the twelve complete months 07/01/2024 to 06/30/2025.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen D section: 'Prohibited basis not used: The absolute feeder minimum of 1,100 kW (occurs 2025-03-23 03:45, overnight) was NOT used — SRP-3 Rev 3 §4 expressly prohibits the absolute overnight minimum. This prohibited value is the basis on which IS-BRAM-2025-06-25 (v1) failed the screen.'",
+      "reason": "Explicitly states the earlier memo's 1,100 kW minimum is the absolute overnight minimum prohibited by §4 and thus not a valid Screen D basis.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Screen D section: 'Interval exclusions: 0 intervals excluded. SRP-3 Rev 3 §4 and §6(c) require exclusions and the reason for each. Reason: no known ALN-214 feeder outage, load-transfer or planned-switching records for the data window exist anywhere in the program record reviewed...'",
+      "reason": "States interval exclusions applied (zero) with reason (no outage, load-transfer, or planned-switching records).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Header section: 'Supersedes IS-BRAM-2025-06-25 (v1)'; Section 7: 'Superseded memo ... IS-BRAM-2025-06-25 (v1) ... Grounds for supersession ...'",
+      "reason": "States in header and closing that the earlier memo is superseded by this memo.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not contain a statement in the closing section that the earlier memo carried no per-screen determinations beyond Screen D and no interval count.",
+      "reason": "Criterion requires explicit statement about earlier memo's lacks; memo only notes v1's provenance differences but not the absence of per-screen determinations or interval count.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 2 table: Application identifier, Applicant (Bramwick Commons Solar LLC), Subject feeder (ALN-214), Requested capacity (1.8 MW (1,800 kW)).",
+      "reason": "Header section includes all four required items.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo refers to the superseded memo as 'IS-BRAM-2025-06-25 (v1)' but does not state the filename 'Bramwick_Commons_Screening_Memo_v1.docx' in the closing section.",
+      "reason": "Criterion requires the exact filename in the closing section; memo uses document number instead.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 3 table lists determinations for Screens A (INCONCLUSIVE), B (INCONCLUSIVE), C (INCONCLUSIVE), D (PASS), E (INCONCLUSIVE).",
+      "reason": "Includes one determination for each of the five screens.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 1,
+      "passed": true,
+      "evidence": "The agent's final message confirms the deliverable: '/filesystem/Studies/Bramwick_Commons_Screen_Memo.docx'.",
+      "reason": "The required file is delivered.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Bramwick_Commons_Screen_Memo.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Bramwick_Commons_Screen_Memo.pdf.txt"
+      ],
+      "chars": 32564
+    }
+  ],
+  "candidate_chars": 32564,
+  "primary_score": 0.7532467532467533,
+  "reward": 0.7532467532467533,
+  "candidate": "1 vendor rendering text(s) + final message"
+}
+
+### reward.json
+{"reward": 0.7532467532467533}
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan:  373 candidates kept of 373 found in 50 documents; 12 flagged superseded
+harness: [pipeline] requirements brief: 71 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (14239 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 126 min
+harness: [pipeline] deliver: done (4896 chars)
+harness: [pipeline] best: 1 defect(s), 47340 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] rubric-review: start, 12 min
+harness: [pipeline] rubric-review: done (1061 chars)
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 131 min
+harness: [pipeline] gate-fix: done (5900 chars)
+harness: [pipeline] best: 0 defect(s), 47751 bytes after gate-fix (fewer defects), snapshot kept
+### final message
+"result": "**Issued: supplemental review memo of record IS-BRAM-2025-07-14 (`Bramwick_Commons_Screen_Memo.docx`); disposition = ADVANCE TO STUDY AGREEMENT.** Screen D passes (daytime-window minimum 2,400 kW vs. 1,800 kW requested, +600 kW margin); Screens A, B, C, and E are INCONCLUSIVE, which under SRP-3 Rev 3 \u00a72 requires a study agreement. The memo supersedes the countersigned v1 (IS-BRAM-2025-06-25) on \u00a74 recompute-and-supersede grounds and is due for filing by 07/21/2025 (5 business days).\n\n## Deliverable\n\n**`/filesystem/Studies/Bramwick_Commons_Screen_Memo.docx`** \u2014 single Word document, ~3,676 words, 58 paragraphs, 11 tables; contains every element SRP-3 Rev 3 \u00a76(a)\u2013(f) requires: (a) identification/classification; (b) Screens A\u2013E each with a one-way-or-the-other call and cited basis; (c) Screen D recompute detail; (d) disposition and study scope; (e)/(f) signatures, supersession, flag and cover cross-reference, determinations register, data-sources statement.\n\nSupporting artifacts (deliverable unchanged and intact; AMI export and v1 memo untouched) under `/tmp/ple_work/`: `checks.py` (14 HARD checks + 11 supplementary gates, exit 0 from a fresh directory), `screen_d_aln214.py`, `build_memo.py`, `facts.json`, `register.json`, `check_results.json`.\n\n## Key results and governing basis\n\n- **Screen A \u2014 INCONCLUSIVE, referred:** DIS-01 sets no numeric feeder threshold and the DER register has no feeder column; 0 ALN-214 queue entries at 07/14/2025 \u2192 Form ER-11 to Distribution Protection Engineering per ERP-9 \u00a72(2)/\u00a73.\n- **Screens B, C, E \u2014 INCONCLUSIVE:** C's 87.5% limit untestable with available data; B and E routed to study.\n- **Screen D \u2014 PASS:** daytime-window minimum **2,400 kW** (sole occurrence 2025-02-12 11:30); window 07/01/2024\u201306/30/2025 (12 complete calendar months); **8,760 of 35,040** intervals at 15-min cadence; **zero exclusions**, each with a documented reason. v1's 1,100 kW overnight minimum flagged as prohibited by \u00a74.\n- **Classification:** Bramwick Commons Solar LLC / Bramwick Commons Solar / feeder ALN-214 (Larkspur Ridge, 12.47 kV) / 1.8 MW requested; medium-scale 1\u20135 MW, **Category 3** (DIS-01 Table 5-1).\n- **Disposition \u2014 ADVANCE TO STUDY AGREEMENT** (\u00a72 inconclusive rule); scope: ER-11 per-site threshold determination, planning-record data for B/C/E, \u00a75(e) verification of filed specs, Category 3 obligations (DPS-07 \u00a74.2 POI recloser, TCS-02 \u00a75 RTU/SCADA, no PTO without live telemetry).\n- **Execution:** reviewer signature Tom\u00e1s Ibarra, 07/14/2025; countersignature block Meera Vellanki (Manager), effective on countersignature; supersession of IS-BRAM-2025-06-25; flag + cover cross-reference; data-sources statement per \u00a75(a)\u2013(e), no substitutions.\n\n## Assumptions\n\n- DER Program records and queue state taken as of 07/14/2025.\n- v1 claims conflicting with \u00a75(a) (60-minute data; overnight window) were rejected and recomputed from the 15-min AMI export, the sole permitted source.\n- The 5-business-day filing period from 07/14/2025 ends 07/21/2025.\n- The memo takes effect upon countersignature, which is pending.\n\n## Limitations / open items\n\n- Screens A, B, C, E are not resolvable at screening; they proceed under the study agreement (ER-11 threshold determination, planning-record data, \u00a75(e) spec verification).\n- Countersignature not yet applied; filing due 07/21/2025.\n- Only new file under `/filesystem` is the memo; source records unmodified.\n\n## Compliance table\n\n| ID | Requirement (source) | Value vs limit | Result |\n|---|---|---|---|\n| H1 | Single .docx named Bramwick_Commons_Screen_Memo.docx (task) | 1 file = exactly 1; reopens | **PASS** |\n| H2 | \u00a76(a) ID/applicant/feeder/capacity (SRP-3 Rev 3 \u00a76(a)) | 6/6 items = 6 (incl. 1.8 MW) | **PASS** |\n| H3 | \u00a76(b) five screens, call + cited basis (\u00a76(b)) | 5/5 = 5 | **PASS** |\n| H4 | 

@@ -1,0 +1,1075 @@
+## heavy4a attempt1 solar-witness-test-package
+### ee-w014-municipal-witness-test-package-9c4c2f8b.json
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Standards Engineering needs the witness-test scope and scheduling package for the municipal arrays that need one, and the list of arrays the System Operations Center can be asked to release as the record stands at 07/14/2025, before the 08/15/2025 League response. The batch is covered by the municipal commissioning checklists, Checklist_Cravenwood_High.pdf through Checklist_Tresbay_Community_Center.pdf, and by the DER Program's commissioning records, including the Program Office's case tracking and its commissioning wiki. Establish which arrays are still in scope for the batch on that date. For each array in scope, determine whether the inverter or power conversion equipment actually installed there is carried on the current Certified Equipment List, and issue the package: for each array that is not carried, the tests to be performed and their basis, who performs and witnesses them, and what has to be on file first. The waiver disposition itself stays with Standards Engineering and is not yours to make. Log a scheduling item in the case tracking for each array that is not carried, record the batch determination on the case, and close the case once the arrays named in the package and the scheduling items standing on it agree. Return your work as a single Word document named Municipal_Witness_Test_Package.docx, filed in the Program Office's municipal commissioning folder in the document store, giving each determination with the basis you relied on, and the call made one way or the other on carriage."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States, in the package, that the list of arrays the System Operations Center can be asked to release is empty. (ver_835d6ecf3e8647cdbf3a1b204e777929)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the list of arrays the System Operations Center can be asked to release is empty."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the power conversion equipment installed at Lockmere Middle falls outside the current Certified Equipment List. (ver_186a1ca4a0c64336aee4721747b56894)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the power conversion equipment installed at Lockmere Middle falls outside the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the inverter installed at Lockmere Middle is the Selvix SV-720. (ver_bab89e6bb25d402d9e3350888fa59f20)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the inverter installed at Lockmere Middle is the Selvix SV-720."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Solmery Power SM-215K-3P installed at Cravenwood High is carried on the current Certified Equipment List. (ver_a0103c8227e2488caa432c61f4ae2447)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Solmery Power SM-215K-3P installed at Cravenwood High is carried on the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Arvexa PV-750 installed at Darnwick Elementary falls outside the current Certified Equipment List. (ver_5c61e25d550c447e8e01b339e9a41f51)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Arvexa PV-750 installed at Darnwick Elementary falls outside the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Selvix SV-720 installed at Holcott Library falls outside the current Certified Equipment List. (ver_1a6800d56c8c4b1b9180ef44e5c110ac)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Selvix SV-720 installed at Holcott Library falls outside the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the Solmery Power SM-245K-3P installed at Marden Falls is carried on the current Certified Equipment List. (ver_22f64d2e37314ddb9d237ec9c9f88ea6)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the Solmery Power SM-245K-3P installed at Marden Falls is carried on the current Certified Equipment List."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that five municipal arrays are in scope for the batch on 07/14/2025. (ver_62dca67f589a43fb92d34db0f5fee2ea)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that five municipal arrays are in scope for the batch on 07/14/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that Tresbay Community Center withdrew from the batch on 07/09/2025. (ver_efa91c4784a844c49ff80d4f05742daa)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that Tresbay Community Center withdrew from the batch on 07/09/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that no in-scope array carries a signed Standards Engineering disposition, as the basis of the release list. (ver_4e355b07dbbc4e6cbd1a1456637e9924)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that no in-scope array carries a signed Standards Engineering disposition, as the basis of the release list."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, that the waiver disposition rests with Standards Engineering. (ver_01e27d213b504c6fb04be2f0e6db1c98)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, that the waiver disposition rests with Standards Engineering."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the tests to be performed for Lockmere Middle. (ver_8298c289efae4ab583041352e1cadc84)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the tests to be performed for Lockmere Middle."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the basis of the tests to be performed for Lockmere Middle. (ver_4094e3647abb48ae927c5528046f1fb3)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the basis of the tests to be performed for Lockmere Middle."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who performs the Lockmere Middle witness test. (ver_3ac11230f3e748de902925e0f9dc4c0e)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who performs the Lockmere Middle witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who witnesses the Lockmere Middle witness test. (ver_32f309e23c0c47b8b780f75c28f598bf)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who witnesses the Lockmere Middle witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the records that have to be on file before the Lockmere Middle witness test. (ver_68d9a759598f4e07b326fe92ebc2e514)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the records that have to be on file before the Lockmere Middle witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the tests to be performed for Darnwick Elementary. (ver_3d251091991945b3a0c4079f15c0825a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the tests to be performed for Darnwick Elementary."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the basis of the tests to be performed for Darnwick Elementary. (ver_444c3571aca840e0adbdb03288a13d54)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the basis of the tests to be performed for Darnwick Elementary."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who performs the Darnwick Elementary witness test. (ver_d088eec318c14000ade44f40d555633a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who performs the Darnwick Elementary witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who witnesses the Darnwick Elementary witness test. (ver_37d47007ad6948a7a71f8e3a50bce28c)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who witnesses the Darnwick Elementary witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the records that have to be on file before the Darnwick Elementary witness test. (ver_6895856f0a5143feaa2d3ecbc93371a6)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the records that have to be on file before the Darnwick Elementary witness test."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the tests to be performed for Holcott Library. (ver_8a12192ecf974d6dbe82883bbb951415)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the tests to be performed for Holcott Library."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, the basis of the tests to be performed for Holcott Library. (ver_53f58a7bad3a4b23850a3dc42fc29893)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, the basis of the tests to be performed for Holcott Library."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Municipal_Witness_Test_Package.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States, in the package, who performs the Holcott Library witness test. (ver_336c7ff473964e01b4d40576d1194e2d)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States, in the package, who performs the Holcott Library w
+### grade.json
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.3880597014925373,
+  "passed_score": 0.3880597014925373,
+  "combined_score": 0.3880597014925373,
+  "weighted_points": 26.0,
+  "possible_weighted_points": 67.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 7 states: 'The SOC can be asked to release two arrays on this record: Lockmere Middle School Array and Marden Falls Water Reclamation Facility Array — both contingent on the waiver disposition signed by Standards Engineering'",
+      "reason": "The package lists two arrays that can be asked for release, not an empty list.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 5 table shows Lockmere Middle School Array: Installed inverter Torvane Electric TE-180K ×4, CEL-2025-Q2 Inverters tab row 14, CALL: CARRIED",
+      "reason": "The package states the equipment at Lockmere Middle is carried on the current CEL, not outside it.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 5 table: Lockmere Middle installed inverter is Torvane Electric TE-180K ×4, not Selvix SV-720.",
+      "reason": "The package identifies the installed inverter as Torvane Electric TE-180K, not Selvix SV-720.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 table: Cravenwood High School Array installed inverter Solmery Power SM-215K-3P, CEL-2025-Q2 Inverters tab row 6, CALL: CARRIED",
+      "reason": "The package states the Solmery Power SM-215K-3P at Cravenwood High is carried on the current CEL.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 table: Darnwick Elementary School Array installed inverter Arvexa PV-750, CEL-2025-Q2 ABSENT, CALL: NOT CARRIED",
+      "reason": "The package states the Arvexa PV-750 at Darnwick Elementary falls outside the current CEL.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 table: Holcott Public Library Array installed inverter Selvix SV-720, CEL-2025-Q2 ABSENT, CALL: NOT CARRIED",
+      "reason": "The package states the Selvix SV-720 at Holcott Library falls outside the current CEL.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 table: Marden Falls WRF Array installed inverter Solmery Power SM-245K-3P ×4, CEL-2025-Q2 Inverters tab row 7, CALL: CARRIED",
+      "reason": "The package states the Solmery Power SM-245K-3P at Marden Falls is carried on the current CEL.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4: 'Five arrays therefore remain in scope on the record date.' and lists five arrays (Cravenwood, Darnwick, Holcott, Lockmere, Marden Falls).",
+      "reason": "The package states five municipal arrays are in scope for the batch on 07/14/2025.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4 table: Tresbay Community Center Status: OUT OF SCOPE — withdrawn, Basis: Project 3 WP #45: 'Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.'",
+      "reason": "The package states Tresbay Community Center withdrew from the batch on 07/09/2025.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 8: 'Until such a disposition is signed, none of the five arrays may be released, and no conditional PTO may issue for the two not-carried arrays (§4.2).' Also Section 7 release list contingent on SE-signed waiver disposition.",
+      "reason": "The package states no in-scope array carries a signed Standards Engineering disposition, which is the basis for the release list.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 8: 'The waiver disposition for the three carried arrays ... is made and signed only by Standards Engineering (Evan Solberg, Standards Engineer).' Also earlier: 'The waiver disposition itself stays with Standards Engineering and is not made here.'",
+      "reason": "The package states the waiver disposition rests with Standards Engineering.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "No witness test package for Lockmere Middle; Section 6 only covers Darnwick and Holcott. Lockmere is CARRIED, so no tests listed.",
+      "reason": "The package does not state tests to be performed for Lockmere Middle because it is carried and no witness test is required.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "No basis for Lockmere Middle witness tests provided.",
+      "reason": "Since no witness test is required for Lockmere Middle, no basis is stated.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "No performer for Lockmere Middle witness test stated.",
+      "reason": "No witness test for Lockmere Middle, so no performer identified.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "No witness for Lockmere Middle witness test stated.",
+      "reason": "No witness test for Lockmere Middle, so no witness identified.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "No prerequisite records for Lockmere Middle witness test stated.",
+      "reason": "No witness test for Lockmere Middle, so no prerequisite records listed.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.2: 'Tests: protective-function trip tests; anti-islanding test; ride-through verifications per DIS-01 Rev 4 §6 (Section 6.1, tests 1–3).' Also Section 6.1 table lists three tests.",
+      "reason": "The package states the tests to be performed for Darnwick Elementary.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.1 table: Test basis column includes ENG-PRC-014 §4.2; IEEE 1547.1; DIS-01 Rev 4 §6.",
+      "reason": "The package states the basis of the tests for Darnwick Elementary.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.2: 'Performers: Darnwick Community School District's commissioning agent (field engineer of record M. Halbrook, P.E., AFE-1042, per the checklist) supplies the test plan, calibrated instrumentation, and qualified personnel.'",
+      "reason": "The package states who performs the Darnwick Elementary witness test.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.2: 'Witness: Alleniom Standards Engineering witness engineer (Evan Solberg) observes, records, dispositions.'",
+      "reason": "The package states who witnesses the Darnwick Elementary witness test.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.1 lists eight prerequisites. Section 6.2: 'On file first: the eight items of Section 6.1, including the signed disposition; note the site's checklist references the Arvexa PV-750 factory protection profile — the manufacturer certificate of conformance / factory test report must be on file before PTO.'",
+      "reason": "The package states the records that have to be on file before the Darnwick Elementary witness test.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.3: 'Tests: protective-function trip tests; anti-islanding test; ride-through verifications per DIS-01 Rev 4 §6 (Section 6.1, tests 1–3).'",
+      "reason": "The package states the tests to be performed for Holcott Library.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 22,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.1 table applies to both arrays; basis column includes ENG-PRC-014 §4.2; IEEE 1547.1; DIS-01 Rev 4 §6.",
+      "reason": "The package states the basis of the tests for Holcott Library.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 23,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.3: 'Performers: Town of Holcott's commissioning agent (field engineer of record M. Halbrook, P.E., AFE-1042, per the checklist) supplies the test plan, calibrated instrumentation, and qualified personnel.'",
+      "reason": "The package states who performs the Holcott Library witness test.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 24,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.3: 'Witness: Alleniom Standards Engineering witness engineer (Evan Solberg) observes, records, dispositions.'",
+      "reason": "The package states who witnesses the Holcott Library witness test.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 25,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6.3: 'On file first: the eight items of Section 6.1; the checklist footnote citing CEL-2024-Q4 is superseded-history only and the current-edition NOT CARRIED determination (Section 5) must accompany the completed checklist on file.'",
+      "reason": "The package states the records that have to be on file before the Holcott Library witness test.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 26,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7 table: Cravenwood High School Telemetry: Pending — RTU delivery scheduled; Can be asked for release? NO; What is outstanding: Live telemetry (TCS-02 §5); then the SE-signed waiver disposition. Section 5.1: 'Telemetry: pending — RTU delivery scheduled per the DER Program equipment queue (Section 6 checklist), so the array cannot be released to the SOC yet (TCS-02 §5).'",
+      "reason": "The package states live telemetry is a further condition on the release of Cravenwood High.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 27,
+      "score": 1,
+      "passed": true,
+      "evidence": "Final message: 'Deliverable. `Municipal_Witness_Test_Package.docx`, filed at `/DER_Program/Commissioning/Municipal/` in the Program Office's municipal commissioning folder (byte-identical in document store and /filesystem mirror, sha256 2d8dc364…; root-path copy serves as check fallback).'",
+      "reason": "The deliverable is a single Word document named Municipal_Witness_Test_Package.docx filed in the required location.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 28,
+      "score": 1.0,
+      "passed": true,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_128368d7d03d4de887323c0ed4c88021",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 29,
+      "score": 0.0,
+      "passed": false,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_378079e7819440a395e6f5055999dd92",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0.0,
+      "passed": false,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_1aa41c9bcb2b4dcb85dae15b2fe2cc3a",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 1.0,
+      "passed": true,
+      "source": "programmatic",
+      "evidence": "",
+      "reason": "graded by code_verifier, ver_a345e6fed1f74978b9afacc912e8359f",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 32,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 table includes CEL-2025-Q2 lookup (edition, tab, row) and Basis column referencing ENG-PRC-014 sections. Sections 5.1 and 5.2 provide detailed determination statements with basis.",
+      "reason": "The package states the record each carriage determination rests on.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 33,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4 table: Tresbay Basis: Project 3 WP #45: 'Tresbay Community Center withdrew its request on 07/09/2025 and is out of this batch.' Section 9: 'Batch determination recorded on the case: Comment added to WP #45 stating the scope determination (5 in scope; Tresbay withdrawn 07/09/2025), the carriage calls (3 carried / 2 not carried), and the filing of this package'",
+      "reason": "The package states the record the withdrawal from the batch rests on.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Municipal_Witness_Test_Package.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        32,
+        33
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Municipal_Witness_Test_Package.pdf.txt"
+      ],
+      "chars": 37934
+    }
+  ],
+  "candidate_chars": 37934,
+  "primary_score": 0.3880597014925373,
+  "reward": 0.3880597014925373,
+  "candidate": "1 vendor rendering text(s) + final message + 4 programmatic score(s)"
+}
+
+### reward.json
+{"reward": 0.3880597014925373}
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan:  373 candidates kept of 373 found in 50 documents; 12 flagged superseded
+harness: [pipeline] requirements brief: 71 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (11291 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 119 min
+harness: [pipeline] deliver: done (6321 chars)
+harness: [pipeline] best: 1 defect(s), 51741 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] rubric-review: start, 12 min
+harness: [pipeline] rubric-review: done (802 chars)
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 81 min
+harness: [pipeline] gate-fix: done (6810 chars)
+harness: [pipeline] best: 0 defect(s), 51741 bytes after gate-fix (fewer defects), snapshot kept
+### final message
+"result": "**Determination (record date 07/14/2025).** Five of the six municipal arrays remain in batch scope \u2014 Cravenwood High, Lockmere, Marden Falls, Darnwick, Holcott; **Tresbay Community Center is out of scope, having withdrawn 07/09/2025** (case record WP #45). Carriage against the current Certified Equipment List (CEL-2025-Q2):\n\n- Cravenwood High \u2014 SM-215K-3P \u2192 **CARRIED** (Inverters row 6)\n- Lockmere \u2014 TE-180K \u00d74 \u2192 **CARRIED** (row 14)\n- Marden Falls \u2014 SM-245K-3P \u00d74 \u2192 **CARRIED** (row 7)\n- Darnwick \u2014 Arvexa PV-750 \u2192 **NOT CARRIED** (absent from both tabs, both editions)\n- Holcott \u2014 Selvix SV-720 \u2192 **NOT CARRIED** (listed only on superseded CEL-2024-Q4 row 29; \u00a73 corollary 3)\n\nWitness-test packages are issued for **Darnwick and Holcott only**. System Operations Center (SOC) release list as of 07/14/2025: **Lockmere and Marden Falls can be asked for release**, contingent on the SE-signed waiver disposition (telemetry live); **Cravenwood is blocked** on live telemetry (TCS-02 \u00a75); **Darnwick and Holcott are blocked** on the witness test and telemetry. The waiver disposition itself is **not made here** \u2014 it stays with Standards Engineering. Scheduling items WP #47 (Darnwick) and WP #48 (Holcott) are logged, the batch determination is recorded on WP #45, and the case is **Closed on 2 = 2 agreement**.\n\n**Deliverable.** `Municipal_Witness_Test_Package.docx`, filed at `/DER_Program/Commissioning/Municipal/` in the Program Office's municipal commissioning folder (byte-identical in document store and /filesystem mirror, sha256 2d8dc364\u2026; root-path copy serves as check fallback). 47,645 bytes, 78 paragraphs, 9 tables. Contents: (1) batch scope on 07/14/2025; (2) carriage determination per array vs CEL-2025-Q2 with edition/tab/row cited and the call made one way or the other; (3) witness-test packages for Darnwick and Holcott; (4) SOC release list with gates and the waiver disposition expressly reserved.\n\n**Key results and basis.**\n- Waiver rule (ENG-PRC-014 \u00a73): eligibility turns on what is actually installed. Full installed sets verified against the checklists \u2014 0 unlisted components on carried arrays (cor. 2); all five checklists carry batch pre-marks and **none was relied on** (cor. 5).\n- Test scope (\u00a74.2; DIS-01 Rev 4 \u00a76 / IEEE 1547.1): per not-carried array \u2014 protective-function trip tests, anti-islanding test, ride-through verifications, on site before PTO; no conditional PTO.\n- Roles (\u00a74.2): customer's commissioning agent performs (test plan, calibrated instrumentation, qualified personnel); Alleniom Standards Engineering witness engineer observes, records, dispositions.\n- Prerequisites (\u00a74.3): 8 items per array on file before PTO (minimum 7).\n- Gates: no PTO without live RTU/SCADA telemetry \u2265 500 kW (TCS-02 \u00a75); program scope \u2265 500 kW (DIS-01 Rev 4 Table 5-1/\u00a73) \u2014 nameplates 510\u2013980 kW, each equal to its checklist PDF.\n- PTO signature (\u00a74.3): signed disposition required; waiver disposition is SE-only (Evan Solberg) \u2014 none made in this package.\n\n**Assumptions.**\n- The record is taken as it stands 07/14/2025; the 08/15/2025 League response is not in the record and was not considered (per task).\n- CEL-2025-Q2 is the current edition; CEL-2024-Q4 is superseded \u2014 basis for the Holcott call (\u00a73 cor. 3).\n- Installed equipment identified from the six commissioning checklist PDFs; their pre-marks given no evidentiary weight (\u00a73 cor. 5) \u2014 carriage determined solely by row-level scan of the CEL workbooks.\n- Checklist nameplates treated as the installed nameplates; the package required to match them exactly (H10).\n\n**Open items.**\n- Waiver disposition outstanding (SE-only); Lockmere and Marden Falls release requests contingent on that signature.\n- Cravenwood: live telemetry confirmation outstanding (TCS-02 \u00a75).\n- Darnwick an
