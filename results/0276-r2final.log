@@ -1,0 +1,106 @@
+Tue Dec  8 19:55:50 UTC 2026
+/dev/root       495G  343G  153G  70% /
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0040-r3-thin.sh
+done
+leftover-logs
+nothing to commit, working tree clean
+2026-12-08T19:26:38Z cleanup: disk 66% used, 172G free, mem 29 G available, containers 0, networks 3
+2026-12-08T19:26:38Z queue: start 0040-r3-thin
+DEV-ENTRY-READY at /home/ple/ple-dev-r3 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-08T19:26:39Z r3 start code 0ed29ec thin
+== r2a
+data-hall-mep-routing a1 15:38 18:35 reward=0.0 
+foundation-strategy a1 15:38 18:28 reward=0.294 
+heat-rejection-life-cycle-cost a1 15:38 18:34 reward=0.186 
+les-mesh-resolution a1 15:38 16:50 reward=0.11 
+lv-cable-sizing a1 15:38 18:20 reward=0.301 
+mv-conveyance-study a1 15:38 18:15 reward=0.153 
+== r2b
+data-center-site-model a1 15:52 18:52 reward=0.0 
+data-hall-device-takeoff a1 15:52 18:20 reward=0.139 
+division-26-specifications a1 15:52 18:14 reward=0.168 
+pre-application-capacity-respons a1 15:52 16:06 reward=None HealthcheckError
+seismic-diaphragm-shear a1 15:52 18:36 reward=0.0 
+wind-diaphragm-shear a1 15:52 18:22 reward=0.176 
+pre-application-capacity-respons a2 18:52 19:23 reward=0.923 
+== r3a
+data-hall-mep-routing a1 running
+foundation-strategy a1 running
+frame-extension-method a1 running
+heat-rejection-life-cycle-cost a1 running
+lv-cable-sizing a1 running
+mv-conveyance-study a1 running
+== r3b
+cooling-water-flush-plan a1 running
+data-center-site-model a1 running
+division-26-specifications a1 running
+emergency-spillway-check a1 running
+fire-test-validation-memo a1 running
+seismic-diaphragm-shear a1 running
+== s29a
+fire-test-validation-memo a1-regrade1 17:49 17:53 reward=0.615 
+shoring-design-verification a1-regrade1 17:49 17:52 reward=0.336 
+backfeed-energization-reply a1 10:38 10:58 reward=None HealthcheckError
+cooling-water-flush-plan a1 10:38 10:58 reward=None InfraError
+data-center-site-model a1 10:38 13:50 reward=0.0 
+data-hall-device-takeoff a1 10:38 13:42 reward=0.122 
+data-hall-mep-routing-offset a1 10:38 13:49 reward=0.0 
+data-hall-mep-routing a1 10:38 10:58 reward=None InfraError
+division-26-specifications a1 10:38 13:47 reward=0.112 
+emergency-spillway-check a1 10:38 11:38 reward=None EnvironmentStartTimeoutError
+engineers-estimate-check a1 10:38 11:38 reward=None EnvironmentStartTimeoutError
+eor-review-corrections a1 10:38 13:54 reward=0.2 
+fill-compaction-acceptance a1 10:58 11:58 reward=None EnvironmentStartTimeoutError
+fire-solve-convergence a1 10:58 12:54 reward=0.279 
+fire-test-validation-memo a1 10:58 12:43 reward=None RewardFileNotFoundError
+footing-settlement-verification a1 11:38 12:39 reward=None EnvironmentStartTimeoutError
+foundation-strategy a1 11:38 14:50 reward=0.225 
+frame-extension-method a1 11:58 13:37 reward=0.323 
+heat-rejection-life-cycle-cost a1 12:39 15:52 reward=0.193 
+landscape-sheet-revision a1 12:43 13:30 reward=0.571 
+les-mesh-resolution a1 12:54 14:17 reward=0.341 
+lv-cable-sizing a1 13:30 16:34 reward=0.25 
+mv-conveyance-study a1 13:37 16:26 reward=0.017 
+permission-to-operate-memo a1 13:42 13:55 reward=None HealthcheckError
+pre-application-capacity-respons a1 13:47 16:35 reward=1.0 
+roof-deck-design a1 13:49 16:49 reward=0.0 
+seismic-diaphragm-shear a1 13:50 16:48 reward=0.0 
+shoring-design-verification a1 13:55 16:40 reward=None RewardFileNotFoundError
+solar-supplemental-review a1 13:55 14:55 reward=None EnvironmentStartTimeoutError
+solar-witness-test-package a1 14:17 15:17 reward=None EnvironmentStartTimeoutError
+wind-diaphragm-shear a1 14:50 17:48 reward=0.0 
+backfeed-energization-reply a2 17:54 18:24 reward=None HealthcheckError
+cooling-water-flush-plan a2 17:54 21:08 reward=0.203 
+data-hall-mep-routing a2 17:54 21:00 reward=0.0 
+emergency-spillway-check a2 17:54 20:18 reward=0.568 
+engineers-estimate-check a2 17:54 18:54 reward=None EnvironmentStartTimeoutError
+fill-compaction-acceptance a2 17:54 18:24 reward=None HealthcheckError
+footing-settlement-verification a2 17:54 18:54 reward=None EnvironmentStartTimeoutError
+permission-to-operate-memo a2 17:54 18:24 reward=None HealthcheckError
+solar-supplemental-review a2 17:54 18:24 reward=None HealthcheckError
+solar-witness-test-package a2 17:54 18:24 reward=None HealthcheckError
+backfeed-energization-reply a3 21:08 21:28 reward=None HealthcheckError
+engineers-estimate-check a3 21:08 21:42 reward=None HealthcheckError
+fill-compaction-acceptance a3 21:08 22:09 reward=None EnvironmentStartTimeoutError
+footing-settlement-verification a3 21:08 22:53 reward=0.306 
+permission-to-operate-memo a3 21:08 21:28 reward=None HealthcheckError
+solar-supplemental-review a3 21:08 22:09 reward=None EnvironmentStartTimeoutError
+solar-witness-test-package a3 21:08 22:09 reward=None EnvironmentStartTimeoutError
+== sub10a
+cooling-water-flush-plan a1 22:56 01:57 reward=0.0 
+data-center-site-model a1 22:57 01:14 reward=0.0 
+data-hall-mep-routing a1 22:56 02:02 reward=0.0 
+division-26-specifications a1 22:57 01:58 reward=0.135 
+heat-rejection-life-cycle-cost a1 22:56 02:04 reward=0.25 
+landscape-sheet-revision a1 22:57 23:46 reward=0.494 
+lv-cable-sizing a1 22:56 01:48 reward=0.247 
+mv-conveyance-study a1 22:56 02:05 reward=0.161 
+pre-application-capacity-respons a1 22:57 23:11 reward=None HealthcheckError
+seismic-diaphragm-shear a1 22:57 02:00 reward=0.0 
+pre-application-capacity-respons a2 02:05 05:06 reward=1.0 
