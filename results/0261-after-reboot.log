@@ -1,0 +1,42 @@
+ 10:58:32 up  1:47,  0 user,  load average: 4.46, 4.07, 3.46
+reboot   system boot  7.0.0-1020-azure Tue Dec  8 09:11   still running
+shutdown system down  7.0.0-1020-azure Tue Dec  8 06:42 - 09:11  (02:29)
+reboot   system boot  7.0.0-1020-azure Sun Dec  6 18:27 - 06:42 (1+12:14)
+shutdown system down  7.0.0-1020-azure Sun Dec  6 18:25 - 18:27  (00:01)
+active
+active
+active
+git@github.com: Permission denied (publickey).
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+2026-12-08T10:05:23Z cleanup: disk 63% used, 187G free, mem 30 G available, containers 0, networks 3
+2026-12-08T10:05:23Z queue: start 0027-heavy4
+2026-12-08T10:05:23Z heavy4 start (2 at a time) code 0df42cc reqs
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0027-heavy4.sh
+0030-r2-thin.sh
+done
+leftover-logs
+0
+Mem:              31           2           3           0          25          28
+/dev/root       495G  357G  139G  73% /
+Dec 08 06:42:04 ple-vm systemd[1]: Stopped systemd-remount-fs.service - Remount Root and Kernel File Systems.
+Dec 08 06:42:04 ple-vm systemd[1]: systemd-fsck-root.service: Deactivated successfully.
+Dec 08 06:42:04 ple-vm systemd[1]: Stopped systemd-fsck-root.service - File System Check on Root Device.
+Dec 08 06:42:04 ple-vm systemd[1]: lvm2-monitor.service: Deactivated successfully.
+Dec 08 06:42:04 ple-vm systemd[1]: Stopped lvm2-monitor.service - Monitoring of LVM2 mirrors, snapshots etc. using dmeventd or progress polling.
+Dec 08 06:42:04 ple-vm systemd[1]: Reached target shutdown.target - System Shutdown.
+Dec 08 06:42:04 ple-vm systemd[1]: Reached target final.target - Late Shutdown Services.
+Dec 08 06:42:04 ple-vm systemd[1]: systemd-poweroff.service: Deactivated successfully.
+Dec 08 06:42:04 ple-vm systemd[1]: Finished systemd-poweroff.service - System Power Off.
+Dec 08 06:42:04 ple-vm systemd[1]: Reached target poweroff.target - System Power Off.
+Dec 08 06:42:04 ple-vm systemd[1]: Shutting down.
+Dec 08 06:42:04 ple-vm systemd-shutdown[1]: Syncing filesystems and block devices.
+Dec 08 06:42:05 ple-vm systemd-shutdown[1]: Sending SIGTERM to remaining processes...
+Dec 08 06:42:05 ple-vm systemd-journald[1815904]: Received SIGTERM from PID 1 (systemd-shutdow).
+Dec 08 06:42:05 ple-vm systemd-journald[1815904]: Journal stopped
