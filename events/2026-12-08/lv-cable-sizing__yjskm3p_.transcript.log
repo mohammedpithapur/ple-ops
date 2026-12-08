@@ -69,3 +69,6 @@
 00:39:50 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '71,100p' select.py"}
 00:41:16 [deliver] CALLS bash: {"command": "cd /tmp/ple_work && pkill -f select.py; python3 - <<'EOF'\ns=open('select.py').read()\ns=s.replace(\"    vd_budget = 3.0 - b1['vse'] - TOL\\n\",\n            \"    vd_budget = 3.0 - b1['vse'] - TOL\\n    if f05_budget is not None: vd_budget = min(vd_budget, f05_budget)\\n\")\nopen('select.py','w').write(s)\nprint('patched')\nEOF\nnohup python3 select.py > /tmp/ple_work/select.log 2>&1
 00:43:08 [deliver] CALLS bash: {"command": "ps aux | grep -E \"select.py\" | grep -v grep | awk '{print $2}' | while read p; do kill $p 2>/dev/null; done; sleep 1; ps aux | grep select.py | grep -v grep | wc -l; cd /tmp/ple_work && nohup python3 select.py > /tmp/ple_work/select.log 2>&1 & echo restarted"}
+00:45:24 [deliver] CALLS bash: {"command": "for p in /proc/[0-9]*/cmdline; do c=$(tr '\\0' ' ' < $p 2>/dev/null); case \"$c\" in *select.py*) echo \"${p} : $c\";; esac; done"}
+00:47:13 [deliver] CALLS bash: {"command": "kill 2581 2>/dev/null; echo killed-old; tail -3 /tmp/ple_work/select.log"}
+00:49:09 [deliver] CALLS bash: {"command": "sleep 20; tail -8 /tmp/ple_work/select.log; echo ---; ls -la /tmp/ple_work/package.json 2>/dev/null"}
