@@ -6,3 +6,8 @@
 09:22:24 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 09:22:28 regflood scan: started in the background
 09:27:31 regflood scan: not finished (RUNNING)
+09:32:33 requirements brief: 0 lines
+09:32:33 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
+09:32:34 work: skipped, no time
+09:32:37 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+09:32:38 work+1: start, 4 min

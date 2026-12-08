@@ -6,3 +6,8 @@
 09:22:18 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 09:22:23 regflood scan: started in the background
 09:27:25 regflood scan: not finished (RUNNING)
+09:32:01 requirements brief: 69 lines
+09:32:02 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 69 lines
+09:32:03 work: skipped, no time
+09:32:08 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+09:32:09 work+1: start, 4 min
