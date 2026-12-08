@@ -61,3 +61,9 @@
 16:21:06 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"WaterUse\\|Evaporation\\|Drift\\|Blowdown\\|Makeup\" vendor_data/EnergyPlus_src_CondenserLoopTowers.cc | head -40"}
 16:21:48 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n '5960,6130p' vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
 16:22:44 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport docx\nd = docx.Document('site/WT-01_Water_Treatment_Program_Memo.docx')\nfor p in d.paragraphs:\n    t=p.text.strip()\n    if t: print(t)\nfor i,t in enumerate(d.tables):\n    print(f'=== TABLE {i} ===')\n    for r in t.rows: print(' | '.join(c.text.strip() for c in r.cells))\nEOF\necho \"===
+16:23:15 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && pdftotext -layout water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf /tmp/wt2026.txt && grep -n -i \"puckorius\\|practical scaling\\|equilibrium pH\\|pHs\\|silica\" /tmp/wt2026.txt | head -40"}
+16:23:34 [work] CALLS bash: {"command": "grep -n -i \"cooling tower\\|recirculat\\|cycles of concentration\" /tmp/wt2026.txt | sed -n '1,60p'"}
+16:23:54 [work] CALLS bash: {"command": "sed -n '/^5-2  *COOLING TOWER WATER CALCULATIONS/,+40p' /tmp/wt2026.txt | head -10; grep -n \"5-2.1\\|5-2.2\\|5-2.3\\|5-2.4\\|5-2.5\\|5-2.6\" /tmp/wt2026.txt | sed -n '1,40p'"}
+16:24:11 [work] CALLS bash: {"command": "sed -n '5265,5480p' /tmp/wt2026.txt"}
+16:24:37 [work] CALLS bash: {"command": "grep -n \"APPENDIX A\\|A-2.1\\|A-1\\.\\|pHs\\|9.3 +\\|9.3 +\\|TDS\" /tmp/wt2026.txt | sed -n '1,40p'; echo ===; grep -n \"Table 5-\" /tmp/wt2026.txt | head -20"}
+16:27:48 [work] CALLS bash: {"command": "sed -n '5690,5890p' /tmp/wt2026.txt"}
