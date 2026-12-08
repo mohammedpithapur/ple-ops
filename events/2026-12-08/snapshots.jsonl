@@ -127,3 +127,4 @@
 {"t": "2026-12-08T13:13Z", "tasks": {"solar-witness-test-package__ssjhum8_": {"turns": 142, "kinds": {"write": 57, "read": 50, "other": 48, "run": 10}, "first_write_turn": 1, "read_streak": 4, "flags": [], "phase": "12:52:38 gate-fix: start, 81 min"}}}
 {"t": "2026-12-08T13:18Z", "tasks": {"solar-witness-test-package__ssjhum8_": {"turns": 150, "kinds": {"write": 60, "read": 53, "other": 49, "run": 12}, "first_write_turn": 1, "read_streak": 0, "flags": [], "phase": "13:17:18 best: 0 defect(s), 51741 bytes after gate-fix (fewer defects), snapshot kept"}}}
 {"t": "2026-12-08T13:23Z", "tasks": {"solar-witness-test-package__ssjhum8_": {"turns": 150, "kinds": {"write": 60, "read": 53, "other": 49, "run": 12}, "first_write_turn": 1, "read_streak": 0, "flags": [], "phase": "13:17:18 best: 0 defect(s), 51741 bytes after gate-fix (fewer defects), snapshot kept"}}}
+{"t": "2026-12-08T13:28Z", "tasks": {}}
