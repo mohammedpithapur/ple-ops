@@ -202,3 +202,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 8 18:16Z r2 midpoint: briefs non-empty (66-77 lines), milestone logged; 3 graded (les-mesh 0.110, mv 0.153, div26 0.168); pre-application healthcheck fail. Main 0ed29ec: flood start retry (#14). r3 queued with PLE_FLOODNOTE=1.
 - Dec 9 01:30 IST: r2 final mean 0.204 vs s29a 0.188 on same 12 (paired 6W/3L/3 zero-ties). r3 started 19:26Z on 0ed29ec with FLOODNOTE.
 - Dec 9 03:05 IST: r3 midpoint (floodnote works; 3 early finishers in r2+r3 all below strong baseline). Main: PLE_EARLYGAP. Queued 0050-r4 (FLOODNOTE+EARLYGAP).
+- Dec 9 05:05 IST: r3 final 0.245 (s29a same 12: 0.209); seismic first score 0.143; lv 0.807. Forensics -> EARLYGATE + GATEMORE (main). r4 running since 22:47Z; r5 queued.
