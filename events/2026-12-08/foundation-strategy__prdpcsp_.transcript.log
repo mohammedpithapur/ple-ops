@@ -71,3 +71,16 @@
 19:48:41 [work] CALLS bash: {"command": "grep -n -i \"factor of safety\" /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -30"}
 19:48:53 [work] CALLS bash: {"command": "sed -n '660,780p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
 19:48:58 [work] CALLS bash: {"command": "sed -n '780,900p' /tmp/txt/criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+19:49:16 [work] CALLS bash: {"command": "cat /tmp/txt/geotech_AV-CR-2604_Geotechnical_Data_Report_Rev2.txt; echo =====AHJ; cat /tmp/txt/owner_Loudoun_County_AHJ_amendment_letter_LC-BD-26-0774.txt; echo =====GRADING; cat /tmp/txt/civil_AV-CR-2604_grading_and_groundwater_record.txt"}
+19:49:26 [work] CALLS bash: {"command": "cat /tmp/txt/xl_AV-CR-2604_RFI_log.txt; echo =====BID; cat /tmp/txt/xl_AV-CR-2604_bid_schedule_Rev1.txt; echo =====LAB; cat /tmp/txt/xl_AV-CR-2604_laboratory_test_summary.txt"}
+19:49:40 [work] CALLS bash: {"command": "grep -n -i \"sulfate\" /tmp/txt/criteria_UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -30"}
+19:49:44 [work] CALLS bash: {"command": "sed -n '2990,3080p' /tmp/txt/criteria_UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+19:49:52 [work] CALLS bash: {"command": "sed -n '2900,3000p' /tmp/txt/criteria_UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+19:49:58 [work] CALLS bash: {"command": "sed -n '2820,2905p' /tmp/txt/criteria_UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+19:50:08 [work] CALLS bash: {"command": "grep -n -i \"water.*exposure\\|exposure class W\\|W1\\|W2\" /tmp/txt/criteria_UFGS_03_30_00_Cast-in-Place_Concrete.txt | sed -n '1,25p'"}
+19:50:22 [work] CALLS bash: {"command": "sed -n '3105,3135p' /tmp/txt/criteria_UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+19:51:05 [work] CALLS bash: {"command": "grep -n -i \"water-soluble sulfate\\|sulfate in soil\\|Table 2-2\" /tmp/txt/references_EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head -20"}
+19:51:39 [work] CALLS bash: {"command": "sed -n '770,920p' /tmp/txt/references_EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt"}
+19:52:14 [work] CALLS bash: {"command": "cat /tmp/txt/cost_Kettleridge_Ground_Systems_budget_proposal.txt; echo =====BIM; cat /tmp/txt/xl_AV-CR-2604_foundation_schedule_TEMPLATE.txt; echo =====REGTMPL; cat /tmp/txt/xl_constraint_register_template.txt; echo =====REV1; cat /tmp/txt/owner_AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt; echo =====ADD1; cat /tmp/txt/geotech_AV-CR-2604_Geotechnical_Addendum_1_SUPERSEDED
+19:52:41 [work] CALLS bash: {"command": "cat \"/filesystem/dc_structural__foundation_strategy__blind/project/owner/AV-CR-2604_BIM_parameter_standard.md\""}
+19:53:05 [work] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_base_reactions.csv"}
