@@ -14,3 +14,7 @@
 18:22:05 work-gate+1: done (2074 chars)
 18:22:08 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: 7 of 72 rows break the one-requirement-per-row rule or lack a source (10%; graders score register precision): row 2: lists several values (one requirement per row); row 24: lists several values (one requirement per row); row 30: lists several values (one requir
 18:22:08 work-gate+2: same conversation, 14 min
+18:28:03 work-gate+2: done (1366 chars)
+18:28:05 thin gate 3: 0 defect(s): []
+18:28:05 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+18:28:06 regflood (final): REGFLOOD added 794 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (84 already; 715 from cited documents, 79 of 411 from uncited ones)
