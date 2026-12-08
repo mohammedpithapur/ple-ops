@@ -4,3 +4,7 @@
 23:06:03 tools: drawkit installed
 23:06:04 skeleton: ['/filesystem/dc_structural__eor_revision__blind/output/continuation_sheet.md (title)', '/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx (template)', '/filesystem/dc_structural__eor_revision__blind/output/design_basis.md (title)']
 23:06:06 packed 3 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
+23:10:09 requirements brief: 66 lines
+23:10:12 regflood scan: started in the background
+23:10:12 thin: deliverables ['/filesystem/dc_structural__eor_revision__blind/output/submission.zip']; requirements brief 66 lines
+23:10:13 work: start, 144 min

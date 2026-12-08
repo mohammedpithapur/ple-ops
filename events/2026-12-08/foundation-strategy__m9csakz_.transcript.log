@@ -38,3 +38,13 @@
 23:06:29 [work] CALLS write_file: {"path": "/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json", "content": "{\"project\": {\"campus_total_cost_usd\": 0.0, \"frost_depth_in\": 42, \"afi_100yr_F_days\": 556},\n \"pads\": {}}\n"}
 23:06:34 [work] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_column_grid.dxf | sed -n '1,150p'"}
 23:06:42 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport ezdxf\ndoc = ezdxf.readfile('/filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_column_grid.dxf')\nfor e in doc.modelspace():\n    t = e.dxftype()\n    if t == 'TEXT':\n        print('TEXT', e.dxf.text, round(e.dxf.insert.x,2), round(e.dxf.insert.y,2))\n    elif t == 'MTEXT':\n        print('MTEXT', e.dxf.t
+23:07:02 [work] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_base_reactions.csv"}
+23:07:12 [work] CALLS bash: {"command": "cat /tmp/kgs.txt"} || CALLS bash: {"command": "grep -n -i \"settlement\" /tmp/ufc22001.txt | sed -n '1,40p'"}
+23:07:17 [work] CALLS bash: {"command": "grep -n -i \"rammed aggregate\\|Equation 5-14\\|stress concentration\" /tmp/gec13.txt | head -40"}
+23:07:21 [work] CALLS bash: {"command": "sed -n '/4.2 Rammed Aggregate Piers/,/4.3/p' /tmp/gec13.txt | sed -n '1,150p'"}
+23:08:26 [work] CALLS bash: {"command": "cd /tmp && for f in EM_1110-1-1905_Bearing_Capacity_of_Soils EM_1110-2-2104_Concrete_for_Structures EM_1110-2-2502_Retaining_Walls FHWA_GEC6 Bridge_Scour FHWA_NHI-06-089; do :; done; ls /filesystem/dc_structural__foundation_strategy__blind/project/references/; pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/references/EM_1110-1-1905_Bearing_Capacity_of_ || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nprint(read_text('/filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_load_combination_memo.docx'))\nEOF"}
+23:09:05 [work] CALLS bash: {"command": "sed -n '681,700p' /tmp/ufc22001.txt; echo ====; grep -n \"Nc\\|Nq\\|N\u03b3\\|shape factor\\|depth factor\" /tmp/em1905.txt | head -40"}
+23:10:04 [work] CALLS bash: {"command": "sed -n '2880,3000p' /tmp/em1905.txt"}
+23:10:11 [work] CALLS bash: {"command": "sed -n '2110,2260p' /tmp/em1905.txt"}
+23:11:32 [work] CALLS bash: {"command": "sed -n '1955,2110p' /tmp/em1905.txt"}
+23:12:01 [work] CALLS bash: {"command": "sed -n '/TABLE 4-6/,/e. Vesic/p' /tmp/em1905.txt | head -10; sed -n '2380,2620p' /tmp/em1905.txt"}

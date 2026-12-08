@@ -4,3 +4,9 @@
 23:05:37 tools: drawkit installed
 23:05:41 skeleton: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/design_record.json (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphr
 23:05:43 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+23:07:32 requirements brief: 64 lines
+23:07:35 regflood scan: started in the background
+23:07:36 thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 64 lines
+23:07:36 work: start, 146 min
+23:09:45 regflood scan:  1245 candidates kept of 1245 found in 36 documents; 6 flagged superseded
+23:09:47 floodnote: 43 new lines sent
