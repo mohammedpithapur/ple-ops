@@ -11,3 +11,6 @@
 18:06:28 work: done (2058 chars)
 18:06:32 thin gate 1: 4 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechani
 18:06:32 work-gate+1: same conversation, 30 min
+18:22:05 work-gate+1: done (2074 chars)
+18:22:08 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: 7 of 72 rows break the one-requirement-per-row rule or lack a source (10%; graders score register precision): row 2: lists several values (one requirement per row); row 24: lists several values (one requirement per row); row 30: lists several values (one requir
+18:22:08 work-gate+2: same conversation, 14 min

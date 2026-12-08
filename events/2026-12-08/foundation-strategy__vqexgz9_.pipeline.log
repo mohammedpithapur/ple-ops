@@ -12,3 +12,8 @@
 17:54:40 work: done (3407 chars)
 17:54:46 thin gate 1: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 13 of 45 rows break the one-requirement-per-row rule or lack a source (29%; graders score register precision): row 2: cites several clauses (one requirement per row); row 6: cites several clauses (one requirement per row); row 7: cites several clauses (one requirement
 17:54:47 work-gate+1: same conversation, 42 min
+18:24:02 work-gate+1: done (3009 chars)
+18:24:06 thin gate 2: 0 defect(s): []
+18:24:06 regflood scan:  3000 candidates kept of 5716 found in 46 documents; 7 flagged superseded; time budget spent, 2 documents not scanned
+18:24:08 regflood (final): REGFLOOD added 1700 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (49 already; 1541 from cited documents, 159 of 479 from uncited ones)
+18:24:08 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
