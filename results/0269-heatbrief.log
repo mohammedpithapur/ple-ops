@@ -1,0 +1,34 @@
+Tue Dec  8 14:01:18 UTC 2026
+2026-12-08T10:05:23Z cleanup: disk 63% used, 187G free, mem 30 G available, containers 0, networks 3
+2026-12-08T10:05:23Z queue: start 0027-heavy4
+2026-12-08T10:05:23Z heavy4 start (2 at a time) code 0df42cc reqs
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0027-heavy4.sh
+0030-r2-thin.sh
+done
+leftover-logs
+/home/ple/ple-dev-lad-step5/artifacts/heat-rejection-life-cycle-cost
+/home/ple/ple-dev-lad-step5/artifacts/heat-rejection-life-cycle-cost/files/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind
+/home/ple/ple-dev-full2/artifacts/heat-rejection-life-cycle-cost
+/home/ple/ple-dev-full2/artifacts/heat-rejection-life-cycle-cost/files/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind
+/home/ple/flood-entry/artifacts/heat-rejection-life-cycle-cost
+SRC=/home/ple/ple-dev-lad-step5/artifacts/heat-rejection-life-cycle-cost/files/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind
+      1 zip
+0.03 s
+REQSCAN 0 candidates kept of 0 found in 0 documents; 0 flagged superseded
+total 28
+drwxr-xr-x  2 ple  ple   4096 Dec  8 14:01 .
+drwxrwxrwt 23 root root 12288 Dec  8 14:01 ..
+-rw-r--r--  1 ple  ple      2 Dec  8 14:01 candidates.json
+-rw-r--r--  1 ple  ple      2 Dec  8 14:01 doc_index.json
+-rw-r--r--  1 ple  ple      2 Dec  8 14:01 superseded.json
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+  File "/home/ple/ple-entry-check/harness.py", line 40, in <module>
+    import serve
+  File "/home/ple/ple-entry-check/serve.py", line 42, in <module>
+    import openai
+ModuleNotFoundError: No module named 'openai'
