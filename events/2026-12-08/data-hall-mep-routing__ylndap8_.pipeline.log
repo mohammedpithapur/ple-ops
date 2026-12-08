@@ -18,3 +18,4 @@
 21:32:51 work-gate+2: done (2321 chars)
 21:33:17 thin gate 3: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an IFC whose elements clash: model.ifc: 2 hard clashes (solids overlapping by more than 2 mm). IfcCableSegment x IfcCableSegment: 1 (e.g. Busway Aisle Run 1 x Busway Entry at [20300, 5700, 3075] mm); IfcCableCarrierSegment x IfcCableCarrierSegment: 1 (e.
 21:33:17 work-gate+3: same conversation, 52 min
+21:37:05 work-gate+3: done (2159 chars)
