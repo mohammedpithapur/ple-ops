@@ -13,3 +13,5 @@
 01:24:07 best: 2 defect(s), 381568 bytes after deliver (fewer defects), snapshot kept
 01:24:16 gate: ["[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 273 IFC schema violation(s), first: With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6097=IfcPipeSegment('1G000000000000000000DZ',#5,'CHW pipe Drop to CRAH-P3',$,'Drop to CRAH-P3',#6091,#6099,$,.RIGIDSEGMENT.)\nNot valid\n (Items)", "[FORMA
 01:24:16 gate-fix: start, 33 min
+01:54:41 gate-fix: done (274 chars)
+01:54:56 rollback: gate-fix left 6 defect(s), best was 2; restored

@@ -15,3 +15,7 @@
 01:15:58 best: 2 defect(s), 110576 bytes after deliver (fewer defects), snapshot kept
 01:16:04 gate: ["[FORMAT] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip: '26 05 73.docx' is inside a folder of the zip (specs/26 05 73.docx); graders may read only the zip root: put it at the root", "[FORMAT] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip: '26 20 00.docx' is inside a folder of the zip (specs/26 20 00.docx)
 01:16:04 gate-fix: start, 40 min
+01:53:51 gate-fix: done (5614 chars)
+01:53:57 best: 11 defect(s), 204308 bytes after gate-fix (more content), snapshot kept
+01:53:57 regflood scan:  3000 candidates kept of 8446 found in 61 documents; 8 flagged superseded
+01:53:59 regflood (final): REGFLOOD added 252 rows to /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx (81 already; 222 from cited documents, 30 of 1967 from uncited ones)

@@ -22,3 +22,6 @@
 01:34:23 best: 12 defect(s), 6827 bytes after deliver (fewer defects), snapshot kept
 01:34:26 gate: ['[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!chemistry_plan.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!acce
 01:34:26 gate-fix: start, 21 min
+01:53:43 gate-fix: done (5000 chars)
+01:53:47 regflood (final): REGFLOOD added 982 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv (39 already; 890 from cited documents, 92 of 1431 from uncited ones)
+01:53:48 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
