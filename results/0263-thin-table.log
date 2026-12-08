@@ -1,0 +1,29 @@
+tasks 10 graded 10 mean_graded 0.064 nonzero 6
+cooling-water-flush-plan               a1 0.075
+data-center-site-model                 a1 0.0
+data-hall-mep-routing                  a1 0.0
+division-26-specifications             a1 0.0
+frame-extension-method                 a1 0.0
+heat-rejection-life-cycle-cost         a1 0.064
+landscape-sheet-revision               a1 0.195
+lv-cable-sizing                        a1 0.166
+mv-conveyance-study                    a1 0.018
+seismic-diaphragm-shear                a1 0.124
+== cooling-water-flush-plan | thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__b | requirements brief 69 lines | thin gate 1: 13 defect thin gate 1: 13 defect thin gate 2: 4 defect thin gate 2: 4 defect thin gate 3: 4 defect thin gate 3: 4 defect  | wd=0 ms=1
+== data-center-site-model | thin: deliverables ['/app/files/frontier__DCBim__p6_002/submission/model.ifc'];  | requirements brief 0 lines | thin gate 1: 2 defect thin gate 1: 2 defect thin gate 2: 2 defect thin gate 2: 2 defect  | wd=0 ms=0
+== data-hall-mep-routing | thin: deliverables ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/ | requirements brief 0 lines | thin gate 1: 5 defect thin gate 1: 5 defect thin gate 2: 3 defect thin gate 2: 3 defect thin gate 3: 3 defect thin gate 3: 3 defect  | wd=0 ms=0
+== division-26-specifications | thin: deliverables ['/filesystem/final_batch4__electrical_task8_electrical_specs | requirements brief 74 lines | thin gate 1: 1 defect thin gate 1: 1 defect thin gate 2: 1 defect thin gate 2: 1 defect thin gate 3: 1 defect thin gate 3: 1 defect  | wd=0 ms=0
+== frame-extension-method | thin: deliverables ['/filesystem/field_eng__constructability_4d__blind/output/su | requirements brief 64 lines | thin gate 1: 12 defect thin gate 1: 12 defect thin gate 2: 12 defect thin gate 2: 12 defect thin gate 3: 12 defect thin gate 3: 12 defect  | wd=0 ms=0
+== heat-rejection-life-cycle-cost | thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__bli | requirements brief 0 lines | thin gate 1: 6 defect thin gate 1: 6 defect thin gate 2: 4 defect thin gate 2: 4 defect thin gate 3: 1 defect thin gate 3: 1 defect  | wd=0 ms=0
+== landscape-sheet-revision | thin: deliverables []; requirements brief 86 lines | requirements brief 86 lines | thin gate 1: 0 defect thin gate 1: 0 defect  | wd=0 ms=0
+== lv-cable-sizing | thin: deliverables ['/filesystem/electrical__lv_cable_sizing__blind/output/submi | requirements brief 65 lines | thin gate 1: 9 defect thin gate 1: 9 defect thin gate 2: 2 defect thin gate 2: 2 defect thin gate 3: 0 defect thin gate 3: 0 defect  | wd=1 ms=0
+== mv-conveyance-study | thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_stud | requirements brief 66 lines | thin gate 1: 13 defect thin gate 1: 13 defect thin gate 2: 5 defect thin gate 2: 5 defect thin gate 3: 5 defect thin gate 3: 5 defect  | wd=0 ms=0
+== seismic-diaphragm-shear | thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphrag | requirements brief 64 lines | thin gate 1: 7 defect thin gate 1: 7 defect thin gate 2: 2 defect thin gate 2: 2 defect thin gate 3: 2 defect thin gate 3: 2 defect  | wd=0 ms=0
+8:export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/ple_ops -o StrictHostKeyChecking=accept-new"
+11:  git push -q origin HEAD:main 2>>"$HOME/ple-ops-runner.err" \
+12:    || { git pull -q --rebase origin main 2>>"$HOME/ple-ops-runner.err" && git push -q origin HEAD:main 2>>"$HOME/ple-ops-runner.err"; }
+authorized_keys
+known_hosts
+known_hosts.old
+ple_ops
+ple_ops.pub
