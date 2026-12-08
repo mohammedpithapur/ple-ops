@@ -1,0 +1,27 @@
+/dev/root       495G  366G  130G  74% /
+ 06:30:46 up 1 day, 12:03,  0 user,  load average: 0.52, 1.13, 1.55
+0
+no server running on /tmp/tmux-1000/default
+2026-12-08T03:55:16Z heavy6 start (2 at a time) code 0df42cc reqs
+2026-12-08T05:06:14Z sub10-strongfix graded
+2026-12-08T05:06:14Z queue: done 0010-sub10-strongfix exit 0
+evidence pack sub10a pushed
+tasks 5 graded 2 mean_graded 0.144 nonzero 2
+backfeed-energization-reply            a1 None
+engineers-estimate-check               a1 0.13
+fill-compaction-acceptance             a1 0.157
+permission-to-operate-memo             a1 None
+solar-supplemental-review              a1 None
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.sh
+0030-r2-thin.sh
+done
+leftover-logs
+DEV-ENTRY-READY at /home/ple/ple-dev-h6 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-08T03:55:16Z heavy6 start (2 at a time) code 0df42cc reqs
+2026-12-08T05:06:14Z sub10-strongfix graded
+2026-12-08T05:06:14Z queue: done 0010-sub10-strongfix exit 0
+evidence pack sub10a pushed
+      2 requirements brief: 78 lines
+      2 requirements brief: 82 lines
