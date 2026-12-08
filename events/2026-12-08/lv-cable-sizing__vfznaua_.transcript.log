@@ -93,3 +93,13 @@
 20:28:59 [work] CALLS bash: {"command": "sed -n 1950,2086p /tmp/u501.txt | grep -n \"^[0-9]\\|-2\\.7\\|Permitted\\|Voltage Drop\" | head -20"}
 20:29:06 [work] CALLS bash: {"command": "grep -n -B4 \"Permitted Voltage Drop\" /tmp/u501.txt | head; echo ===TOC; grep -n \"Voltage Drop\" /tmp/u501.txt | head -3; sed -n 100,140p /tmp/u501.txt | grep -n \"3-2\\|Drop\""}
 20:29:08 [work] CALLS bash: {"command": "sed -n 300,345p /tmp/u501.txt"}
+20:33:06 [work] SAYS: Deliverable time. Writing the full writer script now: || CALLS write_file: {"path": "/tmp/work/writer.py", "content": "\"\"\"P-4210 LV wire schedule: write the five deliverables into output/.\"\"\"\nimport sys, os, json, math, csv\nsys.path.insert(0, \"/tmp/work\")\nfrom model import *\nfrom design import *\n\nOUT = \"/filesystem/electrical__lv_cable_sizing__blind/output\"\nos.makedirs(OUT, exist_ok=True)\n_D = json.load(open(\"/tmp/work/selection.json\"))\nSEL, KT = _D[
+20:33:08 [work] CALLS bash: {"command": "cd /tmp/work && python3 writer.py 2>&1 | tail -20"}
+20:33:15 [work] CALLS bash: {"command": "cd /tmp/work && python3 -c \"\nimport json; d=json.load(open('dbmap.json'))\nfor k in d: print(k)\""}
+20:33:31 [work] CALLS edit_file: {"path": "/tmp/work/writer.py", "old_text": "DUCTS = {cid: DBMAP[dbkey(cid)] for cid in DUCT_CIRCUITS}", "new_text": "DUCTS = {cid: DBMAP[str(dbkey(cid))] for cid in DUCT_CIRCUITS}"}
+20:33:34 [work] CALLS bash: {"command": "cd /tmp/work && python3 writer.py 2>&1 | tail -12"}
+20:34:26 [work] CALLS bash: {"command": "cd /tmp/work && python3 -c \"\nimport json; d=json.load(open('dbmap.json'))\nk=str(('SE','500 kcmil','CU')); print(d[k])\""}
+20:34:33 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport json\nd=json.load(open('dbmap.json'))\nfor k in d:\n    v=d[k]\n    if 'dTm' in v: print(k, list(v.keys()))\nk=d[str(('F05',3,'600 kcmil','AL'))]; print('F05:', k)\nEOF"}
+20:34:42 [work] CALLS edit_file: {"path": "/tmp/work/writer.py", "old_text": "DUCTS = {cid: DBMAP[str(dbkey(cid))] for cid in DUCT_CIRCUITS}\nMUT = max(max(v[\"dtm\"].values()) for v in DUCTS.values())          # K", "new_text": "def dbinfo(cid):\n    e = DBMAP[str(dbkey(cid))]\n    if cid == \"F-05\":\n        return {\"ducts\": e[\"ducts\"], \"a\": e[\"a\"], \"dtm\": e[\"dTm\"]}\n    sub = e[\"SE1\"] if cid == \"SE-1\" else e[\
+20:34:47 [work] CALLS bash: {"command": "cd /tmp/work && python3 writer.py 2>&1 | tail -12"}
+20:36:21 [work] CALLS bash: {"command": "cd /tmp/work && python3 -c \"\nfrom model import *\nprint(list(C['12'].keys())); print(C['12'])\""}
