@@ -21,3 +21,6 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - #10 IFC spatial-structure gate message carries a minimal ifcopenshell.api recipe (data-center-site-model: no IfcBuilding). Both branches.
 - Rolled into r2 (0030 clones main at start, ~22:00 IST) instead of waiting for r3. Measured against thinsmoke + s29a on the same tasks.
 - heavy4a attempt1: solar-supplemental-review 0.753, solar-witness-test-package 0.388 (first scores ever); backfeed + PTO healthcheck failures (app never started), retried 18:58 IST.
+- #13 (Dec 8 22:00 IST, main) PLE_FLOODNOTE: when the background full scan finishes, requirements it found that the first brief lacked (big PDFs skipped by the quick scan, docs past its budget) are appended once to the next tool result in the thin conversation. Off by default; on in r3 only. Hypothesis: more hard families registered on tasks with large PDFs; check "floodnote: N new lines" in r3 logs.
+- heavy4a final: backfeed 0.131, PTO 0.068 (attempt2 after healthcheck retries), solar-supplemental 0.753, solar-witness 0.388.
+- r2 started 15:36Z (21:06 IST) on 2428dc7; pre-application healthcheck failed at start (retry expected).
