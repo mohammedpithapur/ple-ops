@@ -1,0 +1,30 @@
+---
+  missing  emergency-spillway-check
+  missing  pre-application-capacity-response
+  missing  permission-to-operate-memo
+  missing  backfeed-energization-reply
+  ok       lv-cable-sizing  (1 file(s), 0.4 MiB)
+commit them with the harness, though data-center-site-model would count 0 on the server (see above): git -C /home/ple/ple-dev-thin add -A && git -C /home/ple/ple-dev-thin commit -m 'dev artifacts'
+artifacts
+attempt1
+export.json
+results.json
+tasks
+config.json
+cooling-water-flush-plan__DghWcun
+data-center-site-model__NuisUmc
+data-hall-mep-routing__42cKmtk
+division-26-specifications__GJTywHs
+frame-extension-method__GxCpWge
+heat-rejection-life-cycle-cost__V6jVJ2K
+job.log
+landscape-sheet-revision__tNBoeUE
+lock.json
+lv-cable-sizing__zzYvEWj
+mv-conveyance-study__85NvvuF
+---
+note: model_api openai-compatible/z-ai/glm-5.3-flash is a model of your own, which runs locally only: the competition accepts only google-cloud/<id> models (docs/models.md)
+rubric and checks-judge tasks are judged by nvidia/nemotron-3-ultra-550b-a55b at https://integrate.api.nvidia.com/v1 (JUDGE_* to change)
+building verify-gated-engineer ...
+attempt 1: 4 task(s), 2 at a time; Harbor writes /home/ple/ple/runs/heavy4a/attempt1/harbor.log (tail -f it to follow)
+origin	git@github.com:mohammedpithapur/ple-ops.git (fetch)
