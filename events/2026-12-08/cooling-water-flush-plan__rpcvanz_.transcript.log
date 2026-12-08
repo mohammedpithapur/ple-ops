@@ -134,3 +134,4 @@
 21:09:58 [work] SAYS: Local limits confirmed: pH 6–9, temp ≤104°F, **Mo ≤0.5, Zn ≤1.0, Cu ≤1.0 mg/L**, TSS 300. Cap 540,000 gal @ $9.40/1000. Now the hydro charts: || CALLS bash: {"command": "cd /tmp/ple_work && for f in TR-0412 TR-0413 TR-0415 TR-0419; do echo \"== $f\"; cat ocr_${f}_Hydrostatic_Pressure_Chart.txt | sed -n 3,40p | tr -s ' '; done"}
 21:10:10 [work] SAYS: Charts confirm C1, C2, C4, C8 tested (TI-C1/C2/C4/C8 limits). C3/C5/C6/C7 charts missing → those get HYDRO rows. Now VD-05 strainer/hose details: || CALLS bash: {"command": "cd /tmp/ple_work && cat docs/VD-05*.txt"}
 21:18:16 [work] SAYS: Critical scheduling inputs: re-reading SI-04/SI-05 extracts (water restrictions and skid availability) before building the schedule: || CALLS bash: {"command": "cd /tmp/ple_work/docs && for f in SI-04 SI-05; do echo \"#### $f\"; cat ${f}*.txt 2>/dev/null; done"}
+21:27:12 [work] (empty turn)

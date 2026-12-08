@@ -12,3 +12,6 @@
 21:16:38 work: done (2662 chars)
 21:17:05 thin gate 1: 4 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, writes an IFC at the wrong scale: model.ifc: the model spans 27600 x 21600 x 5201 m: lengths are probably in millimetres while the IFC length unit is metres', '[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution
 21:17:05 work-gate+1: same conversation, 68 min
+21:26:43 work-gate+1: done (2327 chars)
+21:27:20 thin gate 2: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an IFC whose elements clash: model.ifc: 54946 hard clashes (solids overlapping by more than 2 mm). IfcFurniture x IfcFireSuppressionTerminal: 10368 (e.g. Rack R4-05 x Sprinkler Head 55 at [2, 20, 129] mm); IfcFurniture x IfcFurniture: 8128 (e.g. Rack R3-
+21:27:21 work-gate+2: same conversation, 58 min
