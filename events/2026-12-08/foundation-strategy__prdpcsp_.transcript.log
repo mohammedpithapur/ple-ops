@@ -105,3 +105,6 @@
 20:18:53 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"Nc =\\|Nq =\\|N\u03b3\\|N_\u03b3\\|shape factor\\|depth factor\\|4-1\\b\\|equation 4-1\\|(4-1)\" references_EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -30"}
 20:18:58 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1893,2000p' references_EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
 20:19:02 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '2040,2220p' references_EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+20:22:47 [work] CALLS bash: {"command": "cd /tmp/txt && ls | grep -i \"grid\\|column\\|reaction\" ; echo ---- ; cat xl_AV-CR-2604_column_grid.txt 2>/dev/null | head -40"}
+20:22:50 [work] CALLS bash: {"command": "cd /tmp/txt && ls && grep -il \"grid\" *.txt | head; grep -il \"wall thickness\\|shear wall\" *.txt | head"}
+20:22:56 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/structural && ls && head -30 *.csv && grep -a \"W1\\|WALL\\|24\\|288\" *grid* 2>/dev/null | head -20"}
