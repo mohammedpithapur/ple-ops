@@ -57,3 +57,4 @@
 19:53:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && python3 << 'EOF'\nimport re\nsrc = open('EnergyPlus_datasets_Chillers.idf').read()\nlines = []\nfor line in src.split('\\n'):\n    i = line.find('!')\n    if i >= 0: line = line[:i]\n    lines.append(line)\ntext = '\\n'.join(lines)\nobjects = [o.strip() for o in text.split(';') if o.strip()]\nfor o in obje
 19:53:59 [work] CALLS bash: {"command": "sed -n '/^6. Tower plant/,/^7. Water balance/p' /tmp/dc02.txt"}
 19:54:02 [work] CALLS bash: {"command": "grep -n \"^[0-9]\\.\" /tmp/dc02.txt; sed -n '55,80p' /tmp/dc02.txt"}
+19:56:11 [work] CALLS bash: {"command": "sed -n '/^7. Water/,/^8. Deliverable/p' /tmp/dc02.txt"}

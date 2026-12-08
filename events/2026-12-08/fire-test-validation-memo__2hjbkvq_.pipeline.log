@@ -2,3 +2,9 @@
 19:54:07 tools: reqscan.py installed
 19:54:10 tools: regflood.py installed
 19:54:16 tools: drawkit installed
+19:54:24 requirements brief: 75 lines
+19:54:28 regflood scan: started in the background
+19:54:29 thin: deliverables []; requirements brief 75 lines
+19:54:30 work: start, 148 min
+19:54:38 regflood scan:  644 candidates kept of 644 found in 40 documents; 0 flagged superseded
+19:54:40 floodnote: 29 new lines sent
