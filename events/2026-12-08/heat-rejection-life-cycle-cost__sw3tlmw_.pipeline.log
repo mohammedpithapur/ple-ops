@@ -15,3 +15,7 @@
 01:31:44 deliver: done (2345 chars)
 01:31:46 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
 01:31:46 deliver+1: same conversation, 4 min
+01:35:45 deliver+1: done (69 chars)
+01:35:51 best: 15 defect(s), 75375 bytes after deliver (fewer defects), snapshot kept
+01:35:56 gate: ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_CUP.dxf'; it holds: ['constraint_register.csv', 'ct_calc_p.xlsx', 'ct_schedule_p.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_CALC_CUP.xlsx'; it holds: ['constrai
+01:35:57 gate-fix: start, 25 min

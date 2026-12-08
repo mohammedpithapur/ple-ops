@@ -256,3 +256,4 @@
 01:34:41 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '740,760p' build.py && grep -n \"bond_eff\" build.py | head -3 && sed -n \"$(grep -n 'bond_eff =' build.py | head -1 | cut -d: -f1),+8p\" build.py && sed -n '1085,1096p' build.py"}
 01:34:48 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n \"$(grep -n 'def bond_premium' build.py | cut -d: -f1),+8p\" build.py; sed -n \"$(( $(grep -n 'total_base' build.py | head -1 | cut -d: -f1) - 3 )),+4p\" build.py"}
 01:35:18 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '169,178p' build.py && grep -n \"^main()\" build.py"}
+01:39:14 [gate-fix] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport json; a=json.load(open('amp.json'))\nd=a['Ductbank']\nfor r in d[:8]: print([str(x)[:12] for x in r[:9]])\n\" ; grep -n \"def check(\" plekit.py; sed -n \"$(grep -n 'def check(' plekit.py | cut -d: -f1),+3p\" plekit.py; grep -n \"spare\" docdump/ufc550.txt | head -3"}
