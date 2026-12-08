@@ -109,3 +109,4 @@
 20:45:02 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n -i \"passivat\\|film formation\\|film-formation\" ufc.txt | head -30; echo ====; grep -n -i \"pre-operational\\|preoperational\\|new system\\|chemically clean\" ufc.txt | head -20; echo ====; grep -n -i \"bacteria\\|microbiolog\\|aerobic\" ufc.txt | head -20"}
 20:45:15 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 8170,8300p ufc.txt"}
 20:45:19 [work] SAYS: This is the cooling-tower section — the spec invokes **closed-system** provisions. Let me get Table 5-11 and the closed-systems chapter: || CALLS bash: {"command": "cd /tmp/ple_work && sed -n 7830,7900p ufc.txt; echo =====; grep -n \"6-2\\.\\|CLOSED\\|Closed Water Systems\\|closed systems\\|closed recirculating\" ufc.txt | head -40"}
+20:52:13 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 8500,8790p ufc.txt"}
