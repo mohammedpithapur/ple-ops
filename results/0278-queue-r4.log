@@ -1,0 +1,14 @@
+6:EXTRA_ENV="PLE_THIN=1 PLE_REQBRIEF=1 PLE_FLOODNOTE=1 PLE_EARLYGAP=1" MIN_INTERVAL=6 bash ~/ple-r4/dev/make_dev_entry.sh ~/ple-dev-r4 z-ai/glm-5.3-flash pipeline 10800 >> ~/plan.log 2>&1
+7:W1=heat-rejection-life-cycle-cost,data-hall-mep-routing,mv-conveyance-study,lv-cable-sizing,les-mesh-resolution,foundation-strategy
+8:W2=data-center-site-model,seismic-diaphragm-shear,division-26-specifications,fire-test-validation-memo,landscape-sheet-revision,eor-review-corrections
+14:wait; log "r4 graded"; bash ~/evidence_pack.sh r4a >> ~/plan.log 2>&1; bash ~/evidence_pack.sh r4b >> ~/plan.log 2>&1
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0040-r3-thin.sh
+0050-r4-thin.sh
+done
+leftover-logs
