@@ -11,3 +11,8 @@
 23:44:23 understand: done (21953 chars)
 23:44:24 skeleton: []
 23:44:25 deliver: start, 109 min
+01:12:20 deliver: done (6024 chars)
+01:12:20 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+01:12:27 best: 1 defect(s), 132191 bytes after deliver (fewer defects), snapshot kept
+01:12:33 gate: ["[HARD] traceability: 67 of 67 HARD requirements have no check that reads the delivered value: no check ['H01', 'H02', 'H03', 'H04', 'H05', 'H06', 'H07', 'H08', 'H09', 'H1', 'H2', 'H3', 'H4', 'H5', 'H6'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+01:12:34 gate-fix: start, 48 min
