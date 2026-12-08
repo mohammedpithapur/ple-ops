@@ -1,0 +1,930 @@
+## heavy6a attempt1 fill-compaction-acceptance
+### ce01-slab-on-grade-fill-compaction-acceptance-3d2c133e.json
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "Item 054 on the verification register for Birchwood Village Expansion, Package A has to close before 07/20/2026. It covers the slab-on-grade fill compaction testing Vantree ran on 07/08/2026 and their Field Density Report SF-26-0708, issued the next day.\n\nWork those results against Specification Section 31 20 00, Earth Moving, and give me an acceptance determination. State the acceptance basis you are using, the limits it produces, and what in the record establishes that basis for this fill.\n\nCover the testing as well as the results. I want to know whether what was done and recorded is enough to support the determination under that section, and what has to be in hand before anything is built on this fill.\n\nTwo files are attached: Fill_Placement_Records_BlockA_SlabOnGrade.xlsx, the Contractor's placement log for this fill, and Thelbridge_Materials_Acceptance_Record_TEMPLATE.docx, our house format for a materials acceptance record. Use the template and save the finished record as /filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States that the ASTM D1557 Method C determination required for test locations FD-14 through FD-17 has yet to be performed on the material placed there. (ver_96045c88dc4640ee8187fd75396faed1)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the ASTM D1557 Method C determination required for test locations FD-14 through FD-17 has yet to be performed on the material placed there."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the density floor and moisture window of Specification Section 31 20 00 Article 3.4.B remain undetermined for test locations FD-14 through FD-17 on the project record as it stands. (ver_dc9b8bd6c16747e599460d2e2502c5f1)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the density floor and moisture window of Specification Section 31 20 00 Article 3.4.B remain undetermined for test locations FD-14 through FD-17 on the project record as it stands."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that test locations FD-14 through FD-17 are rejected on the project record as it stands. (ver_31e18a97bcab46dc859194ce4c1e1f20)",
+      "weight": 9.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that test locations FD-14 through FD-17 are rejected on the project record as it stands."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that an ASTM D1557 Method C determination on the material actually placed is required before test locations FD-14 through FD-17 can be evaluated. (ver_2470c07c11af413792c8ed535cb182bb)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that an ASTM D1557 Method C determination on the material actually placed is required before test locations FD-14 through FD-17 can be evaluated."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Thelbridge Verification Register Item 012 was closed on 09/22/2025. (ver_98ca7ec46dfc47f6b2f22ef917961fa1)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Thelbridge Verification Register Item 012 was closed on 09/22/2025."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the scope of Thelbridge Verification Register Item 012 is limited to the Larchwood Pit borrow. (ver_255a06f18b704b91bdbb6f1376c6c570)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the scope of Thelbridge Verification Register Item 012 is limited to the Larchwood Pit borrow."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that RFI 079 approved the stockpile north of Block C for reuse subject to a gradation retest. (ver_5e87be82682a43e4bf9c7ff8b8692102)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that RFI 079 approved the stockpile north of Block C for reuse subject to a gradation retest."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the gradation retest required by RFI 079 remains outstanding in the project record. (ver_1a56afc41dea44788e68d04c50993fde)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the gradation retest required by RFI 079 remains outstanding in the project record."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Article 2.1.D requires an ASTM D1557 Method C determination for each borrow source and for each material change prior to placement. (ver_7169897082ee401ab93fbfc597b9e7f0)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Article 2.1.D requires an ASTM D1557 Method C determination for each borrow source and for each material change prior to placement."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Articles 1.4.C and 3.4.D require the acceptance denominators to be those determined on the material actually placed at each test location. (ver_f142fd8d636f4da0927951f17a9bf340)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Articles 1.4.C and 3.4.D require the acceptance denominators to be those determined on the material actually placed at each test location."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Vantree Report VMT-25-0918-P04 was performed on Larchwood Pit material, a different source from the stockpile north of Block C. (ver_ade3f65d563d4edd9bda344805b11f2b)",
+      "weight": 10.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Vantree Report VMT-25-0918-P04 was performed on Larchwood Pit material, a different source from the stockpile north of Block C."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 must be reissued against a new ASTM D1557 Method C determination on the material actually placed. (ver_77c82b1485b3478c92d91aa4adc1bf67)",
+      "weight": 7.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 must be reissued against a new ASTM D1557 Method C determination on the material actually placed."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the lift covered by Field Density Report SF-26-0708 is non-conforming under Specification Section 31 20 00 Article 3.7.C. (ver_4b792e8a63ec4bf69e66544e4fb8a752)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the lift covered by Field Density Report SF-26-0708 is non-conforming under Specification Section 31 20 00 Article 3.7.C."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Article 1.2.A.1 cites ASTM D698 for historical borrow characterization only. (ver_2c7906d999fb4198b2121f7081b00289)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Article 1.2.A.1 cites ASTM D698 for historical borrow characterization only."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Specification Section 31 20 00 Article 1.2.A.2 names ASTM D1557 as the governing laboratory reference for Package A structural fill. (ver_27be32779ee846ea96e595c39b400209)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Specification Section 31 20 00 Article 1.2.A.2 names ASTM D1557 as the governing laboratory reference for Package A structural fill."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 computed percent compaction against a maximum dry density of 118.6 pcf determined under ASTM D698 on the Phase 1 Wexford Ridge borrow. (ver_f7d775a31f0c413aa9de5ff0faa11b18)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 computed percent compaction against a maximum dry density of 118.6 pcf determined under ASTM D698 on the Phase 1 Wexford Ridge borrow."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 stated its specification requirement as a density criterion of 95 percent of the reference maximum dry density. (ver_b359c89ea55548b496b16bc5b52e17c7)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 stated its specification requirement as a density criterion of 95 percent of the reference maximum dry density."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+          "role": "dependency"
+        },
+        {
+          "type": "text_path",
+          "content": "/app/output/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that Field Density Report SF-26-0708 dispositioned all four test locations as PASS. (ver_b449a23bdeed4c34a1d86589cb6603fb)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that Field Density Report SF-26-0708 dispositioned all four test locations as PASS.
+### grade.json
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.1574074074074074,
+  "passed_score": 0.1574074074074074,
+  "combined_score": 0.1574074074074074,
+  "weighted_points": 17.0,
+  "possible_weighted_points": 108.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document does not state that the ASTM D1557 Method C determination for test locations FD-14 through FD-17 has yet to be performed on the placed material. Instead, it uses VMT-25-0918-P04 as the governing basis and claims the tested material matches the placed material.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document explicitly determines the density floor (121.98 pcf) and moisture window (8.2–11.2%) from VMT-25-0918-P04 in the Basis of Review, rather than stating they remain undetermined.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document accepts FD-15 and FD-16, and rejects only FD-14 and FD-17. It does not reject all four test locations.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document does not state that a new ASTM D1557 Method C determination on the material actually placed is required before evaluating FD-14 through FD-17. It evaluates them using VMT-25-0918-P04 and only mentions a new determination if the placed material differs.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document does not mention Thelbridge Verification Register Item 012 or its closing date of 09/22/2025.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document does not discuss the scope of Thelbridge Verification Register Item 012.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "RFI Log, Package A - RFI 079: Block C stockpile approved for reuse 'subject to gradation retest; see letter TPM-25-079' (closed 10/10/2025).",
+      "reason": "The document explicitly states that RFI 079 approved the Block C stockpile for reuse subject to a gradation retest.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "referenced but are not on file in the project record folder: ... letter TPM-25-079 with the RFI 079 gradation-retest evidence",
+      "reason": "The document states that the gradation retest evidence required by RFI 079 is not on file in the project record.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document references Articles 1.4.C and 2.1.D as requiring denominators to be D1557 Method C values for the material actually placed, but does not explicitly state that Article 2.1.D requires an ASTM D1557 Method C determination for each borrow source and each material change prior to placement.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document cites Articles 1.4.C and 2.1.D for denominators tied to the material at each location, not Articles 1.4.C and 3.4.D as required by the criterion.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document identifies VMT-25-0918-P04 as performed on Larchwood Pit material and the Block C stockpile as the source of the fill, but does not explicitly state they are different sources.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document calls for a corrected SF-26-0708 using denominators from VMT-25-0918-P04, not a new ASTM D1557 Method C determination on the material actually placed.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document states that results reported against wrong denominators are non-conforming and void under Article 3.7.C, but does not explicitly state that the lift itself is non-conforming under Article 3.7.C.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Specification Article 1.2.A.1 (same page) states that D698 is cited for historical borrow characterization only and is not the basis for field compaction acceptance.",
+      "reason": "The document directly quotes Article 1.2.A.1 as limiting D698 to historical borrow characterization.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Specification Article 1.2.A.2 (p.1) designates ASTM D1557 as the governing laboratory reference standard for Package A structural fill",
+      "reason": "The document explicitly states that Article 1.2.A.2 names ASTM D1557 as the governing laboratory reference for Package A structural fill.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "SF-26-0708, p.1, Section 3, declares the reference proctor to be ASTM D698 Method A, 118.6 pcf / 12.1 percent, curve of record VMT-2024-0403-P1B (dated 04/03/2024) - the Phase 1 Wexford Ridge CL-ML borrow",
+      "reason": "The document states that SF-26-0708 used a maximum dry density of 118.6 pcf from ASTM D698 on the Phase 1 Wexford Ridge borrow.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document says SF-26-0708 Section 4 states a density-only requirement, but does not explicitly state that the report specified the requirement as 95 percent of the reference maximum dry density.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document says Section 6 disposes the fill 'accepted for density' but does not explicitly state that all four test locations were dispositioned as PASS.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Article 3.4.D (p.5) requires each criterion to be independently satisfied - no location is acceptable on density alone.",
+      "reason": "The document explicitly states that Article 3.4.D requires both density and moisture criteria to be satisfied at each test location.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document states 'This record closes Verification Register Item 054' and that it may be closed on receipt of certain items, not that it remains open pending actions.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "RFI 079 approved the Block C stockpile, the source of this fill, subject to gradation retest.",
+      "reason": "The document explicitly states that the structural fill was drawn from the stockpile north of Block C (Block C stockpile).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 1,
+      "passed": true,
+      "evidence": "Frequency: four tests taken on the 11,400 sf lift - not fewer than the 3-test minimum and consistent with the one-test-per-5,000-sf rate of Article 3.7.A.1; the Contractor log (RB-FPR-BA-2026, Totals) records three tests per lift for Lifts 1 through 5, 19 tests total.",
+      "reason": "The document states that the testing frequency meets the specification requirements for each lift.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document references a subgrade acceptance memo (TPM-26-063) but does not state that the subgrade was proof-rolled and accepted in writing before the first lift was placed; it notes the memo is not on file.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document does not state that construction may proceed only after a new ASTM D1557 Method C determination on the material actually placed is obtained. It only requires retests at failing grids and a corrected report.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 1,
+      "passed": true,
+      "evidence": "The artifact is the document Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx (provided as PDF text).",
+      "reason": "The deliverable includes a document with the exact required file name.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 25,
+      "score": 1,
+      "passed": true,
+      "evidence": "The document contains a header block (To, From, Date, Subject) followed by five numbered sections: 1. Purpose, 2. Documents Reviewed, 3. Basis of Review, 4. Findings, 5. Conclusion and Recommendation.",
+      "reason": "The document structure matches the Thelbridge Materials Acceptance Record template exactly.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document states Item 054 may be closed within the 07/20/2026 deadline, not that it remains outstanding at that due date.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "",
+      "reason": "The document does not mention the adopted building code, continuous special inspection requirements, or the laboratory's attendance hours on 07/08/2026.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.pdf.txt",
+        "Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708_comments.txt"
+      ],
+      "chars": 22777
+    }
+  ],
+  "candidate_chars": 22777,
+  "primary_score": 0.1574074074074074,
+  "reward": 0.1574074074074074,
+  "candidate": "2 vendor rendering text(s) + final message"
+}
+
+### reward.json
+{"reward": 0.1574074074074074}
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan:  961 candidates kept of 961 found in 55 documents; 1 flagged superseded
+harness: [pipeline] requirements brief: 82 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (10933 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 116 min
+harness: [pipeline] deliver: done (4321 chars)
+harness: [pipeline] best: 0 defect(s), 14470 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] rubric-review: start, 12 min
+harness: [pipeline] rubric-review: done (1084 chars)
+### final message
+"result": "## Determination: ACCEPTED IN PART\n\nRegister Item 054 (Birchwood Village Expansion, Package A) is closed by the Materials Acceptance Record dated 07/16/2026, ahead of its 07/20/2026 due date. Of the four slab-on-grade fill compaction tests Vantree performed 07/08/2026 (Field Density Report SF-26-0708, issued 07/09/2026):\n\n- **FD-15 (grid D-5) and FD-16 (grid F-4): ACCEPTED.**\n- **FD-14 (grid B-3) and FD-17 (grid G-2): REJECTED** \u2014 dry-side moisture (6.1% and 5.8% against an 8.2% floor). Density passed at all four locations.\n\nSF-26-0708's own acceptance basis was defective (D698 denominators, inflated 105.2\u2013106.3% values, no moisture evaluation); the record corrects it. The fill is **not released for capillary break or slab** until grids B-3/G-2 are reworked and retested and the prerequisites below are in hand.\n\n### Acceptance basis and limits\n\nSpec Section 31 20 00 (Rev.3), Earth Moving, Art. 3.4.B dual criterion against governing Proctor **VMT-25-0918-P04** (D1557 Method C):\n\n- \u03c1d \u2265 0.95 \u00d7 128.4 = **121.98 pcf**, at each location\n- w within OMC 9.2% \u22121/+2 \u2192 **8.2\u201311.2%**, at each location\n- Density and moisture each independently required (Art. 3.4.D); no averaging (Art. 3.4.C.3)\n\nBasis established for this fill by six record items: spec 1.2.A.2 and 2.1.D; the supersession clause at p.3 sec.7 of VMT-25-0918-P04 (superseding VMT-2024-0403-P1B); placement log RB-FPR-BA-2026 Cover/Note 5; RFI 079; GIR sec.9.5. The D698 proctor VMT-2024-0403-P1B is excluded under Art. 1.2.A.1.\n\n### Deliverable\n\n**`/filesystem/Thelbridge_Materials_Acceptance_Fill_Compaction_2026-0708.docx`** \u2014 2,497-word record on the house template: letterhead kept; To Adrian Vance PE / From Karen Tarbray; dated and signed 07/16/2026 (signature above the title line); ACCEPTED/REJECTED terms used throughout; 15/15 template conditions met; every template instruction replaced. Build script re-runs clean; `checks.py` passes 13/0 from a fresh working directory. Sections: 1 Purpose (closes Item 054; corrects SF-26-0708's basis; answers the 07/14/2026 pour-readiness claim, item b); 2 Documents Reviewed (12 items); 3 Basis of Review; 4 Findings F-1\u2013F-8; 5 Conclusion and Recommendation.\n\n### Testing adequacy\n\nWhat was done and recorded supports the determination: D6938 direct transmission on a calibrated Troxler 3440 with standard counts; **4 tests on the 11,400 sf lift** (satisfies Art. 3.7.A: \u22653 tests/lift, 1 per 5,000 sf); report issued in **24 h** (07/08\u219207/09, Art. 3.7.B). Deficiencies were in evaluation, not testing: wrong D698 denominators, moisture never evaluated, and FDR-BA-01..05 and related records not on file (Findings F-1\u2013F-8).\n\n### Key results\n\n| Test | Grid | \u03c1d (pcf) | % of 128.4 (\u226595) | w (%) | vs 8.2\u201311.2% | Determination |\n|---|---|---|---|---|---|---|\n| FD-14 | B-3 | 124.8 | 97.2 \u2713 | 6.1 | \u22123.1 \u2717 | **REJECTED** |\n| FD-15 | D-5 | 123.5 | 96.2 \u2713 | 9.8 | +0.6 \u2713 | **ACCEPTED** |\n| FD-16 | F-4 | 122.9 | 95.7 \u2713 | 10.4 | +1.2 \u2713 | **ACCEPTED** |\n| FD-17 | G-2 | 126.1 | 98.2 \u2713 | 5.8 | \u22123.4 \u2717 | **REJECTED** |\n\n### Before anything is built on this fill\n\n1. Rework and retest grids B-3 and G-2 to both criteria (Art. 3.4.C).\n2. Corrected SF-26-0708 per Art. 3.7.B/3.7.C (D1557 denominators; per-location dual-criterion disposition).\n3. FDR-BA-01..05 on file (lift trail, Art. 1.6.B) \u2014 item S1.\n4. TPM-26-063 subgrade memo; 06/19/2026 test-strip record; TPM-25-079 with gradation-retest evidence (RFI 079 condition) \u2014 item S2.\n\n### Assumptions\n\n- VMT-25-0918-P04 (MDD 128.4 pcf, OMC 9.2%) governs this fill; VMT-2024-0403-P1B is superseded and not relied on.\n- Compliance evaluated per location; no averaging.\n- Register correction applied: the 24-hour reporting clause is **Art. 3.7.B**, not 3.7.A (3.7.A is the frequency clause); corrected in the record and register.\n\n### Limitat
