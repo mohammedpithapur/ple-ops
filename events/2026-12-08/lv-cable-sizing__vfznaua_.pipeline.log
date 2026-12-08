@@ -10,3 +10,6 @@
 19:31:10 work: start, 147 min
 19:33:37 regflood scan:  600 candidates kept of 600 found in 31 documents; 4 flagged superseded
 19:33:39 floodnote: 42 new lines sent
+21:08:50 work: done (2747 chars)
+21:08:56 thin gate 1: 1 defect(s): ["[HARD] traceability: 63 of 63 HARD requirements have no check that reads the delivered value: no check ['CR-01', 'CR-02', 'CR-03', 'CR-04', 'CR-05', 'CR-06', 'CR-07', 'CR-08', 'CR-09', 'CR-10', 'CR-11', 'CR-12', 'CR-13', 'CR-14', 'CR-15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+21:08:56 work-gate+1: same conversation, 76 min

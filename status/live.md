@@ -1,47 +1,47 @@
-# Live tasks — 2026-12-08T21:07Z
+# Live tasks — 2026-12-08T21:12Z
 
 10 task container(s) running. Finished since watcher start: landscape-sheet-revision__tnboeue_ @09:33, data-center-site-model__nuisumc_ @09:59, data-hall-mep-routing__42ckmtk_ @09:59, frame-extension-method__gxcpwge_ @10:04, division-26-specifications__gjtywhs_ @10:04, seismic-diaphragm-shear__bameaaw_ @10:04, cooling-water-flush-plan__dghwcun_ @10:04, heat-rejection-life-cycle-cost__v6jvj2k_ @10:04, mv-conveyance-study__85nvvuf_ @10:04, lv-cable-sizing__zzyvewj_ @10:04, permission-to-operate-memo__ttkgwrm_ @10:25, backfeed-energization-reply__hlvadcj_ @10:25, solar-supplemental-review__gs9krsm_ @12:27, solar-witness-test-package__ssjhum8_ @13:28, backfeed-energization-reply__krpsxcg_ @14:29, permission-to-operate-memo__pgzwisu_ @15:30, pre-application-capacity-respons__dkhkfpb_ @16:07, les-mesh-resolution__esw8jzx_ @16:48, mv-conveyance-study__rhr4bbc_ @18:16, division-26-specifications__haaf64m_ @18:16, lv-cable-sizing__bq2f6mu_ @18:21, data-hall-device-takeoff__hgpzibb_ @18:21, wind-diaphragm-shear__nlg9dkt_ @18:26, foundation-strategy__vqexgz9_ @18:32, data-hall-mep-routing__s2j2cls_ @18:37, heat-rejection-life-cycle-cost__7wbl3j2_ @18:37, seismic-diaphragm-shear__zggm5oo_ @18:37, data-center-site-model__na2vcma_ @18:52, pre-application-capacity-respons__puhdbvx_ @19:22, fire-test-validation-memo__2hjbkvq_ @20:31, emergency-spillway-check__yob8x7m_ @20:36
 
 ### seismic-diaphragm-shear__nzwxyft_  (About an hour ago)
 - phase: 20:30:21 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
-- turns 65, calls {'read': 48, 'write': 19, 'run': 4}, first write at turn 1, reads since write 0
+- turns 66, calls {'read': 48, 'write': 20, 'run': 4}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/.keep; 6090 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md; 11946 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx; 8096 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/seismic_calculations.xlsx; 4357 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/design_record.json; 29386 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip; 599 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/design_basis.md; 37248 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/diaphragm_plan.dxf
 - recent errors:
 - last turns:
-  - `20:50:14 [work] CALLS bash: {"command": "cd /tmp/w && python3 - <<'EOF'\nt=open('driver.py').read()\nt=t.replace(\"\"\"    json.dump({\"pat\":pat,\"cfg\":cfg,\"edge\":edge_pick,\n               \"edge_demand\":edge_demand,\"zones_env\":env[\"zones\"],\n               \"seg_force\`
   - `20:50:29 [work] CALLS bash: {"command": "cd /tmp/w && grep -n \"jt_dem\\|joints\\|zone_demand\\|zd\\b\\|dd\\b\\|cost\" driver.py | sed -n 1,60p"}`
   - `20:50:44 [work] CALLS bash: {"command": "cd /tmp/w && python3 - <<'EOF'\nt=open('driver.py').read()\nt=t.replace(\"\"\"               \"open_demand\":ser(open_demand),\n               \"jt_dem\":ser(jt_dem),\"joints\":joints,\n               \"cost\":cost,\"zone_demand\":zd,\"def`
   - `20:57:40 [work] SAYS: The FE driver has irreproducible scale bugs and I have ~85 min left — I'm switching to the verified closed-form flexible-diaphragm method (numbers already cross-checked in my notes) and writing all five deliverables now. First, re-read the templates to match`
   - `21:02:14 [work] SAYS: Templates captured. Now checking environment and existing output state: || CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind && ls -la output/ && python3 -c \"import ezdxf, openpyxl; print('libs ok')\" && p`
   - `21:03:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('output/constraint_register.xlsx')\nws=wb['Register']\nprint('dims:',ws.dimensions)\nrows=list(ws.ite`
+  - `21:11:41 [work] SAYS: A previous turn wrote a submission.zip but it contains template copies for 4 of 5 files. Now writing the real deliverables with the locked closed-form design. Building the design engine + JSON + XLSX + MD first: || CALLS write_file: {"path": "/tmp/w/build1.p`
 
 ### cooling-water-flush-plan__rpcvanz_  (About an hour ago)
 - phase: 19:53:28 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 68 lines
-- turns 130, calls {'read': 69, 'write': 61, 'run': 10}, first write at turn 1, reads since write 0
+- turns 135, calls {'read': 72, 'write': 63, 'run': 10}, first write at turn 1, reads since write 2
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 2897 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 8295 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 2845 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 4749 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 4391 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 42 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/MOP.md; 401 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv; 893 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json
 - recent errors:
 - last turns:
-  - `21:05:35 [work] SAYS: M-601/602/603 give me everything: full line data, component hold-ups and dP limits, tie-ins. My v5 notes' volumes were wrong — recomputing from the schedule. Re-reading the spec's hydraulic recipe verbatim before coding: || CALLS bash: {"command": "cd /tmp/p`
-  - `21:05:48 [work] SAYS: Now the remaining data: 23 21 16 (roughness/test), isometric static lifts, CX-01 milestones, and OCR of the two scanned site documents: || CALLS bash: {"command": "cd /tmp/ple_work && cat docs/23_21_16*.txt; echo ===CX01===; python3 -c \"\nimport openpyxl\nw`
-  - `21:06:09 [work] SAYS: CX-01 and 23 21 16 confirmed. Now the four hydro charts and the two scanned site docs (SW-02, SW-03 RevB) — checking text layers first, then OCR: || CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 -c \"\`
-  - `21:06:15 [work] CALLS bash: {"command": "cd /tmp/ple_work && head -30 ocr5.py; which tesseract; python3 -c \"import pytesseract\" 2>&1|tail -1"}`
-  - `21:06:21 [work] CALLS bash: {"command": "cd /tmp/ple_work && ls -la; grep -rl \"615\\|104 \u00b0F\\|104 degF\\|molybdate\\|MH-14\" --include=\"*.txt\" --include=\"*.json\" . 2>/dev/null | grep -v docs/ | head"}`
   - `21:06:33 [work] CALLS bash: {"command": "cd /tmp/ple_work && for f in SW-03_Sanitary_Sewer_Discharge_Authorization_RevB SW-02_Municipal_Water_Analysis_Lab_Report TR-0412_Hydrostatic_Pressure_Chart TR-0413_Hydrostatic_Pressure_Chart TR-0415_Hydrostatic_Pressure_Chart TR-0419_Hydro`
+  - `21:08:16 [work] CALLS bash: {"command": "cd /tmp/ple_work && cat ocr_SW-03_Sanitary_Sewer_Discharge_Authorization_RevB.txt ocr_SW-02_Municipal_Water_Analysis_Lab_Report.txt"}`
+  - `21:08:30 [work] SAYS: SW-02 confirmed (pH 7.6, conductivity 615 µS/cm). SW-03 RevB: volume charge $9.40/1000, RevA local limits remain in force. OCR'ing RevA for the limits and reading the charts: || CALLS bash: {"command": "cd /tmp/ple_work && python3 ocr5.py /filesystem/final_b`
+  - `21:09:20 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 ocr5.py /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/site/SW-03_Sanitary_Sewer_Discharge_Authorization.pdf 2>/dev/null > ocr_SW03_RevA.txt; sed -n 1,80p ocr_SW03_RevA.txt", "timeout_sec": 120}`
+  - `21:09:58 [work] SAYS: Local limits confirmed: pH 6–9, temp ≤104°F, **Mo ≤0.5, Zn ≤1.0, Cu ≤1.0 mg/L**, TSS 300. Cap 540,000 gal @ $9.40/1000. Now the hydro charts: || CALLS bash: {"command": "cd /tmp/ple_work && for f in TR-0412 TR-0413 TR-0415 TR-0419; do echo \"== $f\"; cat ocr`
+  - `21:10:10 [work] SAYS: Charts confirm C1, C2, C4, C8 tested (TI-C1/C2/C4/C8 limits). C3/C5/C6/C7 charts missing → those get HYDRO rows. Now VD-05 strainer/hose details: || CALLS bash: {"command": "cd /tmp/ple_work && cat docs/VD-05*.txt"}`
 
 ### division-26-specifications__2v4kbfa_  (About an hour ago)
 - phase: 19:53:25 thin: deliverables ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip']; requirements brief 76 lines
-- turns 138, calls {'read': 100, 'write': 30, 'run': 9}, first write at turn 1, reads since write 4
-- outputs: 0 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/.keep; 19067 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx; 4360 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+- turns 149, calls {'read': 105, 'write': 35, 'run': 10}, first write at turn 1, reads since write 4
+- outputs: 0 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/.keep; 21076 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx; 4360 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
 - recent errors:
 - last turns:
-  - `21:04:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('30_drawings/E-501_Luminaire_Schedule_RevC.xlsx')\nfor ws in wb:\n    print('SHEET',ws.title)\n    for row i`
-  - `21:04:54 [work] SAYS: E-501 confirms my wattages. Let me sanity-check the flux integration and point illuminance by hand for L1 and room 102: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_product_data/photometrics && head -15`
-  - `21:05:43 [work] SAYS: Let me independently verify my flux integration and a point illuminance against PCB-01 §2/§5 with a from-scratch calculation: || CALLS bash: {"command": "cd /work && python3 - <<'EOF'\nimport math\n# independent PCB-01 implementation for one file\ndef parse(`
-  - `21:05:56 [work] CALLS bash: {"command": "cd /work && python3 - <<'EOF'\nimport math\ndef parse(path):\n    txt=open(path, encoding='ascii', errors='ignore').read().replace('\\r\\n','\\n')\n    lines=[l.strip() for l in txt.split('\\n') if l.strip()]\n    i=next(k for k,l in enume`
-  - `21:07:27 [work] SAYS: Fixtures are 95% efficient, 127 lm/W — good. My physics is fine; the modelled layouts are just sparse. Now let me see the current PHOTO section of build1.py to rewrite it: || CALLS bash: {"command": "cd /work && grep -n \"PHOTO\\|def photo\\|# ---\" build1.p`
-  - `21:07:28 [work] CALLS bash: {"command": "cd /work && sed -n 253,456p build1.py"}`
+  - `21:11:43 [work] CALLS bash: {"command": "cd /work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work'); from plekit import read_text\nt = read_text('/filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/PCB-01_Photometric_Calculation_Basis_Rev1`
+  - `21:11:48 [work] CALLS bash: {"command": "cd /work && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work'); from plekit import read_text\nr = read_text('/filesystem/final_batch4__electrical_task8_electrical_specs__blind/40_studies/PCB-01_Photometric_Calculation_Basis_`
+  - `21:11:53 [work] CALLS bash: {"command": "grep -n \"^def \\|^class \" /tmp/ple_work/plekit.py | head -30; ls /work/txt/ | head -40"}`
+  - `21:11:59 [work] CALLS bash: {"command": "cat /work/txt/stu_PCB-01_Photometric_Calculation_Basis_Rev1.txt"}`
+  - `21:12:45 [work] SAYS: My method matches PCB-01 exactly. Now let me verify the IES-26 ¶11.6 targets and ¶11.7 LPD limit text: || CALLS bash: {"command": "cd /work && grep -n \"11.6\\|11.7\\|lighting power\\|Minimum Average\\|Uniformity\" txt/own_IES-26_Fort_Calder_Installation_Ele`
+  - `21:12:46 [work] CALLS bash: {"command": "cd /work && sed -n '100,145p' txt/own_IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.txt"}`
 
-### data-center-site-model__rxyjpa6_  (About an hour ago)
+### data-center-site-model__rxyjpa6_  (2 hours ago)
 - phase: 19:44:20 regflood scan: started in the background
 - turns 12, calls {'read': 7, 'write': 1}, first write at turn 1, reads since write 6
 - **FLAG** EMPTY TURNS: 8 in a row
@@ -56,82 +56,85 @@
   - `21:03:47 [work] (empty turn)`
 
 ### frame-extension-method__t5jziub_  (2 hours ago)
-- phase: 19:30:33 regflood scan: started in the background
-- turns 117, calls {'read': 53, 'write': 58, 'run': 13}, first write at turn 1, reads since write 0
+- phase: 21:07:56 work-gate+1: same conversation, 78 min
+- turns 118, calls {'read': 53, 'write': 58, 'run': 13}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2718 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 21735 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 16667 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 4049 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 56426 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 20694 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1818 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
+  - `21:07:56 thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 21 of 112 rows break the one-requirement-per-row rule or lack a `
+  - `21:07:56 work-gate+1: same conversation, 78 min`
 - last turns:
-  - `20:48:24 [work] CALLS bash: {"command": "for p in /proc/[0-9]*/cmdline; do c=$(tr '\\0' ' ' < $p 2>/dev/null); case \"$c\" in *optimise[2].py*) echo \"$p :: $c\";; esac; done; echo ---; tail -3 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl"}`
   - `20:48:40 [work] SAYS: SA is running seeded from the current best (40471). Polling while it works: || CALLS bash: {"command": "sleep 300; tail -2 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl", "timeout_sec": 320}`
   - `20:53:42 [work] CALLS bash: {"command": "sleep 420; tail -3 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl", "timeout_sec": 440}`
   - `21:00:44 [work] CALLS bash: {"command": "sleep 400; tail -4 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl; for p in /proc/[0-9]*/cmdline; do c=$(tr '\\0' ' ' < $p 2>/dev/null); case \"$c\" in *optimise[2].py*) echo \"SA alive: $p\";; esac; done", "timeout_sec": 430}`
   - `21:07:32 [work] SAYS: SA exhausted 12,401 iterations with no improvement over 40471 — the schedule is at a stable optimum. The current deliverables were built from exactly this schedule, so no rebuild is needed. Final verification pass: || CALLS bash: {"command": "cd /tmp/build &`
   - `21:07:36 [work] SAYS: One last consistency check that the zip contents match the loose files byte-for-byte, then I'm done: || CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/output && rm -rf /tmp/zipchk && mkdir /tmp/zipchk && cd /tmp/zipchk && unzip`
+  - `21:07:52 [work] SAYS: The package is final and fully verified. Summary of the delivered work: ## Deliverables — `/filesystem/field_eng__constructability_4d__blind/output/submission.zip` (6 members, byte-identical to the loose files) | File | Content | |---|---| | `construction_se`
 
 ### mv-conveyance-study__hshmlp8_  (2 hours ago)
 - phase: 19:34:07 thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 66 lines
-- turns 140, calls {'read': 84, 'write': 34, 'run': 25}, first write at turn 1, reads since write 0
+- turns 143, calls {'read': 87, 'write': 34, 'run': 25}, first write at turn 1, reads since write 3
 - **FLAG** EMPTY TURNS: 3 in a row
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 124 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 10494 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 9324 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
 - last turns:
-  - `21:01:57 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '836,850p;1000,1012p' UFC_3-550-01_2016_C3.txt"}`
-  - `21:03:21 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\np='design.py'; s=open(p).read()\ni = s.index(\"def choose_air_cable_jam\")\ns = s[:i] + '''def choose_air_cable_jam(I, inst, amb, D_in, conduit_price_per_lf=0.0, sets_scale=1.0):\n    \"\"\"min total `
-  - `21:03:44 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\np='routes.py'; s=open(p).read()\ns = s.replace(\"\"\"def oh_c06():\n    poles = [(180,430,'RISER_POLE'),(400,240,'POLE'),(620,200,'POLE'),(840,200,'POLE'),\n             (1060,200,'POLE'),(1280,200,'P`
   - `21:04:27 [work] CALLS write_file: {"path": "/tmp/ple_work/main2.py", "content": "\"\"\"Final assembly: alternatives, recommended designs, pulling, workbook.\"\"\"\nfrom build import *\nimport json, os\n\nADMIS = {\n ('C01','CEDB'):('Y','UFC 3-550-01 3-11.1.1/3-11.2.2; PCSFA-IEDS `
   - `21:04:30 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 main2.py 2>&1 | tail -12"}`
   - `21:07:11 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -i 's/^RECOMMEND = /OH_DESIGNS = {\"C01\": oh_c01, \"C02\": oh_c02, \"C03\": oh_c03, \"C04\": oh_c04, \"C07\": oh_c07}\\nRECOMMEND = /' main2.py && python3 main2.py 2>&1 | tail -12"}`
+  - `21:07:52 [work] CALLS bash: {"command": "cat /tmp/txt/SUE-24-0117_Survey_Report.txt; grep -o \"W-12[^']*\" /tmp/txt/C101.dxf.txt | head -3; grep -o \"G-4[^']*\\|SS-8[^']*\\|SD-30[^']*\\|T-2 [^']*\" /tmp/txt/C101.dxf.txt | head -8; cd /filesystem/final_batch4__electrical_task12_co`
+  - `21:09:39 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && cat 30_geotech/boring_logs/B-03.csv; grep -n -i \"95 percent\\|90 percent\\|compact\" /tmp/txt/GEO-24-0117_Geotechnical_Report.txt | head; grep -n -i \"compacted to\`
+  - `21:11:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook(\"10_criteria/dod/UFS_3-701-01_2025_Data_Tables.xlsx\")\nws = wb[\"Table 4-1 CONUS\"]\nrows = list(ws`
 
 ### heat-rejection-life-cycle-cost__zknayzv_  (2 hours ago)
 - phase: 21:05:18 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
-- turns 199, calls {'read': 107, 'write': 51, 'run': 44}, first write at turn 1, reads since write 0
+- turns 205, calls {'read': 111, 'write': 53, 'run': 44}, first write at turn 1, reads since write 1
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 15265 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf; 13883 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 4783 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 13022 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 352 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `21:06:08 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"def .*bin\\|def scenario\" lib.py gen.py && sed -n '/def .*bin/,/^def /p' lib.py | head -20"}`
-  - `21:06:20 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"LOADPTS\\|def load\" gen.py | head -8 && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nimport gen as G\nfrom gen import evaluate, design_point, weather_setup, PLANTS\nfrom lib import build`
-  - `21:06:44 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"DRIFTR\\|drift\" lib.py | head -12 && grep -n \"def load_curve\" gen.py"}`
-  - `21:06:46 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"^ELIM\\|ELIM =\" lib.py gen.py && sed -n '305,315p' lib.py && grep -n \"load_curve\" gen.py | head -3 && sed -n '/^def load_curve/,/^def /p' gen.py | head -12"}`
-  - `21:07:00 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('lib.py').read()\ns=s.replace(\"    drift = ELIM[design['elim']]\\n\",\"    drift = ELIM[design['elim']]/100.0  # certified percent -> fraction\\n\")\ns=s.replace(\"    nom = MODELS[mdl]['nom']`
-  - `21:07:36 [work] CALLS bash: {"command": "python3 -c \"import ezdxf; print('ezdxf', ezdxf.__version__)\" 2>&1 | head -1; python3 -c \"import openpyxl; print('openpyxl ok')\" 2>&1 | head -1; cd /tmp/ple_work && sed -n '370,400p' lib.py && grep -n \"def peak_day\\|def max_coc\\|'pea`
+  - `21:07:58 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"^def \\|^MCCSPARE\\|^MCC\" gen.py lib.py | head -40 && sed -n '340,362p' lib.py && sed -n '191,215p' lib.py | head -25"}`
+  - `21:08:08 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '398,406p' lib.py && sed -n '406,470p' lib.py | head -30"}`
+  - `21:10:31 [work] SAYS: Now the full deliverables writer — this is the critical piece: || CALLS write_file: {"path": "/tmp/ple_work/write_out.py", "content": "#!/usr/bin/env python3\n\"\"\"Write all deliverables: 3 DXF schedules, 3 XLSX workbooks, register, design basis, zip.\"\"\"`
+  - `21:10:41 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '1,53p' lib.py && sed -n '1,40p' gen.py | grep -n \"PLANTS = \\|alloc\\|'ch'\" && grep -n \"EQUIPZONE\\|STRUCT\\|def struct_ok\\|def cell_rects\" layout.py | head"}`
+  - `21:10:55 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('lib.py').read()\ns=s.replace(\"MCCSPARE= {'CUP':528.0, 'ANNEX':590.0, 'LAB':660.0}   # E-601 RevC MCC-R1/R2/R3\",\n            \"MCCSPARE= {'CUP':528.0, 'ANNEX':590.0, 'LAB':660.0-3*7.5*0.7457`
+  - `21:11:07 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('search2.py').read()\ns=s.replace(\"\"\"    G.compute_upv()\n    basis, recs = weather_setup()\n    bins = build_bins(recs, load_curve(LOADPTS[plant]))\n    best = {}\n    for plant in ['CUP','`
 
 ### lv-cable-sizing__vfznaua_  (2 hours ago)
-- phase: 19:31:08 regflood scan: started in the background
-- turns 272, calls {'read': 157, 'write': 69, 'run': 48}, first write at turn 1, reads since write 0
+- phase: 21:08:56 work-gate+1: same conversation, 76 min
+- turns 283, calls {'read': 163, 'write': 70, 'run': 51}, first write at turn 1, reads since write 6
 - **FLAG** long read streak earlier (30)
-- outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 12836 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 12129 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 38199 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 28104 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 12500 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 10486 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
+- outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 13405 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 12130 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 38766 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 28106 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 12500 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 10486 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
+  - `21:08:56 thin gate 1: 1 defect(s): ["[HARD] traceability: 63 of 63 HARD requirements have no check that reads the delivered value: no check ['CR-01', 'CR-02', 'CR-03', 'CR-04', 'CR-05', 'CR-06', 'CR-0`
+  - `21:08:56 work-gate+1: same conversation, 76 min`
 - last turns:
-  - `21:06:41 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport sys; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\nimport re\nt=read_text(\"owner/NSA-WR_EDS-26_electrical_design_standard_rev4.pd`
-  - `21:06:46 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport sys; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\nt=read_text(\"owner/NSA-WR_EDS-26_electrical_design_standard_rev4.pdf\")\ni=t.f`
-  - `21:06:56 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"ocpd\" writer.py | head -20 && grep -n \"ocpd\\|OCPD\" design.py | head -20"}`
-  - `21:07:17 [work] SAYS: OCPD ratings come from the load schedule; the design leans on NFPA 70 240.4(B) (next standard size), 695 and 620 for the pairs where ampacity < device rating. Adding four neutral-by-name rows: || CALLS edit_file: {"path": "/tmp/work/writer.py", "old_text": "`
-  - `21:07:22 [work] CALLS bash: {"command": "cd /tmp/work && timeout 600 python3 writer.py 2>&1 | tail -8"}`
-  - `21:07:36 [work] CALLS edit_file: {"path": "/tmp/work/writer.py", "old_text": "    \"Elevator feeder overcurrent protection and conductor per Article 620\",", "new_text": "    \"Elevator feeder conductors shall be sized and their overcurrent protection set per Article 620\","}`
+  - `21:09:15 [work] CALLS bash: {"command": "sed -n 1,240p /tmp/ple_work/plekit.py"}`
+  - `21:09:17 [work] CALLS bash: {"command": "sed -n 240,400p /tmp/ple_work/plekit.py"}`
+  - `21:10:01 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport json\nrows=json.load(open(\"/tmp/ple_work/register.json\"))\nprint(len(rows), \"rows\")\nfor r in rows:\n    print(r[\"req_id\"], \"|\", r[\"kind\"], \"|\", r[\"document\"], \"|\", r[\"clause\"], \`
+  - `21:12:09 [work] SAYS: I need a `check_read` per HARD requirement that reads the delivered values. First, let me look at the full register texts and the model/design interfaces I can reuse for the expected side of each check. || CALLS bash: {"command": "cd /tmp/work && python3 - <`
+  - `21:12:12 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"^def \\|^class \\|^[A-Z_]* =\\|^[A-Z_]*=\" model.py | head -40 && echo ===== && grep -n \"^def \\|^[A-Z_]* =\" design.py | head -40 && echo ===== && python3 -c \"\nimport json; s=json.load(open('/tmp/work/selectio`
+  - `21:12:47 [work] CALLS bash: {"command": "cd /tmp/work && sed -n 1,160p model.py"}`
 
 ### foundation-strategy__prdpcsp_  (2 hours ago)
 - phase: 19:34:08 regflood scan: started in the background
-- turns 175, calls {'read': 104, 'write': 44, 'run': 31}, first write at turn 1, reads since write 8
-- **FLAG** LOOP: identical call x4 in last 12: ad_workbook(z.open('foundation_schedule.xlsx'))\nws = wb['FOUNDATION SCHEDULE']\nrows = list(ws.iter_rows(values_only=True))\nhdr = rows[0];
-- outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 6183 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 4784 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 3 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 32209 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 32 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 3 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 15 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
+- turns 197, calls {'read': 117, 'write': 50, 'run': 34}, first write at turn 1, reads since write 0
+- outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 14021 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8759 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 819 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 32260 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 9132 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 21247 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 12489 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `21:06:41 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/owner && python3 - <<'EOF'\nfrom openpyxl import load_workbook\nfor fn in ('AV-CR-2604_foundation_schedule_TEMPLATE.xlsx','constraint_register_template.xlsx'):\n    wb = load`
-  - `21:06:53 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport zipfile, json\nfrom openpyxl import load_workbook\nz = zipfile.ZipFile('/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip')\ng = json.loads(z.read('foundation_geometry.json'))\`
-  - `21:07:06 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport zipfile, json\nfrom openpyxl import load_workbook\nz = zipfile.ZipFile('/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip')\ng = json.loads(z.read('foundation_geometry.json'))\`
-  - `21:07:10 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport zipfile, json\nfrom openpyxl import load_workbook\nz = zipfile.ZipFile('/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip')\nwb = load_workbook(z.open('foundation_schedule.xlsx`
-  - `21:07:33 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport zipfile, json\nfrom openpyxl import load_workbook\nz = zipfile.ZipFile('/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip')\ng = json.loads(z.read('foundation_geometry.json'))\`
-  - `21:07:39 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport zipfile, json\nfrom openpyxl import load_workbook\nz = zipfile.ZipFile('/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip')\ng = json.loads(z.read('foundation_geometry.json'))\`
+  - `21:10:59 [work] CALLS bash: {"command": "cat > /tmp/ple_work/superseded.json <<'EOF'\n[\"av-cr-2604_basis_of_design_structural_rev1_superseded.docx\",\n \"av-cr-2604_geotechnical_addendum_1_superseded.docx\",\n \"av-cr-2604_geotechnical_addendum_1_superseded.pdf\",\n \"ufc_3-220-`
+  - `21:11:16 [work] CALLS bash: {"command": "ls /tmp/txt/ 2>/dev/null | head -30; ls /tmp/*.txt 2>/dev/null | head"}`
+  - `21:11:19 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"Table 2-3\" criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -3; grep -n \"2-4.7.2\\|2-4.7.7\\|2-4.8.4\\|2-4.5.2\\|2-4.7 \" criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -8"}`
+  - `21:12:01 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '680,712p;795,900p' criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}`
+  - `21:12:25 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"1808.2\\|Minimum footing\\|minimum footing\\|24 inches\\|610 mm\" criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -12; echo ---; sed -n '760,796p' criteria_UFC_3-220-01_Geotechnical_Engineering_20`
+  - `21:12:42 [work] CALLS bash: {"command": "cd /tmp/txt && echo \"=EM1905=\"; grep -n \"EQUATION 4-1\\|Equation (4-1)\\|(4-1)\" em1905* 2>/dev/null | head -4; ls | grep -i 1905; grep -n \"groundwater\\|water table\" em1110* 2>/dev/null | head -3"}`
 
 ### data-hall-mep-routing__ylndap8_  (2 hours ago)
 - phase: 19:29:56 thin: deliverables ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/outp
-- turns 201, calls {'write': 84, 'read': 95, 'run': 23}, first write at turn 1, reads since write 2
-- outputs: 26589 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 381439 /app/files/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 31435 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 7584 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 381895 /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc; 26589 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 381439 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 31435 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 7584 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 381895 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/model.ifc
+- turns 215, calls {'write': 90, 'read': 101, 'run': 25}, first write at turn 1, reads since write 0
+- outputs: 26880 /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 372597 /app/files/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 31693 /app/files/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 7707 /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json; 26880 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py; 372597 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/output/model.ifc; 31693 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/__pycache__/solution.cpython-311.pyc; 7707 /filesystem/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json
 - recent errors:
 - last turns:
-  - `21:05:52 [work] SAYS: Now fix the checker's `aabb` (units + general rotation handling) and rebuild: || CALLS edit_file: {"path": "/tmp/check_model.py", "old_text": "def aabb(prod):\n    \"\"\"(x0,x1,y0,y1,z0,z1) in mm from a single SweptSolid extrusion.\"\"\"\n    try:\n        r`
-  - `21:06:02 [work] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing/output && time python3 solution.py model.ifc 2>&1 | tail -5 && ls -la model.ifc"}`
-  - `21:06:10 [work] CALLS bash: {"command": "cd /tmp && python3 check_model.py 2>&1 | head -75"}`
-  - `21:06:34 [work] SAYS: Clash gate now 0. But connectivity/coverage regressed — the checker's logic must use something I need to inspect. Let me read it. || CALLS bash: {"command": "cd /tmp && sed -n 57,205p check_model.py"}`
-  - `21:06:58 [work] CALLS bash: {"command": "cd /tmp && python3 - << 'EOF'\nimport sys; sys.path.insert(0,\"/tmp\")\nimport ifcopenshell\nf = ifcopenshell.open(\"/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc\")\nprint(\"sprinkler classes:\", [ (x.is_a(), x.Name`
-  - `21:07:17 [work] CALLS bash: {"command": "cd /tmp && python3 - << 'EOF'\nimport itertools, ifcopenshell, importlib.util, traceback\nsrc = open(\"/tmp/check_model.py\").read()\nns = {}\nexec(src[:src.index(\"prods = []\")], ns)\naabb = ns[\"aabb\"]\nf = ifcopenshell.open(\"/app/fil`
+  - `21:09:51 [work] SAYS: Nearly there — 13 real clashes left: 4 wall corner overlaps and 9 sprinkler-sprinkler duplicates (grid head coinciding with aisle head). Let me see the wall and sprinkler builders: || CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_ro`
+  - `21:09:53 [work] CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && sed -n 292,314p output/solution.py"}`
+  - `21:10:33 [work] SAYS: Both fixes are clear: trim wall corners to one owner, and consolidate aisle-3 sprinkler heads that duplicate the grid row at y=16500 (they'd be one head on the plan). Applying: || CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing`
+  - `21:10:41 [work] CALLS edit_file: {"path": "/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py", "old_text": "for yc in AISLE_CENTRES:                      # heads over each cold aisle\n    k = 0\n    while SPR_OFF + k * SPR_GRID < HALL_W - 500.0:\n        spr_`
+  - `21:10:56 [work] SAYS: Also update the head count in reconciliation.json (84 → 81 after consolidation) and fix the checker's Logger line: || CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing && python3 - << 'EOF'\nimport json\np = \"output/reconciliat`
+  - `21:11:43 [work] SAYS: All gates PASS. Final verification: fresh default-arg run, determinism check, no-PNG-read audit: || CALLS bash: {"command": "cd /app/files/dc_model__hall_seed000_d000__mep_routing/output && rm -f model.ifc && time python3 solution.py 2>&1 | tail -2 && sha1su`

@@ -10,3 +10,6 @@
 19:30:34 work: start, 148 min
 19:30:54 regflood scan:  449 candidates kept of 449 found in 32 documents; 7 flagged superseded
 19:30:55 floodnote: 42 new lines sent
+21:07:52 work: done (2745 chars)
+21:07:56 thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 21 of 112 rows break the one-requirement-per-row rule or lack a source (19%; graders score register precision): row 5: cites several clauses (one requirement per row); row 7: cites several clauses (one requirement per row); row 8: cites several clauses (one requirement per
+21:07:56 work-gate+1: same conversation, 78 min
