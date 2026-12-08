@@ -9,3 +9,6 @@
 19:29:57 work: start, 148 min
 19:30:28 regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded
 19:30:30 floodnote: 0 new lines sent
+21:16:38 work: done (2662 chars)
+21:17:05 thin gate 1: 4 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, writes an IFC at the wrong scale: model.ifc: the model spans 27600 x 21600 x 5201 m: lengths are probably in millimetres while the IFC length unit is metres', '[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution
+21:17:05 work-gate+1: same conversation, 68 min
