@@ -104,3 +104,5 @@
 20:43:55 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 - <<'EOF'\nimport openpyxl\nfor p in ['30_drawings/E-501_Luminaire_Schedule_RevC.xlsx','30_drawings/A-601_Room_Finish_Schedule.xlsx','30_drawings/E-701_Panelboard_Schedules_RevC.xlsx']:\n    print('='*15, p)\n    wb=openpyxl.load_workbook(p, data_only=True)\n    for ws in wb.worksheets:\n        print('--
 20:46:08 [work] (empty turn)
 20:46:36 [work] (empty turn)
+20:47:00 [work] CALLS bash: {"command": "cd /work && python3 - <<'EOF'\nimport json\nd=json.load(open('ifc2.json'))\nprint(d.keys())\nprint('spaces',len(d['spaces']),'fix',len(d['fix']),'cond',len(d['cond']))\nprint(json.dumps(d['spaces'][0],indent=0)[:400])\nprint(json.dumps(d['fix'][0],indent=0)[:300])\nprint(json.dumps(d['cond'][0],indent=0)[:300])\n# conduit names summary\nnames=sorted(set(c['name'] for c in d['cond']))\
+20:47:05 [work] CALLS bash: {"command": "ls /work/txt/ | grep -E \"26 05 73|26 24 13\"; cat \"/work/txt/stu_PCB-01_Photometric_Calculation_Basis_Rev1.txt\""}
