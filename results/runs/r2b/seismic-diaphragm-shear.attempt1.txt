@@ -1,0 +1,158 @@
+## r2b attempt1 seismic-diaphragm-shear
+### artifacts.json
+{"note": "Client grader does not emit a separate artifacts file", "raw_metrics": "client_metrics.json"}
+
+### canary_metrics.json
+{
+  "split": "heldout",
+  "items": [
+    "S02",
+    "S03",
+    "S05",
+    "S08",
+    "S09",
+    "S10",
+    "S12"
+  ],
+  "exec_status": "ok",
+  "status": "ok",
+  "families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER",
+    "G11_ANCHOR_SPACING",
+    "G13_DXF",
+    "G14_XLSX",
+    "F8_DRIFT",
+    "F10_TORSION_AMPLIFICATION",
+    "D1_CALC_AGREEMENT",
+    "D2_WALL_FORCES",
+    "D3_UNIT_SHEAR",
+    "D5_ASD_LRFD",
+    "D6_CONFLICTS",
+    "D7_GOVERNING",
+    "D8_COST_AGREEMENT",
+    "D9_REGISTER_QUALITY"
+  ],
+  "hard_families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER"
+  ],
+  "combined_score": 0.0,
+  "parse_ok": false,
+  "parse_errors": [
+    "missing design_record.json",
+    "missing constraint_register.xlsx",
+    "missing seismic_calculations.xlsx",
+    "missing diaphragm_plan.dxf",
+    "missing design_basis.md"
+  ],
+  "mean_p": 0.0,
+  "hard_pass_rate": 0.0,
+  "mean_objective": 0.0,
+  "per_item": {
+    "S02": 0.0,
+    "S03": 0.0,
+    "S05": 0.0,
+    "S08": 0.0,
+    "S09": 0.0,
+    "S10": 0.0,
+    "S12": 0.0
+  },
+  "valid": 0.0,
+  "adapter_validity_basis": "Client contract omits valid; execution status, parse_ok and finite combined_score checked",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}
+
+### client_metrics.json
+{
+ "status": "ERR_EXEC",
+ "combined_score": 0.0,
+ "parse_ok": false,
+ "split": "heldout",
+ "traceback": "Traceback (most recent call last):\n  File \"/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/verification/run_grade.py\", line 78, in main\n    m = mod.grade(sub, split)\n        ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/grade.py\", line 90, in grade\n    errs = SUB.normalise_design(sub, truth)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/submission.py\", line 162, in normalise_design\n    if v not in truth[\"collectors\"]:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: unhashable type: 'dict'\n"
+}
+### metrics.json
+{
+  "status": "ERR_EXEC",
+  "combined_score": 0.0,
+  "parse_ok": false,
+  "split": "heldout",
+  "traceback": "Traceback (most recent call last):\n  File \"/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/verification/run_grade.py\", line 78, in main\n    m = mod.grade(sub, split)\n        ^^^^^^^^^^^^^^^^^^^^^\n  File \"/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/grade.py\", line 90, in grade\n    errs = SUB.normalise_design(sub, truth)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tests/corrino/structural_task6_seismic_diaphragm_shear/grading/submission.py\", line 162, in normalise_design\n    if v not in truth[\"collectors\"]:\n       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nTypeError: unhashable type: 'dict'\n",
+  "exec_status": "ERR_EXEC",
+  "valid": 0.0,
+  "adapter_validity_basis": "Client contract omits valid; execution status, parse_ok and finite combined_score checked",
+  "client_reported_valid": 0.0,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}
+
+### test-stdout tail
+{"exec_status": "ERR_EXEC", "valid": 0.0, "combined_score": 0.0}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/design_record.json (template)', '/filesystem
+harness: [pipeline] packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+harness: [pipeline] requirements brief: 64 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 64 lines
+harness: [pipeline] work: start, 146 min
+harness: [pipeline] work: done (1355 chars)
+harness: [pipeline] work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+harness: [pipeline] work+1: same conversation, 20 min
+harness: [pipeline] work+1: done (1696 chars)
+harness: [pipeline] thin gate 1: 3 defect(s): ['[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content', '[CHECK] register /filesystem
+harness: [pipeline] work-gate+1: same conversation, 38 min
+harness: [pipeline] work-gate+1: done (1407 chars)
+harness: [pipeline] thin gate 2: 2 defect(s): ['[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content', '[CHECK] register /filesystem
+harness: [pipeline] work-gate+2: same conversation, 26 min
+harness: [pipeline] work-gate+2: done (1429 chars)
+harness: [pipeline] thin gate 3: 1 defect(s): ['[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content']
+harness: [pipeline] work-gate+3: same conversation, 24 min
+harness: [pipeline] work-gate+3: done (1499 chars)
+harness: [pipeline] regflood scan:  1245 candidates kept of 1245 found in 36 documents; 6 flagged superseded
+harness: [pipeline] regflood (final): REGFLOOD added 861 rows to /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx (69 already; 777 from cited documents, 84 of 176 from uncited ones)
+harness: [pipeline] packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+### final message
+"result": "## Decision\n\nThe delegated lateral design for Building B is **complete and delivered** to `/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip`. The selected seismic force-resisting system uses the existing 8 in solid normal-weight precast exterior panels as shear walls on all four exterior wall lines (R = 5, Ie = 1.25), with the bare steel deck roof as the diaphragm with zoned deck attachment, and chords / collectors / drag struts, panel connections, and parapet/wall anchorage (k_a = 2.0) sized to the project criteria \u2014 designed to **ASD**. Base shear **V = 340.9 k** (Cs = 0.110 from SDS 0.44 g, SD1 0.24 g, Ie 1.25, R 5). **Installed cost $388,709 \u2264 $395,000 budget**, and every reported capacity check passes (tie-downs \u2264 54.4 k \u2264 84 k; panel joints \u2264 6.7 k \u2264 12 k).\n\n## Deliverables (all members at the zip root, no enclosing folder; archive `testzip` clean; final on-disk state written by `final.py` as its last action)\n\n| Path (member of `output/submission.zip`) | Size | Contents |\n|---|---|---|\n| `design_record.json` | 24,190 B | Machine-readable design: reported quantities, design cases, governing checks; cost 388,709 \u2264 395,000 |\n| `diaphragm_plan.dxf` | 18,519 B | Two roof plans (E-W, N-S), feet: w_px in plf, deck-attachment unit shears per zone, wall-line F_x in kips, chord/collector/drag-strut runs with axial forces, DECK_ZONE boundaries with patterns, revision block, ASD statement; all 7 required layers (DIAPHRAGM_SHEAR, WALL_FORCE, CHORD, COLLECTOR, DECK_ZONE, GRID, TITLE) |\n| `seismic_calculations.xlsx` | 13,952 B | 8 sheets, template-exact headers: WEIGHTS, BASE_SHEAR, DIAPHRAGM_FORCES, WALL_FORCES, PARAPET_ANCHORAGE, CHORD_FORCES (+ 2 template sheets) |\n| `constraint_register.xlsx` | 9,172 B | 69 requirement rows (document, clause/table/section, value, items bound); 0 rule violations (no superseded documents, other buildings, or other load cases cited) |\n| `design_basis.md` | 7,769 B / 1,378 words | SFRS selection and cost rationale, conflict resolutions, governing check per wall line, rejected alternatives, cost vs budget |\n| `task.md` | 8,410 B / 1,278 words | Verbatim task text + appended completion record (deliverables list, design numbers, design cases, governing checks) |\n\n**Defect fixed (`task.md`):** both parts addressed \u2014 root cause identified and fixed. The harness's starting `task.md` is the project task text itself; the earlier copy was byte-identical, so the checker classified it as \
