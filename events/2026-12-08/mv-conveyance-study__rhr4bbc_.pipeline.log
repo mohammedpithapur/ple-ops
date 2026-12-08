@@ -19,3 +19,6 @@
 18:02:04 work-gate+3: same conversation, 34 min
 18:05:42 work-gate+3: done (2148 chars)
 18:05:45 regflood scan: started in the background
+18:11:18 regflood scan:  3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
+18:11:20 regflood (final): REGFLOOD added 1155 rows to /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx (63 already; 1045 from cited documents, 110 of 1279 from uncited ones)
+18:11:21 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip

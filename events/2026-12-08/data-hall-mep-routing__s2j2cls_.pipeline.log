@@ -7,3 +7,7 @@
 15:41:28 regflood scan: started in the background
 15:41:29 thin: deliverables ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json']; requirements brief 0 lines
 15:41:29 work: start, 148 min
+18:07:10 work: done (53 chars)
+18:07:12 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed000_d000_), resuming
+18:07:12 work+1: same conversation, 4 min
+18:11:19 work+1: done (2436 chars)
