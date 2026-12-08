@@ -46,3 +46,4 @@ Supporting:
 7. Change-log waterfall: measured effect of each kept/reverted change on the fixed core.
 8. Cross-model: same harness on GLM vs a second model (and per discipline).
 9. Gate firings vs outcome (how often each code check fired and what followed).
+- Thin loop smoke (Dec 8, 10 tasks, 40 min): the same-conversation gate repair works: code-found defects fell 13->4 (cooling), 9->2 (lv), 13->5 (mv), 7->2 (seismic) within the same conversation; frame did not move (12->12). Evidence that deterministic checks + same-context repair beat fresh-context repair phases (strong mode's gate-fix often gave up).
