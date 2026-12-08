@@ -1,0 +1,8 @@
+05:22:55 tools: plekit.py installed
+05:22:56 tools: reqscan.py installed
+05:22:57 tools: regflood.py installed
+05:22:59 tools: drawkit installed
+05:23:01 regflood scan: started in the background
+05:23:32 regflood scan:  443 candidates kept of 443 found in 92 documents; 13 flagged superseded
+05:23:32 requirements brief: 72 lines
+05:23:32 understand: start, 44 min
