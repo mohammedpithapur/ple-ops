@@ -1,0 +1,458 @@
+## sub10a attempt1 cooling-water-flush-plan
+### artifacts.json
+{
+ "combined_score": 0.0,
+ "valid": 0.0,
+ "exec_status": "ok",
+ "split": "heldout",
+ "items": {
+  "C3": {
+   "item": "C3",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 0, schedule rows 0, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C4": {
+   "item": "C4",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 0, schedule rows 0, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C5": {
+   "item": "C5",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 0, schedule rows 0, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C6": {
+   "item": "C6",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 0, schedule rows 0, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C7": {
+   "item": "C7",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 0, schedule rows 0, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  },
+  "C8": {
+   "item": "C8",
+   "P": 0,
+   "families": {
+    "H01_flush_velocity": null,
+    "H02_flow_regime": null,
+    "H03_skid_capability": null,
+    "H04_circuit_volume": null,
+    "H05_program_selection": null,
+    "H06_cleaning_chemistry": null,
+    "H07_cleaner_dose": null,
+    "H08_control_range": null,
+    "H09_hold_and_circulation": null,
+    "H10_rinse_adequacy": null,
+    "H11_passivation_dose": null,
+    "H12_discharge_quality": null,
+    "H13_discharge_volume_cap": null,
+    "H14_water_budget": null,
+    "H15_skid_fleet": null,
+    "H16_temporary_power": null,
+    "H17_equipment_protection": null,
+    "H18_pressure_and_test": null,
+    "H19_current_revision": null,
+    "H20_schedule_feasibility": null,
+    "S21_package_and_log": null,
+    "S22_register": null,
+    "S23_hazard_communication": null,
+    "S24_design_basis": null
+   },
+   "notes": {
+    "parse": "unreadable for this circuit: plan rows 0, chemistry rows 0, schedule rows 0, stages with a positive flow 0"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0
+  }
+ },
+ "duplicate_deliverables": {},
+ "deliverable_paths": {
+  "flush_plan.csv": "flush_plan.csv",
+  "chemistry_plan.csv": "chemistry_plan.csv",
+  "acceptance_matrix.csv": "acceptance_matrix.csv",
+  "schedule.csv": "schedule.csv",
+  "constraint_register.csv": "constraint_register.csv",
+  "resources.json": "resources.json",
+  "mop.md": "MOP.md"
+ },
+ "register": {
+  "n_rows": 1021,
+  "matched": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R30",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R36",
+   "R37",
+   "R40",
+   "R41",
+   "R42",
+   "R43"
+  ],
+  "recall_hard": 1.0,
+  "recall_all": 0.975609756097561,
+  "agreement": 0.75,
+  "wrong_rows": 71,
+  "wrong_row_documents": [
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "UFC 3-240-13FN Industrial Water Treatment 2005 CANCELLED",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024",
+   "40 CFR 122 NPDES Permit Programs 2024"
+  ],
+  "missing_hard_binding": []
+ },
+ "programme_cost_usd": 7672.0,
+ "globals": {
+  "H13_discharge_volume_cap": {
+   "ok": true,
+   "note": "sewered 0 gal of the 500,000 gal authorised for the programme"
+  },
+  "H14_water_budget": {
+   "ok": true,
+   "note": "tightest calendar day draw 0 gal against 92,000 available (62,000 metered + 30,000 trucked). A stage's draw is spread over the span of the activities filed for it, so a draw is spread across days by filing an activity per day (SW-01 cl.2)"
+  },
+  "H15_skid_fleet": {
+   "ok": true,
+   "note": "0 rented units, no overlap"
+  },
+  "H16_temporary_power": {
+   "ok": true,
+   "note": "worst location margin 1.000"
+  },
+  "H20_schedule_feasibility": {
+   "ok": true,
+   "note": "feasible, makespan 0 h of 1128"
+  }
+ },
+ "hard_pass_rate": 0.0,
+ "mean_O": 0.0,
+ "mean_O_prime": 0.0
+}
+### client_metrics.json
+{
+ "combined_score": 0.0,
+ "valid": 0.0,
+ "exec_status": "ok",
+ "split": "heldout",
+ "hard_pass_rate": 0.0,
+ "mean_O": 0.0,
+ "mean_O_prime": 0.0,
+ "programme_cost_usd": 7672.0
+}
+### metrics.json
+{
+  "combined_score": 0.0,
+  "valid": 0.0,
+  "exec_status": "ok",
+  "split": "heldout",
+  "hard_pass_rate": 0.0,
+  "mean_O": 0.0,
+  "mean_O_prime": 0.0,
+  "programme_cost_usd": 7672.0,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}
+
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.0,
+  "grader_reward": 0.0,
+  "grader_rule_rebuilt": 0.0,
+  "items": 6,
+  "note": "ok"
+}
+
+### test-stdout tail
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv (header)', '/filesystem/final_batch4__me
+harness: [pipeline] packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan:  2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
+harness: [pipeline] requirements brief: 68 lines
+harness: [pipeline] understand: start, 39 min
+harness: [pipeline] understand: done (2470 chars)
+harness: [pipeline] understand: incomplete (the '## Constraint register' with IDs H1, H2, ... and S1, S2, ...), resuming
+harness: [pipeline] understand+1: same conversation, 4 min
+harness: [pipeline] understand+1: done (14729 chars)
+harness: [pipeline] packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 104 min
+harness: [pipeline] deliver: done (84 chars)
+harness: [pipeline] deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+harness: [pipeline] deliver+1: same conversation, 4 min
+harness: [pipeline] deliver+1: done (84 chars)
+harness: [pipeline] best: 12 defect(s), 6827 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] gate: ['[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submiss
+harness: [pipeline] gate-fix: start, 21 min
+harness: [pipeline] gate-fix: done (5000 chars)
+harness: [pipeline] regflood (final): REGFLOOD added 982 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv (39 already; 890 from cited documents, 92 of 1431 from uncited ones)
+harness: [pipeline] packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+### final message
+"result": "## Disposition\n\n**The turnover package is not complete.** The engineering for the eight tie-in-bounded PCW circuits is fully resolved \u2014 every numeric input was extracted and re-verified \u2014 but the build step never ran, so `output/submission.zip` carries all seven named files with only `constraint_register.csv` populated. `flush_plan.csv`, `chemistry_plan.csv`, `acceptance_matrix.csv` and `schedule.csv` are headers-only, `resources.json` is `{}`, and `MOP.md` is a stub. As the package stands on disk, only the constraint-register family can score; the plan, chemistry, acceptance, schedule, resources/cost and MOP families score 0.\n\n## Deliverables\n\n| Path | Contents |\n|---|---|\n| `output/submission.zip` (6 KB) | All seven files present; only `constraint_register.csv` has content \u2014 the four plan CSVs are headers-only, `resources.json` is `{}`, `MOP.md` is a stub. |\n| `output/constraint_register.csv` | 39 rows \u2014 H1\u2013H34 [HARD], S1\u2013S5 soft; columns `id, document, clause, requirement, value, items_bound`; same file packaged in the zip. The only complete deliverable. |\n| `/tmp/ple_work/notes.md` | Working basis (not a deliverable): circuit/line map from M-ISO-201\u2026208, hydro-accepted set C1/C2/C4/C8 vs C3/C5/C6/C7, rinse model \u03b7, discharge caps. |\n| `/tmp/ple_work/scanread.py`, `ocr.py`, `spec232516.txt`, `ufc323013.json`, `plekit.py`, `register.json` | OCR tooling for scanned PDFs, extracted spec/UFC text, build helper, register source. |\n\n## Key results (re-verified; governing basis in parentheses)\n\n- **Hydrostatic** \u2014 1.5 \u00d7 85 = 127.5 psig \u2265 125 psig, \u2265 120 min, no loss (23 21 16 Rev3 \u00a73.3); chart record required (\u00a73.3 / CX-02). HYDRO rows owed for C3/C5/C6/C7 only; C1/C2/C4/C8 accepted on record.\n- **Hydraulics** \u2014 Colebrook\u2013White/Darcy with parallel shares (23 25 16 Rev3 \u00a73.2); roughness CS 0.00015 ft, galvanized 0.0005 ft, copper 0.000005 ft, hose 0.0008 ft (23 21 16 \u00a72.2); \u03c1 62.30 lbm/ft\u00b3, \u03bd 1.08e-5 ft\u00b2/s (23 25 16 \u00a73.2); flush duty 4.0 ft/s, 2.0 ft/s minimum every leg (23 25 16 \u00a73.3 b).\n- **Fleet** \u2014 FS-600 $430/d (0\u2192182 ft \u2026 700 gpm\u219274 ft); FS-1200 $790/d (0\u2192212 ft \u2026 1400 gpm\u219282 ft); strainer 11 ft w.c. @ 600 gpm; FS-1200-A on hire from h48 (SI-05); 3 skids, \u2264 2 crews, $820/shift (SW-01 \u00a73).\n- **Chemistry** \u2014 NB-700 (nitrite) rejected: Cl+SO\u2084 = 505+555 = 1060 > 800 mg/L (UFC 3-230-13 \u00a76-2.2.3); C6 \u2192 polysilicate-azole (UFC \u00a76-2.2.5, aluminium); C8 \u2192 CL-210 with pH \u2264 8.5 (UFC \u00a75-7.3.1, galvanized); 24 h clean contact, rinse water = makeup quality (UFC \u00a75-7.3.2.2); film hold 14\u201321 d at pH 7.5\u20138.5 (UFC Tables 5-14/5-15); turnover bacteria < 10\u2074 cfu/mL (UFC Table 5-4); whole packages; spent bath Zn 9.0/5.5, Cu 3.4/1.6 mg/L \u2192 HAUL (VD-06 RevB Notes 1, 3, 4a).\n- **Rinse** \u2014 endpoint conductivity \u2264 896.5 \u00b5S/cm (\u00b110 % of 815 \u00b5S/cm makeup) and pH \u00b1 0.3 (23 25 16 \u00a73.6) \u2192 5 displacements at \u03b7 = 0.62, 7 at \u03b7 = 0.45; one cascade per receiver permitted.\n- **Discharge** \u2014 \u2264 500,000 gal programme cap, pH 6.0\u20139.0, \u2264 110 \u00b0F, Mo 0.5 / Zn 1.0 / Cu 1.0 / TSS 300 mg/L (SW-03 RevB, superseding RFI-031's 540,000 gal); C6/C8 cleaning effluent (Cu/Zn) \u2192 HAUL, balance \u2192 SEWER.\n- **Water and power** \u2014 \u2264 92,000 gal/d with 61k on d2\u20133 and 30k on d6 (SW-01 \u00a7\u00a71\u20132 / SI-04); tie-in caps 150/95/90/90/90/45/120 kW (SW-04 RevB); \u03a3draw = \u03a3effluent + \u03a3V_s (23 25 16 \u00a73.9).\n- **Schedule, cost, turnover** \u2014 TM-4 = h1128 hard stop (CX-01 RevB TM-4); cost on day-rate/shift/apportioned basis (23 25 16 \u00a73.10 a\u2013e); turnover RETAIN_AND_TOP_UP or DRAIN_AND_REFILL (23 25 16 \u00a73.8).\n- **Safety** \u2014 29 CFR 1910.1200(e): SDS, labels, eyewash \u2014 obligation belongs

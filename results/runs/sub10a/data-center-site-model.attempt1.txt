@@ -1,0 +1,47 @@
+## sub10a attempt1 data-center-site-model
+### metrics.json
+{
+ "combined_score": 0.0,
+ "valid": 0.0,
+ "verdict": "EXTRACTION_FAILED",
+ "gate_errors": [
+  "file:no_buildings"
+ ],
+ "report": {
+  "instance": "p6_002",
+  "verdict": "EXTRACTION_FAILED",
+  "gate_errors": [
+   {
+    "item": "file",
+    "code": "no_buildings",
+    "detail": "no IfcBuilding entities"
+   }
+  ]
+ }
+}
+### reward.json
+{"reward": 0.0}
+
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan:  14 candidates kept of 14 found in 3 documents; 0 flagged superseded
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (0 chars)
+harness: [pipeline] understand: incomplete (the '## Deliverables' section with its ```json list of every deliverable's exact path, format and contents), resuming
+harness: [pipeline] understand+1: same conversation, 4 min
+harness: [pipeline] understand+1: done (13610 chars)
+harness: [pipeline] skeleton: []
+harness: [pipeline] deliver: start, 102 min
+harness: [pipeline] deliver: done (0 chars)
+harness: [pipeline] best: 2 defect(s), 1098 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] gate: ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > IfcBuildingStorey, link
+harness: [pipeline] gate-fix: start, 76 min
+harness: [pipeline] gate-fix: done (132 chars)
+### final message
+"result": "## Direct answer\n\nThe phased campus design is **not delivered**. `submission/model.ifc` is the unmodified stub provided in the workspace \u2014 a valid IFC4 header with an empty `IfcSite` and no program content. The build step never ran: no halls, substation, generator yard, cooling plant, berm, retention area, road network, or MV network was placed, and no `DCD_Networks` payload was embedded. None of the 17 binding requirements is demonstrated. Per the stated scoring, a parse-valid but empty model with 0/17 requirements satisfied scores 0.5 \u00d7 0/17 = **0.0**; a feasible model would have scored 1.0.\n\n## Deliverables\n\n| Path | Contents |\n|---|---|\n| `submission/model.ifc` | The stub exactly as supplied: valid IFC header, empty site. No `IfcBuilding` entities, no extruded-solid footprints, no identity property sets, no `DCD_Networks` property set, no road/MV/graph payload. |\n| Workspace scripts | Existing build scripts were reviewed only; they were not executed to produce the model. Inputs (`agent_view.json`, `docs/ifc_contract.md`, `docs/example.ifc`) are unchanged. |\n\n## Key results\n\n- **None.** No geometry, routing, noise, stormwater, or phase-independence analysis was computed, so there are no values to cite against the Development Standards and Conditions of Approval prose (the `brief_document` in `agent_view.json`).\n- The IFC conventions in `docs/ifc_contract.md` were reviewed but not applied, since no entities were authored.\n\n## Assumptions\n\n1. Submitting the parse-valid stub rather than an empty file, to avoid a hard-gate 0.0 and preserve any partial-credit path.\n2. Instance data in `agent_view.json` treated as authoritative, per the task statement (no design use was made of it in this run).\n\n## Limitations / open items\n\n- **Build step not executed** \u2014 all program placement, road and MV routing, and network payload embedding remain open.\n- **All 17 binding requirements unevaluated** \u2014 setbacks, separations, noise, stormwater sizing, phase independence, access, design-to-cost caps.\n- **IFC semantic gates will fail** \u2014 missing `IfcBuilding` elements with extruded solids and identity psets; missing `DCD_Networks` on `IfcSite`.\n- **No pre-submission verification was possible** \u2014 blind evaluation; `oracle_client.py` cannot connect and the verifier/libraries are absent from the workspace.\n\n## Compliance table\n\n| Requirement | Value vs limit | Result | Source |\n|---|---|---|---|\n| Setbacks (per brief) | Nothing placed \u2014 not demonstrable | FAIL | DSCA brief, `brief_document` in `agent_view.json` |\n| Separations (per brief) | Not demonstrable | FAIL | DSCA brief |\n| Noise limits (point-source model, energetic sum) | Not computed | FAIL | DSCA brief; noise method in task |\n| Stormwater retention sizing | Not sized | FAIL | DSCA brief |\n| Phase independence (power, access, services) | Not designed | FAIL | DSCA brief |\n| Single continuous road from one approved entrance | No road network | FAIL | DSCA brief; task access clause |\n| Wetland exclusions and buffers | No structures/roads \u2014 trivially non-violating, not demonstrable as compliant | FAIL (not demonstrated) | DSCA brief; task wetland clause |\n| Design-to-cost caps (1.0 \u00d7 MV + 0.3 \u00d7 road) | Not evaluated | FAIL | DSCA brief; task objective |\n| IFC4 parse / semantic / geometry gates | Valid header only; no buildings, psets, or `DCD_Networks` | FAIL | `docs/ifc_contract.md`; stub `submission/model.ifc` |\n\n**Bottom line:** the submission is the empty-site stub; expected score 0.0. The open item is a single build run that authors all program elements, routes both networks, embeds the `DCD_Networks` payload, and re-checks the 17 requirements before resubmission.

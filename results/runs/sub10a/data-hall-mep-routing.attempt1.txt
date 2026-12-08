@@ -1,0 +1,90 @@
+## sub10a attempt1 data-hall-mep-routing
+### artifacts.json
+{
+  "report": {
+    "task": "B",
+    "score": 0.0,
+    "exec_status": "ERR_VALIDATE",
+    "gate_0": {
+      "passed": false,
+      "status": "ERR_VALIDATE",
+      "reason": "549 schema/EXPRESS violations, first: With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6097=IfcPipeSegment('1G000000000000000000DZ',#5,'CHW pipe Drop to CRAH-P3',$,'Drop to CRAH-P3',#6091,#6",
+      "errors": [
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6097=IfcPipeSegment('1G000000000000000000DZ',#5,'CHW pipe Drop to CRAH-P3',$,'Drop to CRAH-P3',#6091,#6099,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6134=IfcPipeSegment('1G000000000000000000De',#5,'CHW pipe Drop to CRAH-P4',$,'Drop to CRAH-P4',#6128,#6136,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6023=IfcPipeSegment('1G000000000000000000DP',#5,'CHW pipe Drop to CRAH-P1',$,'Drop to CRAH-P1',#6017,#6025,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6060=IfcPipeSegment('1G000000000000000000DU',#5,'CHW pipe Drop to CRAH-P2',$,'Drop to CRAH-P2',#6054,#6062,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5986=IfcPipeSegment('1G000000000000000000DK',#5,'CHW pipe segment 24',$,'CHW Pipe',#5980,#5988,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5912=IfcPipeSegment('1G000000000000000000DA',#5,'CHW pipe Main from entry',$,'Main from entry',#5906,#5914,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5949=IfcPipeSegment('1G000000000000000000DF',#5,'CHW pipe segment 23',$,'CHW Pipe',#5943,#5951,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5838=IfcPipeSegment('1G000000000000000000D0',#5,'CHW pipe segment 20',$,'CHW Pipe',#5832,#5840,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5875=IfcPipeSegment('1G000000000000000000D5',#5,'CHW pipe segment 21',$,'CHW Pipe',#5869,#5877,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5764=IfcPipeSegment('1G000000000000000000Cs',#5,'CHW pipe segment 18',$,'CHW Pipe',#5758,#5766,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5801=IfcPipeSegment('1G000000000000000000Cx',#5,'CHW pipe segment 19',$,'CHW Pipe',#5795,#5803,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5727=IfcPipeSegment('1G000000000000000000Cn',#5,'CHW pipe Entry Termination',$,'Entry Termination',#5721,#5729,$,.RIGIDSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5653=IfcCableSegment('1G000000000000000000Cd',#5,'Power busway segment 15',$,'Busway',#5647,#5655,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5690=IfcCableSegment('1G000000000000000000Ci',#5,'Power busway segment 16',$,'Busway',#5684,#5692,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5579=IfcCableSegment('1G000000000000000000CT',#5,'Power busway segment 13',$,'Busway',#5573,#5581,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5616=IfcCableSegment('1G000000000000000000CY',#5,'Power busway segment 14',$,'Busway',#5610,#5618,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5505=IfcCableSegment('1G000000000000000000CJ',#5,'Power busway segment 11',$,'Busway',#5499,#5507,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5542=IfcCableSegment('1G000000000000000000CO',#5,'Power busway segment 12',$,'Busway',#5536,#5544,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5468=IfcCableSegment('1G000000000000000000CE',#5,'Power busway segment 10',$,'Busway',#5462,#5470,$,.BUSBARSEGMENT.)\nNot valid\n",
+        "With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #5394=IfcCableCarrierSegment('1G000000000000000000C4',#5,'Cable tray segment 8',$,'CableTray',#5388,#5396,$,.CABLETRAYSEGMENT.)\nNot valid\n"
+      ],
+      "n_errors": 20
+    },
+    "gates": {},
+    "recovery_confusion": {},
+    "semantics": {},
+    "violations_by_rule": {},
+    "advisory": {},
+    "violation_rate": null,
+    "checkable_pairs": null,
+    "clash_count": null,
+    "clashes": [],
+    "routed_length": {},
+    "objective": null,
+    "secondary": {}
+  },
+  "task": "dc_model__hall_seed000_d000__mep_routing"
+}
+### metrics.json
+{
+  "combined_score": 0.0,
+  "valid": 1.0,
+  "script_seconds": 5.8,
+  "recovery_confusion": {},
+  "semantics": {},
+  "violation_rate": null,
+  "clash_count": null,
+  "routed_length": {},
+  "objective": null,
+  "gates": {},
+  "secondary": {},
+  "exec_status": "ERR_VALIDATE",
+  "reason": "549 schema/EXPRESS violations, first: With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6097=IfcPipeSegment('1G000000000000000000DZ',#5,'CHW pipe Drop to CRAH-P3',$,'Drop to CRAH-P3',#6091,#6"
+}
+### reward.json
+{"reward": 0.0}
+
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] understand: start, 44 min
+harness: [pipeline] understand: done (15354 chars)
+harness: [pipeline] skeleton: ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json (empty)']
+harness: [pipeline] deliver: start, 115 min
+harness: [pipeline] deliver: done (4007 chars)
+harness: [pipeline] best: 2 defect(s), 381568 bytes after deliver (fewer defects), snapshot kept
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 33 min
+harness: [pipeline] gate-fix: done (274 chars)
+harness: [pipeline] rollback: gate-fix left 6 defect(s), best was 2; restored
+### final message
+"result": "The 273 representation violations are fixed. Now fix the remaining 5: the union-find gap formula (the check bug: `b[4]-a[3]` and `b[6]-a[5]` are reversed \u2192 never merges), TrueNorth must be 2D, ChangeAction without LastModifiedDate, and identify the \
