@@ -1,0 +1,16 @@
+/dev/root       495G  353G  143G  72% /
+ 03:54:05 up 1 day,  9:26,  0 user,  load average: 0.21, 0.26, 0.27
+containers 4
+batchq: 1 windows (created Mon
+0010-sub10-strongfix.log
+0010-sub10-strongfix.sh
+0020-heavy6.sh
+0030-r2-strong.sh
+done
+leftover-logs
+2026-12-07T22:53:54Z all29 strong graded
+fatal: Cannot rebase onto multiple branches.
+2026-12-07T22:55:07Z cleanup: disk 71% used, 149G free, mem 28 G available, containers 0, networks 3
+2026-12-07T22:55:07Z queue: start 0010-sub10-strongfix
+2026-12-07T22:55:08Z sub10-strongfix code 77f0d01 fix:
+DEV-ENTRY-READY at /home/ple/ple-dev-sub (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
