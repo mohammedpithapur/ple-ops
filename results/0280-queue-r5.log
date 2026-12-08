@@ -1,0 +1,5 @@
+6:EXTRA_ENV="PLE_THIN=1 PLE_REQBRIEF=1 PLE_FLOODNOTE=1 PLE_EARLYGAP=1 PLE_EARLYGATE=1 PLE_GATEMORE=1" MIN_INTERVAL=6 bash ~/ple-r5/dev/make_dev_entry.sh ~/ple-dev-r5 z-ai/glm-5.3-flash pipeline 10800 >> ~/plan.log 2>&1
+7:W1=heat-rejection-life-cycle-cost,data-hall-mep-routing,mv-conveyance-study,lv-cable-sizing,frame-extension-method,foundation-strategy
+8:W2=data-center-site-model,seismic-diaphragm-shear,division-26-specifications,cooling-water-flush-plan,wind-diaphragm-shear,data-hall-device-takeoff
+0050-r4-thin.sh
+0060-r5-thin.sh
