@@ -9,3 +9,11 @@
 16:02:04 thin: deliverables ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip']; requirements brief 66 lines
 16:02:05 work: start, 144 min
 18:00:57 packed 5 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+18:13:15 work: done (1857 chars)
+18:13:24 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 4 of 23 rows break the one-requirement-per-row rule or lack a source (17%; graders score register precision): row 4: lists several values (one requirement per row); row 8: lists several values (one requirement per row); row 9: lists several values (one requirement per r
+18:13:25 work-gate+1: same conversation, 39 min
+18:15:39 work-gate+1: done (2202 chars)
+18:15:43 thin gate 2: 0 defect(s): []
+18:15:44 regflood scan:  3000 candidates kept of 3941 found in 20 documents; 2 flagged superseded
+18:15:44 regflood (final): REGFLOOD added 2 rows to /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv (26 already; 0 from cited documents, 2 of 2513 from uncited ones)
+18:15:45 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
