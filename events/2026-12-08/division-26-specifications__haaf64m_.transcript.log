@@ -79,3 +79,10 @@
 16:32:42 [work] CALLS bash: {"command": "sed -n 240,420p /tmp/work/data_dump.txt | cut -c1-400"}
 16:33:00 [work] SAYS: Text cells are missing from my xlsx dump — debugging the reader: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 - <<'EOF'\nimport zipfile\nfrom xml.etree import ElementTree as ET\nz=zipfile.ZipFile('40_studies/GLC-01_Generator_Load_Calculation.xlsx')\nprint(z.namelist())\nd=z.read('xl/worksheets/sheet1.xml').decode()[:1500]\nprint(d)\nEOF"}
 16:33:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 - <<'EOF' > /tmp/work/data_dump2.txt 2>&1\nimport re, zipfile\nfrom xml.etree import ElementTree as ET\nNS='{http://schemas.openxmlformats.org/spreadsheetml/2006/main}'\ndef xlsx_text(path):\n    z=zipfile.ZipFile(path)\n    wb=ET.fromstring(z.read('xl/workbook.xml'))\n    names=[s.get('name') for s in wb
+16:35:55 [work] CALLS bash: {"command": "sed -n 120,260p /tmp/work/data_dump2.txt | cut -c1-400"}
+16:36:15 [work] CALLS bash: {"command": "sed -n 400,513p /tmp/work/data_dump2.txt | cut -c1-400"}
+16:36:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && ls 40_studies/ 40_product_data/ 10_criteria/ 00_contract/ 2>/dev/null; ls 40_product_data/* 2>/dev/null | head -40"}
+16:36:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 - <<'EOF' > /tmp/work/txt_all.txt 2>&1\nimport sys, re, zipfile, io\nsys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nfiles = ['00_contract/SOW_W912XX-27-C-0418_AE_Scope_of_Work_Electrical.docx',\n '00_contract/DD-03_Design_Directive_Service_Transformer.docx',\n '01_owner/OPR_Building_441
+16:37:02 [work] CALLS bash: {"command": "sed -n 1,180p /tmp/work/txt_all.txt | cut -c1-300"}
+16:37:13 [work] CALLS bash: {"command": "sed -n 181,455p /tmp/work/txt_all.txt | cut -c1-320"}
+16:38:34 [work] CALLS bash: {"command": "sed -n 455,621p /tmp/work/txt_all.txt | cut -c1-320"}
