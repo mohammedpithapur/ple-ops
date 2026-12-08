@@ -12,3 +12,6 @@
 11:56:08 deliver: done (4896 chars)
 11:56:12 best: 1 defect(s), 47340 bytes after deliver (fewer defects), snapshot kept
 11:56:12 rubric-review: start, 12 min
+12:02:51 rubric-review: done (1061 chars)
+12:02:57 gate: ["[HARD] traceability: 13 of 13 HARD requirements have no check that reads the delivered value: no check ['H1', 'H2', 'H3', 'H4', 'H5', 'H6', 'H7', 'H8', 'H9', 'H10', 'H11', 'H12', 'H13'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+12:02:57 gate-fix: start, 131 min
