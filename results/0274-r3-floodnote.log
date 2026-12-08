@@ -1,0 +1,1 @@
+6:EXTRA_ENV="PLE_THIN=1 PLE_REQBRIEF=1 PLE_FLOODNOTE=1" MIN_INTERVAL=6 bash ~/ple-r3/dev/make_dev_entry.sh ~/ple-dev-r3 z-ai/glm-5.3-flash pipeline 10800 >> ~/plan.log 2>&1
