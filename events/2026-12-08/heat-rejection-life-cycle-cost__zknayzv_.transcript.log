@@ -85,3 +85,11 @@
 20:10:02 [work] CALLS bash: {"command": "sed -n '/^A-2.2             Calculating pHeq./,/Table A-8/p' /tmp/ufm26.txt | sed -n '10,80p'"}
 20:10:11 [work] CALLS bash: {"command": "sed -n '/Table A-7 pHeq Determined from Total Alkalinity$/,/Table A-8/p' /tmp/ufm26.txt | sed -n '30,80p'"}
 20:10:33 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '4990,5075p' EnergyPlus_src_CondenserLoopTowers.cc"}
+20:11:34 [work] CALLS bash: {"command": "sed -n '/^6.1 Cells and controls/,/^6.4 Condenser/p' /tmp/dc02.txt; sed -n '/^6.5 Chiller/,/^6.6/p' /tmp/dc02.txt; sed -n '/^6.8 Fan/,/^7. Water/p' /tmp/dc02.txt"}
+20:11:40 [work] CALLS bash: {"command": "sed -n '/^6.6 Cell staging/,/^6.8 Fan/p' /tmp/dc02.txt"}
+20:14:03 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 << 'EOF' 2>&1 | head -120\nimport openpyxl\ndef dump(path, sheets=None):\n    wb = openpyxl.load_workbook(path, data_only=True)\n    print('='*20, path)\n    for ws in wb.worksheets:\n        if sheets and ws.title not in sheets: continue\n        print('--- sheet:', ws.title)\n        for row in ws.iter_rows(
+20:14:13 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 << 'EOF' 2>&1 | head -90\nimport openpyxl\nwb = openpyxl.load_workbook('schedules/M-601_CHILLER_SCHEDULE_RevC.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('--- sheet:', ws.title)\n    for row in ws.iter_rows(values_only=True):\n        vals = ['' if v is None else str(v) for v in row]\n        i
+20:14:19 [work] CALLS bash: {"command": "cat /tmp/VD-01_Cooling_Tower_Submittal_CTX_Series_C.txt | sed -n '1,45p'"}
+20:14:26 [work] CALLS bash: {"command": "grep -n -E \"allocation|kgal|peak day|blowdown|\\\\$|percent\" /tmp/site.txt | head -40; echo ====RFI034; sed -n '/RFI-034/,$p' /tmp/rfi.txt | head -30"}
+20:14:30 [work] CALLS bash: {"command": "sed -n '7,13p' /tmp/site.txt; echo ====; sed -n '63,72p' /tmp/site.txt; echo ====RFI031; sed -n '/RFI-031/,/RFI-034/p' /tmp/rfi.txt | head -30"}
+20:14:48 [work] CALLS bash: {"command": "sed -n '/^6.4 Condenser/,/^6.5/p' /tmp/dc02.txt; grep -n \"chilled water\\|ChilledWater\\|leaving chilled\" /tmp/dc02.txt | head -5"}
