@@ -35,3 +35,18 @@
 16:46:21 [work] CALLS write_file: {"path": "/tmp/ple_work/final.py", "content": "\"\"\"FINAL: compute design, write all five deliverables + zip.\"\"\"\nimport sys, os, json, math, csv, zipfile, time\nsys.path.insert(0, '/tmp/ple_work')\nimport numpy as np\nimport core as C\nimport runner as R\nfrom build import flexible\nimport gen as G\n\nOUT = '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output'\nT0
 16:46:28 [work] CALLS bash: {"command": "cd /tmp/ple_work && timeout 600 python3 final.py 2>&1 | tail -40"}
 16:46:34 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('gen.py').read()\ns=s.replace(\"from build import flexible, FLX, SEGS, MARK, NCONN\",\"from build import flexible, SEGS, MARK, NCONN\")\nopen('gen.py','w').write(s)\nEOF\ntimeout 900 python3 final.py 2>&1 | tail -45"}
+16:48:59 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('gen.py').read()\ns=s.replace(\"from build import flexible, SEGS, MARK, NCONN\",\"from build import flexible\")\nopen('gen.py','w').write(s)\nEOF\ntimeout 900 python3 final.py 2>&1 | tail -45"}
+16:50:16 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"SEGS\\|SEG\\b\\|make_segset\\|def flexible\\|STAGE\\|stage\" gen.py | head -40"}
+16:50:25 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"^SEGS\\|^SEG\\|SEGS =\\|make_segset\\|^MARK\\|^NCONN\\|^FLX\" build.py runner.py | head"}
+16:50:41 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 1,30p gen.py"}
+16:50:44 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('gen.py').read()\ns=s.replace(\"import runner as R\",\"import runner as R\\nSEGS = R.SEGS\")\nopen('gen.py','w').write(s)\nEOF\ntimeout 900 python3 final.py 2>&1 | tail -45"}
+16:50:49 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('gen.py').read()\ns=s.replace(\"SEGS = R.SEGS\",\"SEGS = R.SEGS\\nfrom build import MARK, NCONN\")\nopen('gen.py','w').write(s)\nEOF\ntimeout 900 python3 final.py 2>&1 | tail -45"}
+16:50:55 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"MARK\\|NCONN\" build.py runner.py core.py | head"}
+16:51:01 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"CONN\\|mark\\|MARK\" runner.py core.py | head -20"}
+16:51:23 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"CONN\\[\\|CONN\\.\\|'JC\\|JMARK\\|connector\" runner.py build.py gen.py final.py 2>/dev/null | head -20; echo ---; grep -n \"import\\|^from\" gen.py final.py deliver.py | head"}
+16:51:26 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('gen.py').read()\ns=s.replace(\"SEGS = R.SEGS\\nfrom build import MARK, NCONN\",\"SEGS = R.SEGS\\nMARK, NCONN = 'JC1', 2   # updated by final.py before full build\")\nopen('gen.py','w').write(s)\nEOF\ntimeout 900 python3 final.py 2>&1 | tail -45"}
+16:52:00 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '/def flexible/,/^def /p' build.py | head -70"}
+16:52:09 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"1000\\|chord\\|'v'\" gen.py final.py | head -40"}
+16:52:14 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '/def strip_loads/,/def flexible/p' build.py"}
+16:52:22 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\ns=open('build.py').read()\ns=s.replace(\"v = np.abs(Vb[:n])/d_net[:n]*1000.0    # plf\",\"v = np.abs(Vb[:n])/d_net[:n]           # plf (V in lb, d in ft)\")\ns=s.replace(\"chord = np.abs(M[:n])/d_net[:n]*1000.0  # plf -> kip? M/d gives kip (chord force)\",\"chord = np.abs(M[:n])/d_net[:n]/1000.0  # M [lb-ft]/d [ft] -> lb -> kip\")\nopen('build.py
+16:53:56 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 55,125p final.py"}
