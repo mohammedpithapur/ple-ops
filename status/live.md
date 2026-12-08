@@ -1,29 +1,29 @@
-# Live tasks — 2026-12-08T11:31Z
+# Live tasks — 2026-12-08T11:36Z
 
 2 task container(s) running. Finished since watcher start: landscape-sheet-revision__tnboeue_ @09:33, data-center-site-model__nuisumc_ @09:59, data-hall-mep-routing__42ckmtk_ @09:59, frame-extension-method__gxcpwge_ @10:04, division-26-specifications__gjtywhs_ @10:04, seismic-diaphragm-shear__bameaaw_ @10:04, cooling-water-flush-plan__dghwcun_ @10:04, heat-rejection-life-cycle-cost__v6jvj2k_ @10:04, mv-conveyance-study__85nvvuf_ @10:04, lv-cable-sizing__zzyvewj_ @10:04, permission-to-operate-memo__ttkgwrm_ @10:25, backfeed-energization-reply__hlvadcj_ @10:25
 
-### solar-supplemental-review__gs9krsm_  (21 minutes ago)
+### solar-supplemental-review__gs9krsm_  (26 minutes ago)
 - phase: 11:18:19 regflood scan: started in the background
-- turns 30, calls {'write': 9, 'read': 20, 'other': 1}, first write at turn 1, reads since write 0
+- turns 40, calls {'write': 13, 'read': 28, 'other': 1}, first write at turn 1, reads since write 3
 - outputs: none
 - recent errors:
 - last turns:
-  - `11:27:50 [understand] CALLS mcp_call: {"tool": "apps__mail_list_emails", "arguments": {"limit": 30}}`
-  - `11:28:58 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/Planning/Hosting_Capacity_Map_Export_2024-05-15.xlsx', data_only=True)\nws = wb['Feeder Capacity']\nfor r in ws.iter_rows(min_row=1, max_`
-  - `11:29:53 [understand] CALLS bash: {"command": "cd /tmp/ple_work && cat > screen_d_aln214.py << 'EOF'\n#!/usr/bin/env python3\n\"\"\"Screen D daytime-window minimum-load computation for feeder ALN-214.\nGoverning: SRP-3 Rev 3 Section 4 (Supplemental Review Procedure, effective 02/`
-  - `11:30:17 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nimport re\nt = read_text('/filesystem/Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf')\n# print section 8 and`
-  - `11:30:28 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nt = read_text('/filesystem/Standards/DIS-01_Rev4_DER_Interconnection_Standard.pdf')\nlines = t.splitlines()\nfor i,ln`
-  - `11:30:43 [understand] CALLS bash: {"command": "cd /tmp/ple_work && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nprint(read_text('/filesystem/Standards/ERP-9_Engineering_Referral_Procedure.pdf'))\n\" 2>&1 | head -90"}`
+  - `11:35:36 [understand] SAYS: ## Submittal specification (verbatim) From the task text (verbatim; deliverable-specifying sentences in full): - "Interconnection Studies needs the supplemental review memo of record for the Bramwick Commons Solar application on feeder ALN-214 before t`
+  - `11:35:48 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/notes.md 2>/dev/null || echo \"NO NOTES YET\"; ls -la /filesystem 2>/dev/null; ls -la /tmp/ple_work 2>/dev/null"} || CALLS bash: {"command": "find /filesystem -type f | head -100"}`
+  - `11:35:55 [deliver] SAYS: A previous step left recon notes and scripts. Let me verify the state of the working files and the source data. || CALLS bash: {"command": "cat /tmp/ple_work/facts.json; echo ---; cat /tmp/ple_work/contract.json; echo ---; cat /tmp/ple_work/screen_d_aln21`
+  - `11:36:02 [deliver] SAYS: State is good. Let me run the Screen D computation and inspect the source documents to verify the facts. || CALLS bash: {"command": "cd /tmp/ple_work && python3 screen_d_aln214.py 2>&1 | tail -40"} || CALLS bash: {"command": "cd /tmp/ple_work && python3 -`
+  - `11:36:10 [deliver] SAYS: Screen D verified: 2,400 kW daytime min, 8,760/35,040 intervals, PASS +600 kW. Now let me read the governing procedure text directly to confirm clauses. || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport subprocess\nr = subprocess.r`
+  - `11:36:28 [deliver] SAYS: SRP-3 Rev 3 fully confirmed. Now let me verify the remaining record facts: DIS-01, ERP-9, queue reports, DER register, hosting-capacity map, and the tasking memo. || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport subprocess, re\n# `
 
-### solar-witness-test-package__ssjhum8_  (21 minutes ago)
+### solar-witness-test-package__ssjhum8_  (26 minutes ago)
 - phase: 11:18:19 regflood scan: started in the background
-- turns 27, calls {'write': 12, 'read': 11, 'other': 13}, first write at turn 1, reads since write 4
+- turns 44, calls {'write': 17, 'read': 17, 'other': 19, 'run': 3}, first write at turn 1, reads since write 1
 - outputs: none
 - recent errors:
 - last turns:
-  - `11:30:00 [understand] CALLS bash: {"command": "cd /filesystem/Standards && ls Superseded/ && python3 - <<'EOF'\nimport openpyxl, glob\np=[f for f in glob.glob(\"Superseded/*2024*CEL*\")][0]\nprint(\"FILE:\", p)\nwb = openpyxl.load_workbook(p, data_only=True)\nfor ws in wb.workshe`
-  - `11:30:11 [understand] CALLS bash: {"command": "cd /filesystem/Standards/Superseded && python3 - <<'EOF'\nimport openpyxl\np=\"CEL-2024-Q4_Certified_Equipment_List.xlsx\"\nwb = openpyxl.load_workbook(p, data_only=True)\nprint(wb.sheetnames)\nfor ws in wb.worksheets:\n    print(\"=`
-  - `11:30:33 [understand] SAYS: Confirmed: Selvix SV-720 only on superseded Q4; Arvexa on neither. Now the case record: WP #45 details and the commissioning wiki. || CALLS mcp_call: {"tool": "apps__openproject_mcp_get_work_package", "arguments": {"request": {"work_package_id": 45}}} `
-  - `11:31:00 [understand] CALLS mcp_call: {"tool": "apps__wiki_js_mcp_get_page", "arguments": {"id": 9}} || CALLS mcp_call: {"tool": "apps__wiki_js_mcp_get_page", "arguments": {"id": 10}}`
-  - `11:31:10 [understand] CALLS mcp_call: {"tool": "apps__wiki_js_mcp_get_page", "arguments": {"request": {"id": 9}}}`
-  - `11:31:21 [understand] CALLS mcp_call: {"tool": "apps__wiki_js_mcp_get_page", "arguments": {"request": {"id": 10}}} || CALLS mcp_call: {"tool": "apps__wiki_js_mcp_get_page", "arguments": {"request": {"id": 11}}}`
+  - `11:34:54 [understand] CALLS bash: {"command": "sed -n '/Checklist_Cravenwood/,/Checklist_Tresbay/p' /tmp/ple_work/checklists_4.txt | sed -n '1,110p'"}`
+  - `11:35:03 [understand] CALLS bash: {"command": "sed -n '/Checklist_Tresbay/,$p' /tmp/ple_work/checklists_4.txt | sed -n '1,100p'"}`
+  - `11:35:11 [understand] CALLS bash: {"command": "cd /filesystem/Commissioning/Municipal && sed -n '/Section 5 \u2014 Telemetry Provisioning/,$p' <(pdftotext -layout Checklist_Cravenwood_High.pdf - 2>/dev/null) | head -45; echo \"===== MARDEN TAIL:\"; pdftotext -layout Checklist_Mar`
+  - `11:36:09 [understand] SAYS: Survey nearly complete. Let me pull the remaining IDs (Marden Falls application, Lockmere details) and then write up the work notes. || CALLS bash: {"command": "cd /filesystem/Commissioning/Municipal && echo \"--MARDEN grep:\"; pdftotext -layout Checkl`
+  - `11:36:17 [understand] CALLS bash: {"command": "cd /filesystem/Commissioning/Municipal && pdftotext -layout Checklist_Marden_Falls_WRF.pdf - 2>/dev/null | sed -n '1,40p'"}`
+  - `11:36:32 [understand] CALLS bash: {"command": "cd /filesystem && python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook(\"DER_Program_Contact_Directory.xlsx\",data_only=True)\nws=wb.active\nfor r in ws.iter_rows(values_only=True):\n    line=\" | \".join(str(c) for c in r i`
