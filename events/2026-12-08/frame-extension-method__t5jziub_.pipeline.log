@@ -1,0 +1,12 @@
+19:30:07 tools: plekit.py installed
+19:30:12 tools: reqscan.py installed
+19:30:15 tools: regflood.py installed
+19:30:21 tools: drawkit installed
+19:30:23 skeleton: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/temporary_works.json (empty)', '/filesystem/field_eng__co
+19:30:26 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+19:30:29 requirements brief: 64 lines
+19:30:33 regflood scan: started in the background
+19:30:33 thin: deliverables ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']; requirements brief 64 lines
+19:30:34 work: start, 148 min
+19:30:54 regflood scan:  449 candidates kept of 449 found in 32 documents; 7 flagged superseded
+19:30:55 floodnote: 42 new lines sent
