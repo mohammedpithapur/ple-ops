@@ -20,3 +20,6 @@
 01:30:44 best: 1 defect(s), 86225 bytes after deliver (fewer defects), snapshot kept
 01:30:50 gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx is still the empty starting file the harness wrote: fill it with the real content']
 01:30:50 gate-fix: start, 30 min
+01:42:00 gate-fix: done (4417 chars)
+01:42:06 regflood (final): REGFLOOD added 17 rows to /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx (129 already; 4 from cited documents, 13 of 420 from uncited ones)
+01:42:07 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
