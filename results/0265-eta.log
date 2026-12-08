@@ -1,0 +1,22 @@
+Tue Dec  8 11:14:53 UTC 2026
+ 11:14:53 up  2:03,  0 user,  load average: 10.73, 11.42, 7.55
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0027-heavy4.sh
+0030-r2-thin.sh
+done
+leftover-logs
+active
+== heavy4a
+backfeed-energization-reply__HLVaDcJ started 2026-12-08 10:20 reward=pending
+permission-to-operate-memo__tTkGwrM started 2026-12-08 10:20 reward=pending
+solar-supplemental-review__GS9KRSm started 2026-12-08 10:20 reward=pending
+solar-witness-test-package__SsJhUm8 started 2026-12-08 10:20 reward=pending
+r2a: not started
+r2b: not started
+solar-supplemental-review__gs9krsm__env-main-1 4 minutes ago
+solar-witness-test-package__ssjhum8__env-main-1 4 minutes ago
+solar-witness-test-package__ssjhum8__env-harbor-docker-egress-control-sidecar-1 6 minutes ago
+solar-supplemental-review__gs9krsm__env-harbor-docker-egress-control-sidecar-1 6 minutes ago
