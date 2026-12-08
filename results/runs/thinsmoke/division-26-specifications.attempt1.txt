@@ -1,0 +1,792 @@
+## thinsmoke attempt1 division-26-specifications
+### artifacts.json
+{
+ "split": "heldout"
+}
+### client_metrics.json
+{
+ "combined_score": 0.0,
+ "split": "heldout",
+ "parse_ok": false,
+ "mean_p": 0.0,
+ "hard_pass_rate": 0.0,
+ "full_compliance_rate": 0.0,
+ "objective_raw": 0.0,
+ "register_recall_hard": 0.0,
+ "register_missing_hard": [
+  "R-260573-02",
+  "R-260573-03",
+  "R-260573-05",
+  "R-262000-01",
+  "R-262000-04",
+  "R-262413-01",
+  "R-262413-02",
+  "R-263215-09",
+  "R-263215-10",
+  "R-263623-05",
+  "R-VD-FDR",
+  "R-VD-EMERG",
+  "R-FILL-40",
+  "R-ROUTE-MODEL",
+  "R-ILLUM",
+  "R-LPD",
+  "R-DIP"
+ ],
+ "register_found": 0,
+ "families_satisfied": {},
+ "family_pass_fraction": {},
+ "per_item": {
+  "26 05 73": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  },
+  "26 20 00": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  },
+  "26 32 15": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  },
+  "26 51 00": {
+   "present": false,
+   "fidelity_coverage": 0.0,
+   "length_ratio": 0.0,
+   "P": 0,
+   "p": 0.0,
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.0,
+   "not_scored_reason": "missing"
+  }
+ },
+ "extra_sections": [],
+ "unparseable": [],
+ "package_errors": [],
+ "sim_families": {
+  "FEEDER_ROUTE": false,
+  "FEEDER_SIZING": false,
+  "FEEDER_RACEWAY": false,
+  "FEEDER_REPORTED": false,
+  "PHOTO_DESIGN": false,
+  "PHOTO_REPORTED": false,
+  "PHOTO_TYPE": false,
+  "LPD_BUDGET": false,
+  "STEP_SEQUENCE": false,
+  "STEP_REPORTED": false,
+  "SCCR_STUDY": false,
+  "SCCR_SHEET": false
+ },
+ "sim_objectives": {
+  "conductor": 0.0,
+  "lighting": 0.0,
+  "steps": 0.0
+ },
+ "sim_detail": {
+  "feeders": {
+   "MSB": {
+    "error": "no row"
+   },
+   "HM1": {
+    "error": "no row"
+   },
+   "H1A": {
+    "error": "no row"
+   },
+   "H2A": {
+    "error": "no row"
+   },
+   "ATS-E": {
+    "error": "no row"
+   },
+   "HE1": {
+    "error": "no row"
+   },
+   "ATS-L": {
+    "error": "no row"
+   },
+   "T-1A": {
+    "error": "no row"
+   },
+   "LP1A": {
+    "error": "no row"
+   },
+   "T-2A": {
+    "error": "no row"
+   },
+   "LP2A": {
+    "error": "no row"
+   },
+   "T-C1": {
+    "error": "no row"
+   },
+   "LC1": {
+    "error": "no row"
+   },
+   "T-E1": {
+    "error": "no row"
+   },
+   "LE1": {
+    "error": "no row"
+   },
+   "GEN-ATSL": {
+    "error": "no row"
+   },
+   "GEN-ATSE": {
+    "error": "no row"
+   }
+  },
+  "photometric": {
+   "spaces": {
+    "101": {
+     "error": "no row"
+    },
+    "102": {
+     "error": "no row"
+    },
+    "140": {
+     "error": "no row"
+    },
+    "160": {
+     "error": "no row"
+    },
+    "198": {
+     "error": "no row"
+    },
+    "120": {
+     "error": "no row"
+    },
+    "103": {
+     "error": "no row"
+    },
+    "104": {
+     "error": "no row"
+    },
+    "105": {
+     "error": "no row"
+    },
+    "116": {
+     "error": "no row"
+    },
+    "118": {
+     "error": "no row"
+    },
+    "150": {
+     "error": "no row"
+    },
+    "151": {
+     "error": "no row"
+    },
+    "190": {
+     "error": "no row"
+    },
+    "180": {
+     "error": "no row"
+    },
+    "130": {
+     "error": "no row"
+    },
+    "195": {
+     "error": "no row"
+    },
+    "110": {
+     "error": "no row"
+    },
+    "201": {
+     "error": "no row"
+    },
+    "240": {
+     "error": "no row"
+    },
+    "260": {
+     "error": "no row"
+    },
+    "280": {
+     "error": "no row"
+    },
+    "220": {
+     "error": "no row"
+    },
+    "230": {
+     "error": "no row"
+    },
+    "202": {
+     "error": "no row"
+    },
+    "203": {
+     "error": "no row"
+    },
+    "204": {
+     "error": "no row"
+    },
+    "205": {
+     "error": "no row"
+    },
+    "214": {
+     "error": "no row"
+    },
+    "250": {
+     "error": "no row"
+    },
+    "251": {
+     "error": "no row"
+    },
+    "290": {
+     "error": "no row"
+    },
+    "270": {
+     "error": "no row"
+    },
+    "295": {
+     "error": "no row"
+    },
+    "296": {
+     "error": "no row"
+    },
+    "210": {
+     "error": "no row"
+    }
+   },
+   "lpd": null
+  },
+  "steps": {
+   "steps": [],
+   "errors": [
+    "no rows"
+   ],
+   "feasible": false,
+   "max_dip_pct": 0.0,
+   "total_kw": 0.0
+  },
+  "shortcircuit": {
+   "MSB": {
+    "available_ka": 17.517,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "HM1": {
+    "available_ka": 11.458,
+    "min_rating_ka": 14,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "H1A": {
+    "available_ka": 15.568,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "H2A": {
+    "available_ka": 10.541,
+    "min_rating_ka": 14,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "ATS-E": {
+    "available_ka": 15.538,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "HE1": {
+    "available_ka": 14.56,
+    "min_rating_ka": 18,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "ATS-L": {
+    "available_ka": 11.033,
+    "min_rating_ka": 14,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LP1A": {
+    "available_ka": 5.863,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LP2A": {
+    "available_ka": 4.064,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LC1": {
+    "available_ka": 2.792,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   },
+   "LE1": {
+    "available_ka": 2.862,
+    "min_rating_ka": 10,
+    "declared_available_ka": null,
+    "declared_rating_ka": null,
+    "ok_available": false,
+    "ok_rating": false
+   }
+  }
+ },
+ "valid": 0,
+ "exec_status": "ok"
+}
+### metrics.json
+{
+  "combined_score": 0.0,
+  "split": "heldout",
+  "parse_ok": false,
+  "mean_p": 0.0,
+  "hard_pass_rate": 0.0,
+  "full_compliance_rate": 0.0,
+  "objective_raw": 0.0,
+  "register_recall_hard": 0.0,
+  "register_missing_hard": [
+    "R-260573-02",
+    "R-260573-03",
+    "R-260573-05",
+    "R-262000-01",
+    "R-262000-04",
+    "R-262413-01",
+    "R-262413-02",
+    "R-263215-09",
+    "R-263215-10",
+    "R-263623-05",
+    "R-VD-FDR",
+    "R-VD-EMERG",
+    "R-FILL-40",
+    "R-ROUTE-MODEL",
+    "R-ILLUM",
+    "R-LPD",
+    "R-DIP"
+  ],
+  "register_found": 0,
+  "families_satisfied": {},
+  "family_pass_fraction": {},
+  "per_item": {
+    "26 05 73": {
+      "present": false,
+      "fidelity_coverage": 0.0,
+      "length_ratio": 0.0,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "missing"
+    },
+    "26 20 00": {
+      "present": false,
+      "fidelity_coverage": 0.0,
+      "length_ratio": 0.0,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "missing"
+    },
+    "26 32 15": {
+      "present": false,
+      "fidelity_coverage": 0.0,
+      "length_ratio": 0.0,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "missing"
+    },
+    "26 51 00": {
+      "present": false,
+      "fidelity_coverage": 0.0,
+      "length_ratio": 0.0,
+      "P": 0,
+      "p": 0.0,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0,
+      "not_scored_reason": "missing"
+    }
+  },
+  "extra_sections": [],
+  "unparseable": [],
+  "package_errors": [],
+  "sim_families": {
+    "FEEDER_ROUTE": false,
+    "FEEDER_SIZING": false,
+    "FEEDER_RACEWAY": false,
+    "FEEDER_REPORTED": false,
+    "PHOTO_DESIGN": false,
+    "PHOTO_REPORTED": false,
+    "PHOTO_TYPE": false,
+    "LPD_BUDGET": false,
+    "STEP_SEQUENCE": false,
+    "STEP_REPORTED": false,
+    "SCCR_STUDY": false,
+    "SCCR_SHEET": false
+  },
+  "sim_objectives": {
+    "conductor": 0.0,
+    "lighting": 0.0,
+    "steps": 0.0
+  },
+  "sim_detail": {
+    "feeders": {
+      "MSB": {
+        "error": "no row"
+      },
+      "HM1": {
+        "error": "no row"
+      },
+      "H1A": {
+        "error": "no row"
+      },
+      "H2A": {
+        "error": "no row"
+      },
+      "ATS-E": {
+        "error": "no row"
+      },
+      "HE1": {
+        "error": "no row"
+      },
+      "ATS-L": {
+        "error": "no row"
+      },
+      "T-1A": {
+        "error": "no row"
+      },
+      "LP1A": {
+        "error": "no row"
+      },
+      "T-2A": {
+        "error": "no row"
+      },
+      "LP2A": {
+        "error": "no row"
+      },
+      "T-C1": {
+        "error": "no row"
+      },
+      "LC1": {
+        "error": "no row"
+      },
+      "T-E1": {
+        "error": "no row"
+      },
+      "LE1": {
+        "error": "no row"
+      },
+      "GEN-ATSL": {
+        "error": "no row"
+      },
+      "GEN-ATSE": {
+        "error": "no row"
+      }
+    },
+    "photometric": {
+      "spaces": {
+        "101": {
+          "error": "no row"
+        },
+        "102": {
+          "error": "no row"
+        },
+        "140": {
+          "error": "no row"
+        },
+        "160": {
+          "error": "no row"
+        },
+        "198": {
+          "error": "no row"
+        },
+        "120": {
+          "error": "no row"
+        },
+        "103": {
+          "error": "no row"
+        },
+        "104": {
+          "error": "no row"
+        },
+        "105": {
+          "error": "no row"
+        },
+        "116": {
+          "error": "no row"
+        },
+        "118": {
+          "error": "no row"
+        },
+        "150": {
+          "error": "no row"
+        },
+        "151": {
+          "error": "no row"
+        },
+        "190": {
+          "error": "no row"
+        },
+        "180": {
+          "error": "no row"
+        },
+        "130": {
+          "error": "no row"
+        },
+        "195": {
+          "error": "no row"
+        },
+        "110": {
+          "error": "no row"
+        },
+        "201": {
+          "error": "no row"
+        },
+        "240": {
+          "error": "no row"
+        },
+        "260": {
+          "error": "no row"
+        },
+        "280": {
+          "error": "no row"
+        },
+        "220": {
+          "error": "no row"
+        },
+        "230": {
+          "error": "no row"
+        },
+        "202": {
+          "error": "no row"
+        },
+        "203": {
+          "error": "no row"
+        },
+        "204": {
+          "error": "no row"
+        },
+        "205": {
+          "error": "no row"
+        },
+        "214": {
+          "error": "no row"
+        },
+        "250": {
+          "error": "no row"
+        },
+        "251": {
+          "error": "no row"
+        },
+        "290": {
+          "error": "no row"
+        },
+        "270": {
+          "error": "no row"
+        },
+        "295": {
+          "error": "no row"
+        },
+        "296": {
+          "error": "no row"
+        },
+        "210": {
+          "error": "no row"
+        }
+      },
+      "lpd": null
+    },
+    "steps": {
+      "steps": [],
+      "errors": [
+        "no rows"
+      ],
+      "feasible": false,
+      "max_dip_pct": 0.0,
+      "total_kw": 0.0
+    },
+    "shortcircuit": {
+      "MSB": {
+        "available_ka": 17.517,
+        "min_rating_ka": 18,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "HM1": {
+        "available_ka": 11.458,
+        "min_rating_ka": 14,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "H1A": {
+        "available_ka": 15.568,
+        "min_rating_ka": 18,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "H2A": {
+        "available_ka": 10.541,
+        "min_rating_ka": 14,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "ATS-E": {
+        "available_ka": 15.538,
+        "min_rating_ka": 18,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "HE1": {
+        "available_ka": 14.56,
+        "min_rating_ka": 18,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "ATS-L": {
+        "available_ka": 11.033,
+        "min_rating_ka": 14,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LP1A": {
+        "available_ka": 5.863,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LP2A": {
+        "available_ka": 4.064,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LC1": {
+        "available_ka": 2.792,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      },
+      "LE1": {
+        "available_ka": 2.862,
+        "min_rating_ka": 10,
+        "declared_available_ka": null,
+        "declared_rating_ka": null,
+        "ok_available": false,
+        "ok_rating": false
+      }
+    }
+  },
+  "valid": 0,
+  "exec_status": "ok",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}
+
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.0,
+  "grader_reward": 0.0,
+  "grader_rule_rebuilt": 0.0,
+  "items": 4,
+  "note": "not graded (ok, valid=0, parse_ok=False): s = 0"
+}
+
+### test-stdout tail
+{"exec_status": "ok", "valid": 0, "combined_score": 0.0}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx (sheets)']
+harness: [pipeline] packed 1 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] regflood scan: not finished (RUNNING)
+harness: [pipeline] requirements brief: 74 lines
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip']; requirements brief 74 lines
+harness: [pipeline] work: skipped, no time
+harness: [pipeline] work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_ta), resuming
+harness: [pipeline] work+1: start, 4 min
+harness: [pipeline] work+1: done (2608 chars)
+harness: [pipeline] thin gate 1: 1 defect(s): ['[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx is still the empty starting file the harness wrote: fill it with the real content']
+harness: [pipeline] work-gate+1: same conversation, 21 min
+harness: [pipeline] work-gate+1: done (2930 chars)
+harness: [pipeline] thin gate 2: 1 defect(s): ['[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx is still the empty starting file the harness wrote: fill it with the real content']
+harness: [pipeline] work-gate+2: same conversation, 2 min
+harness: [pipeline] work-gate+2: done (0 chars)
+harness: [pipeline] thin gate 3: 1 defect(s): ['[MISSING] /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx is still the empty starting file the harness wrote: fill it with the real content']
+### final message
+"result": "**Final state of this run** \u2014 submission is incomplete; here is exactly what is on disk and what is missing.\n\n**Delivered (real files, verified to exist):**\n\n1. `/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/specs/` \u2014 **21 finished `.docx` project sections**, one per UFGS Division 26 section available in the library (`26 05 13`, `26 05 19.00 10`, `26 05 33`, `26 05 48`, `26 05 73`, `26 08 00`, `26 12 19`, `26 12 21`, `26 20 00`, `26 22 00.00 10`, `26 23 00`, `26 24 13`, `26 27 13.10 30`, `26 27 29`, `26 28 00.00 10`, `26 29 23`, `26 32 15`, `26 36 23`, `26 41 00`, `26 51 00`, `26 56 00`). Each was built programmatically (stdlib `zipfile` \u2192 valid WordprocessingML) and **retains the guide-specification text**, with the required structure: `SECTION nn nn nn` heading, title, date line, `PART 1 GENERAL / PART 2 PRODUCTS / PART 3 EXECUTION`, numbered articles (`1.1 REFERENCES`, `1.2.1 \u2026`), and a literal `-- End of Section --` closing paragraph. The six sections the SOW task order delivers (`26 05 73`, `26 20 00`, `26 24 13`, `26 32 15`, `26 36 23`, `26 51 00`) are all present.\n\n2. `/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx` \u2014 exists but is **still the harness skeleton**: all seven sheets (`Sections`, `Feeders`, `ShortCircuit`, `Photometric`, `StepLoad`, `Register`, `Findings`) with correct headers in row 1, but **no data rows**. This is the main defect.\n\n3. `/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip` \u2014 exists but contains only the skeleton `design_basis.xlsx`; it **does not yet include the `specs/` folder**.\n\n**Key results established from the documents (computed, ready to be written into the workbook):**\n- Governing criteria extracted: IES-26 Rev 4 (40 % raceway fill per CDS-7/RDS-1 areas; 3 % feeder voltage drop, **2 % for emergency-system feeders** ATS-L / GEN-ATSL / T-E1 / LE1 paths; generator step-load limits **dip \u2264 15 %, recovery \u2264 3 s, frequency \u2264 5 %**; interior illuminance targets by application with whole-building **LPD \u2264 0.285 W/ft\u00b2**; 250 MVA / 12.47 kV utility source).\n- SCB-01 Rev 1 Table 2 short-circuit values are based on superseded UP-4410 Rev 1 data; the current UP-4410 **Rev 2** letter and DD-03 (1000 kVA, 5.75 %Z, X/R 6.5) recompute the MSB available fault to \u224819.6 kA, so switchboard/panel bracing ratings must be raised \u2014 flagged as a **Finding** (document defect: superseded revision used).\n- IFC coordination model parsed: 36 spaces, 420 luminaires (types L1\u2013L5), feeder raceway groups with per-run trade sizes and developed lengths extracted to `/tmp/ple_work/ifc.json` for the feeder/photometric re-runs.\n\n**What remains to finish (blocked only by time):** fill the seven workbook sheets from the extracted data, zip `specs/` + `design_basis.xlsx` into `submission.zip`, and add the tailored bracket-resolution edits to the six required sections.
