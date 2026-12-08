@@ -1,0 +1,9 @@
+15:41:08 tools: plekit.py installed
+15:41:11 tools: reqscan.py installed
+15:41:15 tools: regflood.py installed
+15:41:20 tools: drawkit installed
+15:41:22 skeleton: ["/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py (task's own starting file)", '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json (empty)']
+15:41:25 requirements brief: 0 lines
+15:41:28 regflood scan: started in the background
+15:41:29 thin: deliverables ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json']; requirements brief 0 lines
+15:41:29 work: start, 148 min
