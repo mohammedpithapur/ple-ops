@@ -1,0 +1,33 @@
+/dev/root       495G  306G  189G  62% /
+ 09:12:45 up 1 min,  0 user,  load average: 2.77, 0.74, 0.25
+0
+error connecting to /tmp/tmux-1000/default (No such file or directory)
+2026-12-08T03:55:16Z heavy6 start (2 at a time) code 0df42cc reqs
+2026-12-08T05:06:14Z sub10-strongfix graded
+2026-12-08T05:06:14Z queue: done 0010-sub10-strongfix exit 0
+evidence pack sub10a pushed
+Traceback (most recent call last):
+  File "<stdin>", line 14, in <module>
+ZeroDivisionError: division by zero
+active
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          29           0           1          30
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.sh
+0027-heavy4.sh
+0030-r2-thin.sh
+done
+leftover-logs
+DEV-ENTRY-READY at /home/ple/ple-dev-sub (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+DEV-ENTRY-READY at /home/ple/ple-dev-h6 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-08T03:55:16Z heavy6 start (2 at a time) code 0df42cc reqs
+2026-12-08T05:06:14Z sub10-strongfix graded
+2026-12-08T05:06:14Z queue: done 0010-sub10-strongfix exit 0
+evidence pack sub10a pushed
+== * |  |  |  | wd=0 ms=0
+Dec 08 06:21:48 ple-vm systemd[1]: Stopping ple-ops.service - PLE ops job runner...
+Dec 08 06:21:59 ple-vm systemd[1]: ple-ops.service: Deactivated successfully.
+Dec 08 06:21:59 ple-vm systemd[1]: Stopped ple-ops.service - PLE ops job runner.
+Dec 08 06:21:59 ple-vm systemd[1]: ple-ops.service: Consumed 2h 34min 39.797s CPU time, 4.3G memory peak, 0B memory swap peak.
+Dec 08 06:21:59 ple-vm systemd[1]: Started ple-ops.service - PLE ops job runner.
