@@ -1,0 +1,47 @@
+Tue Dec  8 16:13:11 UTC 2026
+ 16:13:11 up  7:01,  0 user,  load average: 6.84, 11.14, 13.59
+/dev/root       495G  352G  144G  72% /
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0030-r2-thin.sh
+0040-r3-thin.sh
+done
+leftover-logs
+2026-12-08T15:36:54Z cleanup: disk 65% used, 175G free, mem 29 G available, containers 0, networks 3
+2026-12-08T15:36:54Z queue: start 0030-r2-thin
+DEV-ENTRY-READY at /home/ple/ple-dev-r2 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-08T15:36:55Z r2 start code 2428dc7 reqs
+== heavy4a
+backfeed-energization-reply__HLVaDcJ 10:07 10:20 reward=None HealthcheckError
+permission-to-operate-memo__tTkGwrM 10:07 10:20 reward=None HealthcheckError
+solar-supplemental-review__GS9KRSm 10:20 12:31 reward=0.7532467532467533 
+solar-witness-test-package__SsJhUm8 10:20 13:28 reward=0.3880597014925373 
+backfeed-energization-reply__KRPsXCG 13:28 14:32 reward=0.13114754098360656 
+permission-to-operate-memo__PGzwiSu 13:28 15:32 reward=0.06818181818181818 
+== r2a
+data-hall-mep-routing__S2J2cLS running
+foundation-strategy__vQExGZ9 running
+heat-rejection-life-cycle-cost__7WbL3J2 running
+les-mesh-resolution__esW8JzX running
+lv-cable-sizing__bq2F6MU running
+mv-conveyance-study__rhr4bBc running
+== r2b
+data-center-site-model__nA2vcma running
+data-hall-device-takeoff__hgPZiBB running
+division-26-specifications__HAAF64m running
+pre-application-capacity-respons__DkhKfPb 15:52 16:06 reward=None HealthcheckError
+seismic-diaphragm-shear__zggM5oo running
+wind-diaphragm-shear__NLG9DkT running
+data-hall-device-takeoff__hgpzibb__env-main-1 16 minutes ago
+division-26-specifications__haaf64m__env-main-1 16 minutes ago
+seismic-diaphragm-shear__zggm5oo__env-main-1 17 minutes ago
+data-center-site-model__na2vcma__env-main-1 19 minutes ago
+wind-diaphragm-shear__nlg9dkt__env-main-1 19 minutes ago
+data-hall-mep-routing__s2j2cls__env-main-1 32 minutes ago
+foundation-strategy__vqexgz9__env-main-1 32 minutes ago
+lv-cable-sizing__bq2f6mu__env-main-1 32 minutes ago
+heat-rejection-life-cycle-cost__7wbl3j2__env-main-1 32 minutes ago
+mv-conveyance-study__rhr4bbc__env-main-1 32 minutes ago
