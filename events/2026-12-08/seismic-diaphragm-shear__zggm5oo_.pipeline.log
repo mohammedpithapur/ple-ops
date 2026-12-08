@@ -8,3 +8,6 @@
 16:00:00 regflood scan: started in the background
 16:00:01 thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 64 lines
 16:00:03 work: start, 146 min
+18:05:46 work: done (1355 chars)
+18:05:48 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+18:05:48 work+1: same conversation, 20 min

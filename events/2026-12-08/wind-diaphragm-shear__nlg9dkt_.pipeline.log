@@ -9,3 +9,6 @@
 15:56:39 thin: deliverables ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']; requirements brief 63 lines
 15:56:40 work: start, 147 min
 16:35:09 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+18:05:11 work: done (2165 chars)
+18:05:17 thin gate 1: 1 defect(s): ["[HARD] traceability: 28 of 28 HARD requirements have no check that reads the delivered value: no check ['H-01', 'H-02', 'H-03', 'H-04', 'H-05', 'H-06', 'H-07', 'H-08', 'H-09', 'H-10', 'H-11', 'H-12', 'H-13', 'H-14', 'H-15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+18:05:17 work-gate+1: same conversation, 45 min
