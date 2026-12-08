@@ -95,3 +95,9 @@
 23:22:01 [work] CALLS bash: {"command": "grep -n \"3.7.9\\|3.7.8\\|3.7.4\\|3.7.1 \\|3.3 \" /tmp/work/docs/10_criteria__ufgs__UFGS_33_71_02.pdf.txt | head -20; echo ====; sed -n '/3.7.8.1/,/3.7.9/p' /tmp/work/docs/10_criteria__ufgs__UFGS_33_71_02.pdf.txt | head -40"}
 23:22:03 [work] CALLS bash: {"command": "sed -n '2218,2290p' /tmp/work/docs/10_criteria__ufgs__UFGS_33_71_02.pdf.txt; echo ===2090; sed -n '2090,2150p' /tmp/work/docs/10_criteria__ufgs__UFGS_33_71_02.pdf.txt"}
 23:22:10 [work] CALLS bash: {"command": "sed -n '2150,2198p' /tmp/work/docs/10_criteria__ufgs__UFGS_33_71_02.pdf.txt"}
+23:22:55 [work] CALLS bash: {"command": "sed -n '160,236p' /tmp/work/docs/00_admin__RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.pdf.txt"}
+23:22:59 [work] CALLS bash: {"command": "sed -n '91,160p' /tmp/work/docs/00_admin__RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.pdf.txt"}
+23:23:09 [work] CALLS bash: {"command": "ls /tmp/work/docs | grep -i 740; grep -n \"13-3.2\\|11-2.2\\|11-2.1\" /tmp/work/docs/10_criteria__dod__UFC_3-740-05*.txt | head"}
+23:25:55 [work] CALLS bash: {"command": "sed -n '2952,3010p;3257,3280p' /tmp/work/docs/10_criteria__dod__UFC_3-740-05_2022_C1.pdf.txt"}
+23:27:59 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport subprocess,re\nt=open(\"/tmp/work/docs/40_electrical_data__cable__SUB-33_71_02-07_Cable_Submittal_APPROVED.pdf.txt\").read() if __import__('os').path.exists(\"/tmp/work/docs/40_electrical_data__cable__SUB-33_71_02-07_Cable_Submittal_APPROVED.pdf.txt\") else \"\"\nif not t:\n    import glob\n    print(glob.glob(\"/tmp/work/docs/*Cable_Submittal
+23:28:08 [work] CALLS bash: {"command": "cat /tmp/work/docs/40_electrical_data__cable__SUB-33_71_02-07_Cable_Submittal_APPROVED.pdf.txt | sed -n '/Maximum pulling tension is unchanged/,$p'"}

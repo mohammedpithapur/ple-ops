@@ -38,3 +38,9 @@
 23:21:03 [work] CALLS bash: {"command": "cat /tmp/modstd.txt"}
 23:21:14 [work] CALLS bash: {"command": "cat /tmp/digest.txt | head -120"}
 23:21:18 [work] CALLS bash: {"command": "sed -n '/4. /,$p' /tmp/digest.txt | sed -n '1,140p'"}
+23:24:10 [work] CALLS bash: {"command": "cat /tmp/qaver.txt"}
+23:24:19 [work] CALLS bash: {"command": "head -30 /tmp/remed.txt; echo ===; head -50 /tmp/windmemo.txt"}
+23:24:25 [work] CALLS bash: {"command": "find . -type f | sort; echo ===; wc -l /tmp/*.txt 2>/dev/null"}
+23:24:39 [work] CALLS bash: {"command": "echo \"=== OAS_case_setup_from_DWA.txt ===\"; cat \"Projects/CFDME-2025-041_Ocotillo_WUI/Case/system_archive/OAS_case_setup_from_DWA.txt\"; echo; echo \"=== controlDict ===\"; cat \"Projects/CFDME-2025-041_Ocotillo_WUI/Case/system/controlDict\""}
+23:25:01 [work] CALLS bash: {"command": "echo \"=== mesh log ===\"; cat \"Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.snappyHexMesh_20251009.txt\"; echo; echo \"=== solve log ===\"; cat \"Projects/CFDME-2025-041_Ocotillo_WUI/Case/logs/log.solve_20251009_attempt3.txt\""}
+23:25:38 [work] CALLS bash: {"command": "echo \"=== three_grid_study_outputs.txt ===\"; cat \"Projects/CFDME-2025-041_Ocotillo_WUI/Case/verification/three_grid_study_outputs.txt\"; echo; echo \"=== /tmp/ocr.txt ===\"; cat /tmp/ocr.txt"}
