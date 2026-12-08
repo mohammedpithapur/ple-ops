@@ -15,3 +15,6 @@
 23:45:59 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
 23:46:00 skeleton: []
 23:46:00 deliver: start, 104 min
+01:29:36 deliver: done (84 chars)
+01:29:38 deliver: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__mechanical_ta), resuming
+01:29:38 deliver+1: same conversation, 4 min
