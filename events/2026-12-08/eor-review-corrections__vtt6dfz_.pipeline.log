@@ -1,0 +1,6 @@
+23:05:46 tools: plekit.py installed
+23:05:52 tools: reqscan.py installed
+23:05:56 tools: regflood.py installed
+23:06:03 tools: drawkit installed
+23:06:04 skeleton: ['/filesystem/dc_structural__eor_revision__blind/output/continuation_sheet.md (title)', '/filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx (template)', '/filesystem/dc_structural__eor_revision__blind/output/design_basis.md (title)']
+23:06:06 packed 3 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
