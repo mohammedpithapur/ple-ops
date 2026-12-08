@@ -13,3 +13,11 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 | 8 | Placeholder check counts [_____], [...], long underscores; reads Word paragraphs | s29a div26: 63 blanks failed a hard family | a844cec / 4d50367 | thinsmoke, r2 | div26 blanks flagged and filled | pending | |
 | 9 | Watchdog also in strong 'deliver' (and thin 'work') | data-center, roof-deck: 100+ min, no main file | a844cec / 4d50367 | thinsmoke, r2 | no deliver phase > 60 min without a deliverable change | pending | |
 | 10 | PLE_THIN: one conversation + code gates (forced draft at 25%, 3 gate rounds in the same conversation) | council Dec 8; plain beat strong 8/12; HF minimal 0.273 | 3376c72 | thinsmoke (40 min), r2 (full) | fewer zeros than strong; mean >= strong on the same tasks | pending | |
+
+## #7-#10 (Dec 8, 19:30 IST) — main 0f90b52, strong port
+- #7 thin: quick budgeted requirement scan runs before the background flood scan (thinsmoke heat: brief 0 lines). Hypothesis: brief non-empty on every task in r2.
+- #8 reqscan budget mode skips PDFs >15 MB (left to the background scan). Both branches.
+- #9 thin gate reserve = 15% of budget (floor min(1500 s, budget/3), cap 2700 s); after an empty gate reply, one defect at a time with the model's own "complete" claim quoted back (thinsmoke heat: 3 empty replies).
+- #10 IFC spatial-structure gate message carries a minimal ifcopenshell.api recipe (data-center-site-model: no IfcBuilding). Both branches.
+- Rolled into r2 (0030 clones main at start, ~22:00 IST) instead of waiting for r3. Measured against thinsmoke + s29a on the same tasks.
+- heavy4a attempt1: solar-supplemental-review 0.753, solar-witness-test-package 0.388 (first scores ever); backfeed + PTO healthcheck failures (app never started), retried 18:58 IST.
