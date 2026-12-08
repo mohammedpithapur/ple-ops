@@ -1,0 +1,24 @@
+/dev/root       495G  353G  143G  72% /
+ 02:45:57 up 1 day,  8:18,  0 user,  load average: 0.33, 0.31, 0.52
+4
+batchq: 1 windows (created Mon
+2026-12-07T22:55:07Z cleanup: disk 71% used, 149G free, mem 28 G available, containers 0, networks 3
+2026-12-07T22:55:07Z queue: start 0010-sub10-strongfix
+2026-12-07T22:55:08Z sub10-strongfix code 77f0d01 fix:
+DEV-ENTRY-READY at /home/ple/ple-dev-sub (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+tasks 10 graded 9 mean_graded 0.143 nonzero 5
+cooling-water-flush-plan               a1 0.0
+data-center-site-model                 a1 0.0
+data-hall-mep-routing                  a1 0.0
+division-26-specifications             a1 0.135
+heat-rejection-life-cycle-cost         a1 0.25
+landscape-sheet-revision               a1 0.494
+lv-cable-sizing                        a1 0.247
+mv-conveyance-study                    a1 0.161
+pre-application-capacity-respons       a1 None
+seismic-diaphragm-shear                a1 0.0
+     10 requirements brief: 0 lines
+      2 requirements brief: 63 lines
+      2 requirements brief: 64 lines
+      2 requirements brief: 68 lines
+      2 requirements brief: 82 lines
