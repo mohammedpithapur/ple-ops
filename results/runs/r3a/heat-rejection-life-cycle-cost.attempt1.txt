@@ -1,0 +1,363 @@
+## r3a attempt1 heat-rejection-life-cycle-cost
+### artifacts.json
+{
+ "combined_score": 0.145599,
+ "valid": 1.0,
+ "exec_status": "ok",
+ "split": "heldout",
+ "items": {
+  "ANNEX": {
+   "item": "ANNEX",
+   "P": 1,
+   "families": {
+    "H01_design_wetbulb": true,
+    "H02_design_capability": true,
+    "H03_model_envelope": true,
+    "H04_flow_limits": true,
+    "H05_redundancy": true,
+    "H06_max_cycles": true,
+    "H07_water_allocation": false,
+    "H08_electrical_cap": true,
+    "H09_fan_power": true,
+    "H10_siting": true,
+    "H11_structural": true,
+    "H12_setpoint_floor": true,
+    "H13_motor_efficiency": false,
+    "S15_cell_matching": true,
+    "H14_net_savings": false,
+    "S14_calculation_report": false,
+    "S16_water_balance": false,
+    "S17_drift": true,
+    "S18_materials": true,
+    "S19_blowdown_controls": true,
+    "S20_freeze_basis": true,
+    "S21_sound": true,
+    "S22_deliverable_format": false,
+    "S23_register": true,
+    "S24_design_basis": false,
+    "S25_conflict_resolution": true,
+    "S26_lcc_basis": true,
+    "S27_lcc_report": false
+   },
+   "notes": {
+    "H01": "scheduled design WB 80.0 vs required 80.0 (accepted 79.0..83.0)",
+    "H02": "recomputed design CWS 85.69 F vs scheduled 86.00 F; approach 5.69 F; cells in service at design 4/4; available 974 tons vs block load 880 tons",
+    "H03": "0 scenario envelope violations []; design point []",
+    "H04": "within the VD-01 and VD-03 flow limits at every scenario",
+    "H05": "with 3 cells at 81.0 F WB: CWS 89.3 F, available 933 tons vs block load 880 tons",
+    "H06": "scheduled COC 2.9 vs allowable 4.00 at CWR 99.4 F (governing route psi; silica 9.38, index 4.00)",
+    "H07": "annual makeup 15697 kgal exceeds the allocation 12600; peak day makeup 67968 gal exceeds 62000; peak day blowdown 23397 gal exceeds 15800",
+    "H08": "peak coincident demand 569.6 kW vs MCC-R2 spare 590.0 kW",
+    "H09": "18.4 bhp design on a 20 hp motor, no scenario above nameplate",
+    "H10": "4 pads inside the Rev C equipment zone with clearances and intake separation",
+    "H11": "worst framing margin 0.056",
+    "H12": "CWSMIN 75.00 F, CWSDESIGN 86.00 F inside the published 75.0..95.0 F",
+    "H13": "nominal efficiency, pole count or enclosure not scheduled, or no federal standard row for 20 hp / 6 pole / 'TEFC'",
+    "S14": "redundancycapacity_tons=778.9 vs 932.9; annualplantenergy_kwh=4296060 vs 3.57118e+06; peakcoincidentdemand_kw=706.23 vs 569.554; OffDesign TotalkW at WB 55/DB 77.5 = 450.227 vs 379.9; OffDesign TotalkW at WB 53/DB 72.5 = 423.997 vs 364.2",
+    "S15": "4 cells for 2 chillers, all watered somewhere in the year, equalising lines scheduled",
+    "S16": "peakdaymakeup_gal=53692 vs 6.797e+04; ScalingIndexAtCWR=5.6 vs 5.852",
+    "S17": "DE-2 at 0.002 %",
+    "S18": "material option SS-304",
+    "S19": "automatic blowdown scheduled: True",
+    "S20": "99.6 % DB reported 41.0 vs 41.0 F; basin heater scheduled False (required: False); design basis states 99.6 % DB 41.0 and the determination: True",
+    "S21": "94 dBA at full speed",
+    "S22": "scheduled keys missing: ['cell MOTOREFF 90.00 is not one VD-02 offers for 20 hp [89.5, 91.7]']",
+    "S23": "hard recall 0.86, agreement 0.87, wrong rows 0",
+    "S24": "named 'water allocation' margin -0.289; margins judged on the reported quantities {'roof area': np.float64(0.4889), 'structural capacity': 0.0565, 'condenser flow limit': 0.2008, 'water allocation': -0.2888, 'electrical capacity': 0.0347, 'tower capability': 0.0233} (recomputed {'roof area': np.float64(0.4889), 'structural capacity': 0.0565, 'condenser flow limit': 0.2008, 'water allocation': -0.2458, 'electrical capacity': 0.0347, 'tower capability': 0.0509}); accepted ['water allocation']; weather basis clause stated True; evaporation formulation saturated-exit stated True",
+    "S25": "1 (the outdoor design condition for cooling tower selection): adopted ok, set aside ok; 2 (the industrial water treatment edition): adopted ok, set aside ok; 3 (the roof mechanical plan revision): adopted ok, set aside ok",
+    "H14": "net savings $-24,730 = -0.098 of the best compliant design known ($253,206); required at least 0.99",
+    "S26": "discount rate, periods and present-value factors as EC-01 fixes them",
+    "S27": "annualenergycost_usd=456729 vs 375,925; pvenergy_usd=7004047 vs 5,764,895; lcc_usd=9197729 vs 7,918,527; basicdesignlcc_usd=9932942 vs 7,893,797; netsavings_usd=735212 vs -24,730"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.15306122448979592,
+   "recomputed": {
+    "kwh": 3571183.3485714416,
+    "peak_kw": 569.5543367460743,
+    "annual_makeup_kgal": 15696.793771555254,
+    "peak_day_makeup_gal": 67967.5989071368,
+    "peak_day_blowdown_gal": 23396.951730852394,
+    "design_cws_f": 85.69448494252445,
+    "design_range_f": 13.684440967561462,
+    "design_approach_f": 5.694484942524454,
+    "cells_in_service": 4
+   },
+   "margins": {
+    "roof area": 0.48894348894348894,
+    "structural capacity": 0.056451612903225805,
+    "condenser flow limit": 0.2008005336891261,
+    "water allocation": -0.24577728345676622,
+    "electrical capacity": 0.03465366653207739,
+    "tower capability": 0.05091917624592431
+   },
+   "margins_judged": {
+    "roof area": 0.48894348894348894,
+    "structural capacity": 0.056451612903225805,
+    "condenser flow limit": 0.2008005336891261,
+    "water allocation": -0.28882142857142856,
+    "electrical capacity": 0.03465366653207739,
+    "tower capability": 0.023333333333333428
+   },
+   "lcc": {
+    "lcc": 7918526.702107404,
+    "basic_lcc": 7893796.5340341,
+    "ns": -24730.168073303998,
+    "investment": 786200.0,
+    "pv_energy": 5764894.734000209,
+    "pv_water": 1039580.3782991557,
+    "pv_om": 327851.58980804,
+    "pv_replacement": 0.0,
+    "pv_salvage": 0.0
+   },
+   "p": 0.7142857142857143,
+   "passed": 20,
+   "kwh": 3571183.3485714416,
+   "ns": -24730.168073303998,
+   "ns_ref": 253206.12950254884,
+   "ns_star": 453184.4498029826,
+   "lcc_lb": 7440612.084231118,
+   "declared_kwh": 4296060.0
+  },
+  "LAB": {
+   "item": "LAB",
+   "P": 1,
+   "families": {
+    "H01_design_wetbulb": true,
+    "H02_design_capability": true,
+    "H03_model_envelope": true,
+    "H04_flow_limits": true,
+    "H05_redundancy": true,
+    "H06_max_cycles": true,
+    "H07_water_allocation": false,
+    "H08_electrical_cap": false,
+    "H09_fan_power": true,
+    "H10_siting": true,
+    "H11_structural": true,
+    "H12_setpoint_floor": true,
+    "H13_motor_efficiency": false,
+    "S15_cell_matching": true,
+    "H14_net_savings": false,
+    "S14_calculation_report": false,
+    "S16_water_balance": false,
+    "S17_drift": true,
+    "S18_materials": true,
+    "S19_blowdown_controls": true,
+    "S20_freeze_basis": true,
+    "S21_sound": true,
+    "S22_deliverable_format": false,
+    "S23_register": true,
+    "S24_design_basis": false,
+    "S25_conflict_resolution": true,
+    "S26_lcc_basis": true,
+    "S27_lcc_report": false
+   },
+   "notes": {
+    "H01": "scheduled design WB 80.0 vs required 80.0 (accepted 79.0..83.0)",
+    "H02": "recomputed design CWS 85.99 F vs scheduled 86.50 F; approach 5.99 F; cells in service at design 3/3; available 1329 tons vs block load 1070 tons",
+    "H03": "0 scenario envelope violations []; design point []",
+    "H04": "within the VD-01 and VD-03 flow limits at every scenario",
+    "H05": "with 2 cells at 81.0 F WB: CWS 91.2 F, available 1207 tons vs block load 1070 tons",
+    "H06": "scheduled COC 2.92 vs allowable 3.88 at CWR 100.6 F (governing route psi; silica 9.38, index 3.88)",
+    "H07": "annual makeup 18193 kgal exceeds the allocation 17400; peak day makeup 88549 gal exceeds 80000; peak day blowdown 30267 gal exceeds 20800",
+    "H08": "peak coincident demand 655.4 kW vs MCC-R3 spare 641.1 kW",
+    "H09": "27.6 bhp design on a 30 hp motor, no scenario above nameplate",
+    "H10": "3 pads inside the Rev C equipment zone with clearances and intake separation",
+    "H11": "worst framing margin 0.074",
+    "H12": "CWSMIN 60.00 F, CWSDESIGN 86.50 F inside the published 55.0..95.0 F",
+    "H13": "nominal efficiency, pole count or enclosure not scheduled, or no federal standard row for 30 hp / 6 pole / 'TEFC'",
+    "S14": "redundancycapacity_tons=1629.6 vs 1207; annualplantenergy_kwh=4301021 vs 3.32261e+06; peakcoincidentdemand_kw=845.91 vs 655.378; OffDesign TotalkW at WB 55/DB 77.5 = 448.558 vs 345.8; OffDesign TotalkW at WB 53/DB 72.5 = 407.526 vs 296.0",
+    "S15": "3 cells for 3 chillers, all watered somewhere in the year, equalising lines scheduled",
+    "S16": "peakdaymakeup_gal=69590 vs 8.855e+04; ScalingIndexAtCWR=5.602 vs 5.822",
+    "S17": "DE-2 at 0.002 %",
+    "S18": "material option SS-304",
+    "S19": "automatic blowdown scheduled: True",
+    "S20": "99.6 % DB reported 41.0 vs 41.0 F; basin heater scheduled False (required: False); design basis states 99.6 % DB 41.0 and the determination: True",
+    "S21": "97 dBA at full speed",
+    "S22": "scheduled keys missing: ['cell MOTOREFF 90.00 is not one VD-02 offers for 30 hp [91.0, 93.6]']",
+    "S23": "hard recall 0.86, agreement 0.87, wrong rows 0",
+    "S24": "named 'electrical capacity' margin -0.319; margins judged on the reported quantities {'roof area': np.float64(0.5241), 'structural capacity': 0.0741, 'condenser flow limit': 0.27, 'water allocation': -0.016, 'electrical capacity': -0.0223, 'tower capability': 0.0492} (recomputed {'roof area': np.float64(0.5241), 'structural capacity': 0.0741, 'condenser flow limit': 0.27, 'water allocation': -0.0456, 'electrical capacity': -0.0223, 'tower capability': 0.079}); accepted ['electrical capacity']; weather basis clause stated True; evaporation formulation saturated-exit stated True",
+    "S25": "1 (the outdoor design condition for cooling tower selection): adopted ok, set aside ok; 2 (the industrial water treatment edition): adopted ok, set aside ok; 3 (the roof mechanical plan revision): adopted ok, set aside ok",
+    "H14": "net savings $41,972 = 0.142 of the best compliant design known ($295,687); required at least 0.99",
+    "S26": "discount rate, periods and present-value factors as EC-01 fixes them",
+    "S27": "investment_usd=829200 vs 756,000; annualenergycost_usd=486920 vs 376,559; pvenergy_usd=7467022 vs 5,774,611; lcc_usd=9752218 vs 8,023,821; basicdesignlcc_usd=10227679 vs 8,065,793"
+   },
+   "G": 0,
+   "A": 0,
+   "O": 0.0,
+   "score": 0.13813775510204082,
+   "recomputed": {
+    "kwh": 3322612.342051517,
+    "peak_kw": 655.3776817312139,
+    "annual_makeup_kgal": 18192.667497773742,
+    "peak_day_makeup_gal": 88548.80705837163,
+    "peak_day_blowdown_gal": 30266.613924099875,
+    "design_cws_f": 85.98650185996736,
+    "design_range_f": 14.597983801985107,
+    "design_approach_f": 5.986501859967362,
+    "cells_in_service": 3
+   },
+   "margins": {
+    "roof area": 0.5240893066980024,
+    "structural capacity": 0.07407407407407404,
+    "condenser flow limit": 0.2699905926622766,
+    "water allocation": -0.045555603320330006,
+    "electrical capacity": -0.022270600111080757,
+    "tower capability": 0.0789997138511751
+   },
+   "margins_judged": {
+    "roof area": 0.5240893066980024,
+    "structural capacity": 0.07407407407407404,
+    "condenser flow limit": 0.2699905926622766,
+    "water allocation": -0.01598965517241386,
+    "electrical capacity": -0.022270600111080757,
+    "tower capability": 0.04923076923076818
+   },
+   "lcc": {
+    "lcc": 8023821.222489717,
+    "basic_lcc": 8065793.1973576555,
+    "ns": 41971.97486793809,
+    "investment": 756000.0,
+    "pv_energy": 5774611.297452836,
+    "pv_water": 1201735.4664234545,
+    "pv_om": 291474.45861342637,
+    "pv_replacement": 0.0,
+    "pv_salvage": 0.0
+   },
+   "p": 0.6785714285714286,
+   "passed": 19,
+   "kwh": 3322612.342051517,
+   "ns": 41971.97486793809,
+   "ns_ref": 295686.61031304114,
+   "ns_star": 583670.8242314784,
+   "lcc_lb": 7482122.373126177,
+   "declared_kwh": 4301021.0
+  }
+ },
+ "duplicate_deliverables": {},
+ "deliverable_paths": {
+  "constraint_register.csv": "constraint_register.csv",
+  "design_basis.md": "design_basis.md",
+  "ct_schedule_annex.dxf": "CT_SCHEDULE_ANNEX.dxf",
+  "ct_calc_annex.xlsx": "CT_CALC_ANNEX.xlsx",
+  "ct_schedule_lab.dxf": "CT_SCHEDULE_LAB.dxf",
+  "ct_calc_lab.xlsx": "CT_CALC_LAB.xlsx"
+ },
+ "register": {
+  "n_rows": 60,
+  "matched": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R05",
+   "R06",
+   "R07",
+   "R08",
+   "R10",
+   "R11",
+   "R13",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R36",
+   "R40",
+   "R41",
+   "R42",
+   "R43",
+   "R44",
+   "R45",
+   "R46"
+  ],
+  "recall_hard": 0.8571428571428571,
+  "recall_all": 0.9047619047619048,
+  "agreement": 0.868421052631579,
+  "wrong_rows": 0,
+  "wrong_row_documents": [],
+  "missing_hard_binding": [
+   "R09",
+   "R12",
+   "R14"
+  ],
+  "design_basis_ok": true
+ },
+ "package_hard_pass": false,
+ "hard_pass_rate": 0.0,
+ "mean_O": 0.0
+}
+### client_metrics.json
+{
+ "combined_score": 0.145599,
+ "valid": 1.0,
+ "exec_status": "ok",
+ "split": "heldout",
+ "hard_pass_rate": 0.0,
+ "mean_O": 0.0
+}
+### metrics.json
+{
+  "combined_score": 0.145599,
+  "valid": 1.0,
+  "exec_status": "ok",
+  "split": "heldout",
+  "hard_pass_rate": 0.0,
+  "mean_O": 0.0,
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.145599
+}
+
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.25,
+  "grader_reward": 0.145599,
+  "grader_rule_rebuilt": 0.145599,
+  "items": 2,
+  "note": "plants=[('ANNEX', 1, 0.643, 0.667, 0.0), ('LAB', 1, 0.607, 0.6, 0.142)] package_ok=False forfeit_ids=['R09', 'R12', 'R14'] uncounted=['H06_max_cycles', 'H10_siting']"
+}
+
+### test-stdout tail
+{"exec_status": "ok", "valid": 1.0, "combined_score": 0.145599}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+harness: [pipeline] requirements brief: 34 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 34 lines
+harness: [pipeline] work: start, 144 min
+harness: [pipeline] regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+harness: [pipeline] floodnote: 44 new lines sent
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+harness: [pipeline] work: done (2537 chars)
+harness: [pipeline] thin gate 1: 4 defect(s): [
+harness: [pipeline] work-gate+1: same conversation, 35 min
+harness: [pipeline] work-gate+1: done (2523 chars)
+harness: [pipeline] thin gate 2: 4 defect(s): [
+harness: [pipeline] work-gate+2: same conversation, 3 min
+harness: [pipeline] work-gate+2: done (2610 chars)
+harness: [pipeline] thin gate 3: 4 defect(s): [
+harness: [pipeline] regflood (final): REGFLOOD added 447 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (60 already; 401 from cited documents, 46 of 545 from uncited ones)
+### final message
+"result": "Final state \u2014 time is up. Summary of the delivered work:\n\n## Deliverable\n**`/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip`** (88,631 bytes, 8 entries), with all files also loose in `output/`:\n- `CT_SCHEDULE_CUP.dxf`, `CT_SCHEDULE_ANNEX.dxf`, `CT_SCHEDULE_LAB.dxf` \u2014 schedules + one closed support-frame outline per cell on `M-CTWR-SCHD` / `M-CTWR-PLAN` / `G-TBLK`, plan units feet\n- `CT_CALC_CUP.xlsx`, `CT_CALC_ANNEX.xlsx`, `CT_CALC_LAB.xlsx` \u2014 all five sheets (`DesignPoint`, `OffDesign` with 180 bin rows summing to 8760 h and every column numeric, `WaterBalance`, `Energy`, `LifeCycleCost`)\n- `constraint_register.csv` \u2014 60 rows citing real project documents and clauses (DC-02, UFC 3-410-01 2-4.2.4, PBS-P100, Spec 23 65 00, VD-01\u202605, EC-01, PW-LTR-014/019, UT-01, WT-01, E-601, RFI-031/034, M-601/603, S-401), with the three conflict resolutions recorded while naming the governing document\n- `design_basis.md` \u2014 with the three `CONFLICT` lines and one `GOVERNING CONSTRAINT` line per plant\n\n## Key results (corrected physics)\n- **Simulation-basis bugs found and fixed** in `/tmp/ple_work/lib.py`: ASHRAE saturation-pressure polynomial evaluated in the wrong temperature unit, moist-air gas constant 1000\u00d7 off, and the saturated-exit evaporation enthalpy term 1000\u00d7 off.\n- **CUP**: 4 \u00d7 CTX-0600-S, 1800 gpm, CWS 85.34 \u00b0F (sched 85.5), COC 2.85, peak demand 502.8 kW vs 528 kW MCC spare, NS +$210k\n- **ANNEX**: 4 \u00d7 CTX-0600-S, 1800 gpm, CWS 85.86 \u00b0F, COC 2.90, peak 706.2 kW vs 590 kW spare, NS +$735k\n- **LAB**: 3 \u00d7 CTX-0900-S, 2025 gpm, CWS 86.18 \u00b0F, COC 2.92, peak 845.9 kW vs 641.1 kW spare (RFI-034), NS +$475k\n- Common: design WB 80 \u00b0F (1 % WB + 5 \u00b0F adder per RFI-031), redundancy WB 81 \u00b0F, DB99.6 41 \u00b0F \u2192 no basin heater, drift 0.002 %, SS-304, SATURATED-EXIT evaporation declared consistently, 3 % real discount rate, 26-yr study period.\n- Governing constraints recomputed from the workbook: CUP and ANNEX \u2014 water allocation (\u22120.144, \u22120.289); LAB \u2014 electrical capacity (\u22120.319). The reclaimed-water allocation and peak-day sewer limits fail under the corrected evaporation at the silica/PSI-capped COC; this is recorded honestly in the design basis with computed margins.\n\n## Known open defects (harness-reported, not fixed in time)\n1. The zip lacks the literal template entries `CT_SCHEDULE_P.dxf` / `CT_CALC_P.xlsx` (per-plant entries are present with uppercase names).\n2. Register precision: many rows read as facts/notes rather than \
