@@ -1,0 +1,64 @@
+== cooling-water-flush-plan | brief: requirements brief: 68 lines requirements brief: 68 lines  | flood: regflood (final): REGFLOOD added 982 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_ regflood (final): REGFLOOD added 982 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_ 
+   {"combined_score": 0.0, "valid": 0.0, "exec_status": "ok", "hard_pass_rate": 0.0}
+   {"combined_score": 0.0, "valid": 0.0, "exec_status": "ok", "hard_pass_rate": 0.0}
+   {"combined_score": 0.0, "valid": 0.0, "exec_status": "ok", "hard_pass_rate": 0.0}
+   {"reward": 0.0}
+harness: [pipeline] gate: ['[MISSING] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv has a header but no data rows',
+harness: [pipeline] gate-fix: start, 21 min
+harness: [pipeline] gate-fix: done (5000 chars)
+== data-center-site-model | brief: requirements brief: 0 lines requirements brief: 0 lines  | flood: regflood scan:  14 candidates kept of 14 found in 3 documents; 0 flagged superseded regflood scan:  14 candidates kept of 14 found in 3 documents; 0 flagged superseded' >> /tmp/ple_w 
+   {"combined_score": 0.0, "valid": 0.0}
+   {"reward": 0.0}
+harness: [pipeline] gate: ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFC
+harness: [pipeline] gate-fix: start, 76 min
+harness: [pipeline] gate-fix: done (132 chars)
+== data-hall-mep-routing | brief: requirements brief: 0 lines requirements brief: 0 lines  | flood: regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded' >> /tmp/ple_wor 
+   {"combined_score": 0.0, "valid": 1.0, "clash_count": null, "exec_status": "ERR_VALIDATE", "reason": "549 schema/EXPRESS violations, first: With attribute:\n    <attribute Items: <set [1:?] of <entity IfcRepresentationItem>>>\nValue:\n    #6097=IfcPipeSegment('1G000000000000000000DZ',#5,'CHW pipe Drop to CRAH-P3',$,'Drop to CRAH-P3',#6091,#6"}
+   {"reward": 0.0}
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 33 min
+harness: [pipeline] gate-fix: done (274 chars)
+harness: [pipeline] rollback: gate-fix left 6 defect(s), best was 2; restored
+== division-26-specifications | brief: requirements brief: 0 lines requirements brief: 0 lines  | flood: regflood (final): REGFLOOD added 252 rows to /filesystem/final_batch4__electrical_task8_electrical regflood (final): REGFLOOD added 252 rows to /filesystem/final_batch4__electrical_task8_electrical 
+   {"combined_score": 0.032948, "mean_p": 0.3481, "hard_pass_rate": 0.0, "valid": 1, "exec_status": "ok"}
+   {"combined_score": 0.032948, "mean_p": 0.3481, "hard_pass_rate": 0.0, "valid": 1, "exec_status": "ok"}
+   {"reward": 0.135376}
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 40 min
+harness: [pipeline] gate-fix: done (5614 chars)
+harness: [pipeline] best: 11 defect(s), 204308 bytes after gate-fix (more content), snapshot kept
+== heat-rejection-life-cycle-cost | brief: requirements brief: 0 lines requirements brief: 0 lines  | flood: regflood (final): REGFLOOD added 596 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lc regflood (final): REGFLOOD added 596 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lc 
+   {"combined_score": 0.117283, "valid": 1.0, "exec_status": "ok", "hard_pass_rate": 0.0}
+   {"combined_score": 0.117283, "valid": 1.0, "exec_status": "ok", "hard_pass_rate": 0.0}
+   {"combined_score": 0.117283, "valid": 1.0, "exec_status": "ok", "hard_pass_rate": 0.0}
+   {"reward": 0.25}
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 25 min
+harness: [pipeline] gate-fix: done (2560 chars)
+harness: [pipeline] best: 37 defect(s), 276300 bytes after gate-fix (more content), snapshot kept
+== landscape-sheet-revision | brief: requirements brief: 82 lines requirements brief: 82 lines  | flood: regflood scan:  1776 candidates kept of 1776 found in 102 documents; 2 flagged superseded' >> /tmp regflood.py 
+   {"combined_score": 0.4935064935064935, "reward": 0.4935064935064935}
+   {"reward": 0.4935064935064935}
+== lv-cable-sizing | brief: requirements brief: 64 lines requirements brief: 64 lines  | flood: regflood (final): REGFLOOD added 17 rows to /filesystem/electrical__lv_cable_sizing__blind/output/ regflood (final): REGFLOOD added 17 rows to /filesystem/electrical__lv_cable_sizing__blind/output/ 
+   {"reward": 0.24727272727272728, "exec_status": "ok", "valid": 1.0, "combined_score": 0.15302411873840446, "mean_p": 0.6181818181818182, "hard_pass_rate": 0.0, "register_precision": 0.958904109589041}
+   {"reward": 0.24727272727272728}
+harness: [pipeline] gate: ['[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx is still the empty starting file the harness wrote: f
+harness: [pipeline] gate-fix: start, 30 min
+harness: [pipeline] gate-fix: done (4417 chars)
+== mv-conveyance-study | brief: requirements brief: 0 lines requirements brief: 0 lines  | flood: regflood (final): REGFLOOD added 189 rows to /filesystem/final_batch4__electrical_task12_conveyanc regflood (final): REGFLOOD added 189 rows to /filesystem/final_batch4__electrical_task12_conveyanc 
+   {"combined_score": 0.03540737661319672, "exec_status": "ok", "mean_p": 0.41838, "hard_pass_rate": 0.0, "register_rows_filed": 250, "valid": 1}
+   {"combined_score": 0.03540737661319672, "exec_status": "ok", "mean_p": 0.41838, "hard_pass_rate": 0.0, "register_rows_filed": 250, "valid": 1}
+   {"reward": 0.16140962485790072}
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 48 min
+harness: [pipeline] gate-fix: done (6049 chars)
+harness: [pipeline] rollback: gate-fix left 8 defect(s), best was 1; restored
+== pre-application-capacity-respons | brief:  | flood: 
+== seismic-diaphragm-shear | brief: requirements brief: 63 lines requirements brief: 63 lines  | flood: regflood (final): REGFLOOD added 148 rows to /filesystem/final_batch4__structural_task6_seismic_di regflood (final): REGFLOOD added 148 rows to /filesystem/final_batch4__structural_task6_seismic_di 
+   {"exec_status": "ok", "combined_score": 0.0, "mean_p": 0.0, "hard_pass_rate": 0.0}
+   {"exec_status": "ok", "combined_score": 0.0, "mean_p": 0.0, "hard_pass_rate": 0.0, "valid": 0.0}
+   {"reward": 0.0}
+harness: [pipeline] gate: [
+harness: [pipeline] gate-fix: start, 24 min
+harness: [pipeline] gate-fix: done (6136 chars)
+harness: [pipeline] rollback: gate-fix left 5 defect(s), best was 2; restored
