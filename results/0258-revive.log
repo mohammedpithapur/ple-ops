@@ -1,0 +1,22 @@
+building verify-gated-engineer ...
+attempt 1: 6 task(s), 2 at a time; Harbor writes /home/ple/ple/runs/heavy6a/attempt1/harbor.log (tail -f it to follow)
+stopping Harbor: it cancels its trials and removes their containers (up to 120 s; interrupt again to kill it now)
+kept what finished in /home/ple/ple/runs/heavy6a: `uv run python eval/run.py --regrade /home/ple/ple/runs/heavy6a --env-file /home/ple/secrets/local.env` grades again the deliverables of tasks whose g
+interrupted: what the run started (Harbor) is stopped, and the env file with your keys removed
+drwx------  2 ple  ple   4096 Dec  6 18:28 tmux-1000
+ple      pts/1        tmux(2239).%10   Tue Dec  8 03:55 - 06:21  (02:26)
+ple      pts/0        tmux(2239).%9    Mon Dec  7 21:05 - 06:21  (09:16)
+ple      pts/2        tmux(2239).%8    Mon Dec  7 19:48 - 22:54  (03:06)
+Dec 08 06:21:55 ple-vm dockerd[1344]: time="2026-12-08T06:21:55.947909501Z" level=error msg="healthcheck failed fatally" error="session healthcheck failed fatally: Unavailable: connection error: desc 
+Dec 08 06:21:59 ple-vm systemd[1]: ple-ops.service: Deactivated successfully.
+Dec 08 06:21:59 ple-vm systemd[1]: Stopped ple-ops.service - PLE ops job runner.
+Dec 08 06:21:59 ple-vm systemd[1]: ple-ops.service: Consumed 2h 34min 39.797s CPU time, 4.3G memory peak, 0B memory swap peak.
+Dec 08 06:21:59 ple-vm systemd[1]: Started ple-ops.service - PLE ops job runner.
+Dec 08 06:22:26 ple-vm systemd[1]: system.slice: A process of this unit has been killed by the OOM killer.
+Dec 08 06:25:01 ple-vm CRON[1822600]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 08 06:25:01 ple-vm CRON[1822601]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 08 06:25:01 ple-vm CRON[1822601]: pam_unix(cron:session): session closed for user root
+Dec 08 06:25:01 ple-vm CRON[1822600]: pam_unix(cron:session): session closed for user root
+ExecStart=/home/ple/ple-ops/runner.sh
+Restart=always
+RestartSec=20
