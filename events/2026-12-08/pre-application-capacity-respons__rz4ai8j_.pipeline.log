@@ -15,3 +15,6 @@
 04:34:03 deliver+1: done (4687 chars)
 04:34:06 best: 1 defect(s), 3654 bytes after deliver (fewer defects), snapshot kept
 04:34:06 rubric-review: start, 12 min
+04:39:59 rubric-review: done (1377 chars)
+04:40:04 gate: ['[MISSING] deliverable not found or empty: /DER_Program/Correspondence/ALN-108_PreApplication_Response.docx']
+04:40:04 gate-fix: start, 28 min
