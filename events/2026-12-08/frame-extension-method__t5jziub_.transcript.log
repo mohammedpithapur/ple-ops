@@ -112,3 +112,4 @@
 20:48:24 [work] CALLS bash: {"command": "for p in /proc/[0-9]*/cmdline; do c=$(tr '\\0' ' ' < $p 2>/dev/null); case \"$c\" in *optimise[2].py*) echo \"$p :: $c\";; esac; done; echo ---; tail -3 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl"}
 20:48:40 [work] SAYS: SA is running seeded from the current best (40471). Polling while it works: || CALLS bash: {"command": "sleep 300; tail -2 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl", "timeout_sec": 320}
 20:53:42 [work] CALLS bash: {"command": "sleep 420; tail -3 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl", "timeout_sec": 440}
+21:00:44 [work] CALLS bash: {"command": "sleep 400; tail -4 /tmp/build/sa5.log; ls -la /tmp/build/best_sched.pkl; for p in /proc/[0-9]*/cmdline; do c=$(tr '\\0' ' ' < $p 2>/dev/null); case \"$c\" in *optimise[2].py*) echo \"SA alive: $p\";; esac; done", "timeout_sec": 430}
