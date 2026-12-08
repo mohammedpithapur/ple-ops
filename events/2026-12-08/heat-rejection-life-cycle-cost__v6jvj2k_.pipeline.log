@@ -17,3 +17,7 @@
 09:53:33 work-gate+1: done (2301 chars)
 09:53:36 thin gate 2: 4 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechani
 09:53:36 work-gate+2: same conversation, 4 min
+09:57:22 work-gate+2: done (205 chars)
+09:57:25 thin gate 3: 1 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip!constraint_register.csv lacks column(s) ['id', 'document', 'clause', 'requirement', 'value', 'items_bound']"]
+09:57:25 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+09:57:26 regflood (final): REGFLOOD skipped /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: no document/clause columns in []

@@ -15,3 +15,10 @@
 09:36:43 work+1: done (0 chars)
 09:36:46 thin gate 1: 12 defect(s): ['[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!construction_sequence.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!stability_check.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!occupancy_rep
 09:36:46 work-gate+1: same conversation, 21 min
+09:55:35 work-gate+1: done (107 chars)
+09:55:38 thin gate 2: 12 defect(s): ['[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!construction_sequence.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!stability_check.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!occupancy_rep
+09:55:38 work-gate+2: same conversation, 2 min
+09:57:53 work-gate+2: done (107 chars)
+09:57:56 thin gate 3: 12 defect(s): ['[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!construction_sequence.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!stability_check.csv has a header but no data rows', '[MISSING] /filesystem/field_eng__constructability_4d__blind/output/submission.zip!occupancy_rep
+09:57:56 regflood (final): REGFLOOD added 324 rows to /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv (0 already; 324 from cited documents, 0 of 0 from uncited ones)
+09:57:57 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
