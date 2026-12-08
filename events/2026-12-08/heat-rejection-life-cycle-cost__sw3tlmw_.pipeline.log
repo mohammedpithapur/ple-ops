@@ -19,3 +19,9 @@
 01:35:51 best: 15 defect(s), 75375 bytes after deliver (fewer defects), snapshot kept
 01:35:56 gate: ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_CUP.dxf'; it holds: ['constraint_register.csv', 'ct_calc_p.xlsx', 'ct_schedule_p.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_CALC_CUP.xlsx'; it holds: ['constrai
 01:35:57 gate-fix: start, 25 min
+01:58:23 gate-fix: done (2560 chars)
+01:58:24 packed 8 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+01:58:33 best: 37 defect(s), 276300 bytes after gate-fix (more content), snapshot kept
+01:58:33 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+01:58:33 regflood (final): REGFLOOD added 596 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (80 already; 535 from cited documents, 61 of 504 from uncited ones)
+01:58:34 packed 8 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
