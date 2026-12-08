@@ -132,3 +132,7 @@
 00:05:55 [deliver] CALLS bash: {"command": "sed -n '2084,2130p' /tmp/ple_work/docdump/ufc740.txt | grep -v \"^$\""}
 00:06:01 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/docdump/hddq.txt | sed -n '8,38p'; echo ===JB===; cat /tmp/ple_work/docdump/jbq.txt | sed -n '8,36p'"}
 00:06:10 [deliver] CALLS bash: {"command": "sed -n '118,146p' /tmp/ple_work/docdump/supplier.txt; echo ===PDS===; sed -n '5,18p' /tmp/ple_work/docdump/pds.txt"}
+00:10:11 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/docdump/submittal.txt | head -40; echo ===SUPP26-38===; sed -n '/Line Item code/,/38/p' /tmp/ple_work/docdump/supplier.txt | grep -E \"^\\[p[12] table\\] (2[6-9]|3[0-8]) \" "}
+00:10:17 [deliver] CALLS bash: {"command": "cat /tmp/ple_work/docdump/submittal.txt | sed -n '40,90p'; echo ===CABLEDATA===; sed -n '1,45p' /tmp/ple_work/docdump/cabledata.txt"}
+00:10:48 [deliver] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && find . -iname \"*superseded*\" -o -iname \"*Rev1*\" -o -iname \"*Rev2*\" -o -iname \"*Rev3*\" -o -iname \"*csv\" | head -20; echo ===; ls 20_drawings/site 20_drawings/survey; echo ===A501===; python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('20_drawings/A-501_MB-1_Ceiling_Space_Schedule_Rev1.xlsx', da
+00:11:21 [deliver] CALLS bash: {"command": "grep -E \"table\\] (1[4-9]|2[0-9]|3[0-8]) \\|\" /tmp/ple_work/docdump/supplier.txt | head -30"}
