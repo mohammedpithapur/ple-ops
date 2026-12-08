@@ -15,3 +15,7 @@
 21:33:55 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
 21:34:02 thin gate 1: 1 defect(s): ["[HARD] traceability: 40 of 40 HARD requirements have no check that reads the delivered value: no check ['REQ-001', 'REQ-002', 'REQ-003', 'REQ-004', 'REQ-005', 'REQ-006', 'REQ-007', 'REQ-008', 'REQ-009', 'REQ-010', 'REQ-011', 'REQ-012', 'REQ-013', 'REQ-014', 'REQ-015'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_w
 21:34:03 work-gate+1: same conversation, 51 min
+21:46:32 work-gate+1: done (1549 chars)
+21:46:41 thin gate 2: 0 defect(s): []
+21:46:43 regflood (final): REGFLOOD added 2028 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (52 already; 1839 from cited documents, 189 of 365 from uncited ones)
+21:46:44 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
