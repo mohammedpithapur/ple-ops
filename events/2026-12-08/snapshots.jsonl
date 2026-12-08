@@ -193,3 +193,4 @@
 {"t": "2026-12-08T18:52Z", "tasks": {}}
 {"t": "2026-12-08T18:57Z", "tasks": {"pre-application-capacity-respons__puhdbvx_": {"turns": 0, "kinds": {}, "first_write_turn": null, "read_streak": 0, "flags": [], "phase": "?"}}}
 {"t": "2026-12-08T19:02Z", "tasks": {"pre-application-capacity-respons__puhdbvx_": {"turns": 5, "kinds": {"write": 2, "read": 7}, "first_write_turn": 1, "read_streak": 5, "flags": [], "phase": "19:00:12 regflood scan: started in the background"}}}
+{"t": "2026-12-08T19:07Z", "tasks": {"pre-application-capacity-respons__puhdbvx_": {"turns": 31, "kinds": {"write": 5, "read": 25, "other": 15}, "first_write_turn": 1, "read_streak": 16, "flags": [], "phase": "19:00:12 regflood scan: started in the background"}}}
