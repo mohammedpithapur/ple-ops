@@ -12,3 +12,8 @@
 18:05:11 work: done (2165 chars)
 18:05:17 thin gate 1: 1 defect(s): ["[HARD] traceability: 28 of 28 HARD requirements have no check that reads the delivered value: no check ['H-01', 'H-02', 'H-03', 'H-04', 'H-05', 'H-06', 'H-07', 'H-08', 'H-09', 'H-10', 'H-11', 'H-12', 'H-13', 'H-14', 'H-15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
 18:05:17 work-gate+1: same conversation, 45 min
+18:17:27 work-gate+1: done (2967 chars)
+18:17:31 thin gate 2: 0 defect(s): []
+18:17:32 regflood scan:  1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+18:17:33 regflood (final): REGFLOOD added 39 rows to /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (54 already; 31 from cited documents, 8 of 544 from uncited ones, cap 150)
+18:17:33 packed 5 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
