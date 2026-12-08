@@ -12,3 +12,7 @@
 23:47:15 understand+1: done (13610 chars)
 23:47:15 skeleton: []
 23:47:16 deliver: start, 102 min
+00:38:53 deliver: done (0 chars)
+00:38:57 best: 2 defect(s), 1098 bytes after deliver (fewer defects), snapshot kept
+00:38:59 gate: ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > IfcBuildingStorey, linked by IfcRelAggregates, with elements in a storey (IfcRelContainedInSpatialStructure)', '[HARD] /app/files/frontier__DCBim__p6_002/submission/model.ifc, run as 
+00:38:59 gate-fix: start, 76 min
