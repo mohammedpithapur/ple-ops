@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/ple_ops -o StrictHostKeyChecking=accept-new"
+# usage: evidence_pack.sh <run name under /home/ple/ple/runs>
+evidence pack thinsmoke pushed
