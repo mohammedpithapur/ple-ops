@@ -100,3 +100,4 @@
 17:02:34 [work] CALLS bash: {"command": "cd /tmp && timeout 300 python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp')\nimport numpy as np\nfrom ocr import load\nw,h,rgb=load('/app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png')\na=np.frombuffer(rgb,np.uint8).reshape(h,w,3)\ng=(0.299*a[:,:,0]+0.587*a[:,:,1]+0.114*a[:,:,2])\ndef segs_line(x0,x1,y0,y1,t=170):\n    dark=g[y0:y1+1,x0:x1+1]<t\n    cols=dark.any
 17:12:10 [work] (empty turn)
 17:21:43 [work] (empty turn)
+17:31:18 [work] (empty turn)
