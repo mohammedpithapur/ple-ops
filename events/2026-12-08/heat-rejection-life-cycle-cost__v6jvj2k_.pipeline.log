@@ -14,3 +14,6 @@
 09:36:38 work+1: done (1322 chars)
 09:36:42 thin gate 1: 6 defect(s): ['[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip!constraint_register.csv has a header but no data rows', '[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf is still the empty starting file the harness wrote: fill it with the real content', '[MISSING] /filesystem/final_batch4__mec
 09:36:42 work-gate+1: same conversation, 21 min
+09:53:33 work-gate+1: done (2301 chars)
+09:53:36 thin gate 2: 4 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechani
+09:53:36 work-gate+2: same conversation, 4 min
