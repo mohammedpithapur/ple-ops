@@ -1,0 +1,19 @@
+total 188
+drwxr-xr-x 2 ple ple  4096 Dec  9 13:34 .
+drwxr-xr-x 6 ple ple 32768 Dec  9 13:34 ..
+-rw-r--r-- 1 ple ple  9515 Dec  9 13:34 config.txt
+-rw-r--r-- 1 ple ple 42479 Dec  9 13:34 families.txt
+-rw-r--r-- 1 ple ple  1723 Dec  9 13:34 phases_r2b_wind-diaphragm-shear.txt
+-rw-r--r-- 1 ple ple  1865 Dec  9 13:34 phases_r3a_foundation-strategy.txt
+-rw-r--r-- 1 ple ple  1902 Dec  9 13:34 phases_r3a_heat-rejection-life-cycle-cost.txt
+-rw-r--r-- 1 ple ple   696 Dec  9 13:34 phases_r3b_fire-test-validation-memo.txt
+-rw-r--r-- 1 ple ple  2537 Dec  9 13:34 phases_r3b_seismic-diaphragm-shear.txt
+-rw-r--r-- 1 ple ple   696 Dec  9 13:34 phases_r4b_fire-test-validation-memo.txt
+-rw-r--r-- 1 ple ple  1942 Dec  9 13:34 phases_r5a_mv-conveyance-study.txt
+-rw-r--r-- 1 ple ple  8568 Dec  9 13:34 plainlog_fire-test-validation-memo.txt
+-rw-r--r-- 1 ple ple 10351 Dec  9 13:34 plainlog_foundation-strategy.txt
+-rw-r--r-- 1 ple ple 13051 Dec  9 13:34 plainlog_frame-extension-method.txt
+-rw-r--r-- 1 ple ple  7337 Dec  9 13:34 plainlog_heat-rejection-life-cycle-cost.txt
+-rw-r--r-- 1 ple ple  7344 Dec  9 13:34 plainlog_mv-conveyance-study.txt
+-rw-r--r-- 1 ple ple  7330 Dec  9 13:34 plainlog_seismic-diaphragm-shear.txt
+pushed
