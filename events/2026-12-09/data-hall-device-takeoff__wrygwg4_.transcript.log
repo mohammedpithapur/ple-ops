@@ -82,3 +82,5 @@
 03:38:51 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '1,60p' match.py"}
 03:39:36 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '60,120p' match.py; wc -l match.py"}
 03:40:04 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport pickle, collections\nm=pickle.load(open('/tmp/work/matches.pkl','rb'))\nfor sh,v in m.items():\n    c=v['cands']\n    print(sh, 'kept',len(c),'raw',v['raw_n'])\n    print('  by mark:',dict(collections.Counter(x[1] for x in c)))\nEOF"}
+03:41:04 [work] CALLS bash: {"command": "cd /tmp/work && cat batchtext.log; ls text_*.txt 2>/dev/null"}
+03:41:14 [work] CALLS bash: {"command": "cd /tmp/work && cat text_E-201_power_and_device_plan_1.txt"}
