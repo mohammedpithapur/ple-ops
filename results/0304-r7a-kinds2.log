@@ -1,0 +1,11 @@
+data-hall-mep-routing__asm2jbp__env-main:latest 590MB
+plebench-task-data-hall-mep-routing-offset:31e0b965f959d578d761 590MB
+plebench-task-data-hall-mep-routing:c80baa65a00c2877afdc 590MB
+img=data-hall-mep-routing__asm2jbp__env-main:latest
+-rw-r--r-- 1 root root 625473 Dec  9 13:37 /w/model.ifc
+Traceback (most recent call last):
+  File "/w/kinds.py", line 3, in <module>
+    from dcgrade import rules, score
+  File "/dcm/dcgrade/rules.py", line 34, in <module>
+    from ..dcgen import specs
+ImportError: attempted relative import beyond top-level package
