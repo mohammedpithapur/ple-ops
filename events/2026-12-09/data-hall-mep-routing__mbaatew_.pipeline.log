@@ -12,3 +12,6 @@
 01:11:54 work: done (1814 chars)
 01:12:08 thin gate 1: 4 defect(s): ["[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 232 IFC schema violation(s), first: With attribute:\n    <attribute RelatingStructure: <entity IfcSpatialElement>>\nValue:\n    #31=IfcGeometricRepresentationSubContext('Body',$,*,*,*,*,#14,$,.MODEL_VIEW.,$)\nNot valid\n (RelatingStructure)", '[HARD] /app/files/dc_model_
 01:12:08 work-gate+1: same conversation, 33 min
+01:35:40 work-gate+1: done (2312 chars)
+01:35:50 thin gate 2: 4 defect(s): ['[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 1 IFC schema violation(s), first: Attribute not optional (IfcOrganization.Name)', '[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an invalid IFC: output/model.ifc: 1 schema violation(s), first: Attrib
+01:35:50 work-gate+2: same conversation, 10 min
