@@ -19,7 +19,7 @@ for run in runs:
             ex = r.get("exception_info")
             rec["exc"] = (ex or {}).get("exception_type") if isinstance(ex, dict) else ex
         except Exception as e: rec["result_err"] = str(e)[:200]
-        for f in ("metrics.json",):
+        for f in ("metrics.json","grade.json"):
             p = d + "verifier/" + f
             if not os.path.exists(p): continue
             try: m = json.load(open(p))
