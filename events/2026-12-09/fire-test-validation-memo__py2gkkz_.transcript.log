@@ -63,3 +63,4 @@
 06:39:28 [work] CALLS bash: {"command": "grep -n \"def check\\b\\|def check(\\|def check_read\\|def summary\\|def write_md\\|def write_dxf_table\" /tmp/ple_work/plekit.py | head; sed -n \"$(grep -n 'def check(' /tmp/ple_work/plekit.py | head -1 | cut -d: -f1),+40p\" /tmp/ple_work/plekit.py"}
 06:42:03 [work] CALLS bash: {"command": "cd /app/files && grep -o \"\\[p[0-9]\\] [^\\n]*\" /tmp/rb.txt | grep -i -n \"96\\|terminate\\|163\\|118 min\\|D =\\|5\\.3\\|5\\.1\\|5\\.2\\|6\\.\\|7\\.\" | head -40"}
 06:42:12 [work] CALLS bash: {"command": "cd /app/files && sed -n 100,155p /tmp/rb.txt"}
+06:45:48 [work] CALLS bash: {"command": "cd /app/files && sed -n \"$(grep -n 'def add_requirement' /tmp/ple_work/plekit.py | cut -d: -f1),+60p\" /tmp/ple_work/plekit.py; echo ----; sed -n \"$(grep -n 'def write_register' /tmp/ple_work/plekit.py | cut -d: -f1),+25p\" /tmp/ple_work/plekit.py"}
