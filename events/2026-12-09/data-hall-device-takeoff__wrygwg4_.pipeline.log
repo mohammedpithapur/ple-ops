@@ -16,3 +16,7 @@
 04:50:40 work+1: done (1744 chars)
 04:50:45 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 5 of 23 rows break the one-requirement-per-row rule or lack a source (22%; graders score register precision): row 4: lists several values (one requirement per row); row 8: lists several values (one requirement per row); row 9: lists several values (one requirement per r
 04:50:45 work-gate+1: same conversation, 44 min
+04:53:33 work-gate+1: done (1677 chars)
+04:53:38 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 3 of 40 rows break the one-requirement-per-row rule or lack a source (8%; graders score register precision): row 14: lists several values (one requirement per row); row 15: lists several values (one requirement per row); row 40: cites several clauses (one requirement pe
+04:53:38 work-gate+2: same conversation, 41 min
+04:57:15 early gate: 0 defect(s): []
