@@ -16,3 +16,8 @@
 11:46:30 work: done (2639 chars)
 11:46:34 thin gate 1: 2 defect(s): ["[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv: 164 placeholder cell(s)/line(s), counted as missing by graders: ['line 2', 'line 3', 'line 3', 'line 4', 'line 5', 'line 5', 'line 6', 'line 6']", "[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv: 68 placeholder cell(s)/line(s)
 11:46:34 work-gate+1: same conversation, 32 min
+11:55:52 work-gate+1: done (2252 chars)
+11:55:57 thin gate 2: 0 defect(s): []
+11:55:57 earlygap: skipped (27 min left, brief 12479 chars)
+11:55:58 regflood (final): REGFLOOD added 51 rows to /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv (46 already; 43 from cited documents, 8 of 2059 from uncited ones)
+11:55:59 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip

@@ -14,3 +14,11 @@
 11:49:53 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
 11:49:55 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_ta), resuming
 11:49:55 work+1: same conversation, 4 min
+11:53:50 work+1: done (2421 chars)
+11:53:52 thin gate 1: 1 defect(s): ['[MISSING] /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content']
+11:53:53 work-gate+1: same conversation, 25 min
+11:57:12 work-gate+1: done (2211 chars)
+11:57:15 thin gate 2: 0 defect(s): []
+11:57:15 earlygap: skipped (25 min left, brief 9394 chars)
+11:57:15 regflood (final): REGFLOOD added 407 rows to /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv (23 already; 481 from cited documents, 50 of 2152 from uncited ones)
+11:57:16 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip

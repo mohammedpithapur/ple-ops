@@ -14,3 +14,6 @@
 11:34:22 work: done (2635 chars)
 11:34:35 thin gate 1: 2 defect(s): ["[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 494 IFC schema violation(s), first: With attribute:\n    <attribute Representation?: <entity IfcProductRepresentation>>\nValue:\n    #9680=IfcShapeRepresentation(#5,'Body','SweptSolid',(#9679))\nNot valid\n (Representation)", '[HARD] /app/files/dc_model__hall_seed000_d00
 11:34:35 work-gate+1: same conversation, 29 min
+11:55:40 work-gate+1: done (2674 chars)
+11:56:10 thin gate 2: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an IFC whose elements clash: output/model.ifc: 117855 hard clashes (solids overlapping by more than 2 mm). IfcElementAssembly x IfcFurniture: 18334 (e.g. CHW Support 06-7 x Cabinet E16 at [16, 1, 73] mm); IfcFurniture x IfcFurniture: 15753 (e.g. Cabinet 
+11:56:10 work-gate+2: same conversation, 7 min
