@@ -10,3 +10,6 @@
 23:10:13 work: start, 144 min
 23:16:47 regflood scan:  1600 candidates kept of 1600 found in 89 documents; 9 flagged superseded
 23:16:49 floodnote: 42 new lines sent
+00:56:05 work: done (2719 chars)
+00:56:12 thin gate 1: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx: 5 of 38 rows break the one-requirement-per-row rule or lack a source (13%; graders score register precision): row 11: lists several values (one requirement per row); row 12: lists several values (one requirement per row); row 13: lists several values (one requirement per row
+00:56:12 work-gate+1: same conversation, 65 min
