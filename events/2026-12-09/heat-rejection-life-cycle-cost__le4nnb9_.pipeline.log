@@ -13,3 +13,6 @@
 01:16:45 work: done (3068 chars)
 01:16:48 thin gate 1: 7 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['ct_schedule_cup.dxf']", "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_CALC_P.xlsx'; it holds: ['ct_schedule_cup.dxf']", "[MISSING] /filesystem/final_b
 01:16:48 work-gate+1: same conversation, 29 min
+01:31:36 work-gate+1: done (2399 chars)
+01:31:38 thin gate 2: 3 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechani
+01:31:38 work-gate+2: same conversation, 14 min

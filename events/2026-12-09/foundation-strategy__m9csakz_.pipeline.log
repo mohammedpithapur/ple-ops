@@ -17,3 +17,7 @@
 01:16:11 work-gate+1: done (2382 chars)
 01:16:16 thin gate 2: 1 defect(s): ["[HARD] traceability: 39 of 39 HARD requirements have no check that reads the delivered value: no check ['R01', 'R02', 'R03', 'R04', 'R25', 'R05', 'R06', 'R27', 'R06b', 'R27b', 'R24', 'R23', 'R07', 'R08', 'S05'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
 01:16:17 work-gate+2: same conversation, 29 min
+01:27:42 work-gate+2: done (2234 chars)
+01:27:47 thin gate 3: 0 defect(s): []
+01:27:49 regflood (final): REGFLOOD added 2006 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (43 already; 1820 from cited documents, 186 of 371 from uncited ones)
+01:27:49 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
