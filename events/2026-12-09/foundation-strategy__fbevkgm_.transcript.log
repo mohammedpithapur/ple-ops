@@ -51,3 +51,7 @@
 09:48:00 [work] CALLS bash: {"command": "cd /tmp/txt && python3 - <<'EOF'\nt = open('ufc22001.txt').read()\ni = t.find('2-4.7.5')\nprint(t[i:i+5200])\nEOF"}
 09:48:15 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -E \"4-1|N.gamma|Figure 4-1|Table 4-1\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -30 && sed -n '/q_ult = /p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -10"}
 09:48:30 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1890,2060p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+09:48:53 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"concentration ratio\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -20"}
+09:50:12 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11490,11560p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt && sed -n '11100,11160p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+09:51:39 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i -E \"replacement ratio\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | sed -n '1,25p'"}
+09:52:38 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11035,11070p;11435,11475p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
