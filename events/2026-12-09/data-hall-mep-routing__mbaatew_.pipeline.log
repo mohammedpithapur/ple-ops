@@ -15,3 +15,7 @@
 01:35:40 work-gate+1: done (2312 chars)
 01:35:50 thin gate 2: 4 defect(s): ['[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 1 IFC schema violation(s), first: Attribute not optional (IfcOrganization.Name)', '[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an invalid IFC: output/model.ifc: 1 schema violation(s), first: Attrib
 01:35:50 work-gate+2: same conversation, 10 min
+01:43:56 work-gate+2: done (2836 chars)
+01:44:06 thin gate 3: 4 defect(s): ['[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 1 IFC schema violation(s), first: Attribute not optional (IfcOrganization.Name)', '[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an invalid IFC: output/model.ifc: 1 schema violation(s), first: Attrib
+01:44:06 work-gate+3: same conversation, 1 min
+01:45:57 work-gate+3: done (2312 chars)
