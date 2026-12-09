@@ -1,0 +1,176 @@
+Wed Dec  9 06:16:15 UTC 2026
+/dev/root       495G  349G  147G  71% /
+Mem:              31           5           1           0          25          26
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0050-r4-thin.log
+0060-r5-thin.log
+0070-r6-thin.log
+0070-r6-thin.sh
+done
+leftover-logs
+DEV-ENTRY-READY at /home/ple/ple-dev-r6 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-09T05:41:42Z r6 start code c6e1c35 earl
+== r5a
+data-hall-mep-routing 02:22 04:48 reward=0.0 
+          2 early gate: 0 defect
+          2 early gate: 2 defect
+          2 earlygap: skipped (no register file, 39 min left)
+          2 floodnote: 0 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  0 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 0 lines
+          2 thin gate 1: 0 defect
+          2 watchdog: nudge after 
+foundation-strategy 02:22 04:54 reward=0.269 
+          2 early gate: 1 defect
+          2 earlygap: skipped (time used, 34 min left)
+          2 floodnote: 44 new lines sent
+          4 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 0 defect
+          1 watchdog: nudge after 
+          1 watchdog: reading paused after 
+frame-extension-method 02:22 04:24 reward=0.342 
+          2 early gate: 1 defect
+          2 earlygap: skipped (time used, 65 min left)
+          2 floodnote: 42 new lines sent
+          2 milestone: forced-draft note sent
+          2 regflood scan:  449 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 0 defect
+          1 watchdog: nudge after 
+heat-rejection-life-cycle-cost 02:22 04:46 reward=0.0 
+          2 early gate: 0 defect
+          2 early gate: 1 defect
+          2 earlygap: skipped (time used, 41 min left)
+          2 floodnote: 44 new lines sent
+          1 milestone: deliverables complete
+          3 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 34 lines
+          2 thin gate 1: 3 defect
+          2 thin gate 2: 1 defect
+          2 thin gate 3: 0 defect
+          3 watchdog: nudge after 
+          1 watchdog: reading paused after 
+lv-cable-sizing 02:22 04:47 reward=0.318 
+          2 early gate: 1 defect
+          2 earlygap: skipped (time used, 42 min left)
+          2 floodnote: 42 new lines sent
+          3 milestone: forced-draft note sent
+          2 regflood scan:  600 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 0 defect
+          2 watchdog: nudge after 
+          1 watchdog: reading paused after 
+mv-conveyance-study 02:22 04:41 reward=0.133 
+          2 early gate: 4 defect
+          2 early gate: 5 defect
+          2 earlygap: skipped (time used, 46 min left)
+          2 floodnote: 46 new lines sent
+          3 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 66 lines
+          2 thin gate 1: 5 defect
+          2 thin gate 2: 2 defect
+          2 thin gate 3: 0 defect
+          4 watchdog: nudge after 
+== r5b
+cooling-water-flush-plan 02:36 05:38 reward=0.0 
+          2 earlygap: skipped (time used, 4 min left)
+          2 floodnote: 43 new lines sent
+          2 regflood scan:  2904 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 68 lines
+          2 thin gate 1: 13 defect
+          2 thin gate 2: 13 defect
+          1 watchdog: nudge after 
+          1 watchdog: reading paused after 
+data-center-site-model 02:36 05:37 reward=0.0 
+          2 earlygap: skipped (no register file, 4 min left)
+          2 floodnote: 0 new lines sent
+          2 regflood scan:  14 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 0 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 2 defect
+data-hall-device-takeoff 02:36 05:05 reward=0.139 
+          2 early gate: 0 defect
+          2 earlygap: skipped (time used, 37 min left)
+          2 floodnote: 43 new lines sent
+          1 milestone: deliverables complete
+          3 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 66 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 1 defect
+          2 thin gate 3: 0 defect
+          3 watchdog: nudge after 
+          1 watchdog: reading paused after 
+division-26-specifications 02:36 04:52 reward=0.167 
+          2 early gate: 0 defect
+          2 earlygap: skipped (no register file, 49 min left)
+          2 floodnote: 49 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 77 lines
+          2 thin gate 1: 0 defect
+          4 watchdog: nudge after 
+          1 watchdog: reading paused after 
+seismic-diaphragm-shear 02:36 05:24 reward=0.141 
+          2 earlygap: skipped (time used, 18 min left)
+          2 floodnote: 43 new lines sent
+          5 milestone: forced-draft note sent
+          2 regflood scan:  1245 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 3 defect
+          2 thin gate 2: 1 defect
+          2 thin gate 3: 0 defect
+          2 watchdog: nudge after 
+          1 watchdog: reading paused after 
+wind-diaphragm-shear 02:36 04:58 reward=0.157 
+          2 early gate: 0 defect
+          2 early gate: 1 defect
+          2 earlygap: skipped (time used, 43 min left)
+          2 floodnote: 41 new lines sent
+          1 milestone: deliverables complete
+          3 milestone: forced-draft note sent
+          2 regflood scan:  1038 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 63 lines
+          2 thin gate 1: 0 defect
+          5 watchdog: nudge after 
+          1 watchdog: reading paused after 
+== r6a
+data-hall-mep-routing running
+foundation-strategy running
+heat-rejection-life-cycle-cost running
+les-mesh-resolution running
+lv-cable-sizing running
+mv-conveyance-study running
+== r6b
+data-center-site-model running
+division-26-specifications running
+emergency-spillway-check running
+fire-test-validation-memo running
+landscape-sheet-revision running
+seismic-diaphragm-shear running
