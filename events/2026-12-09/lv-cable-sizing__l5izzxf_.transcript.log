@@ -77,3 +77,7 @@
 10:28:40 [work] CALLS bash: {"command": "cd /tmp && sed -n '760,900p' build_run.py"}
 10:28:50 [work] CALLS bash: {"command": "cd /tmp && sed -n '900,1050p' build_run.py"}
 10:29:10 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\ns=open('build_run.py').read()\n# repair: preserve SE-1/F-10 and skip circuits absent from OPT\ns=s.replace(\"\"\"        for cid, d in sel.items():\n            c = CIR[cid]\n            if drop not in d['o']['size']:\"\"\",\n\"\"\"        for cid, d in sel.items():\n            c = CIR[cid]\n            if cid not in OPT or cid in ('SE-1','F-10'):\n     
+10:30:18 [work] CALLS bash: {"command": "cd /tmp && sed -n '436,478p' build_run.py"}
+10:32:10 [work] CALLS bash: {"command": "cd /tmp && sed -n '398,436p' build_run.py"}
+10:33:40 [work] CALLS bash: {"command": "cd /tmp && grep -n \"SEL\\b\" build_run.py | grep -n \"SEL =\" ; grep -n \"SEL, TOT\" build_run.py; grep -n \"for cid, idx0\" build_run.py"}
+10:34:32 [work] CALLS bash: {"command": "cd /tmp && sed -n '576,600p' build_run.py"}
