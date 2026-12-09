@@ -10,3 +10,4 @@
 09:09:09 work: start, 147 min
 09:12:08 regflood scan:  600 candidates kept of 600 found in 31 documents; 4 flagged superseded
 09:12:09 floodnote: 42 new lines sent
+10:41:33 early gate: 2 defect(s): ['[HARD] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx: 51 of 73 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [2, 3, 4, 9, 10, 11, 12, 14, 15, 16, 18, 19, 20, 23, 25, 26, 29, 30, 31, 32]. The grader counts each as wrong and voids the whole task below 60% precisio

@@ -73,3 +73,4 @@
 10:32:28 [work] (empty turn)
 10:33:48 [work] CALLS bash: {"command": "cat /tmp/docs/m601_full.txt"}
 10:39:01 [work] (empty turn)
+10:45:12 [work] CALLS bash: {"command": "cd /tmp/ocr && timeout 500 python3 line_read.py SW-03_Sanitary_Sewer_Discharge_Authorization.png 430:475 470:515 505:550 545:590 585:630 625:670 665:710 705:750 745:790 785:830 825:870 865:910 905:950 945:990 985:1030 1025:1070 1065:1110 1105:1150 1145:1190 1185:1230 1225:1270 1265:1310 2>&1"}
