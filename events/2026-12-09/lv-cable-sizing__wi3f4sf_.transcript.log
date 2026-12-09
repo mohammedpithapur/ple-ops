@@ -1,0 +1,1 @@
+05:49:39 [work] CALLS bash: {"command": "find /filesystem/electrical__lv_cable_sizing__blind -type f | head -100; echo ---; ls -la /filesystem/electrical__lv_cable_sizing__blind"} || CALLS bash: {"command": "cat /filesystem/electrical__lv_cable_sizing__blind/task.md 2>/dev/null | head -50"}
