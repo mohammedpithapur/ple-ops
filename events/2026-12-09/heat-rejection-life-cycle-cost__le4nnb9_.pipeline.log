@@ -10,3 +10,6 @@
 22:54:51 work: start, 144 min
 23:04:04 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
 23:04:06 floodnote: 45 new lines sent
+01:16:45 work: done (3068 chars)
+01:16:48 thin gate 1: 7 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['ct_schedule_cup.dxf']", "[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_CALC_P.xlsx'; it holds: ['ct_schedule_cup.dxf']", "[MISSING] /filesystem/final_b
+01:16:48 work-gate+1: same conversation, 29 min
