@@ -9,3 +9,7 @@
 06:08:33 regflood scan:  1776 candidates kept of 1776 found in 102 documents; 2 flagged superseded
 06:08:34 floodnote: 46 new lines sent
 06:45:10 early gate: 0 defect(s): []
+06:52:22 work: done (3213 chars)
+06:52:23 thin gate 1: 0 defect(s): []
+06:52:24 earlygap: 15 unregistered requirement(s), 134 min left, register(s) []
+06:52:24 work-earlygap+1: same conversation, 130 min
