@@ -10,3 +10,4 @@
 02:24:53 regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded
 02:24:55 floodnote: 0 new lines sent
 03:58:57 early gate: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, writes an IFC at the wrong scale: output/model.ifc: the whole model spans only 27 x 21 x 5 mm: lengths are probably in metres while the IFC length unit is millimetres (or a placement drops the unit conversion); every element then overlaps every other', '[HARD] wro
+04:29:10 early gate: 0 defect(s): []
