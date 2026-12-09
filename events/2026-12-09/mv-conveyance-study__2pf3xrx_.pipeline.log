@@ -10,3 +10,6 @@
 22:54:49 work: start, 144 min
 23:05:14 regflood scan:  3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
 23:05:15 floodnote: 46 new lines sent
+00:15:32 work: done (2815 chars)
+00:15:38 thin gate 1: 6 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 's
+00:15:38 work-gate+1: same conversation, 90 min
