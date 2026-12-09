@@ -10,3 +10,7 @@
 09:27:52 work: start, 144 min
 09:33:43 regflood scan:  3000 candidates kept of 3941 found in 20 documents; 2 flagged superseded
 09:33:44 floodnote: 42 new lines sent
+11:49:53 work: done (2421 chars)
+11:49:53 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+11:49:55 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_ta), resuming
+11:49:55 work+1: same conversation, 4 min

@@ -198,3 +198,13 @@
 11:46:45 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport openpyxl\nOUT='/filesystem/dc_structural__foundation_strategy__blind/output'\nwb=openpyxl.load_workbook(OUT+'/constraint_register.xlsx'); ws=wb['CONSTRAINT REGISTER']\nh=[c.value for c in ws[1]]\nfrom collections import Counter\ncnt=Counter()\nfor i,r in enumerate(ws.iter_rows(min_row=2, values_only=True)):\n    if not any(v is not None for v in r)
 11:46:56 [work] (empty turn)
 11:47:12 [work] (empty turn)
+11:47:36 [work] CALLS bash: {"command": "cd /tmp && sed -n 200,220p writers.py && grep -n \"Cattail Run Data Campus - Phase 1 foundation design basis\" writers.py | head"}
+11:47:48 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\ns = open('writers.py').read()\nold = \"D.append('# Cattail Run Data Campus - Phase 1 foundation design basis\\\\n')\\nD.append('```json\\\\n' + j + '\\\\n```\\\\n')\\n\"\nnew = \"D.append('```json\\\\n' + j + '\\\\n```\\\\n')\\nD.append('# Cattail Run Data Campus - Phase 1 foundation design basis\\\\n')\\n\"\nassert old in s\ns = s.replace(old, new)\nopen
+11:48:03 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\ns = open('writers.py').read()\ns = s.replace(\"print('register rows', len(plekit.requirements()))\", \"print('register rows', len(reg_rows.ROWS))\")\nopen('writers.py','w').write(s)\nEOF\npython3 /tmp/writers.py 2>&1 | tail -4", "timeout_sec": 900}
+11:48:45 [work] CALLS bash: {"command": "cd /tmp && python3 /tmp/ple_work/checks.py 2>&1 | tail -2 && python3 - <<'EOF'\nimport json, zipfile, re, openpyxl, io\nOUT='/filesystem/dc_structural__foundation_strategy__blind/output'\nz=zipfile.ZipFile(OUT+'/submission.zip')\nraw=z.read('design_basis.md').decode()\nprint('fence-first:', raw.lstrip().startswith('```json'))\ndbj=json.loads(re.search(r'```json\\n(.*?)\\n```', raw, re
+11:48:58 [work] (empty turn)
+11:49:09 [work] (empty turn)
+11:49:25 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport json, zipfile, re\nOUT='/filesystem/dc_structural__foundation_strategy__blind/output'\nz=zipfile.ZipFile(OUT+'/submission.zip')\ngeo=json.loads(z.read('foundation_geometry.json'))\npl=json.loads(z.read('ground_improvement_plan.json'))\ndbj=json.loads(re.search(r'```json\\n(.*?)\\n```', z.read('design_basis.md').decode(), re.S).group(1))\nmd=z.read(
+11:49:45 [work] (empty turn)
+11:50:07 [work] (empty turn)
+11:50:40 [work] (empty turn)
