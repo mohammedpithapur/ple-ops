@@ -11,3 +11,4 @@
 09:34:22 regflood scan:  2904 candidates kept of 2904 found in 50 documents; 2 flagged superseded
 09:34:23 floodnote: 43 new lines sent
 11:26:41 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+11:39:36 early gate: 2 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv lacks column(s) ['MAKEUP', 'SEWER', 'HAUL', 'NONE']", "[HARD] traceability: 46 of 46 HARD requirements have no check that reads the delivered value: no check ['R-01', 'R-02', 'R-03', 'R-04', 'R-05', 'R-06', 'R-07', 'R-08', 'R-09', 'R-10', 'R-11', 'R-12', 'R-13', 
