@@ -16,3 +16,4 @@
 11:26:15 work: done (3069 chars)
 11:26:22 thin gate 1: 5 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 's
 11:26:22 work-gate+1: same conversation, 37 min
+11:32:56 early gate: 4 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 'so
