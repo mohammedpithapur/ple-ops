@@ -16,3 +16,6 @@
 05:07:51 work+1: done (2178 chars)
 05:07:55 thin gate 1: 3 defect(s): ['[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md is still the empty starting file the harness wrote: fill it with the real content', '[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 19 of 36 rows break the one-requirement-per-row rule or lack a s
 05:07:55 work-gate+1: same conversation, 27 min
+05:16:55 work-gate+1: done (1935 chars)
+05:16:59 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 8 of 44 rows break the one-requirement-per-row rule or lack a source (18%; graders score register precision): row 2: cites several clauses (one requirement per row); row 3: cites several clauses (one requirement per row); row 4: cites several claus
+05:16:59 work-gate+2: same conversation, 18 min
