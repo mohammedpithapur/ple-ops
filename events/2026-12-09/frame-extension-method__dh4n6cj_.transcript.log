@@ -107,3 +107,7 @@
 10:25:36 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && sed -n '100,210p' build/emit.py"}
 10:28:29 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && wc -l rules/TWP-09_temporary_works_procedure.md && sed -n '1,120p' rules/TWP-09_temporary_works_procedure.md"}
 10:34:42 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && sed -n '120,249p' rules/TWP-09_temporary_works_procedure.md"}
+10:37:16 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/rules && cat 29_CFR_1926_34.md && echo ====== && grep -n \"703(a)(1)\\|703(a)(2)\\|703(e)(1)\\|703(e)(2)\\|703(b)(10)\" 29_CFR_1926_703.md | head && echo ====== && sed -n '1,40p' 29_CFR_1926_703.md"}
+10:37:32 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/rules && grep -n \"(a)(2)\\|Table A\\|20 feet\\|minimum approach\" 29_CFR_1926_1408.md | head -20 && echo ===== && grep -n \"(a)(2)(i)\\|(b)(1)\" 29_CFR_1926_250.md | head && echo ===== && grep -n \"(a)(1)\\|(a)(6)\\|(b)(1)(i)\\|(b)(2)\\|(b)(3)\\|(c)(1)(ii)\\|(e)(1)\\|(e)(9)(iii)\\|(g)(1)\\|(g)(4)(ii)\" 29_CFR_1926_451.md | head -30
+10:39:40 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind/rules && sed -n '60,80p' 29_CFR_1926_1408.md && echo ==== && cat 29_CFR_1926_250.md | sed -n '1,40p' && ls"}
+10:39:45 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && grep -n \"req(\" build/emit.py | head -100"}

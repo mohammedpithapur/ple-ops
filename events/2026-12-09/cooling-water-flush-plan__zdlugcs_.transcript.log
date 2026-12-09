@@ -72,3 +72,4 @@
 10:26:53 [work] CALLS bash: {"command": "cd /tmp/ocr && for f in TR-0413_Hydrostatic_Pressure_Chart TR-0415_Hydrostatic_Pressure_Chart TR-0419_Hydrostatic_Pressure_Chart; do echo \"=== $f ===\"; timeout 120 python3 line_read.py $f.png 225:300 295:345 335:395 385:440 435:495 490:545 2>&1; done"}
 10:32:28 [work] (empty turn)
 10:33:48 [work] CALLS bash: {"command": "cat /tmp/docs/m601_full.txt"}
+10:39:01 [work] (empty turn)
