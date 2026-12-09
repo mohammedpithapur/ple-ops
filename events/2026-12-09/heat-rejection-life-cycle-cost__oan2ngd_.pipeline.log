@@ -11,3 +11,6 @@
 09:22:24 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
 09:22:27 floodnote: 44 new lines sent
 10:48:01 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+11:29:04 work: done (2359 chars)
+11:29:10 thin gate 1: 3 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechani
+11:29:10 work-gate+1: same conversation, 34 min
