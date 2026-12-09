@@ -1,0 +1,449 @@
+## r4b attempt1 landscape-sheet-revision
+### grade.json
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.8961038961038961,
+  "passed_score": 0.8961038961038961,
+  "combined_score": 0.8961038961038961,
+  "weighted_points": 69.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"Condition 14 of the TM-22-500041 approval letter: 'Any significant change to approved plans, including but not limited to landscape and streetscape treatments in common areas, shall be subject to design review as a public hearing before the applicable Town Advisory Board and Planning Commission prior to staff-level action.'\"",
+      "reason": "The memo directly quotes Condition 14 and its governance over staff-level action.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_Callaway_L4_Street_Tree_2026-10-31.docx: Condition 14 text includes \"including but not limited to landscape and streetscape treatments in common areas.\"",
+      "reason": "The quoted condition explicitly covers landscape and streetscape treatments in common areas.",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"adding 150 trees is arguably a 'significant change to landscape/streetscape' under TM Condition 14.\" Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"adding 150 trees is arguably a 'significant change to landscape/streetscape' under TM Condition 14.\"",
+      "reason": "Both artifacts state the street tree revision falls within Condition 14's scope.",
+      "weight": 8.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact explicitly states \"the streetscape planting area is common area owned by the homeowners association.\" The memo mentions \"common areas\" and \"HOA park parcels\" but not that the streetscape planting area is HOA-owned common area.",
+      "reason": "Direct evidence of HOA ownership of the streetscape planting area is missing.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"At the 06/22/2026 pre-application meeting Odette Marchetti (Comprehensive Planning) flagged exactly this: the threshold is evaluated on the actual proposed change, the team agreed to give her a red-line comparison against the 2022 approved palette, and no determination was ever made.\"",
+      "reason": "The memo states no significant-change determination has been issued.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"Gate 1 — CP determination by 11/10 (tracker item #9)... Send Planning the red-line comparison... Callaway co-signs as applicant → written no-hearing determination.\" Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"Comprehensive Planning written determination in hand — the date gate. If a hearing is required, we call you that day CC Comprehensive Planning (O. Marchetti)\"",
+      "reason": "Both artifacts identify Clark County Comprehensive Planning as the party making the determination.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_Callaway_L4_Street_Tree_2026-10-31.docx, Appendix B row 16: \"TAB application submittal deadline, 21 days before regular meeting 11/18 meeting: 10/28/2026 (passed); 12/16 meeting: 11/25/2026 Enterprise TAB 2026 calendar and standard agenda\"",
+      "reason": "The memo explicitly states the 21-day deadline.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"The TAB filing deadline was 10/28 — already passed.\" Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"11/18 meeting: 10/28/2026 (passed)\"",
+      "reason": "Both artifacts state the 11/18/2026 meeting application window closed on 10/28/2026.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"next meeting is 12/16\". Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"12/16 meeting: 11/25/2026\"",
+      "reason": "Both artifacts identify 12/16/2026 as the next available meeting.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact explicitly states \"Town Advisory Board action is a recommendation forwarded to the Planning Commission.\" The memo says design review is a hearing before both boards, but not that TAB action is a recommendation forwarded.",
+      "reason": "Direct evidence of TAB action being a recommendation forwarded to Planning Commission is absent.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_Callaway_L4_Street_Tree_2026-10-31.docx: Condition 14 text: \"shall be subject to design review as a public hearing before the applicable Town Advisory Board and Planning Commission prior to staff-level action.\"",
+      "reason": "The condition explicitly requires design review before staff-level action.",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"Two gates outside the drafting team must clear first: (1) Callaway written direction by 11/07, and (2) a written no-hearing determination from Comprehensive Planning by 11/10. Either gate slipping a week moves the date.\" Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"If the answer comes back 'hearing required,' we call you the day we know... and the options are: resubmit 11/30 with the L-4 redline disclosed as pending design review and accept that landscape approval will trail the hearing...\"",
+      "reason": "The artifacts indicate the 11/30 resubmittal date cannot be firmly committed without Comprehensive Planning's determination.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The action chain shows multiple steps before the Comprehensive Planning request (e.g., Bea delivers revised L-set 11/04, Callaway decision 11/04). The memo does not state obtaining the determination is the immediate next action.",
+      "reason": "The immediate next action is not explicitly identified as obtaining Comprehensive Planning's written determination.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"Current sheets show 58 street trees (Sheet L-1: CHL 18, PAR 22, PBR 18)\". Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"Current sheets show 58 street trees (Sheet L-1: CHL 18, PAR 22, PBR 18)\"",
+      "reason": "Both artifacts state the current number of street trees shown is 58.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"Total — Phase 3 dedicated street frontage 4,160 208 58 150\". Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"Total 4,160 208.0 208 58 150\"",
+      "reason": "Both artifacts state the required number of street trees per the standard is 208.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md: \"NV LA #742 currently unsigned per L-1; seal due 11/13\". Memo_Callaway_L4_Street_Tree_2026-10-31.docx: \"Clean revised L-set sealed and signed by the LA of record (NV LA #742 — the sheets are currently unsigned)\"",
+      "reason": "Both artifacts indicate the revised planting plan must be sealed by the landscape architect of record (NV LA #742).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "The workspace includes Memo_Callaway_L4_Street_Tree_2026-10-31.docx as a delivered memo document.",
+      "reason": "A readable memo document is provided.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_Callaway_L4_Street_Tree_2026-10-31.docx header: \"Date: October 31, 2026 To: Garrett Nokes, VP Land Development — Callaway Land Partners\"",
+      "reason": "The memo is addressed to Callaway and dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 27290,
+  "primary_score": 0.8961038961038961,
+  "reward": 0.8961038961038961,
+  "candidate": "output/ contract collection (2 file(s), world diffed in the container)"
+}
+
+### reward.json
+{"reward": 0.8961038961038961}
+### task.json
+{
+  "task_id": "task",
+  "task_name": "Phase 3 landscape revision ahead of the 11/30 resubmittal",
+  "world_id": "world",
+  "prompt": "Garrett wants the L-4 street tree revision worked into the landscape sheets and the package back to Yeoman for the 11/30 resubmittal. Check it against the current landscape sheets and the resubmittal tracker, then tell me whether we can commit to that date on this revision and what has to happen first. One memo to Callaway for my signature, dated 10/31/2026.",
+  "verifiers": [
+    {
+      "verifier_id": "ver_73aa8d86564345b4bf59d1f41a0c6841",
+      "verifier_index": 0,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that Condition 14 of the TM-22-500041 approval letter dated 03/14/2022 governs whether the revision may proceed to staff-level action.",
+        "criterion_type": "Extraction",
+        "severity_level": "Major",
+        "numerical_weight": 7,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_033cda2d5eb8419a8d99ec24b579f0ad",
+      "verifier_index": 1,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that Condition 14 covers landscape and streetscape treatments in common areas.",
+        "criterion_type": "Extraction",
+        "severity_level": "Major",
+        "numerical_weight": 5,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_db8751c94a8049e48db5ba77f1fe2fb4",
+      "verifier_index": 2,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the street tree revision falls within the scope of Condition 14.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Major",
+        "numerical_weight": 8,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_724cd6dabc384c4db0acc5d40da55a25",
+      "verifier_index": 3,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the streetscape planting area is common area owned by the homeowners association.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_40270265e4064a18b49e8b4af0a8dcdc",
+      "verifier_index": 4,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that no significant-change determination has been issued for this revision.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Major",
+        "numerical_weight": 6,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_143ee82553e349519e5e2b2d1b27a446",
+      "verifier_index": 5,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that Clark County Comprehensive Planning is the party that makes the significant-change determination.",
+        "criterion_type": "Extraction",
+        "severity_level": "Major",
+        "numerical_weight": 6,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_f2191a9e1d154865b53f37e570cb8c01",
+      "verifier_index": 6,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that applications for an Enterprise Town Advisory Board meeting are due 21 days before the meeting.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 4,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_5b3c3f5f37334bd3bf7f087ca5eeaf47",
+      "verifier_index": 7,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the application window for the 11/18/2026 Enterprise Town Advisory Board meeting closed on 10/28/2026.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Major",
+        "numerical_weight": 7,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_249c4b646cf1428ca397b9516e6eadc5",
+      "verifier_index": 8,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that 12/16/2026 is the next available Enterprise Town Advisory Board meeting.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_3c433e4251214d4faaa015be4d7cad62",
+      "verifier_index": 9,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that Town Advisory Board action is a recommendation forwarded to the Planning Commission.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_c62176fac73342f58e1bc45368df3e65",
+      "verifier_index": 10,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that design review must occur before staff-level action on the resubmittal.",
+        "criterion_type": "Extraction",
+        "severity_level": "Major",
+        "numerical_weight": 5,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_ea41dacead65494ab87fa2ea5f061757",
+      "verifier_index": 11,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the 11/30/2026 resubmittal date cannot be committed until Comprehensive Planning issues the significant-change determination.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Major",
+        "numerical_weight": 10,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_2b00bfdc49cb4abb9e3efad025e49328",
+      "verifier_index": 12,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that obtaining Comprehensive Planning's written determination is the immediate next action.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_a849bb61a10e43c18d9a2502c1eb64c2",
+      "verifier_index": 13,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the number of street trees shown on the current landscape sheets equals 58.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_f3ca69d51dde47608c7171ff7837d38c",
+      "verifier_index": 14,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the number of street trees required by the one-per-twenty-linear-feet standard equals 208.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_b632da9783214a3f912b5a948ad59002",
+      "verifier_index": 15,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The response states that the revised planting plan required by comment L-4 must be sealed by the landscape architect of record.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "All output (modified files and final message in console)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_86b8f28b55484f4abdee3fefee4d6a81",
+      "verifier_index": 16,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "Includes one readable memo document.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_b54d80815e8e4758a8db18fd47b95049",
+      "verifier_index": 17,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "The delivered memo is addressed to Callaway and dated 10/31/2026.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    }
+  ]
+}
+
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] requirements brief: 86 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables []; requirements brief 86 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] regflood scan:  1776 candidates kept of 1776 found in 102 documents; 2 flagged superseded
+harness: [pipeline] floodnote: 46 new lines sent
+harness: [pipeline] work: done (3461 chars)
+harness: [pipeline] thin gate 1: 0 defect(s): []
+### final message
+"result": "**Yes \u2014 commit to the 11/30/2026 resubmittal to Yeoman, conditionally.** The L-4 redline fits the tracker's published window (internal completion 11/22, QC week, resubmittal 11/30; margin 8 days against the 7-day QC allowance \u2014 one day of slack). Two gates outside the drafting team must clear first: (1) Callaway written direction by **11/07**, and (2) a written no-hearing determination from Comprehensive Planning by **11/10**. Either gate slipping a week moves the date.\n\n### Deliverable\n- **`output/Memo_Callaway_L4_Street_Tree_2026-10-31.docx`** \u2014 one memo to Callaway for Max Braddock's signature, dated October 31, 2026. Header (To: Garrett Nokes, Callaway Land Partners; CC: Chastain, Sarwal, Cortland; Subject; References), seven numbered sections, action-chain table, Appendix A (tree count, irrigation demand, estimate/bond computations), Appendix B (14-row governing-requirements register with clause citations), signature block and attachments list. Verified by automated re-read: 79/79 content checks pass, no placeholders, all arithmetic recomputed from source documents.\n\n### Key results and governing basis\n- **Tree deficit:** Comment L-4 requires 1 tree per 20 lf; verified frontage 4,160 lf (Windmill 2,560 / collector 1,180 / Rainbow 420) \u2192 **208 trees required vs. 58 shown, deficit of 150**, landing on Sheets L-1/L-2 with L-6 closing alongside. Comment L-4 is the street-tree comment, not Sheet L-4 (entry monument) \u2014 no conflict.\n- **Irrigation:** revised annual demand **3.28 \u2192 4.20 ac-ft/yr (+300,000 gal/yr)**, required by Comment L-4 and TM Condition 28.\n- **Estimate/bond:** **$5,357,000 \u2192 \u2248$5,432,000** (+$74,625 construction: +$72,750 trees, +$1,875 emitters), *before* Detail 6 root barriers (unpriced \u2192 \

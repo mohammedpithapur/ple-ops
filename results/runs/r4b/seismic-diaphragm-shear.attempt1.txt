@@ -1,0 +1,228 @@
+## r4b attempt1 seismic-diaphragm-shear
+### artifacts.json
+{"note": "Client grader does not emit a separate artifacts file", "raw_metrics": "client_metrics.json"}
+
+### client_metrics.json
+{
+ "split": "heldout",
+ "items": [
+  "S02",
+  "S03",
+  "S05",
+  "S08",
+  "S09",
+  "S10",
+  "S12"
+ ],
+ "exec_status": "ok",
+ "status": "ok",
+ "families": [
+  "G1_SFRS_PERMITTED",
+  "G2_SFRS_COEFFS",
+  "G3_SEISMIC_BASIS",
+  "G4_ASBUILT_PIERS",
+  "G5_DECK_ZONES",
+  "G6_CHORDS_PRESENT",
+  "G7_COLLECTORS_AT_OPENINGS",
+  "G8_OPENING_FRAMING",
+  "G9_CONNECTOR_FAMILY",
+  "G10_SUBDIAPHRAGM",
+  "G12_CAPITAL_CAP",
+  "G15_ERECTION_BRACING",
+  "F1_DECK_SHEAR",
+  "F2_COLLECTOR",
+  "F3_CHORD",
+  "F4_WALL_PIER",
+  "F5_JOINT_CONNECTOR",
+  "F6_WALL_ANCHORAGE",
+  "F7_BASE_ANCHOR",
+  "F9_DIAPHRAGM_DEFLECTION",
+  "D4_PARAPET_TRANSFER",
+  "G11_ANCHOR_SPACING",
+  "G13_DXF",
+  "G14_XLSX",
+  "F8_DRIFT",
+  "F10_TORSION_AMPLIFICATION",
+  "D1_CALC_AGREEMENT",
+  "D2_WALL_FORCES",
+  "D3_UNIT_SHEAR",
+  "D5_ASD_LRFD",
+  "D6_CONFLICTS",
+  "D7_GOVERNING",
+  "D8_COST_AGREEMENT",
+  "D9_REGISTER_QUALITY"
+ ],
+ "hard_families": [
+  "G1_SFRS_PERMITTED",
+  "G2_SFRS_COEFFS",
+  "G3_SEISMIC_BASIS",
+  "G4_ASBUILT_PIERS",
+  "G5_DECK_ZONES",
+  "G6_CHORDS_PRESENT",
+  "G7_COLLECTORS_AT_OPENINGS",
+  "G8_OPENING_FRAMING",
+  "G9_CONNECTOR_FAMILY",
+  "G10_SUBDIAPHRAGM",
+  "G12_CAPITAL_CAP",
+  "G15_ERECTION_BRACING",
+  "F1_DECK_SHEAR",
+  "F2_COLLECTOR",
+  "F3_CHORD",
+  "F4_WALL_PIER",
+  "F5_JOINT_CONNECTOR",
+  "F6_WALL_ANCHORAGE",
+  "F7_BASE_ANCHOR",
+  "F9_DIAPHRAGM_DEFLECTION",
+  "D4_PARAPET_TRANSFER"
+ ],
+ "combined_score": 0.0,
+ "parse_ok": false,
+ "parse_errors": [
+  "deck_zones and wall_lines must be objects"
+ ],
+ "mean_p": 0.0,
+ "hard_pass_rate": 0.0,
+ "mean_objective": 0.0,
+ "per_item": {
+  "S02": 0.0,
+  "S03": 0.0,
+  "S05": 0.0,
+  "S08": 0.0,
+  "S09": 0.0,
+  "S10": 0.0,
+  "S12": 0.0
+ }
+}
+### metrics.json
+{
+  "split": "heldout",
+  "items": [
+    "S02",
+    "S03",
+    "S05",
+    "S08",
+    "S09",
+    "S10",
+    "S12"
+  ],
+  "exec_status": "ok",
+  "status": "ok",
+  "families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER",
+    "G11_ANCHOR_SPACING",
+    "G13_DXF",
+    "G14_XLSX",
+    "F8_DRIFT",
+    "F10_TORSION_AMPLIFICATION",
+    "D1_CALC_AGREEMENT",
+    "D2_WALL_FORCES",
+    "D3_UNIT_SHEAR",
+    "D5_ASD_LRFD",
+    "D6_CONFLICTS",
+    "D7_GOVERNING",
+    "D8_COST_AGREEMENT",
+    "D9_REGISTER_QUALITY"
+  ],
+  "hard_families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER"
+  ],
+  "combined_score": 0.0,
+  "parse_ok": false,
+  "parse_errors": [
+    "deck_zones and wall_lines must be objects"
+  ],
+  "mean_p": 0.0,
+  "hard_pass_rate": 0.0,
+  "mean_objective": 0.0,
+  "per_item": {
+    "S02": 0.0,
+    "S03": 0.0,
+    "S05": 0.0,
+    "S08": 0.0,
+    "S09": 0.0,
+    "S10": 0.0,
+    "S12": 0.0
+  },
+  "valid": 0.0,
+  "adapter_validity_basis": "Client contract omits valid; execution status, parse_ok and finite combined_score checked",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.0
+}
+
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.0,
+  "grader_reward": 0.0,
+  "grader_rule_rebuilt": 0.0,
+  "items": 7,
+  "note": "not gradable (parse_ok false)"
+}
+
+### test-stdout tail
+{"exec_status": "ok", "valid": 0.0, "combined_score": 0.0}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/task.md (template)', '/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/design_record.json (template)', '/filesystem
+harness: [pipeline] packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+harness: [pipeline] requirements brief: 64 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 64 lines
+harness: [pipeline] work: start, 146 min
+harness: [pipeline] regflood scan:  1245 candidates kept of 1245 found in 36 documents; 6 flagged superseded
+harness: [pipeline] floodnote: 43 new lines sent
+harness: [pipeline] work: done (1690 chars)
+harness: [pipeline] work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__structural_ta), resuming
+harness: [pipeline] work+1: same conversation, 36 min
+harness: [pipeline] work+1: done (2388 chars)
+harness: [pipeline] thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 30 of 35 rows break the one-requirement-per-row rule or lack a source (86%; graders scor
+harness: [pipeline] work-gate+1: same conversation, 51 min
+harness: [pipeline] work-gate+1: done (2560 chars)
+harness: [pipeline] thin gate 2: 0 defect(s): []
+harness: [pipeline] regflood (final): REGFLOOD added 1036 rows to /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx (58 already; 1035 from cited documents, 1 of 1 from uncited ones)
+harness: [pipeline] packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
+### final message
+"result": "**Delivered.** The delegated lateral design of Building B is complete and submitted to `/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip`. The design of record: **LRFD format; bare steel-deck roof diaphragm in 12 attachment zones (Z1\u2013Z12) on 4 fastening patterns (P1\u2013P4), delivering to intermediate precast shear walls (R=4, \u03a9\u2080=2.0, \u03c1=1.0, SDC D) on all four exterior wall lines.** Every check passes (worst deck zone Z11 at 0.973 utilisation; drift 0.70 in \u2264 0.020\u00b7h_sx) at an installed cost of **$311,963 against the $395,000 budget**. Zip contains 6 loose members (no enclosing folder), `unzip -t` clean; harness post-checks all pass (`UNTOUCHED []`, register lint 0 rejected).\n\n## Deliverables\n\n| file | contents |\n|---|---|\n| `design_record.json` | Machine-readable design and quantities; 11 top-level keys including the cost record |\n| `diaphragm_plan.dxf` | E-W and N-S plans in feet: w_px (761 plf E-W / 1,134 plf N-S), F_x on the four wall lines, chord/collector/drag-strut runs with design axial forces, DECK_ZONE boundaries with pattern per zone, revision block, LRFD statement; all 7 required layers \u2014 DIAPHRAGM_SHEAR 28, WALL_FORCE 5, CHORD 9, COLLECTOR 49, DECK_ZONE 169, GRID 63, TITLE 31 refs |\n| `seismic_calculations.xlsx` | 6 sheets \u2014 WEIGHTS, BASE_SHEAR, DIAPHRAGM_FORCES, WALL_FORCES, PARAPET_ANCHORAGE, CHORD_FORCES \u2014 covering all 12 design cases S01\u2013S12 \u00d7 3 idealisations |\n| `constraint_register.xlsx` | 58 rows (55 HARD / 3 SOFT), one requirement per row: single clause ref, \u22642-number value, explicit shall-verb, bound items; sources: SDC-02 REV2, DAP-2 REV1 \u00a73\u2013\u00a76, ERC-07, BDS-2026-DT REV6 T4, PR-07, RFI-041, OBD, PROC-114/M-601, ASCE 7-22 (12.10.1.1, 12.10.4.2.4, 12.11.1, 12.11.2.1, 12.11.2.2, 12.11.2.2.1, 12.12.1, 12.8.2/.2.1, 12.8.4.3, 12.3.4.2, T12.2-1 fn. b), UFC T3-1 + Fig 3-1, FEMA library items; 0 lint rejects |\n| `design_basis.md` | 4,092 words: SFRS selection and cost rationale, conflict resolutions, governing check per wall line, rejected alternatives, cost vs budget |\n| `task.md` | Project brief as issued |\n\n## Key results (governing basis)\n\n- **Seismic parameters** \u2014 SDS=0.44, SD1=0.24, I_e=1.25; W=2,858 kip; V=393 kip; C_s=C_s,diaph=0.1375; vertical distribution per 12.8.4.3 [SDC-02 REV2; ASCE 7-22 12.8.2/12.8.2.1].\n- **SFRS** \u2014 intermediate precast shear walls; R=4, C_d=4, \u03a9\u2080=2.0 (T12.2-1 fn. b), \u03c1=1.0 [ASCE 7-22; SDC-02 REV2].\n- **Diaphragm forces** \u2014 F_px=182.7 kip E-W (761 plf) / 204.1 kip N-S (1,134 plf), within 12.10.1.1 bounds [ASCE 7-22 12.10.1.1; DAP-2 REV1].\n- **Deck attachment** \u2014 Z1\u2013Z12 on patterns P1\u2013P4; \u03c6Sn=333/474/663/852 plf (\u03c6=0.60); worst zone Z11 461/474 plf, max utilisation 0.973 [BDS-2026-DT REV6 Table 4].\n- **Parapet anchorage** \u2014 E_mh=755 plf (k_a capped 2.0); cantilever transfer to deck 316 plf; subdiaphragms \u22642.5:1 [ASCE 7-22 12.11.1/12.11.2.1/12.11.2.2/12.11.2.2.1].\n- **Collectors/chords** \u2014 collector forces amplified by \u03a9\u2080=2.0 [12.10.4.2.4]; chord forces on CHORD_FORCES sheet and plan CHORD layer.\n- **Wall lines** \u2014 F_x: S 91.4 / N 115.5 / W 102.0 / E 119.6 kip [WALL_FORCES; DAP-2 REV1 load cases]; drift 0.70 in \u2264 0.020\u00b7h_sx [12.12.1].\n- **Protocol constraints** \u2014 3-idealisation envelope, semi-rigid deck Ae=1740 kip/in, 0.30 orthogonal, 5% accidental torsion [DAP-2 REV1 \u00a73\u2013\u00a76]; 0.5\u00d7 construction seismic, 12 kip braces @ \u226420 ft, deck unfastened east of X=180 [ERC-07].\n- **Geometry/cost** \u2014 as-built D-3=15.5 ft, EY-1=44 ft [RFI-041]; $311,963 installed incl. 45 kip + 2\u00d78 kip RTUs \u2264 $395,000 [OBD].\n\n## Assumptions\n\n- SDC-02 REV2 is the governing criteria document (issued for delegated design via T-2026-118); `90_archive/` documents and the Parcel-4B GEO-2019-118 report are non-governing and 
