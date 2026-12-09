@@ -15,3 +15,6 @@
 05:07:40 work+1: done (68 chars)
 05:07:42 thin gate 1: 2 defect(s): ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > IfcBuildingStorey, linked by IfcRelAggregates, with elements in a storey (IfcRelContainedInSpatialStructure). Minimal fix with ifcopenshell.api: f = ifcopenshell.a
 05:07:42 work-gate+1: same conversation, 25 min
+05:32:52 work-gate+1: done (68 chars)
+05:32:54 thin gate 2: 2 defect(s): ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > IfcBuildingStorey, linked by IfcRelAggregates, with elements in a storey (IfcRelContainedInSpatialStructure). Minimal fix with ifcopenshell.api: f = ifcopenshell.a
+05:32:54 earlygap: skipped (no register file, 4 min left)
