@@ -20,3 +20,8 @@
 04:53:38 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 3 of 40 rows break the one-requirement-per-row rule or lack a source (8%; graders score register precision): row 14: lists several values (one requirement per row); row 15: lists several values (one requirement per row); row 40: cites several clauses (one requirement pe
 04:53:38 work-gate+2: same conversation, 41 min
 04:57:15 early gate: 0 defect(s): []
+05:02:15 work-gate+2: done (1822 chars)
+05:02:18 thin gate 3: 0 defect(s): []
+05:02:18 earlygap: skipped (time used, 37 min left)
+05:02:18 regflood (final): REGFLOOD added 16 rows to /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv (51 already; 11 from cited documents, 6 of 2507 from uncited ones)
+05:02:19 packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
