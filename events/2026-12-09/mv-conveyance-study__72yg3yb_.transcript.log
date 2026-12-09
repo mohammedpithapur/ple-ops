@@ -15,3 +15,6 @@
 05:59:17 [work] CALLS bash: {"command": "cd /tmp && awk '/^3-11 UNDERGROUND/,/^3-12 CONCRETE/' UFC_3-550-01_2016_C3.txt | head -320"}
 05:59:25 [work] CALLS bash: {"command": "cd /tmp && grep -n \"UNDERGROUND ELECTRICAL SYSTEMS\" UFC_3-550-01_2016_C3.txt | head; grep -n \"3-11.2\" UFC_3-550-01_2016_C3.txt | head -20; wc -l UFC_3-550-01_2016_C3.txt"}
 05:59:31 [work] CALLS bash: {"command": "cd /tmp && sed -n '998,1370p' UFC_3-550-01_2016_C3.txt"}
+06:04:13 [work] CALLS bash: {"command": "cd /tmp && sed -n '/APPENDIX B DIRECTIONAL BORING/,/APPENDIX C BEST/p' UFC_3-550-01_2016_C3.txt | sed -n '1,60p'; echo ====B21; grep -n \"B-2.1\" UFC_3-550-01_2016_C3.txt | head; sed -n '1750,1800p' UFC_3-550-01_2016_C3.txt"}
+06:05:03 [work] CALLS bash: {"command": "cat /tmp/rfp.txt"}
+06:05:27 [work] CALLS bash: {"command": "cd /tmp && echo \"=== UFS 3-701-01 ===\"; grep -n -i \"table 4-1\\|table 4-2\\|escalation\\|area cost\\|LOS ANGELES\" UFS_3-701-01_2026.txt | head -30; echo; sed -n \"$(grep -n 'Table 4-1' UFS_3-701-01_2026.txt | head -1 | cut -d: -f1),+60p\" UFS_3-701-01_2026.txt"}
