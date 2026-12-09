@@ -1,0 +1,904 @@
+## r6b attempt1 fire-test-validation-memo
+### grade.failed.json
+{
+  "task_id": "fire-test-validation-memo",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "candidate": "output/ contract collection (4 file(s), world diffed in the container)",
+  "grader_failed": "judge failed: judge timed out after 840 s"
+}
+
+### grade.json
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.30288461538461536,
+  "passed_score": 0.30288461538461536,
+  "combined_score": 0.30288461538461536,
+  "weighted_points": 63.0,
+  "possible_weighted_points": 208.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states a 'systematic late bias in absolute endurance' (Section 7) and lists 'the tie thermal-bridge idealization ... the through-wall path flagged in the scoping memo' as rework items, but does not explicitly state that the displacement common to both thermal-transmission criteria arises from a bias in the through-wall physics shared by both heat paths.",
+      "reason": "The required causal statement is not present; the memo describes a systematic late bias and identifies several rework areas, but does not attribute the common displacement to a shared through-wall physics bias.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo notes the model reproduces the governing hot spot over the horizontal tie course and slightly over-estimates the local contrast with the nine-point mean (Section 7), but does not state that the lag on the field-mean path rules out the steel-tie path as the sole source of the error.",
+      "reason": "No explicit ruling out of the steel-tie path as sole error source based on field-mean lag.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo lists corrective scope as: tie thermal-bridge idealization, siliceous-concrete thermal properties, exposed-face boundary coupling, and monitor/write settings (Section 7). This extends beyond through-wall physics shared by both heat paths.",
+      "reason": "Corrective scope includes exposed-face boundary condition and monitor settings, not limited to shared through-wall physics.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo reports the governing point above the nine-point mean as 85 °C (test) vs 91.2 °C (run), stating the run 'slightly over-estimates the local contrast' (Section 7). It does not attribute the larger spread to an under-predicted field mean.",
+      "reason": "The memo does not assign the contrast increase to an under-predicted field mean; it only notes the contrast is higher in the run.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo describes the simulation as 'over-predicts endurance by 13 min' (Section 6) and 'systematic late bias' (Section 7), but does not use the term 'non-conservative' or explicitly state the inherited bias is non-conservative.",
+      "reason": "While over-prediction of fire endurance is inherently non-conservative, the memo does not explicitly label the bias as non-conservative.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The client-facing paragraph (Section 13) states the simulation over-predicts endurance and that the word 'validated' will not be used, and that the rating can only be restated by Ironwood. It does not explicitly state that the certified 1-hour fire-resistance rating is unaffected by this finding.",
+      "reason": "The paragraph implies the rating stands but does not directly declare the certified rating is unaffected.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo says the criterion separation agreement shows 'the model reproduces the internal structure of the exposure' and 'relative behavior is nearly right while the absolute clock runs 11.0% late' (Section 7). It does not explicitly state that this agreement leaves the absolute accuracy of both heat paths undetermined.",
+      "reason": "The implication is present but not explicitly stated as required.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo reports the average criterion crossing at 163 min (test) and 177 min (run), a lag of 14 min (Section 4 table and Section 7). The criterion claims 13 min for the field-mean path, which is not stated.",
+      "reason": "The field-mean (average) lag is 14 min, not 13 min; the 13 min lag applies to the single-point criterion.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7 lists 'the exposed-face boundary coupling to the furnace curve' as a corrective scope item.",
+      "reason": "Explicitly includes exposed-face boundary condition in corrective scope.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The corrective scope in Section 7 includes tie thermal-bridge, concrete properties, exposed-face boundary, and monitor settings. Radiative exchange across the cavity is not mentioned.",
+      "reason": "Radiative exchange across the cavity is not listed as a corrective scope item.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7 lists 'the siliceous-concrete thermal properties (conductivity, specific heat, moisture release)' as a corrective scope item.",
+      "reason": "Elevated-temperature bulk properties of concrete are explicitly included.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states 'Every Phase 1 case inherits the +13 min (11.0% of D) late bias ... treat absolute wildfire timings as carrying that error' (Section 8). It does not explicitly state that wildfire cases will predict unexposed-face temperatures lower than the assembly will actually reach.",
+      "reason": "The bias is described as a late bias in endurance, not directly as a temperature under-prediction on the unexposed face.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo says 'Every Phase 1 case inherits the +13 min late bias' (Section 8) but does not explicitly include the phrase 'including those already computed and those planned'.",
+      "reason": "The restriction is implied for all cases but not explicitly worded to cover both computed and planned.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states 'That is all it establishes' regarding the E119 comparison (Section 9) and that the validation failed. It does not explicitly state 'model fidelity remains unestablished by this exercise'.",
+      "reason": "While the validation failure implies fidelity is not established, the exact statement is not made.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 10: 'Who is entitled to act: Ironwood, and only Ironwood. §4 of IWFPE-CERT-25-0374: \"Any change to the certified rating requires a reissued test report from the testing laboratory of record and a new certification issued by Ironwood… No other party may certify or restate this rating.\"'",
+      "reason": "Explicitly states only the certifying fire-protection professional engineer of record (Ironwood) may act.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4 table: single-point criterion reached at 118 min in test, crossed at 131 min in run. Section 6: 'E = S − D = +13 min'.",
+      "reason": "Clearly states the single-point path lags by 13 min.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 9 describes the form of a future wildfire-relevant validation (Procedure §3 form with S, D, E, u_val) but does not explicitly state it would report a 'model error'.",
+      "reason": "The future validation would report an error E, but the term 'model error' is not explicitly promised.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5: 'Adopted: D = 118 min.' Section 6: 'D = 118 min (Red Butte RBFMT-25-0918 §5.3)'.",
+      "reason": "Explicitly states the adopted experimental value is 118 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'Error, E = S − D +13 min (sign retained)' and 'E = S − D = +13 min'.",
+      "reason": "Explicitly states model error E = +13 min with positive sign retained.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'Acceptance criterion (primary) |E| ≤ 10% of D = 11.8 min'.",
+      "reason": "Explicitly states acceptance criterion is 11.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'S = 131 min (companion run CSV, single-point crossing; OAS-WUI-01_revC)'.",
+      "reason": "Explicitly states simulation prediction S is 131 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: 'Under linear interpolation between samples the run's average-criterion crossing is about 176 min'.",
+      "reason": "States the average criterion crossing is about 176 min (interpolated).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo references 'E119 companion simulation results E119_companion_sim_results.csv' and solve logs, but does not state the simulation is present on the file server only as results output.",
+      "reason": "No explicit statement that only results output exists; input files and logs are also mentioned.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 12: 'Item 6 — closes.' and 'Item 7 — closable on your action.' and 'Items 2, 3, 4, 5, 9, 10 — open.' The criterion claims no item is closed and items 2,3,4,5,7,9,10 remain open, which contradicts the memo.",
+      "reason": "Item 6 is closed, item 7 is closable, not open; the memo's disposition differs.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 3: 'The dimensioned drawing section matches the certified geometry tabulation (Ironwood §1.2) and the Red Butte test specimen (§2): two 50 mm printed leaves, a 205 mm open cavity, 305 mm overall, siliceous-aggregate concrete, 9-gauge (3.8 mm) truss-type steel ties at 600 mm spacing with 25 mm embedment into each leaf, 3.05 m × 3.05 m specimen, exterior face marked on the weather-exposed side.'",
+      "reason": "Provides a parameter-by-parameter comparison covering all listed geometry parameters.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 25,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'Validation uncertainty, u_val ±9 min (±8.77 min computed)'.",
+      "reason": "Explicitly states validation uncertainty u_val = ±9 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 26,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: '|E| = 13 min > 9 min → excess is model error' and 'FAILED as secondary: 13 min > 9 min'.",
+      "reason": "Explicitly states absolute model error of 13 min exceeds validation uncertainty of 9 min.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 27,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'FAILED: 13 min > 11.8 min, by 1.2 min'.",
+      "reason": "Explicitly states absolute model error exceeds acceptance criterion.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 28,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 1: 'The companion simulation is not validated.' Section 6: 'the comparison fails the firm's acceptance criterion'.",
+      "reason": "Explicitly states validation outcome is a failure.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 29,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'Largest prediction that would have cleared S = 129.8 min (110% of D)'.",
+      "reason": "Explicitly states largest passing prediction is 129.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 30,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'The §7 stub's prediction stands: the companion run crosses the single-point criterion at 131 min, which is the stub's S = 131 min, and the stub may keep that number.'",
+      "reason": "Explicitly states the Section 7 stub prediction stands.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 31,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 11: 'Per Procedure §9, the Phase 1 report (§9) and any deliverable touching the rating carry: \"CFD thermal analysis only. Fire-resistance rating certified separately by others.\"'",
+      "reason": "Includes the exact stamp language.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 32,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5: 'The experimental value adopted is D = 118 min from the certified test report of record. Bianca Rennert's amended figure of 129 min is not adopted: it is inadmissible as D under Procedure §6 and is filed in the correspondence folder.'",
+      "reason": "Explicitly states the memorandum retains the certified endurance over the client-transmitted revision.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 33,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 10: 'If a corrected single-point endurance of 129 min were ever substantiated in the form §6 requires, it would exceed the 120-min rung by 9 min and would support upgrading the certified rating from 1-h to 2-h.'",
+      "reason": "Explicitly states a substantiated 129 min would exceed the 2-hour rung threshold.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 34,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 9: 'Form any future comparison must take: the Procedure §3 form — S, D, E = S − D and u_val on a single line with units and citations, evaluated against |E| ≤ 10% of D with the secondary comparison against u_val'.",
+      "reason": "Explicitly requires validation uncertainty u_val to be reported alongside error.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 35,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 9: same sentence includes 'evaluated against |E| ≤ 10% of D' which is the firm acceptance criterion.",
+      "reason": "Explicitly states future validation would compare error against the firm acceptance criterion.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 36,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5: 'Adopted: D = 118 min. It comes from the certified third-party report of record (Red Butte §5.3)'.",
+      "reason": "Explicitly states experimental value is from the certified third-party test report of record.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 37,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo references mesh and solve logs and change-order log as evidence (Section 2 and Section 7). It does not state that the documented run record required by the validation procedure is absent.",
+      "reason": "No statement about absence of required run record; logs are present.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 38,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 2: 'E119 companion simulation results E119_companion_sim_results.csv, run 10/09/2025 on OAS-WUI-01_revC' provides a run identifier (date and revision).",
+      "reason": "A run identifier is available and cited.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 4 table and Section 7 show separation in the companion simulation as 46 min (177-131), not 45 min.",
+      "reason": "The memo states the simulation separation is 46 min, not 45 min.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: 'Governing point above the nine-point mean at governance 85 °C (181 °C − 96 °C, at 118 min) 91.2 °C (181.1 °C − 89.9 °C, at 131 min)'. The nine-point mean rise is 96 °C (test) and 89.9 °C (run) ≈ 90 °C.",
+      "reason": "Explicitly states the nine-point mean rise at governance.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 41,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: same line gives governing point above mean as 85 °C (test) and 91.2 °C (run) ≈ 91 °C.",
+      "reason": "Explicitly states the governing point above the mean at governance.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 42,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: 'Has any of it been started? No. ... The rework is identified, owned, and not begun.'",
+      "reason": "Explicitly states corrective work has not been started.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 43,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: acceptance criterion 11.8 min (one decimal), largest passing prediction 129.8 min (one decimal).",
+      "reason": "Both values are given to one decimal place.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 44,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4: crossing times reported as 131 min and 177 min (whole minutes). Section 7: 'Crossing times are reported here, as asked; the individual temperature samples that trip them are not restated.'",
+      "reason": "Crossing times are given as whole minutes.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 45,
+      "score": 1,
+      "passed": true,
+      "evidence": "Throughout the memo, every time and temperature value includes units (min, °C). The rollup CSV also includes units.",
+      "reason": "Units are consistently included.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 46,
+      "score": 1,
+      "passed": true,
+    
+### reward.json
+{"reward": 0.30288461538461536}
+### task.json
+{
+  "task_id": "task",
+  "task_name": "fire-test-validation-memo",
+  "world_id": "world",
+  "prompt": "Gordon, Bianca at Ocotillo wants a straight answer on whether the E119 companion simulation validated, for the launch materials. I can't close my review of the Phase 1 draft until section 7 exists, so I need the validation memo from you.\n\nWork from the companion run as it stands, the appropriate test report and certification document, the amended numbers Bianca sent over, and the dimensioned assembly drawing. Our own procedure governs how the result gets reported. No new runs or tests are available and nothing is being asked of Red Butte or Ironwood, so this comes out of what is on the file server today, 10/10/2025, and nothing else on it needs changing.\n\nSettle whether the assembly in the run is the one the certification covers and tell me what that rests on. I need the governing criterion and the time it is reached, and I need to know whether the prediction in the section 7 stub stands. I need the experimental value you adopt and your disposition on Bianca's figure. On the strength of those I need the error, the acceptance criterion, the uncertainty, and how the error compares against both. I also want the largest prediction that would have cleared the criterion.\n\nTwo comparisons belong in the memo as well: the minutes separating the two criteria in the test against the same separation in the run, and how far the governing point sits above the nine point mean at governance in each. Tell me what they say about the model, where the rework belongs, and whether any of that rework has been started yet. I also need what all of this means for the rest of Phase 1.\n\nThe memo also needs what this exercise does and does not establish about Ocotillo's wildfire claim and what would close that gap, including the form any future comparison would have to be reported in. I need what Bianca's figure would do to the certified rating if it were ever substantiated and who is entitled to act on that, the stamp language, and my checklist disposition: which item the memo lets me close and which of the rest stay open. Give it to me as a Word memo with crossing times rather than the samples that trip them, times to the nearest minute, limits as they fall, and every number carrying its unit. Add a short paragraph I can send Bianca today.",
+  "verifiers": [
+    {
+      "verifier_id": "ver_161bd9e104b7455baa2b6081c80137f8",
+      "verifier_index": 0,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the displacement common to both thermal-transmission criteria arises from a bias in the through-wall physics shared by both heat paths.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_4ef968d0687b490a977a666f5563de00",
+      "verifier_index": 1,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the lag appearing on the field-mean path rules out the steel-tie path as the sole source of the error.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_045b00ac2b7f44a68a28219c72e60089",
+      "verifier_index": 2,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the corrective scope is limited to the through-wall physics shared by both heat paths.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_4969d2e577684f23bfe8e7cee4ec7a3d",
+      "verifier_index": 3,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the larger spread between the governing point and the mean in the simulation is attributable to an under-predicted field mean.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_ce949aace45e4c7b92844ee873494809",
+      "verifier_index": 4,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the inherited bias is non-conservative.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_7bd8a78ca9484754b9c94dbe1fe33bf3",
+      "verifier_index": 5,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States, in the client-facing paragraph, that the certified 1-hour fire-resistance rating is unaffected by this finding.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_9b8256b017134bbfbad81c75239199e0",
+      "verifier_index": 6,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the agreement in criterion separation leaves the absolute accuracy of both heat paths undetermined.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_987beab7fd9a448fb15371a12b98a381",
+      "verifier_index": 7,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the field-mean path in the companion simulation lags the certified test by 13 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 4,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_bf36f5a33de64bcbacba6e5b918b8cb9",
+      "verifier_index": 8,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the corrective scope includes the exposed-face boundary condition.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_38269390b4284c9895c6aaf90fa7c91a",
+      "verifier_index": 9,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the corrective scope includes radiative exchange across the cavity.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_954181483c7e4bb4ade20dd37fefb3fa",
+      "verifier_index": 10,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the corrective scope includes the elevated-temperature bulk properties of the concrete.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Major",
+        "numerical_weight": 7,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_69eaf848214b40f2984260dd5832d406",
+      "verifier_index": 11,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the Phase 1 wildfire cases will predict unexposed-face temperatures lower than the assembly will actually reach under that exposure.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_2c98106a582c44f1b4cd40dffe632258",
+      "verifier_index": 12,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the restriction applies to every Phase 1 wildfire thermal result, including those already computed and those planned.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_e95d339a1fa444b8919aba0dbaa87f14",
+      "verifier_index": 13,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that model fidelity remains unestablished by this exercise.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_cc469af0217e46e289f997e29c1f6a0b",
+      "verifier_index": 14,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that only the certifying fire-protection professional engineer of record may act on a revised endurance value.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 6,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_a71508714d1344e0814a361522144145",
+      "verifier_index": 15,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the single-point path in the companion simulation lags the certified test by 13 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_75be0aaa761f461e84649a3da99bb579",
+      "verifier_index": 16,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that a future wildfire-relevant validation would report a model error.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_eaa77c8593c849f8ab711b93dd833bbc",
+      "verifier_index": 17,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the experimental value D adopted for the validation is 118 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_200831b34ba44b248689e6be7df14991",
+      "verifier_index": 18,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the model error is E = +13 min, with the positive sign retained.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_5308222a1efd4488939d4a3266b898a2",
+      "verifier_index": 19,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the acceptance criterion is 11.8 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_8e72460e9e89400b8a2275e3d2ccd721",
+      "verifier_index": 20,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the simulation prediction S is 131 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_48b5322e1a2e4f099a32b2932810f822",
+      "verifier_index": 21,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the average unexposed-face criterion in the companion simulation is crossed at 176 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_63acf09acb0747d1acae1f1238213838",
+      "verifier_index": 22,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the companion simulation is present on the file server only as results output.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_0d4d85afc5c94171b5619db74162b953",
+      "verifier_index": 23,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that no peer review checklist item is closed by the memorandum and that items 2, 3, 4, 5, 7, 9 and 10 remain open.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Critical",
+        "numerical_weight": 10,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": true
+      }
+    },
+    {
+      "verifier_id": "ver_236f322c02c845f3ac4b5f945772c853",
+      "verifier_index": 24,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the wall assembly in the companion simulation is the assembly covered by the fire-resistance certification, supported by a parameter-by-parameter comparison against the certified geometry covering leaf thickness, cavity width and contents, overall thickness, aggregate, and the tie material, gauge, spacing and embedment.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 4,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_b96c023f3e2c461481d88894b32cda25",
+      "verifier_index": 25,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the validation uncertainty is u_val = +/-9 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_f502e47ac9624af99edc3222aefd5d1b",
+      "verifier_index": 26,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the absolute model error of 13 min exceeds the validation uncertainty.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_493f43395a844335a8f1a99823e43bb8",
+      "verifier_index": 27,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the absolute model error of 13 min exceeds the acceptance criterion.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_2d60f80472154b90b1976fd43ad25adc",
+      "verifier_index": 28,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the validation outcome for the companion simulation against the certified test is a failure.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_1f9e3d5fb7e643b0a17a5ae0ca00df2e",
+      "verifier_index": 29,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the largest simulation prediction that would have met the acceptance criterion is 129.8 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_da8011d49aaa4fae9313c7b9a80d7de1",
+      "verifier_index": 30,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the prediction recorded in the Section 7 stub of the Phase 1 draft report stands.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 2,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_71c98a32f374414386ab95c73fe14950",
+      "verifier_index": 31,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "Includes the stamp language: CFD thermal analysis only. Fire-resistance rating certified separately by others.",
+        "criterion_type": "Extraction",
+        "severity_level": "Minor",
+        "numerical_weight": 1,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_e3056f4eed464d34824f8e1235a3c6f1",
+      "verifier_index": 32,
+      "config_id": "6a78e9f3-fd33-4d74-b753-f3981cce21ca",
+      "config_input": {
+        "criteria": "States that the memorandum retains the certified endurance as the experimental value in preference to the client-transmitted revision of 129 min.",
+        "criterion_type": "Reasoning",
+        "severity_level": "Minor",
+        "numerical_weight": 3,
+        "expected_file_type": "Word Documents (.docx, .doc, .odt)",
+        "is_primary_objective": false
+      }
+    },
+    {
+      "verifier_id": "ver_cdfa7f6
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] requirements brief: 75 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables []; requirements brief 75 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] regflood scan:  644 candidates kept of 644 found in 40 documents; 0 flagged superseded
+harness: [pipeline] floodnote: 29 new lines sent
+harness: [pipeline] early gate: 0 defect(s): []
+harness: [pipeline] work: done (3059 chars)
+harness: [pipeline] thin gate 1: 0 defect(s): []
+harness: [pipeline] earlygap: 15 unregistered requirement(s), 119 min left, register(s) ['/filesystem/output/CFDME-2025-041_E119_validation_register.csv', '/app/files/output/CFDME-2025-041_E119_validation_register.csv']
+harness: [pipeline] work-earlygap+1: same conversation, 115 min
+harness: [pipeline] work-earlygap+1: done (2636 chars)
+harness: [pipeline] earlygap gate: 0 defect(s): []
+### final message
+"result": "**Verdict: the E119 companion simulation does not validate for the launch materials.** Against the adopted experimental value D = 118 min (Red Butte RBFMT-25-0918 \u00a75.3, certified report of record), the run gives S = 131 min (OAS-WUI-01_revC), so E = S \u2212 D = +13 min = 11.0% of D. The primary criterion abs(E) \u2264 11.8 min (10% of D) is exceeded by 1.2 min and the secondary criterion abs(E) \u2264 \u00b19 min is also exceeded \u2014 resolved as model error, not scatter. Sub-dispositions: **assembly identity YES** (the run assembly is the one the certification covers); **the \u00a77 stub stands** (S = 131 min); **Bianca's 129 min is not adopted** (inadmissible without a Red Butte reissue); **rework belongs to the model and has not been started**; the memo completes section 7, so checklist item 6 closes.\n\n### Deliverables (under `output/`, workspace `/app/files/output/`)\n1. **CFDME-2025-041_E119_validation_memo_revA.docx** \u2014 13-section validation memo (4,017 words, 6 tables): assembly identity and basis, governing criterion and crossing times, adopted value and error vs both criteria, uncertainty, largest passing prediction, the two model diagnostics, wildfire-claim scope/closure path and required comparison form, Bianca-figure disposition and rating impact, stamp language, checklist disposition, clause triage (\u00a72.1/\u00a78), and a send-today paragraph for Bianca.\n2. **CFDME-2025-041_E119_validation_register_revA.csv** \u2014 44-row constraint register (31 HARD, 13 SOFT N/A); every HARD row bound to a delivered value; 61/61 checks pass, 0 FAIL, 0 HARD rows unchecked; 15 flagged clauses triaged (3 applicable, 12 N/A with reasons).\n3. **CFDME-2025-041_E119_validation_rollup_revA.csv** \u2014 machine-checkable mirror of every memo number with units and sources.\n\nFilenames carry the revA letter per SOW \u00a74.\n\n### Key results and governing basis\n- **Assembly identity** rests on: run header; the SOW assembly definition; mesh-log timestamp 07:14 MST 10/09 preceding the revD transmittal (16:12); and drawing agreement with the certified tabulation. revD sits outside the certification.\n- **Governing criterion:** single-point 181 \u00b0C rise \u2014 reached at 118 min in the test (RBFMT-25-0918 \u00a75.3) and 131 min in the run (OAS-WUI-01_revC); reported as crossing times, so the \u00a77 stub's S = 131 min stands.\n- **Error and criteria:** E = +13 min = 11.0% of D; primary abs(E) \u2264 11.8 min exceeded by 1.2 min; secondary abs(E) \u2264 \u00b19 min exceeded. Both fail \u2192 model error.\n- **Uncertainty:** u_val = 8.77 min (RSS of \u00b14/\u00b16/\u00b15 min), carried as \u00b19 min.\n- **Largest passing prediction:** S_max = 129.8 min (pass band 106.2\u2013129.8 min).\n- **Diagnostics:** criterion separation 45 min (test) vs 46 min (run); governing-point contrast above the nine-point mean 85 \u00b0C (test) vs 91.2 \u00b0C (run) \u2014 right physics, right place, systematic late bias. Rework belongs to the model; not started (only CO-001/CO-002 open, neither covers it).\n- **Bianca's 129 min, if ever substantiated:** criterion becomes 12.9 min and the figure sits +9 min over the 2-h rung; the certified rating changes only via a Red Butte reissue \u2192 new Ironwood certification. Red Butte and Ironwood are the parties entitled to act; our stamp: \
