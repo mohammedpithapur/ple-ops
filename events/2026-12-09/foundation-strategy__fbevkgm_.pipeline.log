@@ -14,3 +14,4 @@
 11:08:21 work: done (2525 chars)
 11:08:27 thin gate 1: 4 defect(s): ["[CHECK] /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 6 placeholder cell(s)/line(s), counted as missing by graders: ['CONSTRAINT REGISTER!E57', 'CONSTRAINT REGISTER!E58', 'CONSTRAINT REGISTER!E59', 'CONSTRAINT REGISTER!E60', 'CONSTRAINT REGISTER!E61', 'CONSTRAINT REGISTER!E62']", '[CHECK] register /filesystem/dc_structural__found
 11:08:28 work-gate+1: same conversation, 55 min
+11:12:21 early gate: 2 defect(s): ['[HARD] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 30 of 63 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [9, 10, 11, 13, 14, 15, 21, 22, 24, 25, 26, 28, 31, 33, 37, 39, 41, 42, 47, 50]. The grader counts each as wrong and voids the whole task below 60
