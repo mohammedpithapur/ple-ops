@@ -1,45 +1,45 @@
-# Live tasks — 2026-12-09T18:24Z
+# Live tasks — 2026-12-09T18:29Z
 
 11 task container(s) running. Finished since watcher start: landscape-sheet-revision__tnboeue_ @09:33, data-center-site-model__nuisumc_ @09:59, data-hall-mep-routing__42ckmtk_ @09:59, frame-extension-method__gxcpwge_ @10:04, division-26-specifications__gjtywhs_ @10:04, seismic-diaphragm-shear__bameaaw_ @10:04, cooling-water-flush-plan__dghwcun_ @10:04, heat-rejection-life-cycle-cost__v6jvj2k_ @10:04, mv-conveyance-study__85nvvuf_ @10:04, lv-cable-sizing__zzyvewj_ @10:04, permission-to-operate-memo__ttkgwrm_ @10:25, backfeed-energization-reply__hlvadcj_ @10:25, solar-supplemental-review__gs9krsm_ @12:27, solar-witness-test-package__ssjhum8_ @13:28, backfeed-energization-reply__krpsxcg_ @14:29, permission-to-operate-memo__pgzwisu_ @15:30, pre-application-capacity-respons__dkhkfpb_ @16:07, les-mesh-resolution__esw8jzx_ @16:48, mv-conveyance-study__rhr4bbc_ @18:16, division-26-specifications__haaf64m_ @18:16, lv-cable-sizing__bq2f6mu_ @18:21, data-hall-device-takeoff__hgpzibb_ @18:21, wind-diaphragm-shear__nlg9dkt_ @18:26, foundation-strategy__vqexgz9_ @18:32, data-hall-mep-routing__s2j2cls_ @18:37, heat-rejection-life-cycle-cost__7wbl3j2_ @18:37, seismic-diaphragm-shear__zggm5oo_ @18:37, data-center-site-model__na2vcma_ @18:52, pre-application-capacity-respons__puhdbvx_ @19:22, fire-test-validation-memo__2hjbkvq_ @20:31, emergency-spillway-check__yob8x7m_ @20:36, frame-extension-method__t5jziub_ @21:28, data-hall-mep-routing__ylndap8_ @21:43, foundation-strategy__prdpcsp_ @21:54, division-26-specifications__2v4kbfa_ @22:09, lv-cable-sizing__vfznaua_ @22:14, seismic-diaphragm-shear__nzwxyft_ @22:25, mv-conveyance-study__hshmlp8_ @22:30, heat-rejection-life-cycle-cost__zknayzv_ @22:30, cooling-water-flush-plan__rpcvanz_ @22:40, data-center-site-model__rxyjpa6_ @22:45, landscape-sheet-revision__qzv6jqv_ @23:33, fire-test-validation-memo__6xwpfbq_ @23:59, mv-conveyance-study__2pf3xrx_ @00:50, lv-cable-sizing__fgw7pqj_ @01:16, division-26-specifications__bugdrsj_ @01:31, eor-review-corrections__vtt6dfz_ @01:31, foundation-strategy__m9csakz_ @01:36, seismic-diaphragm-shear__kqgyqc4_ @01:36, heat-rejection-life-cycle-cost__le4nnb9_ @01:52, data-hall-mep-routing__mbaatew_ @01:52, data-center-site-model__dpjkykn_ @02:02, les-mesh-resolution__3xmcnud_ @02:17, frame-extension-method__g4kjsfy_ @04:27, mv-conveyance-study__x6mh7q8_ @04:43, lv-cable-sizing__h953cfj_ @04:48, heat-rejection-life-cycle-cost__nez2a3v_ @04:48, data-hall-mep-routing__fzmvw83_ @04:48, foundation-strategy__ydaicav_ @04:53, division-26-specifications__hemzfm5_ @04:53, wind-diaphragm-shear__xy4dd7r_ @04:58, data-hall-device-takeoff__wrygwg4_ @05:08, seismic-diaphragm-shear__qw3tk3n_ @05:29, data-center-site-model__ukvtaxa_ @05:39, cooling-water-flush-plan__vgiyafm_ @05:39, les-mesh-resolution__zlh422g_ @06:32, landscape-sheet-revision__zkwqvls_ @07:34, fire-test-validation-memo__py2gkkz_ @07:45, emergency-spillway-check__xrvsgps_ @07:55, lv-cable-sizing__wi3f4sf_ @08:21, foundation-strategy__fe5nwyc_ @08:21, mv-conveyance-study__72yg3yb_ @08:26, division-26-specifications__tm2cruo_ @08:31, heat-rejection-life-cycle-cost__m2sh6mf_ @08:36, data-hall-mep-routing__jfy86qp_ @08:51, seismic-diaphragm-shear__txg8jep_ @08:51, data-center-site-model__ansu9fv_ @09:01, frame-extension-method__dh4n6cj_ @10:55, lv-cable-sizing__l5izzxf_ @11:16, wind-diaphragm-shear__odtbxmo_ @11:31, division-26-specifications__nnhcz6t_ @11:42, heat-rejection-life-cycle-cost__oan2ngd_ @11:52, mv-conveyance-study__3qevxqf_ @11:57, foundation-strategy__fbevkgm_ @11:57, data-hall-device-takeoff__xpz5kqm_ @12:02, cooling-water-flush-plan__zdlugcs_ @12:02, data-hall-mep-routing__vv3c9n7_ @12:07, data-center-site-model__y8medzf_ @12:17, seismic-diaphragm-shear__jsbspyq_ @12:17, pre-application-capacity-respons__obijdzv_ @12:54, emergency-spillway-check__ahrzupn_ @13:46, landscape-sheet-revision__n4vd6qj_ @14:02, division-26-specifications__pqxmv67_ @14:48, heat-rejection-life-cycle-cost__esa5vki_ @14:53, mv-conveyance-study__ctkxfi2_ @14:58, foundation-strategy__dnjskpb_ @15:24, lv-cable-sizing__g7bhchg_ @15:24, data-hall-mep-routing__asm2jbp_ @15:24, les-mesh-resolution__fkyxpmk_ @15:29, data-center-site-model__arvu7gc_ @15:39, seismic-diaphragm-shear__z2zz69r_ @15:44, les-mesh-resolution__ldsf7x8_ @16:20, pre-application-capacity-respons__ntfhzb9_ @17:01, frame-extension-method__esndtkw_ @18:24
 
 ### lv-cable-sizing__xdtguoj_  (About an hour ago)
 - phase: ?
-- turns 91, calls {'read': 51, 'write': 41, 'run': 9}, first write at turn 1, reads since write 0
+- turns 108, calls {'read': 58, 'write': 45, 'run': 15}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 4784 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 5890 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 14030 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 15265 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 293 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 15 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `18:21:10 [work] SAYS: Found it — my inner-loop ampacity check used the connected load instead of the design current. Fixing: || CALLS edit_file: {"path": "/tmp/work/driver2.py", "old_text": "                    f = 1/math.sqrt(kt)\n                    if th4*f*n4 < CL['F-04']['lo`
-  - `18:21:13 [work] CALLS edit_file: {"path": "/tmp/work/driver2.py", "old_text": "    def od_of(c, s, n):", "new_text": "    DI = {c: design_current(c)[0] for c in ('F-04','F-08','F-12','F-13')}\n    def od_of(c, s, n):"}`
-  - `18:21:19 [work] CALLS bash: {"command": "cd /tmp/work && timeout 600 python3 -u -c \"\nimport time; t0=time.time()\nfrom driver2 import *\nrec = solve(0.0)\nst = assemble(rec); t = totals(st); ls = large_sizes(st)\nprint('lam=0', round(t['total']), 'cond_ft', round(t['cond_ft']),`
-  - `18:22:44 [work] CALLS bash: {"command": "cd /tmp/work && timeout 600 python3 -u -c \"\nfrom driver2 import *\nfrom driver import totals, large_sizes\nrec = solve(0.0)\nst = assemble(rec)\nuse = {}\nfor c, r in sorted(st.items()):\n    if r and IDX[r['size']] > IDX['1']:\n        `
-  - `18:23:13 [work] CALLS bash: {"command": "cd /tmp/work && timeout 600 python3 -u -c \"\nfrom driver2 import *\nfrom driver import totals, large_sizes\nrec = solve(0.0)\nst = assemble(rec)\nk = list(st)[0]; print(k, type(st[k]), st[k] if not isinstance(st[k], dict) else list(st[k])`
-  - `18:23:45 [work] CALLS bash: {"command": "cd /tmp/work && timeout 600 python3 -u -c \"\nfrom driver2 import *\nfrom driver import totals, large_sizes\nrec = solve(0.0)\nst = assemble(rec)\nprint(list(st.keys()))\nuse = {}\nfor c, r in sorted(st.items()):\n    if isinstance(r, dict`
+  - `18:26:40 [work] CALLS bash: {"command": "cd /tmp/work && timeout 900 python3 -u -c \"\nimport json, math\nfrom driver2 import *\nfrom driver import totals, large_sizes\nkeep = ['300 kcmil','350 kcmil','500 kcmil','600 kcmil','4/0']\nrec = solve(0.0, allowed_large=keep)\nst = asse`
+  - `18:27:24 [work] SAYS: Now writing the deliverable builder. First check plekit helpers and the ampacity-basis citation: || CALLS bash: {"command": "cd /tmp/work && grep -n \"def write_register\\|def write_dxf_table\\|def add_requirement\\|def write_md\\|def fact_set\" /tmp/ple_wor`
+  - `18:27:29 [work] CALLS bash: {"command": "ls /tmp/txt/ && grep -l \"engineering supervision\\|310.60\\|Neher\" /tmp/txt/*.txt 2>/dev/null; grep -n \"engineering supervision\" /tmp/txt/*.txt | head -5; grep -n \"Neher\" /tmp/txt/*.txt | head -5"}`
+  - `18:27:32 [work] CALLS bash: {"command": "sed -n 105,140p /tmp/txt/project__owner__NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt"}`
+  - `18:27:41 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"^R75\\|^X_PVC\\|^X_STEEL\\|^REF_TRADE\\|^TRAY_FILL_MAX\\|^EARTH_AMB_C\\|^ROOF_AMB_C\\|^OUTDOOR\\|^SOIL_RHO\\|^LOAD_FACTOR\\|^TERM_ALLOW\\|^QTY_BREAK\" engine.py solver.py driver2.py driver.py | head -20 && python3`
+  - `18:28:32 [work] CALLS write_file: {"path": "/tmp/work/build_out.py", "content": "\"\"\"Build the five deliverables into output/ and zip them.\"\"\"\nimport sys, os, json, math, csv, zipfile\nsys.path.insert(0, '/tmp/work')\nfrom engine import *\nfrom solver import *\nfrom driver2`
 
 ### foundation-strategy__ycwkp88_  (About an hour ago)
 - phase: 17:08:28 skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_stra
-- turns 127, calls {'write': 51, 'read': 67, 'run': 14}, first write at turn 1, reads since write 0
-- outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 5647 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8667 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 804 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 10061 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 11087 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 21325 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 15 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
+- turns 145, calls {'write': 55, 'read': 81, 'run': 14}, first write at turn 1, reads since write 3
+- outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 13163 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8669 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 804 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 30645 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 11087 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 21325 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 10709 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
 - last turns:
-  - `18:22:53 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && timeout 560 python3 work/final.py 2>&1 | tail -45", "timeout_sec": 600}`
-  - `18:23:23 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nsrc = open(\"work/final.py\").read()\nsrc = src.replace(\"\"\"for pad in PADS:\n    sp, im, meta = PROG[pad]\n    imp_cost_cmp\"\"\", \"\"\"for pad in PADS:\n`
-  - `18:23:26 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && timeout 560 python3 work/final.py 2>&1 | tail -30", "timeout_sec": 600}`
-  - `18:23:39 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nsrc = open(\"work/final.py\").read()\nsrc = src.replace('OUT = os.path.join(HERE, \"output\")', 'OUT = os.path.join(os.path.dirname(os.path.abspath(__file__))`
-  - `18:23:59 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nsrc = open(\"work/final.py\").read()\nsrc = src.replace('\"1.0 in / 1/500\", \"settlement / angular distortion\"',\n                  '\"25.4 mm (1.0 in)\", \`
-  - `18:24:08 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && timeout 560 python3 work/final.py 2>&1 | tail -12", "timeout_sec": 600}`
+  - `18:27:53 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nimport re\ntxt = open(\"project/cost/Kettleridge_Ground_Systems_budget_proposal.pdf\").read() if False else None\nimport sys; sys.path.insert(0,\"/tmp/ple_wor`
+  - `18:28:02 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nimport sys, re; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ng = read_text(\"project/geotech/AV-CR-2604_Geotechnical_Data_Report_Rev2.p`
+  - `18:29:07 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && ls project/geotech project/geotech/lab project/geotech/regional 2>/dev/null; python3 - <<'PYEOF'\nimport sys, re; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_tex`
+  - `18:29:20 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nimport sys, re; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\nu = read_text(\"project/criteria/UFC_3-220-01_Geotechnical_Engineering_201`
+  - `18:29:29 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && grep -n 'document=\"' work/final.py | head -60"}`
+  - `18:29:34 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && grep -n \"def build_register\" -A 200 work/final.py | head -230"}`
 
 ### heat-rejection-life-cycle-cost__rmfhmtg_  (About an hour ago)
 - phase: 17:12:41 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 30 lines
-- turns 95, calls {'read': 79, 'write': 15, 'run': 9}, first write at turn 1, reads since write 15
+- turns 99, calls {'read': 83, 'write': 15, 'run': 9}, first write at turn 1, reads since write 19
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 4432 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf; 15267 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf; 11677 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_LAB.xlsx; 5365 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf; 40729 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 5278 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf; 4784 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx; 6141 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 4630 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md; 11630 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx; 11582 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx
 - recent errors:
 - last turns:
-  - `18:17:31 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open(\"water/WQP_USGS-332255112182101_results.csv\")))\nfrom collections import defaultdict\nby_date=defaultdict(di`
-  - `18:17:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open(\"water/WQP_USGS-332255112182101_results.csv\")))\nfrom collections import defaultdict\nby_date=defaultdict(li`
-  - `18:21:15 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open(\"water/WQP_USGS-332255112182101_results.csv\")))\nfor r in rows:\n    if r['ActivityStartDate']=='2022-07-26'`
-  - `18:21:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import find_value, read_text\nimport re\nt = read_text(\"water/UFM_3-230-13_Industrial_Wat`
   - `18:22:55 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys, re; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ns = read_text(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.p`
   - `18:23:58 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ns = read_text(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf\"`
+  - `18:24:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys, re; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ns = read_text(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.p`
+  - `18:27:42 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ns = read_text(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf\"`
+  - `18:28:43 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys, re; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ns = read_text(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.p`
+  - `18:29:30 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport sys; sys.path.insert(0,\"/tmp/ple_work\")\nfrom plekit import read_text\ns = read_text(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf\"`
 
 ### mv-conveyance-study__fvsmcmt_  (About an hour ago)
 - phase: 17:12:39 thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 66 lines
@@ -56,29 +56,29 @@
 
 ### cooling-water-flush-plan__4a9wldp_  (About an hour ago)
 - phase: 17:12:35 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 67 lines
-- turns 104, calls {'read': 48, 'write': 43, 'run': 16}, first write at turn 1, reads since write 1
+- turns 109, calls {'read': 51, 'write': 45, 'run': 16}, first write at turn 1, reads since write 3
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 3085 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 8232 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 4447 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 5397 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 8700 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 3486 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/MOP.md; 4048 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv; 1709 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json
 - recent errors:
 - last turns:
-  - `18:20:18 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport sys; sys.argv=['x']\nexec(open('build2.py').read().split(\"peak day\")[0]) if False else None\nEOF\ngrep -n \"skid_days\\|sched_dbg\" build2.py | head"}`
-  - `18:20:20 [work] CALLS bash: {"command": "cd /tmp/work && sed -n 100,150p build2.py"}`
-  - `18:20:29 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nsrc=open('build2.py').read()\nsrc=src.replace(\"json.dump(dict(used=used\",\"[print(a['c'],a['stage'],round(a['start'],1),round(a['dur'],2),a['skids'],'crew',a['crew']) for a in acts]\\njson.dump(dict(use`
-  - `18:20:46 [work] CALLS bash: {"command": "cd /tmp/work && sed -i \"s/state={c:dict(idx=0,nrin=0,skids=P\\[c\\]\\['skids'\\]) for c in ORDER}/state={c:dict(idx=1 if P[c]['tested'] else 0,nrin=0,skids=P[c]['skids']) for c in ORDER}/\" build2.py && python3 build2.py 2>&1 | head -4; p`
-  - `18:22:07 [work] SAYS: Circuits' circulation durations are long, so interleaving (current event scheduler, $149k) is needed for milestones. Freezing the scheduler — now appending the emitter for all 7 deliverables + zip. || CALLS bash: {"command": "cd /tmp/work && tail -25 build2.`
   - `18:22:11 [work] CALLS bash: {"command": "cd /tmp/work && sed -n 165,232p build2.py"}`
+  - `18:24:44 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && ls standards specs site vendor_data commissioning correspondence 2>/dev/null"}`
+  - `18:26:05 [work] CALLS write_file: {"path": "/tmp/work/emit.py", "content": "# Emitter: writes the 7 deliverables + submission.zip from build2.py state\nimport sys, math, json, csv, os, zipfile\nsys.path.insert(0, '/tmp/work')\nsrc = open('/tmp/work/build2.py').read()\ng = {}\nexe`
+  - `18:29:16 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"def \\|CIR =\\|CIR=\\|PIPE\\|'gov'\\|gov_line\\|'panel'\\|cap=\\|def cap\\|velocity\\|reyn\" build2.py | head -60"}`
+  - `18:29:20 [work] CALLS bash: {"command": "cd /tmp/work && sed -n 1,30p build2.py && grep -n \"velocity\\|reyn\\|rho\\|mu\\|def vfps\\|v_rey\" physics.py | head"}`
+  - `18:29:27 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"^def \\|^CIR\\|^PIPE\\|^LINES\\|^volumes\\|^nrinse\\|^eta\\|^skid_head\\|^head_total\" physics.py | head -20 && sed -n \"/^CIR/,/^}/p\" physics.py | head -40"}`
 
 ### frame-extension-method__fbomfpc_  (About an hour ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 78 min
-- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2256 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 20474 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 13000 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 3883 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 53933 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 7892 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1813 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
+- **FLAG** STALL: no new turn for 83 min
+- outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep; 2256 /filesystem/field_eng__constructability_4d__blind/output/stability_check.csv; 20438 /filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv; 12928 /filesystem/field_eng__constructability_4d__blind/output/submission.zip; 3883 /filesystem/field_eng__constructability_4d__blind/output/method_note.md; 53930 /filesystem/field_eng__constructability_4d__blind/output/temporary_works.json; 7892 /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv; 1802 /filesystem/field_eng__constructability_4d__blind/output/occupancy_report.csv
 - recent errors:
 - last turns:
 
 ### lv-cable-sizing__wnkflwy_  (About an hour ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 78 min
+- **FLAG** STALL: no new turn for 83 min
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep
 - recent errors:
 - last turns:
@@ -86,7 +86,7 @@
 ### heat-rejection-life-cycle-cost__il9d7nb_  (About an hour ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 78 min
+- **FLAG** STALL: no new turn for 83 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep
 - recent errors:
 - last turns:
@@ -94,7 +94,7 @@
 ### cooling-water-flush-plan__mn4kveb_  (About an hour ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 78 min
+- **FLAG** STALL: no new turn for 83 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep
 - recent errors:
 - last turns:
@@ -102,7 +102,7 @@
 ### mv-conveyance-study__rmlui6x_  (About an hour ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 78 min
+- **FLAG** STALL: no new turn for 83 min
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 20975 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 38819 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 44109 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
 - last turns:
@@ -110,7 +110,7 @@
 ### foundation-strategy__mnpxpyr_  (About an hour ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 78 min
+- **FLAG** STALL: no new turn for 83 min
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep
 - recent errors:
 - last turns:
