@@ -55,3 +55,4 @@
 06:38:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind && python3 - <<'EOF'\nimport ezdxf\nfor f in ['project/10_drawings/architectural/A-101_Building_B_Roof_Plan_REV3.dxf','project/10_drawings/structural/S-201_Roof_Framing_Plan_REV2.dxf']:\n    print('##########',f)\n    try:\n        doc=ezdxf.readfile(f)\n        msp=doc.modelspace()\n        for e in msp:\n  
 06:46:07 [work] (empty turn)
 06:53:06 [work] (empty turn)
+07:04:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind && find templates -type f | sort && echo ==== && for f in $(find templates -type f | sort); do echo \"##### $f\"; head -c 3000 \"$f\"; echo; done 2>/dev/null | head -300"}
