@@ -1,0 +1,4 @@
+0090-r8-thin.sh
+0100-r9-paired.sh
+11:uv run python eval/run.py ~/ple-dev-r8 --env-file ~/secrets/local.env --trials 6 --out /home/ple/ple/runs/r8a --tasks $W1 > ~/r8a.log 2>&1 &
+13:uv run python eval/run.py ~/ple-dev-r8 --env-file ~/secrets/local.env --trials 6 --out /home/ple/ple/runs/r8b --tasks $W2 > ~/r8b.log 2>&1 &
