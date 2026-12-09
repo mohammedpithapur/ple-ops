@@ -14,3 +14,4 @@
 04:32:37 work: done (1894 chars)
 04:32:48 thin gate 1: 1 defect(s): ["[HARD] traceability: 53 of 53 HARD requirements have no check that reads the delivered value: no check ['REQ-001', 'REQ-002', 'REQ-003', 'REQ-004', 'REQ-005', 'REQ-006', 'REQ-007', 'REQ-008', 'REQ-009', 'REQ-010', 'REQ-011', 'REQ-012', 'REQ-013', 'REQ-014', 'REQ-015'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_w
 04:32:48 work-gate+1: same conversation, 47 min
+04:40:51 early gate: 1 defect(s): ["[HARD] traceability: 53 of 53 HARD requirements have no check that reads the delivered value: no check ['REQ-001', 'REQ-002', 'REQ-003', 'REQ-004', 'REQ-005', 'REQ-006', 'REQ-007', 'REQ-008', 'REQ-009', 'REQ-010', 'REQ-011', 'REQ-012', 'REQ-013', 'REQ-014', 'REQ-015'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_wo

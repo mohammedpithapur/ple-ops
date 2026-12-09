@@ -165,3 +165,9 @@
 04:36:58 [work] SAYS: Definitive: E-211 has 6 F4 and 0 F5. Now launching a full-resolution scan of **all 17 marks on all 9 sheets** in the background (the pipeline had a drop bug), while I prep the rebuild: || CALLS write_file: {"path": "/tmp/work/rescan_all.py", "content": "import pickle, numpy as np, time\nfrom scipy import fft as sfft\n\ntemps = pickle.load(open('/tmp/work/temps.pkl','rb'))\nSHEETS = ['E-201_power_and_device_plan_1','E-202_power_and_device_plan_2','E-203_power_and_device_plan_3',\n          'E-204_power_and_device_plan_4','E-211_fire_alarm_device_plan','E-231_enlarged_electrical_plans',\n          'E-
 04:37:19 [work] CALLS bash: {"command": "cd /tmp/work && nohup python3 rescan_all.py > rescan.log 2>&1 & echo started $!"}
 04:37:36 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '1,60p' build_final.py"}
+04:37:54 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '60,200p' build_final.py"}
+04:38:09 [work] CALLS bash: {"command": "cd /tmp/work && tail -3 rescan.log && sed -n '200,260p' build_final.py"}
+04:38:38 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '260,400p' build_final.py"}
+04:38:50 [work] CALLS bash: {"command": "cd /tmp/work && tail -2 rescan.log && grep -c \"\" rescan.log"}
+04:40:22 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '400,520p' build_final.py"}
+04:40:48 [work] CALLS bash: {"command": "sleep 60; cd /tmp/work && tail -4 rescan.log"}
