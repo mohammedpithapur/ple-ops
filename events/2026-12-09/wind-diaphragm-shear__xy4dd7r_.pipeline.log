@@ -4,3 +4,9 @@
 02:38:00 tools: drawkit installed
 02:38:02 skeleton: ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/diaphragm_plan.dxf (template)', '/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx (template)', '/filesystem/final_batch4__structural_task5_win
 02:38:06 packed 4 file(s) into /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip
+02:39:00 requirements brief: 63 lines
+02:39:03 regflood scan: started in the background
+02:39:03 thin: deliverables ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']; requirements brief 63 lines
+02:39:03 work: start, 147 min
+02:41:34 regflood scan:  1038 candidates kept of 1038 found in 31 documents; 6 flagged superseded
+02:41:36 floodnote: 41 new lines sent
