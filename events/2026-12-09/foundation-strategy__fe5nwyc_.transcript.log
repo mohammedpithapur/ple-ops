@@ -50,3 +50,9 @@
 06:20:34 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11340,11500p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
 06:21:08 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11500,11640p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
 06:27:09 [work] SAYS: Now let me read the full Basis of Design Rev3 and the EM 1110-1-1905 bearing capacity equations. || CALLS bash: {"command": "cat /tmp/txt/bod_full.txt | head -60"}
+06:27:29 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"4-1\\]\\|4-2\\]\\|4-3\\]\\|4-4\\]\\|4-5\\]\\|Nc =\\|Nq =\\|N\u03b3\\|Shape\\|Depth\\|Inclin\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | sed -n '1,40p'"}
+06:27:45 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1900,2010p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+06:28:01 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '3466,3560p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+06:29:25 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '140,175p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt; grep -n \"1-6\\b\\|(1-6)\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head"}
+06:29:44 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '676,710p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+06:31:44 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('project/cost/AV-CR-2604_bid_schedule_Rev1.xlsx')\nws = wb.active\nfor r in ws.iter_rows(values_only=True):\n    print('|'.join(str(x) for x in r))\n\""}
