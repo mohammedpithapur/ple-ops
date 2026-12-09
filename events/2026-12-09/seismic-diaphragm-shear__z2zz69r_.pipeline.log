@@ -23,3 +23,11 @@
 15:27:41 work-hardbind+1: done (2081 chars)
 15:27:43 hardbind 2: 102 HARD rows, 50 bound, 34 pass, 118 defect(s)
 15:27:43 work-hardbind+2: same conversation, 10 min
+15:36:11 work-hardbind+2: done (2622 chars)
+15:36:13 hardbind 3: 102 HARD rows, 50 bound, 50 pass, 102 defect(s)
+15:36:13 work-hardbind+3: same conversation, 1 min
+15:38:04 work-hardbind+3: done (128 chars)
+15:38:08 hardbind gate: 1 defect(s): ["[HARD] traceability: 50 of 50 HARD requirements have no check that reads the delivered value: no check ['REG-02', 'REG-03', 'REG-04', 'REG-05', 'REG-06', 'REG-07', 'REG-08', 'REG-09', 'REG-10', 'REG-11', 'REG-12', 'REG-13', 'REG-14', 'REG-16', 'REG-17'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py
+15:38:08 earlygap: skipped (4 min left, brief 12687 chars)
+15:38:09 regflood (final): REGFLOOD added 1006 rows to /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx (51 already; 910 from cited documents, 96 of 100 from uncited ones)
+15:38:10 packed 6 file(s) into /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip
