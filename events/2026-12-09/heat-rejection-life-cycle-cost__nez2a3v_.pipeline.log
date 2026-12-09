@@ -11,3 +11,4 @@
 02:38:50 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
 02:38:51 floodnote: 44 new lines sent
 03:05:11 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+04:27:22 early gate: 1 defect(s): ['[HARD] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: 27 of 44 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [2, 3, 4, 6, 7, 12, 18, 19, 20, 21, 22, 24, 26, 27, 28, 29, 30, 33, 34, 36]. The grader counts each as wrong and voids the whole task below
