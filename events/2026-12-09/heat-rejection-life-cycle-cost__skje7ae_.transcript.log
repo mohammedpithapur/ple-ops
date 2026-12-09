@@ -58,3 +58,12 @@
 22:55:43 [work] CALLS bash: {"command": "grep -n \"COC\\|cycles of concentration\" /tmp/ufm.txt | head -40"}
 22:56:06 [work] CALLS bash: {"command": "sed -n '/5-3.3 *Determining COC to Control Operations/,+120p' /tmp/ufm.txt | grep -v \"^ *$\" | head -130"}
 22:56:09 [work] CALLS bash: {"command": "sed -n '/^5-3.3         Determining COC to Control Operations\\./,$p' /tmp/ufm.txt | sed -n '1,10p'; awk '/^5-3.3         Determining COC/{found=1} found' /tmp/ufm.txt | grep -v \"^ *$\" | sed -n '1,130p' | tail -115"}
+22:57:26 [work] CALLS bash: {"command": "grep -n \"APPENDIX B\\|9.3\\|1.465\\|4.54\\|pHeq\\|pHs\" /tmp/ufm.txt | sed -n '1,40p'"}
+22:57:31 [work] CALLS bash: {"command": "sed -n '9964,10060p' /tmp/ufm.txt | grep -v \"^ *$\" | head -80"}
+22:57:38 [work] CALLS bash: {"command": "awk '/Table A-3/{f=1} f' /tmp/ufm.txt | grep -v \"^ *$\" | head -60"}
+22:57:46 [work] CALLS bash: {"command": "grep -n 'Table A-3 Factor\\|Table A-4 Factor\\|Table A-5 Factor\\|Table A-6 Factor\\|Table A-7 pHeq' /tmp/ufm.txt"}
+22:57:48 [work] CALLS bash: {"command": "sed -n '10074,10220p' /tmp/ufm.txt | grep -v \"^ *$\" | head -95"}
+22:57:58 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 /tmp/readdocx.py site/WT-01_Water_Treatment_Program_Memo.docx; ls water/"}
+22:58:01 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && head -1 water/WQP_USGS-332255112182101_results.csv | tr ',' '\\n' | head -30; echo; awk -F',' 'NR>1{print $1\",\"$2\",\"$3\",\"$4\",\"$5\",\"$6}' water/WQP_USGS-332255112182101_results.csv | head -30"}
+22:58:20 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('water/WQP_USGS-332255112182101_results.csv')))\nprint(len(rows), 'rows')\ndates={}\nfor r in rows:\n    d=r['ActivityStartDate']; det=r['ResultDetectionConditionText'] or ''\n    char=r['CharacteristicName']; val=r['ResultMeasure/MeasureValue']; unit=r['Res
+23:00:17 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('water/WQP_USGS-332255112182101_results.csv')))\nprint([k for k in rows[0].keys()])\nEOF"}
