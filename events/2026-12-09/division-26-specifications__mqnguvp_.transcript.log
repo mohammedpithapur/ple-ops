@@ -114,3 +114,7 @@
 20:56:30 [work] CALLS bash: {"command": "cd /tmp/work && cat GSB-01_Generator_Step-Load_Basis_Rev1.pdf.txt"}
 20:57:45 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/30_drawings && ls"}
 20:58:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && find . -iname \"*M-601*\" -o -iname \"*M601*\" | head; ls 40_product_data 40_studies 50_bim"}
+21:01:24 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 - <<'EOF'\nimport openpyxl\nfor f in ['40_studies/M-601_Mechanical_Equipment_Schedule.xlsx','40_studies/GLC-01_Generator_Load_Calculation.xlsx']:\n    wb=openpyxl.load_workbook(f)\n    for ws in wb:\n        print('==== FILE',f,'SHEET',ws.title)\n        for row in ws.iter_rows(values_only=True):\n       
+21:02:13 [work] CALLS bash: {"command": "cd /tmp/work && cat FDB-01_Feeder_Design_Basis_Rev1.pdf.txt"}
+21:02:36 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/work')\nfrom lib import parse_model\nimport collections\nsp,lums,cnd,g,M = parse_model()\nprint('n conduits',len(cnd))\nprint('keys of a conduit:', cnd[0].keys() if isinstance(cnd[0],dict) else cnd[0])\nbyfeeder=collections.defaultdict(list)\nfor c in cnd:\n    byfeeder[c['feeder'] if 'feeder' in c else c['name']].
+21:04:36 [work] CALLS bash: {"command": "cd /tmp/work && cat SCB-01_Short-Circuit_Study_Basis_Rev1.pdf.txt | head -80"}
