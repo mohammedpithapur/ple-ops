@@ -16,3 +16,5 @@
 15:50:19 earlygap: 15 unregistered requirement(s), 157 min left, register(s) []
 15:50:19 work-earlygap+1: same conversation, 153 min
 16:05:45 early gate: 1 defect(s): ["[HARD] traceability: 8 of 13 HARD requirements have no check that reads the delivered value: no check ['VAL2-8-E12', 'VAL2-8-E9', 'VAL2-8-both', 'VAL2-7-scope', 'VAL2-7-nostat', 'MSF4-3.6-23s', 'MSF4-3.6-20p', 'MSF4-3.4-fvdom'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+16:13:45 work-earlygap+1: done (2671 chars)
+16:13:47 earlygap gate: 0 defect(s): []
