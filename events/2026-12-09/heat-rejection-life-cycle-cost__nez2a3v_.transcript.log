@@ -114,3 +114,4 @@
 03:34:46 [work] CALLS bash: {"command": "cd /tmp/p && sed -n '10075,10260p' ufm.txt"}
 03:35:18 [work] CALLS bash: {"command": "ls /tmp/x/ && cat /tmp/x/*WT-01* 2>/dev/null | head -80"}
 03:35:36 [work] CALLS bash: {"command": "cd /tmp/p && grep -n -i \"silica\" ufm.txt | head -20; echo ===; grep -n -B3 -A6 \"150 ppm\" ufm.txt | sed -n '1,40p'"}
+03:37:54 [work] CALLS write_file: {"path": "/tmp/ple_work/sim.py", "content": "\"\"\"Plant simulator per DC-02 Rev3 (bins, staging, VS tower, EIR chiller, water).\"\"\"\nimport json, math, sys\nsys.path.insert(0, '/tmp/ple_work')\nfrom core import *\n\nBINS = json.load(open('/tmp/climate2.json'))['bins']      # {\"wbMid|dbMid\": hours}\nPRESS_kPa = json.load(open('/tmp/climate2.json'))['press_kPa']\nCURVES = json.load(open('/tmp/c
