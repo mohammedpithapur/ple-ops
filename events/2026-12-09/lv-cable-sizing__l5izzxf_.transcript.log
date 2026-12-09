@@ -28,3 +28,6 @@
 09:19:14 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && ls specs/ && for f in specs/*; do echo \"=== $f\"; pdftotext -layout \"$f\" - 2>/dev/null | head -40; done 2>&1 | head -150"}
 09:22:41 [work] (empty turn)
 09:26:12 [work] (empty turn)
+09:29:55 [work] CALLS bash: {"command": "sed -n '1549,1600p' /tmp/u520.txt"} || CALLS bash: {"command": "sed -n '1516,1549p' /tmp/u520.txt"}
+09:31:05 [work] CALLS bash: {"command": "sed -n '1,100p' /tmp/cascadia.txt"}
+09:32:05 [work] CALLS bash: {"command": "sed -n '100,201p' /tmp/cascadia.txt"}
