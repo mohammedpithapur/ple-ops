@@ -1,0 +1,8 @@
+sol: /home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables/files/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py
+py=
+timeout: failed to run command ‘solution.py’: No such file or directory
+total 40
+drwx------  2 ple  ple   4096 Dec  9 13:36 .
+drwxrwxrwt 56 root root 12288 Dec  9 13:36 ..
+-rw-r--r--  1 ple  ple  23799 Dec  9 13:36 solution.py
+timeout: failed to run command ‘-’: No such file or directory
