@@ -32,3 +32,8 @@
 06:05:18 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF' > /tmp/txt/reactions_grid.txt 2>&1\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nprint(open('project/structural/AV-CR-2604_base_reactions.csv').read())\nprint('='*40)\nfrom plekit import read_text\nprint(read_text('project/structural/AV-CR-2604_column_grid.dxf'))\nEOF\nwc -l /tmp/txt/reactions_grid.txt"}
 06:05:35 [work] CALLS read_file: {"path": "/tmp/txt/reactions_grid.txt"}
 06:06:00 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"settlement\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -30; echo ====UFC; grep -n -i \"settlement\" UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -30"}
+06:06:14 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '755,830p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+06:08:26 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1,140p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+06:08:55 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF' > /tmp/txt/logs.txt 2>&1\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nimport glob\nfor f in sorted(glob.glob('project/geotech/logs/*.pdf')):\n    print('='*25+f)\n    print(read_text(f))\nEOF\nwc -l /tmp/txt/logs.txt; head -120 /tmp/txt/logs.txt"}
+06:10:39 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"stress concentration\\|replacement ratio\\|1.45\\|stiffness modulus\\|top of pier\\|top-of-pier\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -40"}
+06:10:50 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11480,11620p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}

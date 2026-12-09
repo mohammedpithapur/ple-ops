@@ -1,0 +1,10 @@
+06:07:32 tools: plekit.py installed
+06:07:36 tools: reqscan.py installed
+06:07:39 tools: regflood.py installed
+06:07:43 tools: drawkit installed
+06:07:48 requirements brief: 75 lines
+06:07:51 regflood scan: started in the background
+06:07:51 thin: deliverables []; requirements brief 75 lines
+06:07:52 work: start, 148 min
+06:08:04 regflood scan:  644 candidates kept of 644 found in 40 documents; 0 flagged superseded
+06:08:04 floodnote: 29 new lines sent
