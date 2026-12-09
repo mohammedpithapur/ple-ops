@@ -1,0 +1,210 @@
+Wed Dec  9 12:45:49 UTC 2026
+/dev/root       495G  365G  131G  74% /
+Mem:              31           6           2           0          23          25
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0050-r4-thin.log
+0060-r5-thin.log
+0070-r6-thin.log
+0080-r7-thin.log
+0090-r8-thin.log
+0090-r8-thin.sh
+done
+leftover-logs
+DEV-ENTRY-READY at /home/ple/ple-dev-r8 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-09T12:20:20Z r8 start code 546f720 PLE_
+== r7a
+data-hall-mep-routing 09:06 12:07 reward=0.0 
+          4 early gate: 2 defect
+          2 earlygap: skipped (5 min left, brief 0 chars)
+          1 empty turn 1
+          2 floodnote: 0 new lines sent
+          5 milestone: forced-draft note sent
+          2 regflood scan:  0 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 0 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 2 defect
+          2 thin gate 3: 0 defect
+foundation-strategy 09:06 11:56 reward=0.334 
+          3 REGFLOOD added 1350 rows
+          3 context compacted
+          2 early gate: 0 defect
+          2 early gate: 1 defect
+          2 early gate: 2 defect
+          2 earlygap: skipped (16 min left, brief 10364 chars)
+          5 empty turn 1
+          3 empty turn 2
+          2 floodnote: 44 new lines sent
+          4 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 4 defect
+          2 thin gate 2: 0 defect
+          2 watchdog: nudge after 
+          1 watchdog: reading paused after 
+frame-extension-method 09:06 10:55 reward=0.342 
+          3 REGFLOOD added 293 rows
+          2 early gate: 1 defect
+          2 earlygap gate: 0 defect
+          1 earlygap: 15 unregistered requirement(s), 80 min left, register(s) ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip::const
+          1 earlygap: 15 unregistered requirement(s), 80 min left, register(s) ['\"'\"'/filesystem/field_eng__constructability_4d__blind/output/submission.zip:
+          2 floodnote: 42 new lines sent
+          2 milestone: forced-draft note sent
+          2 regflood scan:  449 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 0 defect
+          1 watchdog: nudge after 
+heat-rejection-life-cycle-cost 09:06 11:52 reward=0.264 
+          3 REGFLOOD added 606 rows
+          2 early gate: 0 defect
+          2 early gate: 1 defect
+          2 earlygap: skipped (19 min left, brief 5631 chars)
+          2 floodnote: 44 new lines sent
+          1 milestone: deliverables complete
+          5 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 34 lines
+          2 thin gate 1: 3 defect
+          2 thin gate 2: 0 defect
+          3 watchdog: nudge after 
+          1 watchdog: reading paused after 
+lv-cable-sizing 09:06 11:17 reward=0.276 
+          3 REGFLOOD added 533 rows
+          2 early gate: 0 defect
+          2 early gate: 2 defect
+          2 earlygap: skipped (54 min left, brief 11091 chars)
+          1 empty turn 1
+          1 empty turn 2
+          2 floodnote: 42 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  600 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 0 defect
+          3 watchdog: nudge after 
+          1 watchdog: reading paused after 
+mv-conveyance-study 09:06 11:56 reward=0.156 
+          3 REGFLOOD added 954 rows
+          2 early gate: 0 defect
+          4 early gate: 3 defect
+          2 early gate: 4 defect
+          2 early gate: 5 defect
+          2 earlygap: skipped (15 min left, brief 11187 chars)
+          1 empty turn 1
+          2 floodnote: 46 new lines sent
+          1 milestone: deliverables complete
+          5 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 66 lines
+          2 thin gate 1: 5 defect
+          2 thin gate 2: 1 defect
+          2 thin gate 3: 0 defect
+          2 watchdog: nudge after 
+          1 watchdog: reading paused after 
+== r7b
+cooling-water-flush-plan 09:19 11:57 reward=0.211 
+          3 REGFLOOD added 51 rows
+          2 early gate: 0 defect
+          2 early gate: 2 defect
+          2 earlygap: skipped (27 min left, brief 12479 chars)
+          3 empty turn 1
+          2 floodnote: 43 new lines sent
+          1 milestone: deliverables complete
+          4 milestone: forced-draft note sent
+          2 regflood scan:  2904 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 67 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 0 defect
+          1 watchdog: nudge after 
+data-center-site-model 09:19 12:18 reward=0.0 
+          2 earlygap: skipped (4 min left, brief 0 chars)
+          6 empty turn 1
+          5 empty turn 2
+          2 floodnote: 0 new lines sent
+          1 milestone: forced-draft note sent
+          2 regflood scan:  14 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 0 lines
+          2 thin gate 1: 2 defect
+          2 thin gate 2: 2 defect
+data-hall-device-takeoff 09:19 11:59 reward=0.139 
+          3 REGFLOOD added 407 rows
+          2 earlygap: skipped (25 min left, brief 9394 chars)
+          1 empty turn 1
+          2 floodnote: 42 new lines sent
+          5 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 65 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 0 defect
+          3 watchdog: nudge after 
+division-26-specifications 09:19 11:41 reward=0.105 
+          2 early gate: 0 defect
+          2 earlygap: skipped (43 min left, brief 10889 chars)
+          2 floodnote: 49 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  3000 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 76 lines
+          2 thin gate 1: 0 defect
+          2 watchdog: nudge after 
+          2 watchdog: reading paused after 
+seismic-diaphragm-shear 09:19 12:13 reward=0.165 
+          3 REGFLOOD added 7 rows
+          2 earlygap: skipped (15 min left, brief 12687 chars)
+          3 empty turn 1
+          2 floodnote: 43 new lines sent
+          5 milestone: forced-draft note sent
+          2 no change since
+          2 regflood scan:  1245 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 64 lines
+          2 thin gate 1: 3 defect
+          2 thin gate 2: 1 defect
+          2 thin gate 3: 1 defect
+          2 thin gate 4: 1 defect
+          2 watchdog: nudge after 
+wind-diaphragm-shear 09:19 11:29 reward=0.122 
+          3 REGFLOOD added 37 rows
+          2 early gate: 0 defect
+          2 earlygap: skipped (54 min left, brief 11015 chars)
+          3 empty turn 1
+          1 empty turn 2
+          2 floodnote: 41 new lines sent
+          1 milestone: deliverables complete
+          2 milestone: forced-draft note sent
+          2 regflood scan:  1038 candidates
+          2 regflood scan: started in the background
+          2 requirements brief: 63 lines
+          2 thin gate 1: 1 defect
+          2 thin gate 2: 0 defect
+          2 watchdog: nudge after 
+          1 watchdog: reading paused after 
+== r8a
+data-hall-mep-routing running
+foundation-strategy running
+heat-rejection-life-cycle-cost running
+les-mesh-resolution running
+lv-cable-sizing running
+mv-conveyance-study running
+== r8b
+data-center-site-model running
+division-26-specifications running
+emergency-spillway-check running
+landscape-sheet-revision running
+pre-application-capacity-respons running
+seismic-diaphragm-shear running
