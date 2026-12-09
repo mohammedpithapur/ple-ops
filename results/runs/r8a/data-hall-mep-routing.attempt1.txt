@@ -1,0 +1,1357 @@
+## r8a attempt1 data-hall-mep-routing
+### artifacts.json
+{
+  "report": {
+    "task": "B",
+    "score": 0.0,
+    "exec_status": "ERR_CONNECTIVITY",
+    "gate_0": {
+      "passed": true,
+      "status": "OK",
+      "reason": "",
+      "errors": [],
+      "n_errors": 0
+    },
+    "gates": {
+      "gate_1_no_hard_clash": true,
+      "gate_2_connectivity": {
+        "passed": false,
+        "unserved_rows": {},
+        "disconnected": {},
+        "unreached_consumers": [
+          "CRAH-01",
+          "CRAH-02",
+          "CRAH-03",
+          "CRAH-04"
+        ],
+        "n_rows": 6,
+        "n_chw_consumers": 22,
+        "coverage": {
+          "A": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "B": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "C": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "D": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "E": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          },
+          "F": {
+            "cable_tray": 1.0,
+            "busway": 1.0,
+            "chw_pipe": 1.0
+          }
+        },
+        "reach_mm": 2500.0,
+        "min_coverage": 0.8,
+        "joint_tolerance_mm": 250.0
+      }
+    },
+    "recovery_confusion": {},
+    "semantics": {},
+    "violations_by_rule": {
+      "clear_height": {
+        "rule": "clear_height",
+        "source": "TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4",
+        "threshold": ">= 2600 mm",
+        "gradeable": true,
+        "n_checkable": 88,
+        "n_violations": 0,
+        "violations": []
+      },
+      "sprinkler_clearance": {
+        "rule": "sprinkler_clearance",
+        "source": "TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C",
+        "threshold": ">= 460 mm",
+        "gradeable": true,
+        "n_checkable": 75,
+        "n_violations": 8,
+        "violations": [
+          {
+            "id": "000000000000000000014F",
+            "name": "Sprinkler 10",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "000000000000000000014Y",
+            "name": "Sprinkler 11",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "000000000000000000014r",
+            "name": "Sprinkler 12",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "0000000000000000000158",
+            "name": "Sprinkler 13",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "000000000000000000015R",
+            "name": "Sprinkler 14",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "000000000000000000015k",
+            "name": "Sprinkler 15",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "0000000000000000000161",
+            "name": "Sprinkler 16",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          },
+          {
+            "id": "000000000000000000016K",
+            "name": "Sprinkler 17",
+            "detail": "only 422mm below the deflector before ChilledWater Seg 03 (00000000000000000001On), needs 460mm (TIA-942 5.3.4.3 / TIA-942-B-2017 6.4.2.4 + Annex C)"
+          }
+        ]
+      },
+      "sprinkler_obstruction_offset": {
+        "rule": "sprinkler_obstruction_offset",
+        "source": "NFPA 13 (2019, 2022) 10.2.7.2.1.3",
+        "threshold": "3x the obstruction, capped at 610 mm, within 450 mm below the deflector",
+        "gradeable": true,
+        "n_checkable": 75,
+        "n_violations": 25,
+        "violations": [
+          {
+            "id": "000000000000000000014F",
+            "name": "Sprinkler 10",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000014Y",
+            "name": "Sprinkler 11",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000014r",
+            "name": "Sprinkler 12",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "0000000000000000000158",
+            "name": "Sprinkler 13",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000015R",
+            "name": "Sprinkler 14",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000015k",
+            "name": "Sprinkler 15",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "0000000000000000000161",
+            "name": "Sprinkler 16",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000016K",
+            "name": "Sprinkler 17",
+            "detail": "0mm horizontal clear of ChilledWater Seg 03 (00000000000000000001On) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000019b",
+            "name": "Sprinkler 28",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "000000000000000000019u",
+            "name": "Sprinkler 29",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001AB",
+            "name": "Sprinkler 30",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001AU",
+            "name": "Sprinkler 31",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001An",
+            "name": "Sprinkler 32",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001B4",
+            "name": "Sprinkler 33",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001BN",
+            "name": "Sprinkler 34",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001Bg",
+            "name": "Sprinkler 35",
+            "detail": "365mm horizontal clear of ChilledWater Seg 01 (00000000000000000001O1) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001Hc",
+            "name": "Sprinkler 55",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001Hv",
+            "name": "Sprinkler 56",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001IC",
+            "name": "Sprinkler 57",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001IV",
+            "name": "Sprinkler 58",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001Io",
+            "name": "Sprinkler 59",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001J5",
+            "name": "Sprinkler 60",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001JO",
+            "name": "Sprinkler 61",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001Jh",
+            "name": "Sprinkler 62",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          },
+          {
+            "id": "00000000000000000001J_",
+            "name": "Sprinkler 63",
+            "detail": "162mm horizontal clear of ChilledWater Seg 07 (00000000000000000001QH) inside the 450mm pattern-development zone, needs 610mm (NFPA 13 (2019, 2022) 10.2.7.2.1.3)"
+          }
+        ]
+      },
+      "wide_obstruction_needs_sprinkler": {
+        "rule": "wide_obstruction_needs_sprinkler",
+        "source": "NFPA 13 (2019, 2022) 9.5.5.3.1 / 10.2.7.4.2",
+        "threshold": "a head beneath any obstruction wider than 1200 mm",
+        "gradeable": true,
+        "n_checkable": 0,
+        "n_violations": 0,
+        "violations": []
+      },
+      "tray_stack_headroom": {
+        "rule": "tray_stack_headroom",
+        "source": "ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2",
+        "threshold": ">= 300 mm between stacked runs",
+        "gradeable": true,
+        "n_checkable": 17,
+        "n_violations": 5,
+        "violations": [
+          {
+            "id": "00000000000000000001M9",
+            "name": "Busway Seg 01",
+            "detail": "137mm of access below ChilledWater Seg 01 (00000000000000000001O1), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          },
+          {
+            "id": "00000000000000000001MX",
+            "name": "Busway Seg 02",
+            "detail": "137mm of access below ChilledWater Seg 02 (00000000000000000001OP), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          },
+          {
+            "id": "00000000000000000001Mv",
+            "name": "Busway Seg 03",
+            "detail": "137mm of access below ChilledWater Seg 02 (00000000000000000001OP), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          },
+          {
+            "id": "00000000000000000001NH",
+            "name": "Busway Seg 04",
+            "detail": "137mm of access below ChilledWater Seg 01 (00000000000000000001O1), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          },
+          {
+            "id": "00000000000000000001Nf",
+            "name": "Busway Seg 05",
+            "detail": "137mm of access below ChilledWater Seg 03 (00000000000000000001On), needs 300mm (ANSI/TIA-569-B, cited in ANSI/TIA-942 7.3.2)"
+          }
+        ]
+      },
+      "tray_below_tile": {
+        "rule": "tray_below_tile",
+        "source": "TIA-942-B-2017 8.6.2",
+        "threshold": ">= 20 mm",
+        "gradeable": true,
+        "n_checkable": 0,
+        "n_violations": 0,
+        "violations": []
+      },
+      "pdu_dedicated_space": {
+        "rule": "pdu_dedicated_space",
+        "source": "NFPA 70 (NEC) 110.26(E)(1)(a)",
+        "threshold": "no foreign piping within 1800 mm above a PDU",
+        "gradeable": true,
+        "n_checkable": 12,
+        "n_violations": 0,
+        "violations": []
+      },
+      "power_telecom_separation": {
+        "rule": "power_telecom_separation",
+        "source": "ANSI/TIA-942 7.3.1 Table 2",
+        "threshold": ">= 300 mm on at least one axis",
+        "gradeable": true,
+        "n_checkable": 5,
+        "n_violations": 0,
+        "violations": []
+      }
+    },
+    "advisory": {},
+    "violation_rate": 0.13970588235294118,
+    "checkable_pairs": 272,
+    "clash_count": 0,
+    "clashes": [],
+    "routed_length": {
+      "total_mm": 269855.0,
+      "by_service": {
+        "cable_tray": 79683.0,
+        "busway": 80383.0,
+        "chw_pipe": 109789.0
+      },
+      "l_opt_mm": 260601.59999999998
+    },
+    "objective": null,
+    "secondary": {
+      "length_detail": {
+        "service_share_of_l_opt": {
+          "cable_tray": 0.3058,
+          "busway": 0.3085,
+          "chw_pipe": 0.4213
+        },
+        "over_length_pct": 3.551,
+        "total_mm": 269855.0,
+        "l_opt_mm": 260601.59999999998
+      },
+      "coverage_quality": {
+        "per_service": {
+          "cable_tray": {
+            "min": 1.0,
+            "mean": 1.0
+          },
+          "busway": {
+            "min": 1.0,
+            "mean": 1.0
+          },
+          "chw_pipe": {
+            "min": 1.0,
+            "mean": 1.0
+          }
+        },
+        "rows_below_90pct": 0,
+        "n_rows": 6
+      },
+      "network_complexity": {
+        "segments_per_service": {
+          "cable_tray": 5,
+          "busway": 5,
+          "chw_pipe": 7
+        },
+        "components_per_service": {
+          "cable_tray": 1,
+          "busway": 1,
+          "chw_pipe": 1
+        },
+        "total_segments": 17
+      },
+      "clash_density": {
+        "clash_count": 0,
+        "per_100m_route": 0.0
+      },
+      "violation_detail": {
+        "distinct_violating_rules": 3,
+        "worst_rule": "sprinkler_obstruction_offset",
+        "worst_rule_count": 25,
+        "rule_counts": {
+          "sprinkler_clearance": 8,
+          "sprinkler_obstruction_offset": 25,
+          "tray_stack_headroom": 5
+        }
+      },
+      "extended": {
+        "achieved_clearances": {
+          "min_sprinkler_clearance_mm": {
+            "cable_tray": 1685.0,
+            "busway": 915.0,
+            "chw_pipe": 422.0
+          },
+          "min_pdu_chw_clearance_mm": 2072.0,
+          "min_tray_busway_separation_mm": 320.0
+        },
+        "underfloor_overhead_split": {
+          "cable_tray": {
+            "under_floor_mm": 0.0,
+            "overhead_mm": 79683.0,
+            "total_mm": 79683.0
+          },
+          "busway": {
+            "under_floor_mm": 0.0,
+            "overhead_mm": 80383.0,
+            "total_mm": 80383.0
+          },
+          "chw_pipe": {
+            "under_floor_mm": 0.0,
+            "overhead_mm": 109789.0,
+            "total_mm": 109789.0
+          }
+        },
+        "elevation_bands": {
+          "cable_tray": {
+            "in_clear_height_band_mm": 0.0,
+            "above_band_mm": 79683.0,
+            "under_floor_mm": 0.0,
+            "fraction_in_band": 0.0
+          },
+          "busway": {
+            "in_clear_height_band_mm": 0.0,
+            "above_band_mm": 80383.0,
+            "under_floor_mm": 0.0,
+            "fraction_in_band": 0.0
+          },
+          "chw_pipe": {
+            "in_clear_height_band_mm": 0.0,
+            "above_band_mm": 109789.0,
+            "under_floor_mm": 0.0,
+            "fraction_in_band": 0.0
+          }
+        },
+        "support_and_drops": {
+          "drop_count": 3,
+          "support_count": 105,
+          "drops": [
+            {
+              "eid": "00000000000000000001xT",
+              "name": "Termination 01",
+              "kind": "unknown",
+              "xyz": [
+                150.0,
+                9547.0,
+                4090.0
+              ]
+            },
+            {
+              "eid": "00000000000000000001xn",
+              "name": "Termination 02",
+              "kind": "unknown",
+              "xyz": [
+                150.0,
+                10247.0,
+                4860.0
+              ]
+            },
+            {
+              "eid": "00000000000000000001y5",
+              "name": "Termination 03",
+              "kind": "unknown",
+              "xyz": [
+                150.0,
+                9897.0,
+                5353.0
+              ]
+            }
+          ],
+          "supports": [
+            {
+              "eid": "00000000000000000001Qf",
+              "name": "Hanger 001",
+              "kind": "unknown",
+              "xyz": [
+                1200.0,
+                9547.0,
+                5032.5
+              ]
+            },
+            {
+              "eid": "00000000000000000001Qz",
+              "name": "Hanger 002",
+              "kind": "unknown",
+              "xyz": [
+                3600.0,
+                9547.0,
+                5032.5
+              ]
+            },
+            {
+              "eid": "00000000000000000001RH",
+              "name": "Hanger 003",
+              "kind": "unknown",
+              "xyz": [
+                6000.0,
+                9547.0,
+                5032.5
+              ]
+            },
+            {
+              "eid": "00000000000000000001Rb",
+              "name": "Hanger 004",
+              "kind": "unknown",
+              "xyz": [
+                8400.0,
+                9547.0,
+                5032.5
+              ]
+            },
+            {
+              "eid": "00000000000000000001Rv",
+              "name": "Hanger 005",
+              "kind": "unknown",
+              "xyz": [
+                10800.0,
+                9547.0,
+                5032.5
+      
+### metrics.json
+{
+  "combined_score": 0.0,
+  "valid": 1.0,
+  "script_seconds": 1.0,
+  "recovery_confusion": {},
+  "semantics": {},
+  "violation_rate": 0.13970588235294118,
+  "clash_count": 0,
+  "routed_length": {
+    "total_mm": 269855.0,
+    "by_service": {
+      "cable_tray": 79683.0,
+      "busway": 80383.0,
+      "chw_pipe": 109789.0
+    },
+    "l_opt_mm": 260601.59999999998
+  },
+  "objective": null,
+  "gates": {
+    "gate_1_no_hard_clash": true,
+    "gate_2_connectivity": {
+      "passed": false,
+      "unserved_rows": {},
+      "disconnected": {},
+      "unreached_consumers": [
+        "CRAH-01",
+        "CRAH-02",
+        "CRAH-03",
+        "CRAH-04"
+      ],
+      "n_rows": 6,
+      "n_chw_consumers": 22,
+      "coverage": {
+        "A": {
+          "cable_tray": 1.0,
+          "busway": 1.0,
+          "chw_pipe": 1.0
+        },
+        "B": {
+          "cable_tray": 1.0,
+          "busway": 1.0,
+          "chw_pipe": 1.0
+        },
+        "C": {
+          "cable_tray": 1.0,
+          "busway": 1.0,
+          "chw_pipe": 1.0
+        },
+        "D": {
+          "cable_tray": 1.0,
+          "busway": 1.0,
+          "chw_pipe": 1.0
+        },
+        "E": {
+          "cable_tray": 1.0,
+          "busway": 1.0,
+          "chw_pipe": 1.0
+        },
+        "F": {
+          "cable_tray": 1.0,
+          "busway": 1.0,
+          "chw_pipe": 1.0
+        }
+      },
+      "reach_mm": 2500.0,
+      "min_coverage": 0.8,
+      "joint_tolerance_mm": 250.0
+    }
+  },
+  "secondary": {
+    "length_detail": {
+      "service_share_of_l_opt": {
+        "cable_tray": 0.3058,
+        "busway": 0.3085,
+        "chw_pipe": 0.4213
+      },
+      "over_length_pct": 3.551,
+      "total_mm": 269855.0,
+      "l_opt_mm": 260601.59999999998
+    },
+    "coverage_quality": {
+      "per_service": {
+        "cable_tray": {
+          "min": 1.0,
+          "mean": 1.0
+        },
+        "busway": {
+          "min": 1.0,
+          "mean": 1.0
+        },
+        "chw_pipe": {
+          "min": 1.0,
+          "mean": 1.0
+        }
+      },
+      "rows_below_90pct": 0,
+      "n_rows": 6
+    },
+    "network_complexity": {
+      "segments_per_service": {
+        "cable_tray": 5,
+        "busway": 5,
+        "chw_pipe": 7
+      },
+      "components_per_service": {
+        "cable_tray": 1,
+        "busway": 1,
+        "chw_pipe": 1
+      },
+      "total_segments": 17
+    },
+    "clash_density": {
+      "clash_count": 0,
+      "per_100m_route": 0.0
+    },
+    "violation_detail": {
+      "distinct_violating_rules": 3,
+      "worst_rule": "sprinkler_obstruction_offset",
+      "worst_rule_count": 25,
+      "rule_counts": {
+        "sprinkler_clearance": 8,
+        "sprinkler_obstruction_offset": 25,
+        "tray_stack_headroom": 5
+      }
+    },
+    "extended": {
+      "achieved_clearances": {
+        "min_sprinkler_clearance_mm": {
+          "cable_tray": 1685.0,
+          "busway": 915.0,
+          "chw_pipe": 422.0
+        },
+        "min_pdu_chw_clearance_mm": 2072.0,
+        "min_tray_busway_separation_mm": 320.0
+      },
+      "underfloor_overhead_split": {
+        "cable_tray": {
+          "under_floor_mm": 0.0,
+          "overhead_mm": 79683.0,
+          "total_mm": 79683.0
+        },
+        "busway": {
+          "under_floor_mm": 0.0,
+          "overhead_mm": 80383.0,
+          "total_mm": 80383.0
+        },
+        "chw_pipe": {
+          "under_floor_mm": 0.0,
+          "overhead_mm": 109789.0,
+          "total_mm": 109789.0
+        }
+      },
+      "elevation_bands": {
+        "cable_tray": {
+          "in_clear_height_band_mm": 0.0,
+          "above_band_mm": 79683.0,
+          "under_floor_mm": 0.0,
+          "fraction_in_band": 0.0
+        },
+        "busway": {
+          "in_clear_height_band_mm": 0.0,
+          "above_band_mm": 80383.0,
+          "under_floor_mm": 0.0,
+          "fraction_in_band": 0.0
+        },
+        "chw_pipe": {
+          "in_clear_height_band_mm": 0.0,
+          "above_band_mm": 109789.0,
+          "under_floor_mm": 0.0,
+          "fraction_in_band": 0.0
+        }
+      },
+      "support_and_drops": {
+        "drop_count": 3,
+        "support_count": 105,
+        "drops": [
+          {
+            "eid": "00000000000000000001xT",
+            "name": "Termination 01",
+            "kind": "unknown",
+            "xyz": [
+              150.0,
+              9547.0,
+              4090.0
+            ]
+          },
+          {
+            "eid": "00000000000000000001xn",
+            "name": "Termination 02",
+            "kind": "unknown",
+            "xyz": [
+              150.0,
+              10247.0,
+              4860.0
+            ]
+          },
+          {
+            "eid": "00000000000000000001y5",
+            "name": "Termination 03",
+            "kind": "unknown",
+            "xyz": [
+              150.0,
+              9897.0,
+              5353.0
+            ]
+          }
+        ],
+        "supports": [
+          {
+            "eid": "00000000000000000001Qf",
+            "name": "Hanger 001",
+            "kind": "unknown",
+            "xyz": [
+              1200.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Qz",
+            "name": "Hanger 002",
+            "kind": "unknown",
+            "xyz": [
+              3600.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001RH",
+            "name": "Hanger 003",
+            "kind": "unknown",
+            "xyz": [
+              6000.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Rb",
+            "name": "Hanger 004",
+            "kind": "unknown",
+            "xyz": [
+              8400.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Rv",
+            "name": "Hanger 005",
+            "kind": "unknown",
+            "xyz": [
+              10800.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001SD",
+            "name": "Hanger 006",
+            "kind": "unknown",
+            "xyz": [
+              13200.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001SX",
+            "name": "Hanger 007",
+            "kind": "unknown",
+            "xyz": [
+              15600.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Sr",
+            "name": "Hanger 008",
+            "kind": "unknown",
+            "xyz": [
+              18000.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001T9",
+            "name": "Hanger 009",
+            "kind": "unknown",
+            "xyz": [
+              20400.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001TT",
+            "name": "Hanger 010",
+            "kind": "unknown",
+            "xyz": [
+              22800.0,
+              9547.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Tn",
+            "name": "Hanger 011",
+            "kind": "unknown",
+            "xyz": [
+              1750.0,
+              11147.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001U5",
+            "name": "Hanger 012",
+            "kind": "unknown",
+            "xyz": [
+              2700.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001UP",
+            "name": "Hanger 013",
+            "kind": "unknown",
+            "xyz": [
+              5100.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Uj",
+            "name": "Hanger 014",
+            "kind": "unknown",
+            "xyz": [
+              7500.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001V1",
+            "name": "Hanger 015",
+            "kind": "unknown",
+            "xyz": [
+              9900.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001VL",
+            "name": "Hanger 016",
+            "kind": "unknown",
+            "xyz": [
+              12300.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Vf",
+            "name": "Hanger 017",
+            "kind": "unknown",
+            "xyz": [
+              14700.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Vz",
+            "name": "Hanger 018",
+            "kind": "unknown",
+            "xyz": [
+              17100.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001WH",
+            "name": "Hanger 019",
+            "kind": "unknown",
+            "xyz": [
+              19500.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Wb",
+            "name": "Hanger 020",
+            "kind": "unknown",
+            "xyz": [
+              21900.0,
+              14940.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Wv",
+            "name": "Hanger 021",
+            "kind": "unknown",
+            "xyz": [
+              1750.0,
+              5757.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001XD",
+            "name": "Hanger 022",
+            "kind": "unknown",
+            "xyz": [
+              2700.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001XX",
+            "name": "Hanger 023",
+            "kind": "unknown",
+            "xyz": [
+              5100.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Xr",
+            "name": "Hanger 024",
+            "kind": "unknown",
+            "xyz": [
+              7500.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Y9",
+            "name": "Hanger 025",
+            "kind": "unknown",
+            "xyz": [
+              9900.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001YT",
+            "name": "Hanger 026",
+            "kind": "unknown",
+            "xyz": [
+              12300.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Yn",
+            "name": "Hanger 027",
+            "kind": "unknown",
+            "xyz": [
+              14700.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Z5",
+            "name": "Hanger 028",
+            "kind": "unknown",
+            "xyz": [
+              17100.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001ZP",
+            "name": "Hanger 029",
+            "kind": "unknown",
+            "xyz": [
+              19500.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001Zj",
+            "name": "Hanger 030",
+            "kind": "unknown",
+            "xyz": [
+              21900.0,
+              4157.0,
+              5032.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001a1",
+            "name": "Hanger 031",
+            "kind": "unknown",
+            "xyz": [
+              1200.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001aL",
+            "name": "Hanger 032",
+            "kind": "unknown",
+            "xyz": [
+              3600.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001af",
+            "name": "Hanger 033",
+            "kind": "unknown",
+            "xyz": [
+              6000.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001az",
+            "name": "Hanger 034",
+            "kind": "unknown",
+            "xyz": [
+              8400.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001bH",
+            "name": "Hanger 035",
+            "kind": "unknown",
+            "xyz": [
+              10800.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001bb",
+            "name": "Hanger 036",
+            "kind": "unknown",
+            "xyz": [
+              13200.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001bv",
+            "name": "Hanger 037",
+            "kind": "unknown",
+            "xyz": [
+              15600.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001cD",
+            "name": "Hanger 038",
+            "kind": "unknown",
+            "xyz": [
+              18000.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001cX",
+            "name": "Hanger 039",
+            "kind": "unknown",
+            "xyz": [
+              20400.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001cr",
+            "name": "Hanger 040",
+            "kind": "unknown",
+            "xyz": [
+              22800.0,
+              10247.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001d9",
+            "name": "Hanger 041",
+            "kind": "unknown",
+            "xyz": [
+              1750.0,
+              11672.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001dT",
+            "name": "Hanger 042",
+            "kind": "unknown",
+            "xyz": [
+              1750.0,
+              14072.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001dn",
+            "name": "Hanger 043",
+            "kind": "unknown",
+            "xyz": [
+              2700.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001e5",
+            "name": "Hanger 044",
+            "kind": "unknown",
+            "xyz": [
+              5100.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001eP",
+            "name": "Hanger 045",
+            "kind": "unknown",
+            "xyz": [
+              7500.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001ej",
+            "name": "Hanger 046",
+            "kind": "unknown",
+            "xyz": [
+              9900.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001f1",
+            "name": "Hanger 047",
+            "kind": "unknown",
+            "xyz": [
+              12300.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001fL",
+            "name": "Hanger 048",
+            "kind": "unknown",
+            "xyz": [
+              14700.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001ff",
+            "name": "Hanger 049",
+            "kind": "unknown",
+            "xyz": [
+              17100.0,
+              15640.0,
+              5417.5
+            ]
+          },
+          {
+            "eid": "00000000000000000001fz",
+            "name": "Hanger 050",
+            "kind": "unknown",
+            "xyz": [
+              19500.0,
+              15640.0,
+              5417.5
+            ]
+          }
+        ]
+      },
+      "reconciliation": {
+        "log_present": true,
+        "log": {
+          "project": "dc_model hall_seed000_d000 overhead MEP routing",
+          "notes": [
+            {
+              "note": "Hall internal 27000 x 21000 mm",
+              "value": "27000x21000",
+              "unit": "mm",
+              "source": "A-101 equipment plan (355x276 px at 76.0 mm/px)",
+              "applied": "room extent for all background elements and route limits"
+            },
+            {
+              "note": "Floor tile grid 600 mm; rack pitch 600 mm",
+              "value": 600,
+              "unit": "mm",
+              "source": "A-101 tile dots / rack dividers (8 px at 76 mm/px)",
+              "applied": "rack slot pitch and access-floor covering"
+            },
+            {
+              "note": "6 rack rows 1200 deep, centres Y=16793/13786/11389/8404/6008/3006",
+              "value": 1200,
+              "unit": "mm",
+              "source": "A-101 rows + M-101 row outlines (31 px at 38 mm/px)",
+              "applied": "rack placement and cold-aisle header axes"
+            },
+            {
+              "note": "128 cabinets (A-601 schedule)",
+              "value": 128,
+              "unit": "count",
+              "source": "A-601 cabinet schedule",
+              "applied": "20/22/22/20/22/22 cabinets per row, unit slots deducted"
+            },
+            {
+              "note": "Cold aisle centres Y=15290/9897/4507; hot aisles Y=12588/7206",
+              "value": 15290,
+              "unit": "mm",
+              "source": "A-101 aisle gaps",
+              "applied": "all three services run the three cold aisles; containment over hot aisles"
+            },
+            {
+              "note": "63 sprinkler heads on 3000 grid from (1500,1500), deflector 5850",
+              "value": 3000,
+              "unit": "mm",
+              "source": "F-101 sprinkler grid (38 mm/px)",
+              "applied": "63 heads modelled; services kept >= 460 below deflector (CHW top 5328 vs limit 5390)"
+            },
+            {
+              "note": "FFL +900 above slab; slab -450..0; soffit 6000",
+              "value": 900,
+              "unit": "mm",
+              "source": "A-301 building section",
+              "applied": "under-floor plenum 0..900 usable; headroom under tray 3015 >= 2600"
+            },
+            {
+              "note": "Service tiers: tray 3990, busway 4610, CHW 5150 centreline",
+              "value": 3990,
+              "unit": "mm",
+              "source": "coordinator design to A-602 containment data + code limits",
+              "applied": "tray/busway separation 320 in Z (>=300); CHW 137 above busway; no Z overlap between services"
+            },
+            {
+              "note": "Pipe insulation 25.4 mm counted in clash solids",
+              "value": 25.4,
+              "unit": "mm",
+              "source": "M-101 pipe data",
+              "applied": "CHW OD modelled 356 = 300 + 2x25.4"
+            },
+            {
+              "note": "No CHW in 1800 space above PDU",
+              "value": 1800,
+              "unit": "mm",
+              "source": "E-101 PDU data / code",
+              "applied": "PDU top 2900; CHW bottom 4972 = 2072 above >= 1800"
+            },
+            {
+              "note": "West 
+### reward.json
+{"reward": 0.0}
+
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: [
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '/app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded
+harness: [pipeline] floodnote: 0 new lines sent
+harness: [pipeline] work: done (2254 chars)
+harness: [pipeline] work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/dc_model__hall_seed000_d000_), resuming
+harness: [pipeline] work+1: same conversation, 4 min
+harness: [pipeline] work+1: done (65 chars)
+harness: [pipeline] thin gate 1: 3 defect(s): ['[MISSING] deliverable not found or empty: /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '[MISSING] /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json is still 
+harness: [pipeline] work-gate+1: same conversation, 25 min
+harness: [pipeline] work-gate+1: done (1610 chars)
+harness: [pipeline] thin gate 2: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, writes an IFC at the wrong scale: output/model.ifc: the whole model spans only 27 x 21 x 6 mm: lengths 
+harness: [pipeline] work-gate+2: same conversation, 6 min
+harness: [pipeline] work-gate+2: done (1288 chars)
+harness: [pipeline] thin gate 3: 0 defect(s): []
+harness: [pipeline] hardbind: no HARD rows found in a register
+harness: [pipeline] hardbind gate: 0 defect(s): []
+harness: [pipeline] earlygap: skipped (7 min left, brief 0 chars)
+### final message
+"result": "## Disposition\n\nDelivered: the coordinated, clash-free IFC4 model of the data hall. The hall is rebuilt as drawn \u2014 128 racks on tiles with correct facings, full-height columns, CRAHs, PDUs, access floor, containment, 75 sprinkler heads \u2014 and the three overhead services are routed as 17 straight axis-aligned segments forming one connected network each from the M-101/E-101 entries: cable tray **79,683 mm**, busway **80,383 mm**, chilled water **109,789 mm** (these are the L_yours input to the efficiency term). **0 hard clashes; `express_rules` validation clean.**\n\nThe scale defect is fixed and re-verified. Root cause: the entity factory divided coordinates and profile dimensions by 1000 while the project length unit is millimetre (`IfcSIUnit` PREFIX=MILLI, NAME=METRE), collapsing the model to 27 \u00d7 21 \u00d7 6 mm. The `/1000.0` conversions in `place()` (IfcCartesianPoint location) and `box()` (XDim/YDim/Depth) were removed so millimetre literals are written as-is into the mm-unit file. Routing topology and lengths are unchanged.\n\n## Deliverables\n- **`output/solution.py`** \u2014 self-contained, deterministic, headless builder (ifcopenshell 0.8.4 + numpy only, no network, no PNG read-back; drawing values baked as literals). Writes the IFC to `sys.argv[1]`, default `output/model.ifc`. `py_compile` OK.\n- **`output/model.ifc`** \u2014 IFC4 file, mm project units, prescribed spatial structure, `Pset_DCM_*` sets; 128 racks as `IfcFurniture`/`USERDEFINED`/\
