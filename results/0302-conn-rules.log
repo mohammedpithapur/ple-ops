@@ -1,0 +1,487 @@
+### score.py 279-330, 385-410, 832-1080
+def _solid_elements(model: ifcopenshell.file) -> list:
+    """Physical elements, minus voids.
+
+    ``IfcFeatureElement`` covers openings and recesses: subtracted volume, not
+    matter. ifcclash drops them for the same reason — an opening "clashes" with
+    every wall it is cut into.
+    """
+    return [e for e in model.by_type("IfcElement")
+            if not e.is_a("IfcFeatureElement")]
+
+
+def build_scene(model: ifcopenshell.file) -> Scene:
+    """Reduce a model to the realised geometry the rules and matcher need."""
+    physical = _solid_elements(model)
+    spaces = model.by_type("IfcSpace")
+    hall_product = spaces[0] if spaces else None
+
+    wanted = list(physical) + ([hall_product] if hall_product is not None else [])
+    bounds = _world_bounds_mm(model, wanted)
+
+    def to_elem(product) -> Elem | None:
+        box = bounds.get(product.id())
+        if box is None:
+            return None  # no body representation: nothing realised to grade
+        predefined = getattr(product, "PredefinedType", None)
+        object_type = getattr(product, "ObjectType", None)
+        kind = rules.classify_product(product)
+        return Elem(
+            eid=product.GlobalId, name=product.Name or "",
+            kind=kind, ifc_class=product.is_a(),
+            predefined_type=predefined, object_type=object_type,
+            min_mm=box[0], max_mm=box[1],
+            facing=(_facing_from_placement(product)
+                    if kind in rules.FRONTED_KINDS else None),
+            psets=_psets_of(product),
+        )
+
+    elements = tuple(e for e in (to_elem(p) for p in physical) if e is not None)
+    hall = to_elem(hall_product) if hall_product is not None else None
+    if hall is not None:
+        hall = replace(hall, kind="hall")
+    return Scene(
+        elements=elements, hall=hall,
+        hall_polygon_mm=_space_polygon_mm(model, hall_product),
+    )
+
+
+# --------------------------------------------------------------------------
+# recovery — Hungarian assignment, agent -> ground truth
+# --------------------------------------------------------------------------
+
+
+def _type_key(elem: Elem) -> tuple:
+    """What must agree before two elements are even candidates for a match.
+
+    Uses the resolved dcgen kind when known so an agent writing
+    ``ObjectType="RACK"`` still matches a ``"Rack"``, and the raw IFC signature
+    otherwise. The IFC class is part of that signature along with
+    (predefined_type, ObjectType): busway and CHW pipe differ by
+    class, and matching across them would call a pipe a busbar.
+    """
+    if elem.kind != "unknown":
+        return ("kind", elem.kind)
+    return ("raw", elem.ifc_class.upper(),
+            (elem.predefined_type or "").upper(), (elem.object_type or "").upper())
+
+
+@dataclass(frozen=True)
+class Recovery:
+    matched: int
+    missing: int
+    spurious: int
+    mistyped: int
+    n_ground_truth: int
+    n_agent: int
+    pairs: tuple[tuple[str, str], ...] = ()
+    missing_ids: tuple[str, ...] = ()
+    spurious_ids: tuple[str, ...] = ()
+REQUIRED_SERVICES = ("cable_tray", "busway", "chw_pipe")
+
+
+def _rows(scene: Scene) -> dict[str, list[Elem]]:
+    """Rack rows, keyed by ``Pset_DCM_Rack.RowId`` with a geometric fallback."""
+    rows: dict[str, list[Elem]] = {}
+    for rack in scene.of_kind("rack"):
+        row_id = rack.psets.get("Pset_DCM_Rack", {}).get("RowId")
+        key = str(row_id) if row_id else f"y={round(rack.centroid_mm[1]):d}"
+        rows.setdefault(key, []).append(rack)
+    return rows
+
+
+#: How far a run may sit from the row it serves, and how much of the row it has
+#: to cover. Both come from :mod:`dcgen.specs` so the oracle router and this
+#: gate cannot drift apart — a router optimising against a different reach than
+#: the grader measures would produce an ``L_opt`` no submission can be compared
+#: with.
+SERVICE_REACH_MM = float(specs.SERVICE_REACH)
+SERVICE_COVERAGE = float(specs.SERVICE_COVERAGE_FRACTION)
+
+
+def _row_box(racks: Sequence[Elem]) -> tuple[float, float, float, float, int]:
+    """``(lo, hi, across_lo, across_hi, long_axis)`` for a rack row.
+
+    The long axis is derived, not assumed. This generator lays rows along X,
+    but a grader that hard-codes that would silently pass any submission whose
+    rows run the other way.
+    """
+    x0 = min(r.min_mm[0] for r in racks)
+    y0 = min(r.min_mm[1] for r in racks)
+    x1 = max(r.max_mm[0] for r in racks)
+    y1 = max(r.max_mm[1] for r in racks)
+    axis = 0 if (x1 - x0) >= (y1 - y0) else 1
+    return ((x0, x1, y0, y1, 0) if axis == 0 else (y0, y1, x0, x1, 1))
+
+
+def _covered_fraction(runs: Sequence[Elem], lo: float, hi: float,
+                      across_lo: float, across_hi: float, axis: int) -> float:
+    """Fraction of ``lo..hi`` covered by runs that are within reach across."""
+    other = 1 - axis
+    spans: list[tuple[float, float]] = []
+    for run in runs:
+        if (run.min_mm[other] > across_hi + SERVICE_REACH_MM
+                or run.max_mm[other] < across_lo - SERVICE_REACH_MM):
+            continue
+        a, b = max(run.min_mm[axis], lo), min(run.max_mm[axis], hi)
+        if b > a:
+            spans.append((a, b))
+    if not spans or hi <= lo:
+        return 0.0
+    spans.sort()
+    total, reach = 0.0, spans[0][0]
+    for a, b in spans:
+        a = max(a, reach)
+        if b > a:
+            total += b - a
+            reach = b
+    return total / (hi - lo)
+
+
+#: How far apart two segments of the same service may be and still count as
+#: joined. A real pathway is made of straight sections and fittings, and a
+#: submission that models the sections but not the fittings has still described
+#: one network — a quarter of a metre is more slack than any fitting needs and
+#: far less than a missing main.
+JOINT_TOLERANCE_MM = 250.0
+
+
+def _gap_mm(a: Elem, b: Elem, axes: Sequence[int] = (0, 1, 2)) -> float:
+    """How far apart two boxes are on their worst axis; negative where they
+    overlap.
+
+    Named because the joint test and the CHW reach test are the same question
+    at two tolerances. ``_box_clashes`` keeps its own inline form: it needs
+    the per-axis overlaps for its interpenetration message, not a scalar.
+    """
+    return max(max(a.min_mm[i], b.min_mm[i]) - min(a.max_mm[i], b.max_mm[i])
+               for i in axes)
+
+
+def _joined(a: Elem, b: Elem) -> bool:
+    return _gap_mm(a, b) < JOINT_TOLERANCE_MM
+
+
+def networks(runs: Sequence[Elem]) -> list[list[Elem]]:
+    """Connected components of one service's segments."""
+    seen: set[str] = set()
+    out: list[list[Elem]] = []
+    for start in runs:
+        if start.eid in seen:
+            continue
+        seen.add(start.eid)
+        stack, component = [start], []
+        while stack:
+            node = stack.pop()
+            component.append(node)
+            for other in runs:
+                if other.eid not in seen and _joined(node, other):
+                    seen.add(other.eid)
+                    stack.append(other)
+        out.append(component)
+    return out
+
+
+def service_entry_mm(gt: Scene) -> tuple[float, float] | None:
+    """Where the services enter the room, read off the answer key's own trunk.
+
+    The westernmost point of the ground truth's route network. The drawings
+    mark the entry with a leader and a dimension, and the generator routes from
+    it, so the two agree by construction without the grader needing a second
+    channel to be told.
+    """
+    runs = gt.of_kind(*REQUIRED_SERVICES)
+    if not runs:
+        return None
+    west = min(runs, key=lambda r: r.min_mm[0])
+    return (west.min_mm[0], (west.min_mm[1] + west.max_mm[1]) / 2.0)
+
+
+def connectivity(gt: Scene, agent: Scene) -> dict:
+    """Gate 2 — is every rack row actually served by tray, busway and CHW?
+
+    This is the anti-degenerate guard: without it, routing nothing is
+    clash-free and perfectly compliant.
+
+    Asking only whether some run of each service intersects the row's bounding
+    band is not the same question: one spine running up the west wall clips
+    every row's band, so every row would read as served with no branch reaching
+    any row at all.
+
+    A row is served when runs of that service, lying within
+    :data:`SERVICE_REACH_MM` across the row, together cover at least
+    :data:`SERVICE_COVERAGE` of its length. Both numbers are quoted to the agent
+    in the task statement — a gate the submission cannot see is a trap, not a
+    requirement.
+    """
+    # ---- a route has to BE a route: one network per service, reaching the
+    # point the drawings say the services enter the room.
+    #
+    # Without this, gate 2 rewards a submission that is not a route at all.
+    # Three parallel segments per service with no main feeding any of them —
+    # three objects in the same building rather than one system — would
+    # otherwise score perfectly, beating honest submissions because connecting
+    # things costs length and the objective term rewards being short.
+    entry = service_entry_mm(gt)
+    disconnected: dict[str, str] = {}
+    for service in REQUIRED_SERVICES:
+        runs = agent.of_kind(service)
+        if not runs:
+            continue                       # the coverage test already fails it
+        parts = networks(runs)
+        if len(parts) > 1:
+            disconnected[service] = (
+                f"{len(parts)} separate networks, largest {max(len(p) for p in parts)} "
+                f"of {len(runs)} segments — a route has to be joined up")
+        elif entry is not None and not any(
+            (run.min_mm[0] - SERVICE_REACH_MM <= entry[0] <= run.max_mm[0] + SERVICE_REACH_MM)
+            and (run.min_mm[1] - SERVICE_REACH_MM <= entry[1] <= run.max_mm[1] + SERVICE_REACH_MM)
+            for run in runs
+        ):
+            disconnected[service] = (
+                f"nothing within {SERVICE_REACH_MM:.0f}mm of the service entry at "
+                f"({entry[0]:.0f}, {entry[1]:.0f}) — the network is not fed")
+
+    unserved: dict[str, list[str]] = {}
+    coverage: dict[str, dict[str, float]] = {}
+    for row_id, racks in _rows(gt).items():
+        lo, hi, across_lo, across_hi, axis = _row_box(racks)
+        got = {
+            service: _covered_fraction(agent.of_kind(service), lo, hi,
+                                       across_lo, across_hi, axis)
+            for service in REQUIRED_SERVICES
+        }
+        coverage[row_id] = {k: round(v, 3) for k, v in got.items()}
+        missing = [s for s, frac in got.items() if frac < SERVICE_COVERAGE]
+        if missing:
+            unserved[row_id] = missing
+
+    unreached = _unreached_consumers(gt, agent)
+    return {"passed": not unserved and not disconnected and not unreached,
+            "unserved_rows": unserved, "disconnected": disconnected,
+            "unreached_consumers": unreached,
+            "n_rows": len(_rows(gt)), "n_chw_consumers": len(_chw_consumers(gt)),
+            "coverage": coverage,
+            "reach_mm": SERVICE_REACH_MM, "min_coverage": SERVICE_COVERAGE,
+            "joint_tolerance_mm": JOINT_TOLERANCE_MM}
+
+
+def _chw_consumers(gt: Scene) -> list[Elem]:
+    """Everything chilled water exists to reach: the air handlers.
+
+    Rack rows do not consume chilled water, so gate 2 asks both halves: rack-row
+    coverage and reach to every air handler. In-row units put a
+    consumer inside every row, so "a header along the row" is what the row
+    coverage leg is measuring; the perimeter gallery is reached by a spur.
+    """
+    return gt.of_kind("crah")
+
+
+def _unreached_consumers(gt: Scene, agent: Scene) -> list[str]:
+    """CHW consumers with no run of chilled water within reach, in plan.
+
+    In plan, and at :data:`SERVICE_REACH_MM` — the same lenient reading the row
+    coverage leg uses. A tighter number would be defensible engineering and is
+    not defensible grading: the corpus has nothing on in-row pipe connection
+    geometry, and inventing a constant to make a rule bite is how a benchmark
+    ends up measuring obedience instead of reasoning.
+    """
+    runs = agent.of_kind("chw_pipe")
+    return [unit.name or unit.eid for unit in _chw_consumers(gt)
+            if not any(_gap_mm(run, unit, (0, 1)) <= SERVICE_REACH_MM
+                       for run in runs)]
+
+
+def routed_length_mm(scene: Scene) -> dict:
+    """Total routed centreline length, by service.
+
+    A straight run's centreline is its longest world dimension. Bends are
+    modelled as separate segments in dcgen, so summing segments is the
+    centreline length of the whole route.
+    """
+    by_service: dict[str, float] = {}
+    for service in REQUIRED_SERVICES:
+        total = 0.0
+        for run in scene.of_kind(service):
+            total += max(b - a for a, b in zip(run.min_mm, run.max_mm))
+        by_service[service] = total
+    return {"total_mm": sum(by_service.values()), "by_service": by_service}
+
+
+# --------------------------------------------------------------------------
+# task scores
+# --------------------------------------------------------------------------
+
+
+
+def _segment_count(scene: Scene, service: str) -> int:
+    """Number of distinct centreline segments for one service."""
+    return len(scene.of_kind(service))
+
+
+def _component_count(scene: Scene, service: str) -> int:
+    """Number of connected components under the 250 mm joint tolerance."""
+    runs = scene.of_kind(service)
+    if not runs:
+        return 0
+    return len(networks(runs))
+
+### rules.classify
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/rules.py
+#: then drops out, leaving the wall fallback to report ``L = 33000 mm`` in a
+#: hall only 21000 mm deep.
+#: That is stricter than the standard it cites, which the rule battery
+#: forbids.
+BRANCH_LINE_TOL_MM = 150.0
+
+#: Kinds that have a defined front, so "facing" is meaningful. A sprinkler or a
+#: square column has no front; demanding a facing match on those would fail an
+#: agent for a rotation nobody can observe.
+FRONTED_KINDS = frozenset({"rack", "crah", "pdu"})
+
+#: Kinds that hang in the plenum. TIA-942's 2.6 m is floor-to-lowest-overhead-
+#: obstruction, so floor-standing equipment (racks, CRAHs, columns) and the
+#: access floor are not obstructions to room height and are not checked.
+#: Aisle containment is excluded deliberately: a containment roof sits at
+#: cabinet height by definition, and reading the room-height clause as banning
+#: it would fail every legal contained-aisle layout.
+OVERHEAD_KINDS = frozenset({"sprinkler", "cable_tray", "busway", "chw_pipe"})
+
+#: What a service run may terminate on top of without becoming an obstruction
+#: to room height. CRAH only, and that narrowness is the whole point.
+#:
+#: The exemption exists for one real case: a chilled-water connection landing
+#: on top of a 2000 mm in-row unit, which takes no headroom the unit had not
+#: already taken. Written as "any floor-standing element" it would be an exploit —
+#: cabinets in a row are contiguous at the 600 mm pitch, so an agent could chop
+#: a 14 m horizontal main into 24 per-bay segments, each one wholly inside the
+#: cabinet beneath it, and carry it across the hall at 2100 mm with zero
+#: violations.
+#: In-row units are three or four bays apart, so the same
+#: trick over CRAHs leaves every intervening segment exposed.
+CONNECTABLE_KINDS = frozenset({"crah"})
+
+#: kind -> (IfcClass, PredefinedType, ObjectType), upper-cased for lookup.
+_SIGNATURE_TO_KIND: dict[tuple[str, str | None, str | None], str] = {
+    (cls.upper(), pt.upper() if pt else None, ot.upper() if ot else None): kind
+    for kind, (cls, pt, ot) in IFC_TYPES.items()
+}
+
+
+def classify(ifc_class: str, predefined_type: str | None,
+             object_type: str | None) -> str:
+    """Map an IFC signature onto a dcgen element kind, or ``"unknown"``.
+
+    Falls back from the full triple to (class, predefined type) to class alone,
+    so an agent that omits ``ObjectType`` on a CRAH still classifies, while a
+    rack — whose whole identity is the ``ObjectType`` discriminator, IFC4 having
+    no ``IfcRack`` — only classifies when it carries one.
+    """
+    cls = ifc_class.upper()
+    pt = predefined_type.upper() if predefined_type else None
+    ot = object_type.upper() if object_type else None
+    for key in ((cls, pt, ot), (cls, pt, None), (cls, None, None)):
+        if key in _SIGNATURE_TO_KIND:
+            return _SIGNATURE_TO_KIND[key]
+    return "unknown"
+
+
+#: The task statement pins only the rack signature, so an element
+#: :func:`classify` leaves unknown gets one more, deliberately narrow reading
+#: (:func:`classify_fallback`); an element it recognises keeps its kind. These
+#: are the drawing set's service and unit names, looked up case-insensitively in
+#: the element's Name, ObjectType, Description and group names, whole words
+#: only (:func:`_spells`) -- these tokens only, nothing fuzzier.
+_FALLBACK_TOKENS: dict[str, tuple[str, ...]] = {
+    "cable_tray": ("CABLETRAY", "TRAY", "LADDER", "TELECOM", "CT1"),
+    "busway": ("BUSWAY", "BUSBAR", "BUSDUCT", "BUS", "BW1"),
+    "chw_pipe": ("CHILLEDWATER", "CHW", "DN100", "PIPE"),
+    "crah": ("CRAH",),
+    "pdu": ("PDU",),
+    "sprinkler": ("SPRINKLER",),
+}
+#: The task's words for its optional supports and hangers: never a service or
+#: a unit.
+_FALLBACK_VETO = ("SUPPORT", "HANGER")
+#: Fire-protection pipework is not the chilled-water service.
+_FALLBACK_NOT_CHW = ("SPRINKLER", "FIRE")
+#: Cabinets are not units.
+_FALLBACK_NOT_UNIT = ("RACK", "CABINET")
+_ROUTE_KINDS = frozenset({"cable_tray", "busway", "chw_pipe"})
+_UNIT_KINDS = frozenset({"crah", "pdu", "sprinkler"})
+#: IFC class -> its family's kind, whatever its PredefinedType: the family
+#: says whether the element is a run or a unit, and this is the kind it is when
+#: its names give no other of the same category.
+_FALLBACK_FAMILY: dict[str, str] = {
+    "IFCCABLECARRIERSEGMENT": "cable_tray",
+    "IFCPIPESEGMENT": "chw_pipe",
+    "IFCUNITARYEQUIPMENT": "crah",
+    "IFCELECTRICDISTRIBUTIONBOARD": "pdu",
+    "IFCFIRESUPPRESSIONTERMINAL": "sprinkler",
+}
+### specs reach/coverage
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py:850:SERVICE_REACH_MM = float(specs.SERVICE_REACH)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py:851:SERVICE_COVERAGE = float(specs.SERVICE_COVERAGE_FRACTION)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py:989:            (run.min_mm[0] - SERVICE_REACH_MM <= entry[0] <= run.max_mm[0] + SERVICE_REACH_MM)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py:990:            and (run.min_mm[1] - SERVICE_REACH_MM <= entry[1] <= run.max_mm[1] + SERVICE_REACH_MM)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py:1043:            if not any(_gap_mm(run, unit, (0, 1)) <= SERVICE_REACH_MM
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/route.py:353:    reach = float(specs.SERVICE_REACH)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/route.py:632:    reach = float(specs.SERVICE_REACH)
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/specs.py:298:SERVICE_REACH = Sourced(
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/specs.py:308:SERVICE_COVERAGE_FRACTION = Sourced(
+### instruction / docs mentions
+25:   must serve every row **and reach every CRAH**, including the perimeter units no row header
+31:- **Connectivity** — each service must form ONE connected network reaching its service entry;
+44:- The script must run headless in 300 s, deterministically, with no network and no reading the
+50:clash gate → connectivity gate (each 0 if failed), then
+56:In addition to the original modelling, routing, clash, connectivity, and code-compliance
+69:   `IfcBuildingElementProxy` with an `ObjectType` containing `Support` or `Hanger`, and respect any
+72:   elements whose `ObjectType` contains `Drop`, `Tap`, or `Termination`. The grader reports their
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/filesystem/dc_model__hall_seed000_d000__mep_routing/:
+input
+output
+
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/filesystem/dc_model__hall_seed000_d000__mep_routing/input:
+A-101.png
+A-301.png
+A-601.png
+A-602.png
+E-101.png
+F-101.png
+M-101.png
+
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/filesystem/dc_model__hall_seed000_d000__mep_routing/output:
+solution.py
+### r7a trial: delivered IFC classification
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/agent
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/agent/serve.log
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/agent/trajectory.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/agent/egress.log
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/agent/verify-gated-engineer.txt
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/config.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier/test-stdout.txt
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier/artifacts.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier/metrics.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier/reward.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier/eval.stdout.txt
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/verifier/eval.stderr.txt
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/trial.log
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts/logs
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts/logs/artifacts
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts/manifest.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts/app
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts/app/files
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/artifacts/app/files/dc_model__hall_seed000_d000__mep_routing
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/result.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/lock.json
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables/files
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables/files/app
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables/files/app/files
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables/final_message.md
+/home/ple/ple/runs/r7a/attempt1/jobs/dev/data-hall-mep-routing__vv3C9N7/deliverables/capture.json
+model: 
