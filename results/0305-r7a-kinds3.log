@@ -1,0 +1,93 @@
+data-hall-mep-routing__asm2jbp__env-main:latest 590MB
+plebench-task-data-hall-mep-routing-offset:31e0b965f959d578d761 590MB
+plebench-task-data-hall-mep-routing:c80baa65a00c2877afdc 590MB
+img=plebench-task-data-hall-mep-routing:c80baa65a00c2877afdc
+-rw-r--r-- 1 root root 625473 Dec  9 13:39 /w/model.ifc
+5 ('busway', 'IfcCableCarrierSegment', 'CABLETRUNKINGSEGMENT', 'PowerBusway')
+5 ('cable_tray', 'IfcCableCarrierSegment', 'CABLETRAYSEGMENT', 'TelecomCableTray')
+6 ('chw_pipe', 'IfcPipeSegment', 'USERDEFINED', 'CHWPipe')
+8 ('column', 'IfcColumn', 'COLUMN', None)
+16 ('crah', 'IfcUnitaryEquipment', 'USERDEFINED', 'CRAH')
+6 ('pdu', 'IfcElectricDistributionBoard', 'USERDEFINED', 'PDU')
+178 ('rack', 'IfcFurniture', 'USERDEFINED', 'Rack')
+1 ('raised_floor', 'IfcCovering', 'FLOORING', 'AccessFloor')
+83 ('sprinkler', 'IfcFireSuppressionTerminal', 'SPRINKLER', 'Sprinkler')
+63 ('unknown', 'IfcElementAssembly', None, 'TraySupport')
+54 ('unknown', 'IfcElementAssembly', None, 'CHWSupport')
+49 ('unknown', 'IfcElementAssembly', None, 'BusSupport')
+8 ('unknown', 'IfcCovering', 'CEILING', 'ContainmentRoof')
+4 ('unknown', 'IfcWall', None, None)
+1 ('unknown', 'IfcSlab', 'FLOOR', None)
+cable_tray segments 5 components 1 sizes [5]
+    Tray 01 IfcCableCarrierSegment TelecomCableTray [200, 700, 2700] [1000, 1300, 2800]
+    Tray 02 IfcCableCarrierSegment TelecomCableTray [700, 1300, 2700] [1300, 15190, 2800]
+    Tray 03 IfcCableCarrierSegment TelecomCableTray [1300, 14890, 2700] [26600, 15490, 2800]
+    Tray 04 IfcCableCarrierSegment TelecomCableTray [1300, 9515, 2700] [26600, 10115, 2800]
+    Tray 05 IfcCableCarrierSegment TelecomCableTray [1300, 4550, 2700] [26600, 5150, 2800]
+busway segments 5 components 1 sizes [5]
+    Busway 01 IfcCableCarrierSegment PowerBusway [200, 19615, 3120] [1000, 19785, 3265]
+    Busway 02 IfcCableCarrierSegment PowerBusway [915, 4505, 3120] [1085, 19615, 3265]
+    Busway 03 IfcCableCarrierSegment PowerBusway [1085, 15105, 3120] [26600, 15275, 3265]
+    Busway 04 IfcCableCarrierSegment PowerBusway [1085, 9730, 3120] [26600, 9900, 3265]
+    Busway 05 IfcCableCarrierSegment PowerBusway [1085, 4765, 3120] [26600, 4935, 3265]
+chw_pipe segments 6 components 6 sizes [1, 1, 1, 1, 1, 1]
+    CHW 01 IfcPipeSegment CHWPipe [26818, 19566, 3333] [26982, 19835, 3602]
+    CHW 02 IfcPipeSegment CHWPipe [26465, 10410, -6010] [26734, 29260, -5740]
+    CHW 03 IfcPipeSegment CHWPipe [13782, 18816, -9267] [39148, 19085, -8998]
+    CHW 04 IfcPipeSegment CHWPipe [13782, 12016, -9267] [39148, 12285, -8998]
+    CHW 05 IfcPipeSegment CHWPipe [13782, 6981, -9267] [39148, 7250, -8998]
+    CHW 06 IfcPipeSegment CHWPipe [13782, 986, -9267] [39148, 1255, -8998]
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 01-1
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 01-2
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-1
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-2
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-3
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-4
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-5
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-6
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-7
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 02-8
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-1
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-2
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-3
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-4
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-5
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-6
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-7
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-8
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-9
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-10
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 03-11
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-1
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-2
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-3
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-4
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-5
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-6
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-7
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-8
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-9
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-10
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 04-11
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-1
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-2
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-3
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-4
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-5
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-6
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-7
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-8
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-9
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-10
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 05-11
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-1
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-2
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-3
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-4
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-5
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-6
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-7
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-8
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-9
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-10
+NOT-CHW: unknown IfcElementAssembly None CHWSupport CHW Support 06-11
