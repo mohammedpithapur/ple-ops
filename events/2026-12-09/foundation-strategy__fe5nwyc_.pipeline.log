@@ -14,3 +14,6 @@
 07:25:03 early gate: 2 defect(s): ['[HARD] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 37 of 66 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [7, 8, 9, 16, 17, 19, 22, 23, 24, 27, 28, 30, 32, 35, 37, 38, 39, 40, 41, 43]. The grader counts each as wrong and voids the whole task below 60% 
 07:51:05 early gate: 1 defect(s): ["[HARD] traceability: 1 of 54 HARD requirements have no check that reads the delivered value: no check [], literal values ['REG-008']. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
 08:04:25 early gate: 0 defect(s): []
+08:06:05 work: done (2553 chars)
+08:06:11 thin gate 1: 2 defect(s): ["[CHECK] /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['CONSTRAINT REGISTER!E66']", '[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 2 of 66 rows break the one-requirement-per-row rule or lack a source (3%; grader
+08:06:12 work-gate+1: same conversation, 37 min
