@@ -122,3 +122,11 @@
 21:08:01 [work] CALLS bash: {"command": "cd /tmp/work && cat DD-03_Design_Directive_Service_Transformer.docx.txt; echo ===CDS7===; head -40 CDS-7_Copper_Conductor_Data_Sheet.pdf.txt"}
 21:09:35 [work] CALLS bash: {"command": "cd /tmp/work && grep -n -i \"motor\\|FLA\\|CT-1\\|RTU\" E601.txt | head -30"}
 21:09:38 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '1,45p' E601.txt"}
+21:10:39 [work] CALLS bash: {"command": "cd /tmp/work && wc -l IES-26*.txt && sed -n '1,95p' IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.pdf.txt"}
+21:12:12 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '95,157p' IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.pdf.txt"}
+21:12:19 [work] CALLS bash: {"command": "cd /tmp/work && cat OPR_Building_4410_RevB.docx.txt"}
+21:14:20 [work] CALLS bash: {"command": "cd /tmp/work && grep -n -A4 \"3.11\\|3\\.4 \\|3\\.9\" SOW*.txt | head -60"}
+21:14:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications && ls && ls UFGS_Division_26_PDF | head -30 && ls UFGS_Division_26_SpecsIntact 2>/dev/null | head -40"}
+21:14:31 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact && head -60 \"26 24 13.SEC\" && wc -l *.SEC | tail -3"}
+21:14:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact && python3 - <<'EOF'\nimport re, collections\ndata=open(\"26 24 13.SEC\", encoding=\"cp1252\").read()\ntags=re.findall(r'<(/?)([A-Z][A-Z0-9]*)', data)\ncnt=collections.Counter(t for _,t in tags)\nprint(cnt.most_common(40))\nEOF"}
+21:14:51 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact && python3 - <<'EOF'\nimport xml.etree.ElementTree as ET\ntree=ET.parse(\"26 24 13.SEC\")\nroot=tree.getroot()\ndef walk(e, d=0, path=''):\n    tag=e.tag\n    txt=(e.text or '').strip()\n    keep=tag in {'SCN','STL','DTE','PRT','H1','H2','H3','H4','PRB','LST','ITM
