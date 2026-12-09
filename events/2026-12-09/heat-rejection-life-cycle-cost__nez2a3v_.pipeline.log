@@ -12,3 +12,6 @@
 02:38:51 floodnote: 44 new lines sent
 03:05:11 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
 04:27:22 early gate: 1 defect(s): ['[HARD] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: 27 of 44 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [2, 3, 4, 6, 7, 12, 18, 19, 20, 21, 22, 24, 26, 27, 28, 29, 30, 33, 34, 36]. The grader counts each as wrong and voids the whole task below
+04:37:19 work: done (1986 chars)
+04:37:24 thin gate 1: 3 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_register.csv', 'ct_calc_annex.xlsx', 'ct_calc_cup.xlsx', 'ct_calc_lab.xlsx', 'ct_schedule_annex.dxf', 'ct_schedule_cup.dxf', 'ct_schedule_lab.dxf', 'design_basis.md']", "[MISSING] /filesystem/final_batch4__mechani
+04:37:24 work-gate+1: same conversation, 42 min

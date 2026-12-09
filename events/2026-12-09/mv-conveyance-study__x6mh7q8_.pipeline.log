@@ -15,3 +15,6 @@
 04:27:07 thin gate 1: 5 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 's
 04:27:07 work-gate+1: same conversation, 53 min
 04:27:52 early gate: 4 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 'so
+04:32:57 work-gate+1: done (2466 chars)
+04:33:08 thin gate 2: 2 defect(s): ["[CHECK] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx: 58 placeholder cell(s)/line(s), counted as missing by graders: ['LaborRates!H2', 'LaborRates!I2', 'LaborRates!J2', 'LaborRates!K2', 'LaborRates!H3', 'LaborRates!I3', 'LaborRates!J3', 'LaborRates!K3']", '[CHECK] register /filesystem/final_batch4__electrical_task12_co
+04:33:08 work-gate+2: same conversation, 47 min
