@@ -1,0 +1,11 @@
+15:27:28 tools: plekit.py installed
+15:27:29 tools: reqscan.py installed
+15:27:30 tools: regflood.py installed
+15:27:31 tools: drawkit installed
+15:27:32 skeleton: []
+15:27:34 requirements brief: 75 lines
+15:27:36 regflood scan: started in the background
+15:27:37 thin: deliverables ['/filesystem/CFDME-2025-041_resolution_note_revA.docx']; requirements brief 75 lines
+15:27:37 work: start, 148 min
+15:27:48 regflood scan:  644 candidates kept of 644 found in 40 documents; 0 flagged superseded
+15:27:48 floodnote: 29 new lines sent
