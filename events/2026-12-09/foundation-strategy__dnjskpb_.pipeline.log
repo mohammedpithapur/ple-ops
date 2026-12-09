@@ -16,3 +16,8 @@
 14:39:08 work-gate+1: same conversation, 40 min
 14:39:41 early gate: 1 defect(s): ["[HARD] traceability: 63 of 63 HARD requirements have no check that reads the delivered value: no check ['REQ-BR-01', 'REQ-BR-02', 'REQ-BR-03', 'REQ-BR-04', 'REQ-BR-05', 'REQ-BR-06', 'REQ-BR-07', 'REQ-BR-08', 'REQ-BR-09', 'REQ-BR-10', 'REQ-ST-01', 'REQ-ST-02', 'REQ-ST-03', 'REQ-ST-04', 'REQ-ST-05'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, o
 15:01:21 early gate: 1 defect(s): ["[HARD] traceability: 63 of 63 HARD requirements have no check that reads the delivered value: no check ['REQ-BR-01', 'REQ-BR-02', 'REQ-BR-03', 'REQ-BR-04', 'REQ-BR-05', 'REQ-BR-06', 'REQ-BR-07', 'REQ-BR-08', 'REQ-BR-09', 'REQ-BR-10', 'REQ-ST-01', 'REQ-ST-02', 'REQ-ST-03', 'REQ-ST-04', 'REQ-ST-05'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, o
+15:10:56 early gate: 0 defect(s): []
+15:12:34 work-gate+1: done (2544 chars)
+15:12:38 thin gate 2: 0 defect(s): []
+15:12:40 hardbind 1: 126 HARD rows, 1 bound, 0 pass, 127 defect(s)
+15:12:40 work-hardbind+1: same conversation, 7 min

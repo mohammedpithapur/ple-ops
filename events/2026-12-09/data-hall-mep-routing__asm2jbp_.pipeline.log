@@ -15,3 +15,6 @@
 14:54:14 work+1: done (65 chars)
 14:54:17 thin gate 1: 3 defect(s): ['[MISSING] deliverable not found or empty: /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc', '[MISSING] /app/files/dc_model__hall_seed000_d000__mep_routing/output/reconciliation.json is still the empty starting file the harness wrote: fill it with the real content', '[CHECK] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py crash
 14:54:17 work-gate+1: same conversation, 25 min
+15:12:58 work-gate+1: done (1610 chars)
+15:13:10 thin gate 2: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, writes an IFC at the wrong scale: output/model.ifc: the whole model spans only 27 x 21 x 6 mm: lengths are probably in metres while the IFC length unit is millimetres (or a placement drops the unit conversion); every element then overlaps every other', '[HARD] wr
+15:13:10 work-gate+2: same conversation, 6 min
