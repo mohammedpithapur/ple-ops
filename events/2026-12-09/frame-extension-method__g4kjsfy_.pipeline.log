@@ -10,3 +10,4 @@
 02:25:33 work: start, 148 min
 02:25:42 regflood scan:  449 candidates kept of 449 found in 32 documents; 7 flagged superseded
 02:25:43 floodnote: 42 new lines sent
+03:59:25 early gate: 1 defect(s): ["[HARD] traceability: 85 of 85 HARD requirements have no check that reads the delivered value: no check ['R001', 'R002', 'R003', 'R004', 'R005', 'R006', 'R007', 'R008', 'R009', 'R010', 'R011', 'R012', 'R013', 'R014', 'R015'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
