@@ -11,3 +11,4 @@
 12:39:48 regflood scan:  3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
 12:39:49 floodnote: 46 new lines sent
 14:00:18 early gate: 5 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 'so
+14:26:45 early gate: 5 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 'so
