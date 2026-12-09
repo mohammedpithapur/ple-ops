@@ -213,3 +213,7 @@
 01:20:34 [work] CALLS bash: {"command": "cd /tmp/build && python3 - <<'PYEOF'\nimport re\nsrc = open('main2.py').read()\nnew_reg = '''REGISTER = [\n    ('R01', 'DC-02', '5.2', 'Design outdoor wet-bulb for tower sizing shall be the 1.0 percent annual wet bulb plus 5 deg F; the plant shall be sized at not less than that value', '80.0 deg F (75.0 + 5.0)', 'cells, plant, package'),\n    ('R02', 'DC-02', '5.2', 'Redundancy failur
 01:20:36 [work] CALLS bash: {"command": "for p in /proc/[0-9]*/cmdline; do c=$(tr '\\0' ' ' < $p 2>/dev/null); case \"$c\" in python3*main2*) echo alive $(echo $p | cut -d/ -f3);; esac; done; cd /tmp/build && mkdir -p /tmp/final && ODIR=/tmp/final FAST=1 setsid nohup python3 -u main2.py > run5.log 2>&1 < /dev/null & sleep 40; tail -8 /tmp/build/run5.log; ls /tmp/final/ 2>/dev/null", "timeout_sec": 75}
 01:21:25 [work] CALLS bash: {"command": "sleep 90; tail -6 /tmp/build/run5.log; echo ---; ls /tmp/final/ 2>/dev/null", "timeout_sec": 120}
+01:22:57 [work] CALLS bash: {"command": "sleep 110; tail -4 /tmp/build/run5.log; echo ---; ls /tmp/final/ 2>/dev/null | head", "timeout_sec": 130}
+01:24:55 [work] CALLS bash: {"command": "cd /tmp/build && grep -n \"no design\" main2.py; sed -n '/^for plant in PLANTS:/,$p' main2.py | sed -n '/DXF/,$p' | head -30", "timeout_sec": 30}
+01:24:57 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '545,560p' main2.py", "timeout_sec": 30}
+01:26:15 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '215,262p' main2.py", "timeout_sec": 30}

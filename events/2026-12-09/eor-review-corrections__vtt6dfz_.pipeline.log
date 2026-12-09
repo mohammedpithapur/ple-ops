@@ -13,3 +13,8 @@
 00:56:05 work: done (2719 chars)
 00:56:12 thin gate 1: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx: 5 of 38 rows break the one-requirement-per-row rule or lack a source (13%; graders score register precision): row 11: lists several values (one requirement per row); row 12: lists several values (one requirement per row); row 13: lists several values (one requirement per row
 00:56:12 work-gate+1: same conversation, 65 min
+01:26:36 work-gate+1: done (2869 chars)
+01:26:40 thin gate 2: 0 defect(s): []
+01:26:40 regflood (final): m/dc_structural__eor_revision__blind/output/disposition_register.csv: no document/clause columns in ['PACKAGE', 'COMMENT_ID', 'AUTHOR', 'SIGNIFICANCE', 'VALIDITY', 'VOID_REASON', 'RESPONSE', 'RESOLUTION', 'PRIMARY_SHEET', 'PRIMARY_VIEW', 'CHANGE_KIND', 'SHEETS_CHANGED', 'SHEETS_IMPACTED', 'CLOSURE']
+01:26:41 regflood (final): REGFLOOD added 74 rows to /filesystem/dc_structural__eor_revision__blind/output/constraint_register.xlsx (40 already; 64 from cited documents, 10 of 1150 from uncited ones)
+01:26:41 packed 7 file(s) into /filesystem/dc_structural__eor_revision__blind/output/submission.zip
