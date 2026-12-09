@@ -210,3 +210,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 9 15:40 IST: HARDBIND built (546f720, 110 tests), enabled for r8. r7 running.
 - Dec 9 18:20 IST: r7 final .176; r8 (HARDBIND) started 12:20Z; council input updated (r7 + baseline: plain loop .245 vs ours .204 on 11 tasks). Council fires 13:30Z.
 - Dec 9 20:45 IST: council done (verdict_dec9.md). Built #22 stall recovery, #23 IFC network/placement gate, #24 plain-mode budget cap (113 tests, main 0d25fd8). r8 (HARDBIND) running to ~16:00Z; r9 paired queued (~7 h, ends ~Dec 10 06:00 IST).
+- Dec 9 21:50 IST: r8 graded 10/12 (HARDBIND no G=1 anywhere; lv 0 to inspect). r8 retries running; r9 paired starts after. Disk 84%.
