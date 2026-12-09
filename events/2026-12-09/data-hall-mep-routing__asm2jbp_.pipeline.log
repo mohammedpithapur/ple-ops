@@ -18,3 +18,8 @@
 15:12:58 work-gate+1: done (1610 chars)
 15:13:10 thin gate 2: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, writes an IFC at the wrong scale: output/model.ifc: the whole model spans only 27 x 21 x 6 mm: lengths are probably in metres while the IFC length unit is millimetres (or a placement drops the unit conversion); every element then overlaps every other', '[HARD] wr
 15:13:10 work-gate+2: same conversation, 6 min
+15:15:18 work-gate+2: done (1288 chars)
+15:15:30 thin gate 3: 0 defect(s): []
+15:15:30 hardbind: no HARD rows found in a register
+15:15:42 hardbind gate: 0 defect(s): []
+15:15:42 earlygap: skipped (7 min left, brief 0 chars)

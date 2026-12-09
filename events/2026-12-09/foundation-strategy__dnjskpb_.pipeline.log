@@ -21,3 +21,6 @@
 15:12:38 thin gate 2: 0 defect(s): []
 15:12:40 hardbind 1: 126 HARD rows, 1 bound, 0 pass, 127 defect(s)
 15:12:40 work-hardbind+1: same conversation, 7 min
+15:18:33 work-hardbind+1: done (2732 chars)
+15:18:34 hardbind 2: 126 HARD rows, 1 bound, 0 pass, 127 defect(s)
+15:18:35 work-hardbind+2: same conversation, 1 min
