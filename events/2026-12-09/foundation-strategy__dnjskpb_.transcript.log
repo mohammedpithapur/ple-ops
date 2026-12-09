@@ -23,3 +23,18 @@
 12:37:33 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional && python3 -c \"\nimport xlrd\nwb = xlrd.open_workbook('NOAA_NCEI_AFI_return_periods_1951-1980.xls')\nsh = wb.sheet_by_index(0)\nfor r in range(sh.nrows):\n    if 'LINCOLN' in str(sh.cell_value(r,1)).upper() and 'VA' in ' '.join(str(sh.cell_value(r,c)) for c in range(sh.ncols)):\n        print(r, [sh.cel
 12:38:04 [work] CALLS bash: {"command": "cd /tmp/dump && grep -n -i \"factor of safety\\|2-4.5\\|2-4.6\\|2-4.7\\|2-4.8\\|frost\" txt_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -60"}
 12:38:44 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '660,930p' txt_UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+12:39:27 [work] CALLS bash: {"command": "cd /tmp/dump && grep -n -i \"S0\\|S1\\|S2\\|sulfate\" txt_UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -40"}
+12:40:03 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '2990,3090p' txt_UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+12:40:42 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '2680,2800p' txt_UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+12:41:09 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '2800,2990p' txt_UFGS_03_30_00_Cast-in-Place_Concrete.txt | grep -n -A4 -B4 -i \"sulfate\\|exposure class\\|0.10\\|0.20\" | head -80"}
+12:41:34 [work] CALLS bash: {"command": "cd /tmp/dump && grep -n -i \"sulfate\" txt_EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head -30"}
+12:41:47 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '860,900p' txt_EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt; grep -n -B3 -A12 \"Guide for Determining Sulfate Exposure Condition\" txt_EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head -60"}
+12:42:06 [work] CALLS bash: {"command": "cat /tmp/dump/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx.txt"}
+12:42:21 [work] CALLS bash: {"command": "cat /tmp/dump/Kettleridge_Ground_Systems_budget_proposal.pdf.txt"}
+12:42:31 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('project/cost/AV-CR-2604_bid_schedule_Rev1.xlsx')\nfor ws in wb:\n    for row in ws.iter_rows(values_only=True): print(row)\n\""}
+12:42:40 [work] CALLS bash: {"command": "cat /tmp/dump/AV-CR-2604_grading_and_groundwater_record.pdf.txt"}
+12:42:58 [work] CALLS bash: {"command": "cat /tmp/dump/AV-CR-2604_Geotechnical_Data_Report_Rev2.pdf.txt"}
+12:43:09 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('project/geotech/lab/AV-CR-2604_laboratory_test_summary.xlsx')\nfor ws in wb:\n    for row in ws.iter_rows(values_only=True): print(row)\n\""}
+12:43:22 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('project/owner/AV-CR-2604_RFI_log.xlsx')\nfor ws in wb:\n    for row in ws.iter_rows(values_only=True): print(row)\n\" 2>&1 | tail -30"}
+12:43:55 [work] CALLS bash: {"command": "cd /tmp/dump && grep -n \"5-14\\|Equation 5-\\|stress concentration\" txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -30"}
+12:44:07 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '11480,11600p' txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
