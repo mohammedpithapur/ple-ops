@@ -31,3 +31,10 @@
 09:29:55 [work] CALLS bash: {"command": "sed -n '1549,1600p' /tmp/u520.txt"} || CALLS bash: {"command": "sed -n '1516,1549p' /tmp/u520.txt"}
 09:31:05 [work] CALLS bash: {"command": "sed -n '1,100p' /tmp/cascadia.txt"}
 09:32:05 [work] CALLS bash: {"command": "sed -n '100,201p' /tmp/cascadia.txt"}
+09:33:13 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && ls vendor owner site schedules && grep -n \"3-2.3.3\" /tmp/u501.txt | head"} || CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && pdftotext -layout owner/NSA-WR_EDS-26_electrical_design_standard_rev2.pdf - 2>/dev/null | head -40"}
+09:34:02 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport pymupdf\nd=pymupdf.open('owner/NSA-WR_EDS-26_electrical_design_standard_rev2_SUPERSEDED.pdf')\nprint('pages',len(d))\nfor p in d:\n    t=p.get_text()\n    print(t[:1500])\nEOF"} || CALLS bash: {"command": "grep -n \"Load Analysis\\|3-2.3 \" /tmp/u501.txt | head; sed -n '/3-2.3.3/,/3-2.3.4/p' /tmp/u501.txt | head -60"}
+09:34:46 [work] CALLS bash: {"command": "sed -n '1034,1100p' /tmp/u501.txt"}
+09:35:28 [work] CALLS bash: {"command": "sed -n '1100,1160p' /tmp/u501.txt"}
+09:35:52 [work] CALLS bash: {"command": "sed -n '1160,1210p' /tmp/u501.txt"}
+09:37:14 [work] CALLS bash: {"command": "sed -n '32,60p' /tmp/dump_schedules.txt"}
+09:37:34 [work] CALLS bash: {"command": "sed -n '60,80p' /tmp/dump_schedules.txt"}
