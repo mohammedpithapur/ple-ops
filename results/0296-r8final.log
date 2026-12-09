@@ -1,0 +1,75 @@
+Wed Dec  9 16:15:51 UTC 2026
+/dev/root       495G  412G   84G  84% /
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0050-r4-thin.log
+0060-r5-thin.log
+0070-r6-thin.log
+0080-r7-thin.log
+0090-r8-thin.log
+0090-r8-thin.sh
+0100-r9-paired.sh
+done
+leftover-logs
+2026-12-09T12:20:19Z cleanup: disk 69% used, 158G free, mem 30 G available, containers 0, networks 3
+2026-12-09T12:20:19Z queue: start 0090-r8-thin
+DEV-ENTRY-READY at /home/ple/ple-dev-r8 (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-09T12:20:20Z r8 start code 546f720 PLE_
+== r8a
+data-hall-mep-routing 12:22 15:20 reward=0.0 
+          1 21599 s left
+          2 empty turn 1 (finish length)
+          1 empty turn 2 (finish length)
+          2 hardbind: no HARD rows found in a register
+foundation-strategy 12:22 15:26 reward=0.288 
+    hard_pass_rate ['0.0']
+          1 21598 s left
+          3 empty turn 1 (finish length)
+          2 empty turn 1 (finish stop)
+          2 empty turn 2 (finish length)
+          2 hardbind 1: 126 HARD rows, 1 bound, 0 pass, 127 defect
+          2 hardbind 2: 126 HARD rows, 1 bound, 0 pass, 127 defect
+heat-rejection-life-cycle-cost 12:22 14:53 reward=0.221 
+    hard_pass_rate ['0.0', '0.0', '0.0']
+          1 21599 s left
+          2 hardbind: no HARD rows found in a register
+les-mesh-resolution 12:22 13:22 reward=None EnvironmentStartTimeoutError
+lv-cable-sizing 12:22 15:23 reward=0.0 
+    hard_pass_rate ['0.0']
+          1 21599 s left
+          1 empty turn 1 (finish length)
+mv-conveyance-study 12:22 14:56 reward=0.108 
+    hard_pass_rate ['0.0', '0.0']
+          1 21599 s left
+          2 hardbind: no HARD rows found in a register
+les-mesh-resolution running
+== r8b
+data-center-site-model 12:35 15:35 reward=0.0 
+          1 21595 s left
+          6 empty turn 1 (finish length)
+          4 empty turn 2 (finish length)
+division-26-specifications 12:35 14:48 reward=0.154 
+    hard_pass_rate ['0.0', '0.0']
+          1 21598 s left
+          2 hardbind: no HARD rows found in a register
+emergency-spillway-check 12:35 13:50 reward=0.568 
+          1 21600 s left
+          2 hardbind: no HARD rows found in a register
+landscape-sheet-revision 12:35 14:03 reward=0.844 
+          1 21598 s left
+          2 hardbind 1: 56 HARD rows, 1 bound, 0 pass, 57 defect
+          2 hardbind 2: 56 HARD rows, 28 bound, 28 pass, 0 defect
+pre-application-capacity-respons 12:36 12:49 reward=None HealthcheckError
+seismic-diaphragm-shear 12:35 15:42 reward=0.176 
+    hard_pass_rate ['0.0', '0.0']
+          1 21599 s left
+          2 hardbind 1: 102 HARD rows, 1 bound, 0 pass, 103 defect
+          2 hardbind 2: 102 HARD rows, 50 bound, 34 pass, 118 defect
+          2 hardbind 3: 102 HARD rows, 50 bound, 50 pass, 102 defect
+pre-application-capacity-respons running
+== r9pa
+== r9ta
