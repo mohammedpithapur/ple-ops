@@ -60,3 +60,10 @@
 23:10:48 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 96,120p build_v1.py"}
 23:11:30 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nsrc = open('build_v1.py').read()\nold = \"    n_float = -math.log(RINSE_COND_FACTOR*C_MK/(C0-C_MK))/eta\"\nnew = \"    n_float = math.log((C0-C_MK)/(C_MK*(RINSE_COND_FACTOR-1.0)))/eta\"\nassert old in src\nsrc = src.replace(old, new)\nopen('build_v1.py','w').write(src)\nEOF\npython3 /tmp/ple_work/build_v1.py 2>&1 | tail -10"}
 23:11:40 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && head -3 flush_plan.csv && python3 - <<'EOF'\nimport csv, json\nrows = list(csv.DictReader(open('schedule.csv')))\nprint('sched rows', len(rows), 'max finish', max(float(r['finish_h']) for r in rows))\nprint(list(rows[0].keys()))\nres = json.load(open('resources.json'))\nprint(list(res.keys()))\nprint('cost', 
+23:13:09 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 1,95p build_v1.py"}
+23:13:12 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 120,190p build_v1.py; echo =====; grep -n \"CREW_DAY_CAP\\|METERED\\|TRUCKED\\|WATER_CAP\\|DAY_\" data_v1.py"}
+23:15:06 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 230,300p build_v1.py"}
+23:15:08 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 300,420p build_v1.py"}
+23:17:05 [work] SAYS: Now I'll build v2 with a proper day-cap water simulation, PASSIVATE as a pumped stage, register and MOP. First, check the exact section boundaries: || CALLS bash: {"command": "cd /tmp/ple_work && sed -n 176,196p build_v1.py && grep -n \"write deliverables\" build_v1.py && wc -l build_v1.py && sed -n 420,460p build_v1.py"}
+23:17:07 [work] CALLS bash: {"command": "cd /tmp/ple_work && head -183 build_v1.py > /tmp/ple_work/head183.py && tail -3 /tmp/ple_work/head183.py && grep -n \"THROTTLE\\|0.95\" data_v1.py | head -3; sed -n 36,44p data_v1.py"}
+23:17:15 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 170,176p build_v1.py && head -172 build_v1.py | tail -4"}
