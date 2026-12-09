@@ -12,6 +12,7 @@ Single-run noise: same task, near-identical code, consecutive rounds: lv .807 ->
 | r4 | ed23317 | +EARLYGAP (did not fire: bug) | .200 | .124 | 9 |
 | r5 | fe3b596 | +EARLYGATE, GATEMORE | .139 | .129 | 9 |
 | r6 | c6e1c35 | +EARLYGAP register finder | .214 | .138 | 9 |
+| r7 | 6e65704 | +empty-turn compaction | .176 | .163 | 10 |
 *s29a fixed-8: data-hall 0, foundation .225, heat .193, lv .25, mv .017, data-center 0, div26 .112, seismic 0.
 
 ## Per task (fixed 8)
@@ -42,3 +43,9 @@ Quick scan before flood; big-PDF skip; in-document scan budget stop; proportiona
 - r6 fixed 8: data-hall 0, foundation .316, heat .214, lv .278, mv .183, data-center 0, div26 .110, seismic 0. Early finishers: les-mesh .207, spillway .568, fire-test .303, landscape .390.
 - KEY FINDING from grader sub-metrics (48 trials r2-r5): hard_pass_rate = 0 on almost every trial while register_recall_hard is 0.77-1.0 and register precision 0.77-1.0. G = 0, so scores are ~0.4*p^2. Every big score (lv r3 .807, landscape .896, pre-app .923, solar .753) is a trial where all hard requirements passed. Proposal on the table: a code-checked hard-requirement binding gate (model binds each HARD register row to a deliverable location + comparison; harness reads the value and compares).
 - Free sponsored-model access: none via NVIDIA (gpt-oss-120b, Maverick end-of-life). Google Cloud Free Trial ($300, Vertex Gemini) or Vertex express mode is the only free route; user is emailing ple-bench@google.com for dev credits.
+
+## r7 (Dec 9) and the baseline question
+- r7: data-hall 0 (our gate: 0 defects at round 3; grader still fails: our connectivity check does not match the grader's), foundation .334, frame .342, heat .264, lv .276, mv .156, cooling .211 (recovered from 0), data-center 0 (11 empty turns even with compaction), device-takeoff .139, div26 .105, seismic .165, wind .122.
+- Empty turns are common (9 of 12 tasks), compaction fired 3x on foundation; data-center still stalls.
+- BASELINE: kit plain loop (3plain, 1 run, Dec 5) on 11 shared tasks 0.245 vs our thin rounds r2-r5 average 0.204. Terminus-2 (HF, 3 attempts, all 29) 0.273 vs our s29a 0.246 (23 scored). Our harness is not measurably better than ordinary harnesses on GLM. Decide: paired plain-vs-ours round (same 12 tasks, same day) as r9? Which components to cut?
+- HARDBIND (#21, 546f720) runs for the first time in r8 (12:20Z-~15:40Z): look for "hardbind N: X HARD rows, Y bound, Z pass".
