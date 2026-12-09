@@ -209,3 +209,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 9 15:10 IST: r6 final .214; EARLYGAP ran but found registers on 1/4 (#20 sheet-level finder); r7 running since 09:04Z; r8 queued; council input updated with r6 + hard-pass finding.
 - Dec 9 15:40 IST: HARDBIND built (546f720, 110 tests), enabled for r8. r7 running.
 - Dec 9 18:20 IST: r7 final .176; r8 (HARDBIND) started 12:20Z; council input updated (r7 + baseline: plain loop .245 vs ours .204 on 11 tasks). Council fires 13:30Z.
+- Dec 9 20:45 IST: council done (verdict_dec9.md). Built #22 stall recovery, #23 IFC network/placement gate, #24 plain-mode budget cap (113 tests, main 0d25fd8). r8 (HARDBIND) running to ~16:00Z; r9 paired queued (~7 h, ends ~Dec 10 06:00 IST).
