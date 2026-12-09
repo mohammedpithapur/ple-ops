@@ -3,3 +3,6 @@
 17:08:25 tools: drawkit installed
 17:08:27 skeleton: ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv (header)', '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv
 17:08:29 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+17:12:34 requirements brief: 67 lines
+17:12:35 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 67 lines
+17:12:37 work: start, 144 min
