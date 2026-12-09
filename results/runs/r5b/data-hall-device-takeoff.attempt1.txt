@@ -1,0 +1,167 @@
+## r5b attempt1 data-hall-device-takeoff
+### artifacts.json
+{
+ "satisfied": {
+  "E-01": false,
+  "E-02": true,
+  "E-03": true,
+  "E-04": true,
+  "E-04b": false,
+  "E-05": false,
+  "E-06": false,
+  "E-07": false,
+  "E-08": false,
+  "E-09": false,
+  "E-10": true,
+  "E-11": false,
+  "E-12": false,
+  "E-13": false,
+  "E-14": true,
+  "E-15": true,
+  "E-16": false,
+  "E-17": false,
+  "E-18": true,
+  "E-19": true,
+  "E-20": true,
+  "E-21": false,
+  "E-22": false
+ },
+ "cited": {
+  "E-01": true,
+  "E-02": true,
+  "E-03": false,
+  "E-04": true,
+  "E-04b": true,
+  "E-05": true,
+  "E-06": false,
+  "E-07": false,
+  "E-08": false,
+  "E-09": true,
+  "E-10": true,
+  "E-11": false,
+  "E-12": true,
+  "E-13": true,
+  "E-14": true,
+  "E-15": true,
+  "E-16": true,
+  "E-17": true,
+  "E-18": true,
+  "E-19": true,
+  "E-20": true,
+  "E-21": false,
+  "E-22": true
+ },
+ "objective": {
+  "cost": 0.0,
+  "bound": 16932.82,
+  "O": 0.0,
+  "p": 0.347826,
+  "G": false,
+  "A": false,
+  "beats_bound": false,
+  "gold_cost": 17827.22,
+  "bound_kind": "B1_lp",
+  "n_bom_rows": 53,
+  "artifacts": {
+   "marks_exact": "3/15",
+   "marks_exact_frac": 0.2,
+   "E-05_in_play": true,
+   "E-06_in_play": true,
+   "E-07_in_play": true,
+   "E-08_in_play": true,
+   "sheet_totals_exact": "11/35",
+   "rows_off_grid": 49,
+   "rows_negative_or_fractional": 0,
+   "bay_cells_exact": "5/137",
+   "bay_cells_frac": 0.0365,
+   "flex_assignment_default": false,
+   "pairs_exact": "5/31",
+   "assemblies_legal": "0/31",
+   "back_to_back_violations": 2,
+   "line_arithmetic_errors": 0,
+   "stated_total_reconciles": false,
+   "basket_total_stated": [
+    4.5,
+    5310.43
+   ],
+   "basket_total_reconciles": false,
+   "basis_checks": {
+    "conventions": true,
+    "sheets_per_mark": true,
+    "governing_issue": true,
+    "unresolved": true,
+    "condition_split": true,
+    "assemblies": false,
+    "spare_cartons": true
+   }
+  }
+ },
+ "notes": [
+  "per-mark: 3/15 type marks exactly right",
+  "marks wrong: F1 2 vs 12, F2 2 vs 4, F3 0 vs 3, F5 0 vs 30, J1 96 vs 38, P1 5 vs 7",
+  "locations.csv rows without a structural grid bay: 49",
+  "assembly not permitted for ['D1|CEILING', 'F1|DRY-MASONRY', 'F1|DRY-STUD', 'F1|RATED-2HR', 'F2|DAMP']",
+  "a damp-location device is missing the wet-listed device or the extra-duty while-in-use cover (UFGS 26 20 00 2.12.2)",
+  "E-21: the basis states no basket total, or one that is not the sum of the attribution rows (5,310.43)",
+  "E-22: basis lacks assemblies",
+  "families failed: ['E-01', 'E-04b', 'E-05', 'E-06', 'E-07', 'E-08', 'E-09', 'E-11', 'E-12', 'E-13', 'E-16', 'E-17', 'E-21', 'E-22']",
+  "satisfied but uncited: ['E-03']"
+ ]
+}
+### client_metrics.json
+{
+ "combined_score": 0.048393,
+ "valid": 1.0,
+ "exec_status": "OK"
+}
+### metrics.json
+{
+  "combined_score": 0.048393,
+  "valid": 1.0,
+  "exec_status": "OK",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.048393
+}
+
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.13913,
+  "grader_reward": 0.048393,
+  "grader_rule_rebuilt": 0.048393,
+  "items": 1,
+  "note": "p=8/23 h=5/14 G=0 A=0 O'=0.0000"
+}
+
+### test-stdout tail
+{"exec_status": "OK", "valid": 1.0, "combined_score": 0.048393}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/task.md (template)', '/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/basis.md (title)']
+harness: [pipeline] packed 2 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+harness: [pipeline] requirements brief: 66 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip']; requirements brief 66 lines
+harness: [pipeline] work: start, 144 min
+harness: [pipeline] regflood scan:  3000 candidates kept of 3941 found in 20 documents; 2 flagged superseded
+harness: [pipeline] floodnote: 43 new lines sent
+harness: [pipeline] work: done (1808 chars)
+harness: [pipeline] work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_ta), resuming
+harness: [pipeline] work+1: same conversation, 18 min
+harness: [pipeline] work+1: done (1744 chars)
+harness: [pipeline] thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 5 of 23 rows break the one-requirement-per-row rule or lack a source (22%; graders score register precision): 
+harness: [pipeline] work-gate+1: same conversation, 44 min
+harness: [pipeline] work-gate+1: done (1677 chars)
+harness: [pipeline] thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 3 of 40 rows break the one-requirement-per-row rule or lack a source (8%; graders score register precision): r
+harness: [pipeline] work-gate+2: same conversation, 41 min
+harness: [pipeline] early gate: 0 defect(s): []
+harness: [pipeline] work-gate+2: done (1822 chars)
+harness: [pipeline] thin gate 3: 0 defect(s): []
+harness: [pipeline] earlygap: skipped (time used, 37 min left)
+harness: [pipeline] regflood (final): REGFLOOD added 16 rows to /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv (51 already; 11 from cited documents, 6 of 2507 from uncited ones)
+harness: [pipeline] packed 6 file(s) into /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip
+### final message
+"result": "## Result\n\nThe complete device takeoff and priced BOM for data hall **ec_0205_d100** is delivered at `/filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/submission.zip` \u2014 31,468 B, 6 members, stored, round-trip byte-identical to the loose files in the same `output/` directory.\n\n**Takeoff:** 17 device types \u2014 11 with instances totalling **210 devices** (R1 57, R2 8, R3 2, R4 1, R5 4, J1 96, P1 5, F1 2, F2 2, F4 6, D1 27) and 6 legend marks with no plan instance carried at 0 (R6, R7, R8, F3, F5, F6). **BOM:** 53 rows (26 ATTRIBUTION + 27 PURCHASE), work-priced basket **$5,310.43**. **Register:** 51 rows covering every criteria-manual requirement; emulated harness scan flags **0 rows**. Harness round 2 fixed the previously flagged register rows (E-07a/b, E-21, E-08, E-05) with no change to takeoff, locations, BOM, or basket.\n\n## Deliverables\n\n| file (in `output/`) | content |\n|---|---|\n| `submission.zip` | 6 members, stored, integrity OK, byte-identical to loose files |\n| `takeoff.csv` | 17 rows, `type_mark, description, quantity`; counts as above |\n| `locations.csv` | 129 rows, `sheet, type_mark, grid_bay, condition, count`; per-mark sums equal takeoff |\n| `bom.csv` | 53 rows: 26 ATTRIBUTION (type mark + condition, qty = device count \u00d7 assembly multiplicity) + 27 PURCHASE (one per catalogue item with buy quantity); every extended price = qty \u00d7 unit price |\n| `register.csv` | 51 rows \u2014 every criteria-manual requirement, one document + one clause each, single value per value cell |\n| `basis.md` | 7 sections: counting conventions with clauses, governing issue (ADD-02), 4 unresolved items, condition split, assemblies per condition, spare-stock/carton method, basket total |\n| `task.md` | project brief copy |\n\n## Key results and governing basis\n\n- **Counts** \u2014 symbol legend is the sole device key; counted from device plans and enlarged plans (areas cross-referenced to enlarged plans are empty on parent plans). Addendum **ADD-02** postdates the sheet revisions and governs for what it describes: \u22122 R1 / +2 R2 (register E-07a/E-07b against ADD-02 item 02-1, deletion and addition respectively).\n- **Locations** \u2014 E-08 satisfied by splitting the former E-231/232/233 clause list into 18 per-sheet rows, one sheet and one count each, sums reconciling to the enlarged-sheet contributions per type; E-05 re-sourced to a single criteria-manual clause.\n- **Pricing** \u2014 extended price = qty \u00d7 unit price (E-21a, manual \u00a74 item 4); basket = \u03a3 ATTRIBUTION extended prices = **$5,310.43** (E-21b, \u00a74 item 5). PURCHASE quantities cover work required plus owner spare stock in full cartons; cartons and spares constrain buying only, not the work cost.\n- **Conditions** \u2014 E-002 sets take precedence over every other; duct smoke detectors carried under CEILING wherever drawn; DAMP per the A-102 hatch; wall condition from the nearest A-102 wall centreline; keyed-note devices take the wall the note names (the door's wall) else DRY-STUD. Assembly per condition and its permitting clause are recorded in `basis.md`.\n\n## Assumptions\n\n- The four condition cases the manual leaves unstated were resolved with the conventions stated in the brief (as listed above).\n- The 4 plan symbols not in the legend were carried at zero quantity and listed in `basis.md` with sheet and location; no identification was guessed.\n- The while-in-use hood, required by the specification but absent from the catalogue, is stated in the basis with no BOM line.\n- Where the manual cites a source not in the folder, the manual's restatement governs.\n\n## Limitations / open items\n\n- 4 unresolved symbols remain unquantifiable pending a legend entry or RFI (sheet + location listed in `basis.md`).\n- Blind variant: no verifier or oracle in the workspace; all checks are self-built (format/value-cell scan, clause-format scan, zip round-trip, cross-file sum reconciliation). Counts
