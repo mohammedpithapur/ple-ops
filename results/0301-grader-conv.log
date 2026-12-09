@@ -1,0 +1,482 @@
+### data-hall task dirs in cache
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing-offset
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/filesystem/dc_model__hall_seed000_d000__mep_routing/output/solution.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/Dockerfile
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/environment/requirements.txt
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/instruction.md
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/task.toml
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/canary/solution.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/__init__.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/env_name.txt
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/evaluate_submission.py
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/eval_command.txt
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/run_eval.sh
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/meta.json
+/home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/test.sh
+### data-hall grader files mentioning connectivity
+=== FILE /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgrade/score.py (1581 lines)
+87:    def to_dict(self) -> dict:
+93:def gate_0(path: str | Path, max_reported: int = 20
+136:    #: axis-aligned box, so a ratio of 1 is an exact box-ness certificate — and
+141:    def is_box(self) -> bool:
+152:def _mesh_volume(verts: np.ndarray, faces: np.ndarray) -> float:
+161:def _world_shapes(model: ifcopenshell.file,
+175:            lo, hi = verts.min(axis=0), verts.max(axis=0)
+189:def _world_bounds_mm(model: ifcopenshell.file,
+196:def _facing_from_placement(product) -> str | None:
+207:    rule that acts on a facing (``rules._FRONT_AXIS``,
+221:def _psets_of(product) -> dict[str, dict[str, object]]:
+224:        if not rel.is_a("IfcRelDefinesByProperties"):
+227:        if not definition.is_a("IfcPropertySet"):
+231:            if prop.is_a("IfcPropertySingleValue"):
+238:def _space_polygon_mm(model: ifcopenshell.file, space
+251:            if not item.is_a("IfcExtrudedAreaSolid"):
+254:            if not profile.is_a("IfcArbitraryClosedProfileDef"):
+257:            if not curve.is_a("IfcPolyline"):
+265:                offset = ifcopenshell.util.placement.get_axis2placement(item.Position)
+279:def _solid_elements(model: ifcopenshell.file) -> list:
+287:            if not e.is_a("IfcFeatureElement")]
+290:def build_scene(model: ifcopenshell.file) -> Scene:
+299:    def to_elem(product) -> Elem | None:
+308:            kind=kind, ifc_class=product.is_a(),
+331:def hungarian(cost: Sequence[Sequence[float]]) -> list[tuple[int, int]]:
+385:def _type_key(elem: Elem) -> tuple:
+391:    (predefined_type, ObjectType): busway and CHW pipe differ by
+416:    def score(self) -> float:
+426:    def score_ignoring_facing(self) -> float:
+439:    def to_dict(self) -> dict:
+457:def _distance_mm(a: Elem, b: Elem) -> float:
+461:def _assign_within(gt: list[Elem], agent: list[Elem], tolerance_mm: float
+478:def _pair_cost(a: Elem, b: Elem, tolerance_mm: float, big: float) -> float:
+483:def match_elements(gt: Scene, agent: Scene,
+553:def _resolve_storey(product):
+567:        if container.is_a("IfcBuildingStorey"):
+577:def semantics(agent_model: ifcopenshell.file, gt_model: ifcopenshell.file) -> dict:
+603:        if rules.classify(p.is_a(), getattr(p, "PredefinedType", None),
+611:        rules.classify(p.is_a(), getattr(p, "PredefinedType", None),
+631:def _required_rack_properties(gt_model: ifcopenshell.file) -> set[str]:
+639:        if rules.classify(product.is_a(), getattr(product, "PredefinedType", None),
+651:def _box_clashes(model: ifcopenshell.file, elements: Sequence,
+655:    This is not an approximation *where it fires*. Two axis-aligned right
+675:                f"{a.Name or a.is_a()} x {b.Name or b.is_a()} "
+683:def _bvh_worker(ifc_path: str, tolerance_m: float, out_path: str) -> None:
+691:                    if not e.is_a("IfcFeatureElement")]
+719:                    "a_type": clash.a.is_a(), "b_type": clash.b.is_a(),
+728:def hard_clashes(model: ifcopenshell.file,
+753:    def excused(a_id: str, b_id: str) -> bool:
+807:                            "a_type": clash.a.is_a(),
+808:                            "b_type": clash.b.is_a(),
+832:REQUIRED_SERVICES = ("cable_tray", "busway", "chw_pipe")
+835:def _rows(scene: Scene) -> dict[str, list[Elem]]:
+847:#: gate cannot drift apart — a router optimising against a different reach than
+850:SERVICE_REACH_MM = float(specs.SERVICE_REACH)
+851:SERVICE_COVERAGE = float(specs.SERVICE_COVERAGE_FRACTION)
+854:def _row_box(racks: Sequence[Elem]) -> tuple[float, float, float, float, int]:
+855:    """``(lo, hi, across_lo, across_hi, long_axis)`` for a rack row.
+857:    The long axis is derived, not assumed. This generator lays rows along X,
+865:    axis = 0 if (x1 - x0) >= (y1 - y0) else 1
+866:    return ((x0, x1, y0, y1, 0) if axis == 0 else (y0, y1, x0, x1, 1))
+869:def _covered_fraction(runs: Sequence[Elem], lo: float, hi: float,
+870:                      across_lo: float, across_hi: float, axis: int) -> float:
+871:    """Fraction of ``lo..hi`` covered by runs that are within reach across."""
+872:    other = 1 - axis
+875:        if (run.min_mm[other] > across_hi + SERVICE_REACH_MM
+876:                or run.max_mm[other] < across_lo - SERVICE_REACH_MM):
+878:        a, b = max(run.min_mm[axis], lo), min(run.max_mm[axis], hi)
+884:    total, reach = 0.0, spans[0][0]
+886:        a = max(a, reach)
+889:            reach = b
+893:#: How far apart two segments of the same service may be and still count as
+896:#: one network — a quarter of a metre is more slack than any fitting needs and
+898:JOINT_TOLERANCE_MM = 250.0
+901:def _gap_mm(a: Elem, b: Elem, axes: Sequence[int] = (0, 1, 2)) -> float:
+902:    """How far apart two boxes are on their worst axis; negative where they
+905:    Named because the joint test and the CHW reach test are the same question
+907:    the per-axis overlaps for its interpenetration message, not a scalar.
+913:def _joined(a: Elem, b: Elem) -> bool:
+914:    return _gap_mm(a, b) < JOINT_TOLERANCE_MM
+917:def networks(runs: Sequence[Elem]) -> list[list[Elem]]:
+918:    """Connected components of one service's segments."""
+925:        stack, component = [start], []
+928:            component.append(node)
+933:        out.append(component)
+937:def service_entry_mm(gt: Scene) -> tuple[float, float] | None:
+940:    The westernmost point of the ground truth's route network. The drawings
+952:def connectivity(gt: Scene, agent: Scene) -> dict:
+953:    """Gate 2 — is every rack row actually served by tray, busway and CHW?
+960:    every row's band, so every row would read as served with no branch reaching
+964:    :data:`SERVICE_REACH_MM` across the row, together cover at least
+965:    :data:`SERVICE_COVERAGE` of its length. Both numbers are quoted to the agent
+969:    # ---- a route has to BE a route: one network per service, reaching the
+973:    # Three parallel segments per service with no main feeding any of them —
+977:    entry = service_entry_mm(gt)
+982:            continue                       # the coverage test already fails it
+983:        parts = networks(runs)
+986:                f"{len(parts)} separate networks, largest {max(len(p) for p in parts)} "
+987:                f"of {len(runs)} segments — a route has to be joined up")
+989:            (run.min_mm[0] - SERVICE_REACH_MM <= entry[0] <= run.max_mm[0] + SERVICE_REACH_MM)
+990:            and (run.min_mm[1] - SERVICE_REACH_MM <= entry[1] <= run.max_mm[1] + SERVICE_REACH_MM)
+994:                f"nothing within {SERVICE_REACH_MM:.0f}mm of the service entry at "
+995:                f"({entry[0]:.0f}, {entry[1]:.0f}) — the network is not fed")
+997:    unserved: dict[str, list[str]] = {}
+998:    coverage: dict[str, dict[str, float]] = {}
+1000:        lo, hi, across_lo, across_hi, axis = _row_box(racks)
+1003:                                       across_lo, across_hi, axis)
+1006:        coverage[row_id] = {k: round(v, 3) for k, v in got.items()}
+1007:        missing = [s for s, frac in got.items() if frac < SERVICE_COVERAGE]
+1009:            unserved[row_id] = missing
+1011:    unreached = _unreached_consumers(gt, agent)
+1012:    return {"passed": not unserved and not disconnected and not unreached,
+1013:            "unserved_rows": unserved, "disconnected": disconnected,
+1014:            "unreached_consumers": unreached,
+1015:            "n_rows": len(_rows(gt)), "n_chw_consumers": len(_chw_consumers(gt)),
+1016:            "coverage": coverage,
+1017:            "reach_mm": SERVICE_REACH_MM, "min_coverage": SERVICE_COVERAGE,
+1018:            "joint_tolerance_mm": JOINT_TOLERANCE_MM}
+1021:def _chw_consumers(gt: Scene) -> list[Elem]:
+1022:    """Everything chilled water exists to reach: the air handlers.
+grep: write error: Broken pipe
+=== FILE /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/build.py (964 lines)
+14:from .elements import Column, Containment, Crah, Pdu, Rack, RouteSegment, Sprinkler
+49:    crahs: list[Crah]
+55:    routes: list[RouteSegment] = field(default_factory=list)
+59:    def element_count(self) -> int:
+60:        return (len(self.racks) + len(self.crahs) + len(self.columns)
+64:    #: The two CRAH classes live in one list because they are one IFC kind and
+65:    #: one recovery group; only the sheets and the CHW gate need to tell them
+67:    #: ``element_count`` and every caller that iterates ``crahs`` keep working.
+69:    def perimeter_crahs(self) -> list[Crah]:
+70:        return [c for c in self.crahs if c.placement == "perimeter"]
+73:    def in_row_crahs(self) -> list[Crah]:
+74:        return [c for c in self.crahs if c.placement == "in_row"]
+77:def _blocked_by_column(columns, x: float, y: float, body_mm: float) -> bool:
+96:def _place_head(program: HallProgram, columns, x: float, y: float, body_mm: float):
+100:    leaves a gap in the coverage grid, which is the opposite of what NFPA 13
+136:def sprinkler_grid(program: HallProgram) -> list[Sprinkler]:
+142:    which is what makes the TIA-942 460 mm standoff bind against tray routing.
+162:            # touch a column corner, punching holes in the coverage grid for
+189:def containment_head_line(program: HallProgram,
+241:def _pull_end_heads_to_walls(program: HallProgram, columns,
+254:    cannot breach the 1800 mm minimum spacing of 10.2.5.4.1.
+260:    for axis in (0, 1):
+261:        other = 1 - axis
+267:                end = max(members, key=lambda n: positions[n][axis] * sign)
+270:                                    axis, sign)
+280:                moved[axis] += sign * (wall - half)
+291:def _ray_to_wall(polygon, x: float, y: float, axis: int,
+293:    """Distance from a point to the room boundary along +/- one axis."""
+295:    other = 1 - axis
+306:        travel = (p[axis] + t * (q[axis] - p[axis]) - here[axis]) * sign
+312:def perimeter_crahs(program: HallProgram, count: int,
+314:                    capacity_kw: float, airflow_m3h: float) -> list[Crah]:
+315:    """CRAH units along the low-Y wall, facing into the hall.
+317:    Dimensions are injected rather than read from :mod:`specs` because the CRAH
+321:    units: list[Crah] = []
+323:    # perimeter CRAH gallery that stops a third of the way along the room reads
+324:    # as a generator artefact, and it leaves the far end of every row unserved
+333:        units.append(Crah(
+334:            name=f"CRAH-{len(units) + 1:02d}", x_mm=gx, y_mm=gy,
+341:def working_space(x_mm: float, y_mm: float, width_mm: float, depth_mm: float,
+360:def row_end_pdus(program: HallProgram, racks: list[Rack],
+382:    reach = float(specs.NEC_WORKING_SPACE_DEPTH)
+404:            zone = working_space(px, py, width, depth, facing, reach)
+427:def cold_aisle_containment(program: HallProgram, racks: list[Rack]
+514:def _column_x_bands(program: HallProgram, y0: float, y1: float
+521:def _clear_runs(x0: float, x1: float, blocked: list[tuple[float, float]]
+543:def _solid_boxes(program: HallProgram, racks: list[Rack], crahs: list[Crah],
+546:                 routes: list[RouteSegment]) -> list:
+550:    def add(name: str, kind: str, x: float, y: float, z: float,
+558:    for c in crahs:
+559:        add(c.name, "crah", c.x_mm, c.y_mm, c.z_mm,
+576:        # transcription of the axis convention. A duplicate that did not
+577:        # know about the "Z" axis would read every riser as a 2675 mm deep
+586:def _boxes_overlap(a, b, eps_mm: float = 1.0) -> bool:
+587:    """3D interpenetration by more than ``eps_mm`` on every axis.
+590:    element stands on the floor; with routes at 2600 mm it reads a cable tray
+597:def _zone_overlaps(zone: tuple[float, float, float, float],
+604:def self_check(program: HallProgram, racks: list[Rack],
+606:               crahs: list[Crah] | None = None,
+610:               routes: list[RouteSegment] | None = None) -> list[str]:
+622:    crahs = crahs or []
+653:    solids = _solid_boxes(program, racks, crahs, columns, sprinklers,
+687:    # that already excludes racks, CRAHs and columns. Mirrors
+692:    # that exempts a connection landing on top of a CRAH: the lid above it
+699:    def _under_a_lid(box) -> bool:
+706:           if kind in ("cable_tray", "busway", "chw_pipe", "sprinkler")
+716:    # front of every PDU. The height matters -- a cable tray at 2600mm is over
+719:    reach = float(specs.NEC_WORKING_SPACE_DEPTH)
+724:                             pdu.facing, reach)
+738:    # constant's note for why busway and tray are not foreign to it.
+744:        for name, box in by_kind.get("chw_pipe", []):
+753:    # TIA-942 7.3.1 Table 2: 300mm clear between telecom tray and power busway,
+754:    # satisfied by separation on any single axis.
+757:    for tray_name, tray in by_kind.get("cable_tray", []):
+758:        for bus_name, bus in by_kind.get("busway", []):
+759:            gap = max(max(tray[i] - bus[i + 3], bus[i] - tray[i + 3])
+762:                too_close.append(f"{tray_name}~{bus_name} ({gap:.0f}mm)")
+765:            f"{len(too_close)} tray/busway pairs closer than {separation:.0f}mm, "
+826:        occupied_aabb(c.x_mm, c.y_mm, c.width_mm, c.depth_mm, c.facing) for c in crahs
+844:    # between surviving heads is what actually determines coverage.
+881:def build(program: HallProgram, out_path: str,
+882:          crah_count: int = 4,
+883:          crah_width_mm: float = 1200.0, crah_depth_mm: float = 900.0,
+884:          crah_height_mm: float = 2000.0, crah_capacity_kw: float = 100.0,
+885:          crah_airflow_m3h: float = 20000.0,
+894:    crahs = perimeter_crahs(program, crah_count, crah_width_mm, crah_depth_mm,
+895:                            crah_height_mm, crah_capacity_kw, crah_airflow_m3h)
+896:    crahs = crahs + in_row
+921:        route = plan_route(program, racks, columns, sprinklers, crahs)
+925:    routes = list(route.segments) if route else []
+926:    problems = self_check(program, racks, sprinklers, crahs, columns,
+941:    # solid geometry, so every Task B under-floor cable-tray route would hard
+942:    # clash with the floor itself -- while TRAY_BELOW_TILE is a graded threshold
+953:    b.add_all(c.to_spec() for c in crahs)
+961:    return BuildResult(path=out_path, racks=racks, crahs=crahs,
+=== FILE /home/ple/.cache/plebench/tasks/9ca4de831267dd81750f958c6c6c58df6407104b/tasks/data-hall-mep-routing/tests/evaluator/frontier_eval/dc_model/dcgen/program.py (574 lines)
+29:from .elements import Crah, Rack
+46:    ``network``
+49:        600 — so a row containing one walks off the tile joints at that bay
+70:    def placed(self) -> bool:
+93:    def bay_sequence(self) -> tuple[BaySpec, ...]:
+103:    def length_mm(self) -> float:
+155:    def cold_aisle_mm(self) -> float:
+159:    def hot_aisle_mm(self) -> float:
+163:    def ceiling_z_mm(self) -> float:
+167:    def bounds_mm(self) -> tuple[float, float, float, float]:
+172:    def validate(self) -> list[str]:
+197:def _aabb_overlap(a: tuple[float, float, float, float],
+203:def clearance_zones(x_mm: float, y_mm: float, width_mm: float, depth_mm: float,
+228:def bay_origins(program: HallProgram, row: RowSpec
+244:def layout_racks(program: HallProgram) -> list[Rack]:
+340:def substitute_in_row_units(racks: Sequence[Rack]
+341:                            ) -> tuple[list[Rack], list[Crah]]:
+344:    **Substitution, not extension.** ``CRAH_INROW_WIDTH_WIDE`` is 600 mm — the
+371:    units: list[Crah] = []
+392:        # CRAH-C01 through RACK-C01 — on rows short enough that the
+393:        # unit density lets the spread reach
+418:                units.append(Crah(
+419:                    name=f"CRAH-{row_id}{cooled:02d}",
+421:                    width_mm=float(specs.CRAH_INROW_WIDTH_WIDE),
+435:def rows_of(racks: Sequence[Rack]) -> dict[str, list[Rack]]:
+448:def in_row_units_per_row(racks: Sequence[Rack]) -> int:
+453:    of 8 kW cabinets leaves most of the load unserved, and a schedule that says
+455:    whenever there is a row to put one in — a CHW consumer in every row is the
+469:def row_extents(program: HallProgram) -> list[tuple[float, float]]:
+481:def aisle_bands(program: HallProgram) -> list[tuple[str, float, float]]:
+487:    number of tiles — under mixed 1070/1200 depths the error reaches 130 mm per
+488:    row, which would put perforated tiles (TIA-942 5.11.3) and hot-aisle tray
+513:def hall_depth_required_mm(program: HallProgram) -> float:
+523:def fits_in_hall(program: HallProgram) -> tuple[bool, str]:
+539:def column_footprints(program: HallProgram) -> list[tuple[float, float, float, float]]:
+548:def column_positions(program: HallProgram) -> list[tuple[float, float]]:
+### data-center ifc_extract 54-160
+"""ifc_extract.py — model.ifc (+ networks sidecar) -> v0.x geobench layout JSON.
+
+This is the grading front-end (verifier layers L0 + L0.5).
+It never trusts declared attributes for geometry: footprints and heights come
+from tessellating each IfcBuilding's Body representation in world coordinates,
+projecting to the XY plane, and unioning the triangles. Identity fields
+(id/type/phase) come from the DCD_Layout pset, falling back to Name.
+
+L0 gate (hard-fails, verdict IFC_INVALID):
+  - file parses, schema is IFC4
+  - exactly one IfcProject
+  - declared length unit resolves to exactly 1.0 m (the mm trap)
+  - scene XY bbox within [1/SCALE_SANITY, SCALE_SANITY] x parcel bbox extent
+
+Parser crashes: the file is first opened in a child process, because
+ifcopenshell 0.8.5 dies (segfault) inside open() on some malformed files.
+A file the child opens, or fails to parse with an error, takes the path
+above unchanged; when the child dies, the verdict is IFC_INVALID
+(parse_error, "parser crashed").
+
+L0.5 gate (per-building, verdict EXTRACTION_FAILED):
+  - building has a tessellatable Body representation with volume > 0
+  - projected footprint is a single simple polygon (no disjoint solids)
+
+Height convention: height := max z of the
+solid ("above grade"); ground works extruded below grade report height 0.
+
+Usage:
+  python ifc_extract.py MODEL.ifc INSTANCE.json \
+      [NETWORKS.json] [OUT_LAYOUT.json]
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+import ifcopenshell
+def extract(ifc_path: str, inst: dict, networks: dict | None = None) -> dict:
+    """Returns {"ok": bool, "errors": [...], "layout": {...}|None, "gate": {...}}."""
+    errors: list[dict] = []
+
+    crash = _probe_crash(ifc_path)
+    if crash is not None:
+        return _fail("IFC_INVALID", [{"item": "file", "code": "parse_error",
+                                      "detail": f"parse error: parser crashed (signal {crash})"}])
+    try:
+        f = ifcopenshell.open(ifc_path)
+    except Exception as e:  # noqa: BLE001 — any parse failure is the same verdict
+        return _fail("IFC_INVALID", [{"item": "file", "code": "parse_error",
+                                      "detail": f"parse error: {e}"}])
+
+    if not f.schema.startswith("IFC4"):
+        errors.append({"item": "file", "code": "schema",
+                       "detail": f"schema {f.schema}, need IFC4"})
+    if len(f.by_type("IfcProject")) != 1:
+        errors.append({"item": "file", "code": "project_count",
+                       "detail": f"{len(f.by_type('IfcProject'))} IfcProject entities, need 1"})
+    try:
+        scale = ifcopenshell.util.unit.calculate_unit_scale(f)
+    except Exception as e:  # noqa: BLE001
+        scale, _ = None, errors.append({"item": "units", "code": "no_length_unit",
+                                        "detail": f"unit resolution failed: {e}"})
+    if scale is not None and abs(scale - 1.0) > UNIT_TOL:
+        errors.append({"item": "units", "code": "not_metre",
+                       "detail": f"length unit is {scale} m, must be METRE (=1.0)"})
+    if errors:
+        return _fail("IFC_INVALID", errors)
+
+    settings = ifcopenshell.geom.settings()
+    settings.set("use-world-coords", True)
+
+    buildings, all_xy = [], []
+    for b in f.by_type("IfcBuilding"):
+        name = b.Name or b.GlobalId
+        try:
+            shape = ifcopenshell.geom.create_shape(settings, b)
+        except Exception as e:  # noqa: BLE001 — no/invalid Body representation
+            errors.append({"item": name, "code": "no_body",
+                           "detail": f"no tessellatable Body: {e}"})
+            continue
+        verts = np.array(shape.geometry.verts, dtype=float).reshape(-1, 3)
+        faces = np.array(shape.geometry.faces, dtype=int).reshape(-1, 3)
+        if _volume(verts, faces) < MIN_VOLUME:
+            errors.append({"item": name, "code": "zero_volume",
+                           "detail": "solid volume ~ 0"})
+            continue
+
+        tris = []
+        for i, j, k in faces:
+            t = verts[[i, j, k]][:, :2]
+            a = _cross(t[0], t[1], t[2]) / 2.0
+            if abs(a) > AREA_EPS:  # skip vertical faces (project to a line)
+                tris.append(Polygon(t).buffer(0))
+        merged = unary_union(tris)
+        if merged.geom_type != "Polygon" or merged.is_empty:
+            errors.append({"item": name, "code": "multi_polygon",
+                           "detail": f"footprint is {merged.geom_type}, need one simple polygon"})
+            continue
+        if merged.interiors:
+            errors.append({"item": name, "code": "holes",
+                           "detail": "footprint has holes"})
+            continue
+
+        footprint = _prune_collinear(list(merged.exterior.coords[:-1]))
+        psets = ifcopenshell.util.element.get_psets(b).get("DCD_Layout", {})
+        storey_ents = [e for rel in (b.IsDecomposedBy or [])
+                       for e in rel.RelatedObjects
+                       if e.is_a("IfcBuildingStorey")]
+        buildings.append({
+            "id": str(psets.get("LayoutId", name)),
+            "type": str(psets.get("LayoutType", "unknown")),
+            "footprint": [[_snap(x), _snap(y)] for x, y in footprint],
+            "height_m": _snap(max(0.0, float(verts[:, 2].max()))),
+            "phase": int(psets.get("Phase", 1)),
+            "storeys": max(1, len(storey_ents)),
+            "_sem": {
+                "pset": psets,
+                "storey_elevs": sorted(float(e.Elevation or 0.0)
+                                       for e in storey_ents),
+                "n_storeys": len(storey_ents),
+                "zmin": float(verts[:, 2].min()),
+                "zmax": float(verts[:, 2].max()),
+                "area": None,  # filled below from merged polygon
+                "bbox_rep": any(
+                    r.RepresentationType == "BoundingBox"
+                    for r in (b.Representation.Representations
+                              if b.Representation else [])),
+            },
+        })
+        buildings[-1]["_sem"]["area"] = merged.area
+        all_xy.append(verts[:, :2])
+
+    if errors:
+        return _fail("EXTRACTION_FAILED", errors)
+    if not buildings:
+        return _fail("EXTRACTION_FAILED", [{"item": "file", "code": "no_buildings",
+                                            "detail": "no IfcBuilding entities"}])
+
+    xy = np.vstack(all_xy)
+    scene_ext = float(max(np.ptp(xy[:, 0]), np.ptp(xy[:, 1])))
+    px, py = zip(*inst["site"]["parcel"])
+    parcel_ext = float(max(max(px) - min(px), max(py) - min(py)))
+    if not (parcel_ext / SCALE_SANITY <= scene_ext <= parcel_ext * SCALE_SANITY):
+        return _fail("IFC_INVALID", [{
+### data-center trajectory r7b: step shapes
+dict ['schema_version', 'session_id', 'agent', 'steps', 'notes', 'final_metrics']
+0 user  msglen 3738 reasoninglen 0 tools [] {'prompt_tokens': None, 'completion_tokens': None} ['step_id', 'source', 'message']
+1 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} ['step_id', 'source', 'message', 'tool_calls', 'observation']
+2 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} ['step_id', 'source', 'message', 'tool_calls', 'observation']
+3 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+4 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+5 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+6 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+7 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+8 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+9 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+10 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+11 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+12 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+13 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+14 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+15 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+16 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+17 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+18 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+19 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+20 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+21 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+22 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+23 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+24 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+25 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+26 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+27 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+28 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+29 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+30 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+31 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+32 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+33 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+34 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+35 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+36 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+37 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+38 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+39 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+40 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+41 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+42 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+43 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+44 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+45 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+46 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+47 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+48 agent  msglen 0 reasoninglen 0 tools ['read_file'] {'prompt_tokens': None, 'completion_tokens': None} 
+49 agent  msglen 0 reasoninglen 0 tools ['read_file'] {'prompt_tokens': None, 'completion_tokens': None} 
+50 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+51 agent  msglen 0 reasoninglen 0 tools ['read_file'] {'prompt_tokens': None, 'completion_tokens': None} 
+52 agent  msglen 0 reasoninglen 0 tools ['read_file'] {'prompt_tokens': None, 'completion_tokens': None} 
+53 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+54 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+55 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+56 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+57 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+58 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
+59 agent  msglen 0 reasoninglen 0 tools ['exec'] {'prompt_tokens': None, 'completion_tokens': None} 
