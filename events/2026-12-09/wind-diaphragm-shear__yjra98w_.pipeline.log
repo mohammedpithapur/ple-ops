@@ -6,3 +6,6 @@
 19:53:37 requirements brief: 63 lines
 19:53:37 thin: deliverables ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']; requirements brief 63 lines
 19:53:38 work: start, 146 min
+21:58:08 work: done (2016 chars)
+21:58:14 thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/constraint_register.xlsx: 2 of 73 rows break the one-requirement-per-row rule or lack a source (3%; graders score register precision): row 25: lists several values (one requirement per row); row 66: lists several values (one requirement per row)', '[HARD] register /filesystem/
+21:58:14 work-gate+1: same conversation, 49 min
