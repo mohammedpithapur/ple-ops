@@ -118,3 +118,7 @@
 21:02:13 [work] CALLS bash: {"command": "cd /tmp/work && cat FDB-01_Feeder_Design_Basis_Rev1.pdf.txt"}
 21:02:36 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/work')\nfrom lib import parse_model\nimport collections\nsp,lums,cnd,g,M = parse_model()\nprint('n conduits',len(cnd))\nprint('keys of a conduit:', cnd[0].keys() if isinstance(cnd[0],dict) else cnd[0])\nbyfeeder=collections.defaultdict(list)\nfor c in cnd:\n    byfeeder[c['feeder'] if 'feeder' in c else c['name']].
 21:04:36 [work] CALLS bash: {"command": "cd /tmp/work && cat SCB-01_Short-Circuit_Study_Basis_Rev1.pdf.txt | head -80"}
+21:07:55 [work] CALLS bash: {"command": "cd /tmp/work && ls | grep -i up; echo ----; cat UP-4410*.txt 2>/dev/null | head -60; ls | grep -i dd"}
+21:08:01 [work] CALLS bash: {"command": "cd /tmp/work && cat DD-03_Design_Directive_Service_Transformer.docx.txt; echo ===CDS7===; head -40 CDS-7_Copper_Conductor_Data_Sheet.pdf.txt"}
+21:09:35 [work] CALLS bash: {"command": "cd /tmp/work && grep -n -i \"motor\\|FLA\\|CT-1\\|RTU\" E601.txt | head -30"}
+21:09:38 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '1,45p' E601.txt"}
