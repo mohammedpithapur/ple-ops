@@ -1,0 +1,156 @@
+Wed Dec  9 20:45:37 UTC 2026
+/dev/root       495G  380G  116G  77% /
+0010-sub10-strongfix.log
+0020-heavy6.log
+0025-thin-smoke.log
+0027-heavy4.log
+0030-r2-thin.log
+0040-r3-thin.log
+0050-r4-thin.log
+0060-r5-thin.log
+0070-r6-thin.log
+0080-r7-thin.log
+0090-r8-thin.log
+0100-r9-paired.log
+0100-r9-paired.sh
+0110-r10-checkers.sh
+done
+leftover-logs
+2026-12-09T19:40:46Z r9ta graded
+evidence pack r9ta pushed
+2026-12-09T19:45:15Z r9pa graded
+evidence pack r9pa pushed
+== r8a
+data-hall-mep-routing 12:22 15:20 reward=0.0 
+          1 21599 s left
+          2 empty turn 1 (finish length)
+          1 empty turn 2 (finish length)
+foundation-strategy 12:22 15:26 reward=0.288 
+    hard_pass_rate ['0.0']
+          1 21598 s left
+          3 empty turn 1 (finish length)
+          2 empty turn 1 (finish stop)
+          2 empty turn 2 (finish length)
+heat-rejection-life-cycle-cost 12:22 14:53 reward=0.221 
+    hard_pass_rate ['0.0', '0.0', '0.0']
+          1 21599 s left
+les-mesh-resolution 12:22 13:22 reward=None EnvironmentStartTimeoutError
+lv-cable-sizing 12:22 15:23 reward=0.0 
+    hard_pass_rate ['0.0']
+          1 21599 s left
+          1 empty turn 1 (finish length)
+mv-conveyance-study 12:22 14:56 reward=0.108 
+    hard_pass_rate ['0.0', '0.0']
+          1 21599 s left
+les-mesh-resolution 15:26 16:25 reward=0.122 
+          1 21600 s left
+          1 empty turn 1 (finish length)
+          1 empty turn 2 (finish length)
+== r8b
+data-center-site-model 12:35 15:35 reward=0.0 
+          1 21595 s left
+          6 empty turn 1 (finish length)
+          4 empty turn 2 (finish length)
+division-26-specifications 12:35 14:48 reward=0.154 
+    hard_pass_rate ['0.0', '0.0']
+          1 21598 s left
+emergency-spillway-check 12:35 13:50 reward=0.568 
+          1 21600 s left
+landscape-sheet-revision 12:35 14:03 reward=0.844 
+          1 21598 s left
+pre-application-capacity-respons 12:36 12:49 reward=None HealthcheckError
+seismic-diaphragm-shear 12:35 15:42 reward=0.176 
+    hard_pass_rate ['0.0', '0.0']
+          1 21599 s left
+pre-application-capacity-respons 15:42 16:42 reward=None EnvironmentStartTimeoutError
+pre-application-capacity-respons 16:42 16:59 reward=None HealthcheckError
+== r9pa
+cooling-water-flush-plan 17:02 19:42 reward=0.225 
+    hard_pass_rate ['0.0', '0.0', '0.0']
+          1 21600 s left
+          2 empty turn 1 (finish length)
+          2 stall: kept 8000 reasoning chars, effort high
+foundation-strategy 17:02 19:36 reward=0.344 
+    hard_pass_rate ['0.0']
+          1 21599 s left
+          2 empty turn 1 (finish length)
+          1 stall: kept 1243 reasoning chars, effort high
+          1 stall: kept 8000 reasoning chars, effort high
+frame-extension-method 17:02 19:09 reward=0.32 
+          1 21599 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 8000 reasoning chars, effort high
+heat-rejection-life-cycle-cost 17:02 19:45 reward=0.2 
+    hard_pass_rate ['0.0', '0.0', '0.0']
+          1 21600 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 8000 reasoning chars, effort high
+lv-cable-sizing 17:02 19:34 reward=0.281 
+    hard_pass_rate ['0.0']
+          1 21599 s left
+          4 empty turn 1 (finish length)
+          1 stall: kept 1918 reasoning chars, effort high
+          3 stall: kept 8000 reasoning chars, effort high
+mv-conveyance-study 17:02 19:29 reward=0.132 
+    hard_pass_rate ['0.0', '0.0']
+          1 21600 s left
+          5 empty turn 1 (finish length)
+          1 stall: kept 2269 reasoning chars, effort high
+          1 stall: kept 3596 reasoning chars, effort high
+          1 stall: kept 4982 reasoning chars, effort high
+          1 stall: kept 7760 reasoning chars, effort high
+          1 stall: kept 8000 reasoning chars, effort high
+== r9ta
+cooling-water-flush-plan 17:07 19:38 reward=0.231 
+    hard_pass_rate ['0.0', '0.0', '0.0']
+          1 21598 s left
+          6 empty turn 1 (finish length)
+          1 stall: kept 1088 reasoning chars, effort high
+          1 stall: kept 3342 reasoning chars, effort high
+          1 stall: kept 4193 reasoning chars, effort high
+          1 stall: kept 6529 reasoning chars, effort high
+          1 stall: kept 780 reasoning chars, effort high
+          1 stall: kept 8000 reasoning chars, effort high
+foundation-strategy 17:07 19:17 reward=0.322 
+    hard_pass_rate ['0.0']
+          1 21598 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 4146 reasoning chars, effort high
+frame-extension-method 17:07 18:22 reward=0.298 
+          1 21596 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 8000 reasoning chars, effort high
+heat-rejection-life-cycle-cost 17:07 19:40 reward=0.0 
+    hard_pass_rate ['0.0', '0.0', '0.0']
+          1 21596 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 774 reasoning chars, effort high
+lv-cable-sizing 17:07 19:24 reward=0.263 
+    hard_pass_rate ['0.0']
+          1 21596 s left
+mv-conveyance-study 17:07 19:26 reward=0.0 
+    hard_pass_rate ['0.0', '0.0']
+          1 21597 s left
+== r9pb
+division-26-specifications running
+emergency-spillway-check 19:45 20:22 reward=0.541 
+          1 21598 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 1810 reasoning chars, effort high
+fire-solve-convergence 19:45 20:44 reward=0.31 
+          1 21600 s left
+fire-test-validation-memo 19:45 20:22 reward=0.644 
+          1 21598 s left
+          1 empty turn 1 (finish length)
+          1 stall: kept 8000 reasoning chars, effort high
+seismic-diaphragm-shear running
+wind-diaphragm-shear running
+== r9tb
+division-26-specifications running
+emergency-spillway-check 19:50 20:21 reward=0.568 
+          1 21600 s left
+fire-solve-convergence running
+fire-test-validation-memo 19:50 20:29 reward=0.433 
+          1 21598 s left
+seismic-diaphragm-shear running
+wind-diaphragm-shear running
