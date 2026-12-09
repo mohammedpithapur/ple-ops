@@ -38,3 +38,9 @@
 12:43:22 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('project/owner/AV-CR-2604_RFI_log.xlsx')\nfor ws in wb:\n    for row in ws.iter_rows(values_only=True): print(row)\n\" 2>&1 | tail -30"}
 12:43:55 [work] CALLS bash: {"command": "cd /tmp/dump && grep -n \"5-14\\|Equation 5-\\|stress concentration\" txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -30"}
 12:44:07 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '11480,11600p' txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+12:44:24 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '11060,11120p' txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+12:44:31 [work] CALLS bash: {"command": "cd /tmp/dump && grep -n -i \"rigid footing\\|structure foundation support\\|footing support\" txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -20"}
+12:44:41 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '11420,11480p' txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+12:44:55 [work] CALLS bash: {"command": "cd /tmp/dump && sed -n '11600,11780p' txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+12:45:06 [work] CALLS bash: {"command": "cd /tmp/dump && awk 'NR>=11550 && NR<=11605' txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | sed -n '1,60p'; grep -n \"4.3.1.3\\|4.3.1.4\\|improved\" txt_FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head"}
+12:48:32 [work] CALLS bash: {"command": "cat /tmp/dump/AV-CR-2604_load_combination_memo.docx.txt; echo ===; cd /filesystem/dc_structural__foundation_strategy__blind && grep -c \"\" project/structural/AV-CR-2604_base_reactions.csv && awk -F, 'NR>4 && $1==\"CR-P1\"' project/structural/AV-CR-2604_base_reactions.csv"}
