@@ -9,3 +9,4 @@
 09:08:00 work: start, 148 min
 09:08:14 regflood scan:  0 candidates kept of 0 found in 0 documents; 0 flagged superseded
 09:08:16 floodnote: 0 new lines sent
+11:24:53 early gate: 2 defect(s): ["[FORMAT] /app/files/dc_model__hall_seed000_d000__mep_routing/output/model.ifc does not open as .ifc: 2326 IFC schema violation(s), first: On instance:\n    #9664=IfcRelContainedInSpatialStructure('PU00000000000000000000',#15,'Contents',$,(#9663),#25)\n                                            ^^^^^^^^^^^^^^^^^^^^^^^^                              \nIfcGloballyUniqueId b
