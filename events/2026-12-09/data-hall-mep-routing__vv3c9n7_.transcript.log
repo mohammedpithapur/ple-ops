@@ -75,3 +75,4 @@
 10:57:55 [work] CALLS bash: {"command": "cd /tmp/ple_work && cat skeleton.json contract.json candidates.json 2>/dev/null | head -40; ls flood/; head -50 drawkit.py; head -30 pipeline.log"}
 10:58:38 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 drawkit.py colors /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png --top 12 2>&1 | head -16"}
 11:00:03 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 drawkit.py shapes /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png --color 111111 --tol 60 --min 400 --box 440 200 840 480 2>&1 | head -40"}
+11:04:27 [work] CALLS bash: {"command": "cd /tmp/ple_work && python3 drawkit.py shapes /app/files/dc_model__hall_seed000_d000__mep_routing/input/A-101.png --color 1e2a3a --tol 30 --min 300 --box 440 200 840 480 2>&1 | head -30"}
