@@ -8,3 +8,7 @@
 12:48:03 work: start, 148 min
 12:50:54 regflood scan:  1776 candidates kept of 1776 found in 102 documents; 2 flagged superseded
 12:50:56 floodnote: 46 new lines sent
+13:10:38 work: done (2782 chars)
+13:10:39 thin gate 1: 0 defect(s): []
+13:10:40 hardbind 1: 56 HARD rows, 1 bound, 0 pass, 57 defect(s)
+13:10:41 work-hardbind+1: same conversation, 153 min
