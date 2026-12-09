@@ -12,3 +12,9 @@
 08:14:26 work: done (2172 chars)
 08:14:53 thin gate 1: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an IFC whose elements clash: model.ifc: 50403 hard clashes (solids overlapping by more than 2 mm). IfcBuildingElementProxy x IfcFurniture: 13440 (e.g. Hanger-CHW-Trunk-1 x Rack-R4-104 at [24, 4, 363] mm); IfcFurniture x IfcFurniture: 8128 (e.g. Rack-R4-0
 08:14:53 work-gate+1: same conversation, 29 min
+08:42:01 work-gate+1: done (309 chars)
+08:42:23 thin gate 2: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an IFC whose elements clash: model.ifc: 52003 hard clashes (solids overlapping by more than 2 mm). IfcBuildingElementProxy x IfcFurniture: 13312 (e.g. Containment-Roof-12600-1 x Rack-R5-005 at [5, 13, 22] mm); IfcFurniture x IfcFurniture: 8128 (e.g. Rack
+08:42:23 work-gate+2: same conversation, 1 min
+08:43:50 work-gate+2: done (309 chars)
+08:44:12 thin gate 3: 2 defect(s): ['[HARD] /app/files/dc_model__hall_seed000_d000__mep_routing/output/solution.py, run as `python3 solution.py`, produces an IFC whose elements clash: model.ifc: 52003 hard clashes (solids overlapping by more than 2 mm). IfcBuildingElementProxy x IfcFurniture: 13312 (e.g. Hanger-Busway-Entry-1 x Rack-R4-001 at [26, 14, 278] mm); IfcFurniture x IfcFurniture: 8128 (e.g. Rack-
+08:44:12 earlygap: skipped (3 min left, brief 0 chars)
