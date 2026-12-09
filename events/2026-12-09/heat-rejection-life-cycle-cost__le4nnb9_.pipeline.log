@@ -1,0 +1,12 @@
+22:50:19 tools: plekit.py installed
+22:50:22 tools: reqscan.py installed
+22:50:24 tools: regflood.py installed
+22:50:28 tools: drawkit installed
+22:50:32 skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_P.xlsx (sheets)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (header)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis
+22:50:33 packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+22:54:40 requirements brief: 32 lines
+22:54:47 regflood scan: started in the background
+22:54:49 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 32 lines
+22:54:51 work: start, 144 min
+23:04:04 regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+23:04:06 floodnote: 45 new lines sent

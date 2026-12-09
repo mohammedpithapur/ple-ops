@@ -1,0 +1,13 @@
+22:50:18 tools: plekit.py installed
+22:50:21 tools: reqscan.py installed
+22:50:23 tools: regflood.py installed
+22:50:27 tools: drawkit installed
+22:50:31 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
+22:50:33 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+22:51:43 requirements brief: 65 lines
+22:51:47 regflood scan: started in the background
+22:51:48 thin: deliverables ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip']; requirements brief 65 lines
+22:51:49 work: start, 147 min
+22:54:03 regflood scan:  600 candidates kept of 600 found in 31 documents; 4 flagged superseded
+22:54:05 floodnote: 42 new lines sent
+23:38:27 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip

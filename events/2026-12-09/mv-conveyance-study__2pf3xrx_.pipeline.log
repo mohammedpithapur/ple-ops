@@ -1,0 +1,12 @@
+22:50:19 tools: plekit.py installed
+22:50:22 tools: reqscan.py installed
+22:50:24 tools: regflood.py installed
+22:50:28 tools: drawkit installed
+22:50:29 skeleton: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md (title)', '/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx (template)']
+22:50:31 packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+22:54:38 requirements brief: 66 lines
+22:54:44 regflood scan: started in the background
+22:54:47 thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 66 lines
+22:54:49 work: start, 144 min
+23:05:14 regflood scan:  3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
+23:05:15 floodnote: 46 new lines sent

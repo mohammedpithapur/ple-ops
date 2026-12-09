@@ -1,0 +1,12 @@
+23:05:48 tools: plekit.py installed
+23:05:55 tools: reqscan.py installed
+23:05:58 tools: regflood.py installed
+23:06:05 tools: drawkit installed
+23:06:07 skeleton: ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/design_basis.xlsx (sheets)']
+23:06:09 packed 1 file(s) into /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip
+23:10:13 requirements brief: 78 lines
+23:10:15 regflood scan: started in the background
+23:10:16 thin: deliverables ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip']; requirements brief 78 lines
+23:10:16 work: start, 144 min
+23:20:36 regflood scan:  3000 candidates kept of 8446 found in 61 documents; 8 flagged superseded
+23:20:38 floodnote: 49 new lines sent
