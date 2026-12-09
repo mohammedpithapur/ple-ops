@@ -45,3 +45,10 @@
 10:07:03 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && cat commissioning/CX-02_Hydrostatic_Test_Record_partial.csv; echo ====; python3 - <<'EOF'\nimport openpyxl\nfor p in [\"commissioning/CX-01_Turnover_Milestones_RevB.xlsx\",\"commissioning/CX-03_Prefunctional_Checklist_Template.xlsx\",\"site/SW-04_Temporary_Power_Availability_RevB.xlsx\",\"vendor_data/VD-06_Water_Tre
 10:08:04 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nfrom pdfminer.high_level import extract_text\nfor p in [\"vendor_data/VD-01_FlushSkid_FS-600_Datasheet.pdf\",\"vendor_data/VD-02_FlushSkid_FS-1200_Datasheet.pdf\",\"vendor_data/VD-05_Temporary_Strainer_and_Hose_Data.pdf\",\"vendor_data/VD-03_PlateHX_PHE-450_Gasket_and_Limits.pdf\",\"vendor_data/VD
 10:09:05 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nfrom pdfminer.high_level import extract_text\nt = extract_text(\"standards/UFC_3-230-13_Industrial_Water_Treatment_Operation_and_Maintenance_2023.pdf\")\nopen(\"/tmp/docs/ufc230.txt\",\"w\").write(t)\nprint(len(t))\nEOF\ngrep -n -i \"suspension\\|suspended\" /tmp/docs/ufc230.txt | head -20"}
+10:10:47 [work] CALLS bash: {"command": "sed -n '9820,9845p' /tmp/docs/ufc230.txt"}
+10:11:30 [work] CALLS bash: {"command": "grep -n -i \"closed system\\|closed cooling\\|closed-loop\\|closed recirculating\" /tmp/docs/ufc230.txt | head -30"}
+10:11:50 [work] CALLS bash: {"command": "sed -n '12300,12520p' /tmp/docs/ufc230.txt"}
+10:12:12 [work] CALLS bash: {"command": "sed -n '12520,12640p' /tmp/docs/ufc230.txt; grep -n -i \"aluminum\\|aluminium\" /tmp/docs/ufc230.txt | head -20"}
+10:12:34 [work] CALLS bash: {"command": "grep -n -i \"rinse\" /tmp/docs/ufc230.txt | head -30; echo =====; sed -n '15260,15310p' /tmp/docs/ufc230.txt"}
+10:12:48 [work] CALLS bash: {"command": "sed -n '15620,15830p' /tmp/docs/ufc230.txt"}
+10:13:00 [work] CALLS bash: {"command": "grep -n -i \"passivat\\|film\" /tmp/docs/ufc230.txt | head -30"}

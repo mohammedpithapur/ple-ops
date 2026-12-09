@@ -71,3 +71,5 @@
 10:06:23 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i -E \"angular distortion|1/500|tolerable settlement|1 inch|total settlement\" ufc22001.txt | head -12 && grep -n -i -B2 -A8 \"Table 2-3\" ufc22001.txt | sed -n '1,40p'"}
 10:07:23 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '595,640p' ufc22001.txt && sed -n '700,725p' ufc22001.txt"}
 10:08:43 [work] CALLS bash: {"command": "cd /tmp/txt/docs && cat project__owner__AV-CR-2604_BIM_parameter_standard_md.txt"}
+10:09:41 [work] CALLS bash: {"command": "cd /tmp/txt/docs && grep -n -i -E \"182|196|211|228|1\\.42|excavation|backfill|dewatering\" project__cost__AV-CR-2604_bid_schedule_Rev1_xlsx.txt | head -15 && echo ===KET=== && grep -n -i -E \"28\\.00|2\\.40|9,500|9500|40,000|40000|30 in|clear|18,000|18000|mobilis|mobiliz|rig\" project__cost__Kettleridge_Ground_Systems_budget_proposal_pdf.txt | head -20"}
+10:10:30 [work] CALLS bash: {"command": "cd /tmp/txt/docs && sed -n '8,33p' project__cost__Kettleridge_Ground_Systems_budget_proposal_pdf.txt"}
