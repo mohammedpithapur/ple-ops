@@ -90,3 +90,6 @@
 14:12:14 [work] CALLS bash: {"command": "ls /tmp/dumps/ | head -40; grep -n -i \"zone\" /tmp/dumps/SDC-02*.txt 2>/dev/null | head -30"}
 14:12:20 [work] CALLS bash: {"command": "grep -n -i -B2 -A8 \"zone\" /tmp/dumps/SDC-02_Structural_Design_Criteria_REV2_pdf.txt | head -60"}
 14:12:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind && find project library -type f | sort; echo ---; grep -n -i \"zone\" /tmp/dumps/BDS-2026_Deck_Diaphragm_Tables_REV6_pdf.txt | head"}
+14:13:26 [work] CALLS bash: {"command": "cd /work && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/project/70_procurement/PROC-114_Lateral_Scope_Cost_Plan_REV2.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print(\"=== SHEET:\", ws.title, ws.dimensions)\n    for r in ws.iter_rows(values_only=True):\n        if any(c is not Non
+14:14:54 [work] CALLS bash: {"command": "cat /tmp/dumps/BDS-2026_Deck_Diaphragm_Tables_REV6_pdf.txt"}
+14:17:32 [work] CALLS bash: {"command": "grep -n -i \"zone\\|Z[0-9]\" /tmp/dumps/S-201_Roof_Framing_Plan_REV2_dxf.txt | head -30; echo ===; grep -n -i \"zone\" /tmp/dumps/A-101_Building_B_Roof_Plan_REV3_dxf.txt | head"}
