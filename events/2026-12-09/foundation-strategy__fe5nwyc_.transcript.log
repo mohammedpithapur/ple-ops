@@ -49,3 +49,4 @@
 06:19:59 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"4\\.2\\s\\|Rammed Aggregate\\|Aggregate Piers\\|aggregate pier\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | sed -n '1,40p'"}
 06:20:34 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11340,11500p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
 06:21:08 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11500,11640p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+06:27:09 [work] SAYS: Now let me read the full Basis of Design Rev3 and the EM 1110-1-1905 bearing capacity equations. || CALLS bash: {"command": "cat /tmp/txt/bod_full.txt | head -60"}
