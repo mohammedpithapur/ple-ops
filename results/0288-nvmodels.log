@@ -1,0 +1,10 @@
+google/gemma-3-12b-it
+google/gemma-3-4b-it
+moonshotai/kimi-k3.1-pro
+z-ai/glm-5.3-flash
+== openai/gpt-oss-120b
+{"type":"about:blank","title":"Gone","status":410,"detail":"The model 'openai/gpt-oss-120b' has reached its end of life on 2026-09-03T08:00:00Z and is no longer available."}
+
+== meta/llama-4-maverick-17b-128e-instruct
+{"type":"about:blank","title":"Gone","status":410,"detail":"The model 'meta/llama-4-maverick-17b-128e-instruct' has reached its end of life on 2026-07-27T00:00:00Z and is no longer available."}
+
