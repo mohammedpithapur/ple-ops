@@ -1,0 +1,12 @@
+data-hall-mep-routing {'n_input_tokens': 7421288, 'n_cache_tokens': 5307264, 'n_output_tokens': 332093, 'cost_usd': None}
+foundation-strategy {'n_input_tokens': 9889092, 'n_cache_tokens': 6059520, 'n_output_tokens': 352091, 'cost_usd': None}
+frame-extension-method {'n_input_tokens': 7022236, 'n_cache_tokens': 4320000, 'n_output_tokens': 346859, 'cost_usd': None}
+heat-rejection-life-cycle-cost {'n_input_tokens': 9331863, 'n_cache_tokens': 6243840, 'n_output_tokens': 354230, 'cost_usd': None}
+lv-cable-sizing {'n_input_tokens': 9306137, 'n_cache_tokens': 4614912, 'n_output_tokens': 393940, 'cost_usd': None}
+mv-conveyance-study {'n_input_tokens': 8891287, 'n_cache_tokens': 6532992, 'n_output_tokens': 312543, 'cost_usd': None}
+cooling-water-flush-plan {'n_input_tokens': 2361781, 'n_cache_tokens': 1403136, 'n_output_tokens': 508823, 'cost_usd': None}
+data-center-site-model {'n_input_tokens': 282154, 'n_cache_tokens': 209664, 'n_output_tokens': 555534, 'cost_usd': None}
+data-hall-device-takeoff {'n_input_tokens': 8067078, 'n_cache_tokens': 4738176, 'n_output_tokens': 288466, 'cost_usd': None}
+division-26-specifications {'n_input_tokens': 8766673, 'n_cache_tokens': 5891328, 'n_output_tokens': 303138, 'cost_usd': None}
+seismic-diaphragm-shear {'n_input_tokens': 10445431, 'n_cache_tokens': 5904000, 'n_output_tokens': 416368, 'cost_usd': None}
+wind-diaphragm-shear {'n_input_tokens': 11598820, 'n_cache_tokens': 7500672, 'n_output_tokens': 302287, 'cost_usd': None}
