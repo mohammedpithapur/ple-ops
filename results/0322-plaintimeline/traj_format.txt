@@ -1,0 +1,22 @@
+ {schema_version, session_id, agent, steps, notes, final_metrics}
+  schema_version = 'ATIF-v1.7'
+  session_id = 'seismic-diaphragm-shear__V27tLoh__agent'
+  agent {name, version, model_name}
+    name = 'single-loop-baseline'
+    version = 'single-loop-baseline (plebench-serve:90c0b6c857308288)'
+    model_name = 'z-ai/glm-5.3-flash'
+  steps [list 444]
+    [0] {step_id, source, message}
+      step_id = 1
+      source = 'user'
+      message = "You are working in `/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind`. The project documents a
+    [-1] {step_id, source, message}
+      step_id = 444
+      source = 'agent'
+      message = 'All work is complete and verified. Final state of the deliverable:\n\n## Deliverable\n**`/filesystem/final_batch4__stru
+  notes = 'serve stop condition: done'
+  final_metrics {total_prompt_tokens, total_completion_tokens, total_cached_tokens, total_steps}
+    total_prompt_tokens = 22254049
+    total_completion_tokens = 635308
+    total_cached_tokens = 15873408
+    total_steps = 444
