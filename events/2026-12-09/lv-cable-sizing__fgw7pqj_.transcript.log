@@ -183,3 +183,5 @@
 00:45:01 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 1,60p verify.py"}
 00:45:16 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 11,33p engine.py && sed -n 79,130p engine.py && sed -n 195,215p engine.py && sed -n 176,194p engine.py"}
 00:45:20 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 253,300p engine.py"}
+00:45:32 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"def cell\\|def csv_value\\|def csv_column\\|def _num\\|class Value\" -A 14 plekit.py | sed -n 1,60p"}
+00:46:52 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 300,345p engine.py && sed -n 470,515p engine.py && grep -n \"import engine\\|E\\.\\|run(\" build.py | head -20"}
