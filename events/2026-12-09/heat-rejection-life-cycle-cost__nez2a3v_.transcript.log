@@ -98,3 +98,5 @@
 03:13:30 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '89,140p' EnergyPlus_datasets_PerfCurves.idf"}
 03:14:38 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"FreeConvection\\|CyclingRatio\\|OutletWaterTempMIN\\|OutletWaterTempOFF\" EnergyPlus_src_CondenserLoopTowers.cc | head -40"}
 03:14:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '5026,5175p' EnergyPlus_src_CondenserLoopTowers.cc"}
+03:16:06 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"MinPartLoadRat\\|PartLoadRat =\" EnergyPlus_src_ChillerElectricEIR.cc | sed -n '1,40p'"}
+03:18:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '2217,2260p' EnergyPlus_src_ChillerElectricEIR.cc"}
