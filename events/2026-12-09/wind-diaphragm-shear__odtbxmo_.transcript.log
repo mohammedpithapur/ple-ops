@@ -30,3 +30,13 @@
 09:41:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && grep -n \"IFCRELVOIDSELEMENT\" project/20_survey/NDDC-A2_Federated_Model_2026.ifc | head -3; grep -n \"IFCRELDEFINESBYPROPERTIES.*#449\" project/20_survey/NDDC-A2_Federated_Model_2026.ifc"}
 09:42:10 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && python3 << 'EOF'\nimport sys; sys.path.insert(0,'/tmp/work')\nimport re\nfrom ifcparse import parse, tokens, E\nents = parse('project/20_survey/NDDC-A2_Federated_Model_2026.ifc')\nE_ = {k: E(t,a) for k,(t,a) in ents.items()}\nwallname = {k: e.a(2) for k,e in E_.items() if e.type=='IFCWALL'}\nprops = {}\nfor k
 09:42:35 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nd = read_text('project/30_structural/EOR-NDDC-A2-S01_Structural_Design_Criteria_Rev2.pdf')\nopen('/tmp/criteria.txt','w').write(d)\nprint(len(d))\n\"; wc -l /tmp/criteria.txt"}
+09:44:37 [work] CALLS bash: {"command": "sed -n '1,60p' /tmp/criteria.txt"}
+09:44:55 [work] CALLS bash: {"command": "sed -n '60,130p' /tmp/criteria.txt"}
+09:45:22 [work] CALLS bash: {"command": "sed -n '130,200p' /tmp/criteria.txt"}
+09:45:34 [work] CALLS bash: {"command": "sed -n '200,243p' /tmp/criteria.txt"}
+09:45:59 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind && python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nfor f,out in [('project/40_wind/WT-2026-07_Boundary_Layer_Wind_Study.pdf','/tmp/wind.txt'),('project/40_wind/TS-2026-02_Topographic_Wind_Study.pdf','/tmp/topo.txt'),('project/00_admin/NDDC-AHJ-014_AHJ_Letter.pdf','/tm
+09:46:10 [work] CALLS bash: {"command": "cat /tmp/wind.txt; echo =====; cat /tmp/ahj.txt"}
+09:46:22 [work] CALLS bash: {"command": "cat /tmp/topo.txt /tmp/alta.txt /tmp/scan.txt"}
+09:46:35 [work] CALLS bash: {"command": "cat /tmp/krs_cn.txt /tmp/obd.txt"}
+09:46:47 [work] CALLS bash: {"command": "cat /tmp/spec.txt"}
+09:47:04 [work] CALLS bash: {"command": "cat /tmp/krs_ch.txt /tmp/t204.txt; echo ====S201; python3 -c \"\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nprint(read_text('/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/project/10_drawings/structural/S-201_Roof_Framing_Plan_RevC.dxf'))\n\" 2>/dev/null | tail -40"}
