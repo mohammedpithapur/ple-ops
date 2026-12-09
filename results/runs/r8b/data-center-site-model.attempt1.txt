@@ -1,0 +1,49 @@
+## r8b attempt1 data-center-site-model
+### metrics.json
+{
+ "combined_score": 0.0,
+ "valid": 0.0,
+ "verdict": "EXTRACTION_FAILED",
+ "gate_errors": [
+  "file:no_buildings"
+ ],
+ "report": {
+  "instance": "p6_002",
+  "verdict": "EXTRACTION_FAILED",
+  "gate_errors": [
+   {
+    "item": "file",
+    "code": "no_buildings",
+    "detail": "no IfcBuilding entities"
+   }
+  ]
+ }
+}
+### reward.json
+{"reward": 0.0}
+
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: [
+harness: [pipeline] requirements brief: 0 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/app/files/frontier__DCBim__p6_002/submission/model.ifc']; requirements brief 0 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] regflood scan:  14 candidates kept of 14 found in 3 documents; 0 flagged superseded
+harness: [pipeline] floodnote: 0 new lines sent
+harness: [pipeline] work: done (68 chars)
+harness: [pipeline] work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /app/files/frontier__DCBim__p6_002/subm), resuming
+harness: [pipeline] work+1: same conversation, 4 min
+harness: [pipeline] work+1: done (68 chars)
+harness: [pipeline] thin gate 1: 2 defect(s): ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > Ifc
+harness: [pipeline] work-gate+1: same conversation, 22 min
+harness: [pipeline] work-gate+1: done (68 chars)
+harness: [pipeline] thin gate 2: 2 defect(s): ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > Ifc
+harness: [pipeline] hardbind gate: 2 defect(s): ['[FORMAT] /app/files/frontier__DCBim__p6_002/submission/model.ifc does not open as .ifc: spatial structure incomplete, missing IFCBUILDING, IFCBUILDINGSTOREY: a model needs IfcProject > IfcSite > IfcBuilding > I
+harness: [pipeline] earlygap: skipped (4 min left, brief 0 chars)
+### final message
+"result": "**Disposition**\n\nThe phased data-center campus design was **not completed on the record**. The only recorded work step is initial workspace exploration; no placements, network routings, noise calculations, or clause-by-clause checks were produced. No FEASIBLE design can be claimed. No edits to `submission/model.ifc` are recorded, so the file is taken to be the provided IFC4 header and empty-site template. Anticipated score under the Task.md rules: **0.0** on either branch \u2014 hard-gate failure \u2192 0.0; parseable empty site \u2192 0 of 17 binding requirements \u2192 0.5 \u00d7 0/17 = 0.0.\n\n**Deliverable**\n\n- `submission/model.ifc` \u2014 sole graded deliverable (final grade uses this file only). Recorded state: the issued empty-site template. Intended per-contract content, not present on record: one `IfcBuilding` per program building (two data halls, substation, generator yard, cooling plant; landscape berm and stormwater retention as the brief requires), each with an extruded-solid footprint and the required identity property set, and a `DCD_Networks` property set on the `IfcSite` embedding the road, medium-voltage, and graph payloads, per `docs/ifc_contract.md` as exemplified by `docs/example.ifc`.\n- Supporting inputs (not deliverables): `agent_view.json` (authoritative geometry, two-phase program, weights 1.0 MV / 0.3 road, output schema, full `brief_document`); `oracle_client.py` (present, unusable in this blind run).\n\n**Key results and governing basis**\n\nNo numeric results exist \u2014 no lengths, clearances, dB levels, or retention volumes were computed. The governing framework any completed design must satisfy:\n\n- 17 binding requirements, all in the prose *Development Standards and Conditions of Approval* (`brief_document` in `agent_view.json`); clause IDs are not reproduced in the record. Named categories: setbacks, separations, noise limits, stormwater sizing, phase requirements, design-to-cost caps. Some clauses reference external schedules and may not bind this site; applicability was not assessed.\n- Access: one approved entrance on the designated frontage; one continuous road network; disconnected frontage stubs do not satisfy access.\n- Wetlands: buildings and roads excluded from wetlands and buffers; linear MV utilities may cross wetlands.\n- Noise: point sources at footprint centroids at max(building height, 2 m); receiver at 1.5 m; `Lw \u2212 20\u00b7log10(d) \u2212 11` per source; energetic summation; 10 dB insertion loss where a structure or berm blocks 3-D line of sight.\n- Objective after feasibility: minimize 1.0 \u00d7 MV-cable length + 0.3 \u00d7 road length.\n- Gates: IFC parse, extraction, semantic, schema, geometry; FEASIBLE = 1.0.\n\n**Assumptions**\n\n- `agent_view.json` instance data authoritative; metres in a local CRS (per task).\n- Blind run: correctness planned by design before submission; no oracle feedback.\n- Feasibility takes priority over cost optimization (per task).\n- No assumptions beyond the task materials were recorded; none of the 17 clauses were adjudicated.\n\n**Limitations / open items**\n\n- 0 of 17 binding requirements verified; no clause-by-clause disposition exists.\n- No building placements, no road or MV routing, no berm/retention sizing, no objective value.\n- Hard gates unexercised (verifier and libraries absent). Remediation must occur in the model file itself; this message does not alter the grade.\n\n**Compliance table**\n\n| Requirement (clause ID not in record) | Value vs limit | PASS/FAIL | Source |\n|---|---|---|---|\n| All binding requirements (17 total) | 0 of 17 demonstrated | FAIL (not demonstrated) | *Development Standards & Conditions of Approval*, `brief_document`, `agent_view.json` |\n| Setbacks / separations | not determined | FAIL (not demonstrated) | Brief prose |\n| Wetland + buffer exclusions (buildings, roads) | not determined | FAIL (not demonstrated) | Brief prose |\n| Access: single approved entrance, continuous networ
