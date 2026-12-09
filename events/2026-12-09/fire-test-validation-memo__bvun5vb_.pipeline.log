@@ -4,3 +4,17 @@
 22:37:47 requirements brief: 75 lines
 22:37:48 thin: deliverables []; requirements brief 75 lines
 22:37:48 work: start, 101 min
+23:04:21 work: done (2845 chars)
+23:04:21 thin gate 1: 0 defect(s): []
+23:04:21 check-requirements: start, 10 min
+23:04:21 check-requirements: failed: KeyError: '"issue"'
+23:04:22 check-requirements: done (0 chars)
+23:04:22 checker requirements: 0 finding(s) in 0 min: []
+23:04:22 check-recompute: start, 10 min
+23:04:22 check-recompute: failed: KeyError: '"issue"'
+23:04:22 check-recompute: done (0 chars)
+23:04:23 checker recompute: 0 finding(s) in 0 min: []
+23:04:23 check-statements: start, 10 min
+23:04:23 check-statements: failed: KeyError: '"issue"'
+23:04:23 check-statements: done (0 chars)
+23:04:23 checker statements: 0 finding(s) in 0 min: []
