@@ -1,0 +1,8 @@
+22:37:34 tools: plekit.py installed
+22:37:37 tools: reqscan.py installed
+22:37:41 tools: drawkit installed
+22:37:45 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
+22:37:47 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+22:38:46 requirements brief: 65 lines
+22:38:47 thin: deliverables ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip']; requirements brief 65 lines
+22:38:47 work: start, 100 min
