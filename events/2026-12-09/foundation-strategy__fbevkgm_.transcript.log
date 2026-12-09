@@ -35,3 +35,8 @@
 09:27:34 [work] CALLS bash: {"command": "mkdir -p /tmp/txt/docs && cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp/ple_work')\nfrom plekit import read_text\nimport glob, os\nos.makedirs('/tmp/txt/docs', exist_ok=True)\nfor f in sorted(glob.glob('project/**/*.*', recursive=True)):\n    if f.endswith(('.pdf','.docx','.xlsx','.csv','.md','.json')):\n        try:
 09:37:47 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__owner__AV-CR-2604_BIM_parameter_standard_md.txt"}
 09:38:07 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__owner__AV-CR-2604_Basis_of_Design_Structural_Rev3_docx.txt"}
+09:38:33 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__geotech__AV-CR-2604_Geotechnical_Data_Report_Rev2_pdf.txt"}
+09:38:56 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__civil__AV-CR-2604_grading_and_groundwater_record_pdf.txt && echo \"=========== COLUMN GRID\" && cat /tmp/txt/docs/project__structural__AV-CR-2604_base_reactions_csv.txt | head -60"}
+09:39:15 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__structural__AV-CR-2604_load_combination_memo_docx.txt && echo \"======BID SCHEDULE\" && cat /tmp/txt/docs/project__cost__AV-CR-2604_bid_schedule_Rev1_xlsx.txt"}
+09:39:35 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__cost__Kettleridge_Ground_Systems_budget_proposal_pdf.txt && echo \"======RFI\" && cat /tmp/txt/docs/project__owner__AV-CR-2604_RFI_log_xlsx.txt"}
+09:39:56 [work] CALLS bash: {"command": "cat /tmp/txt/docs/project__structural__AV-CR-2604_base_reactions_csv.txt | grep -v \"^CR-P[123]\" && echo ===TEMPLATE && cat /tmp/txt/docs/project__owner__AV-CR-2604_foundation_schedule_TEMPLATE_xlsx.txt"}
