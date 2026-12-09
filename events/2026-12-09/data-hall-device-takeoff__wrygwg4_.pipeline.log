@@ -10,3 +10,9 @@
 02:43:57 work: start, 144 min
 02:49:30 regflood scan:  3000 candidates kept of 3941 found in 20 documents; 2 flagged superseded
 02:49:31 floodnote: 43 new lines sent
+04:49:46 work: done (1808 chars)
+04:49:48 work: incomplete (these deliverables do not exist yet, are empty, or are still the empty starting file the harness wrote (with the right sheets and headers: open it and fill it): /filesystem/final_batch4__electrical_ta), resuming
+04:49:49 work+1: same conversation, 18 min
+04:50:40 work+1: done (1744 chars)
+04:50:45 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task17_ec_0205_d100__blind/output/register.csv: 5 of 23 rows break the one-requirement-per-row rule or lack a source (22%; graders score register precision): row 4: lists several values (one requirement per row); row 8: lists several values (one requirement per row); row 9: lists several values (one requirement per r
+04:50:45 work-gate+1: same conversation, 44 min
