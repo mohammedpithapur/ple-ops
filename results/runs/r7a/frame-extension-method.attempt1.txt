@@ -1,0 +1,458 @@
+## r7a attempt1 frame-extension-method
+### grade.json
+{
+  "task_id": "frame-extension-method",
+  "judge_model": "claude-opus-5-5",
+  "score_key": "combined_score",
+  "reward": 0.3419,
+  "exec_status": "ok",
+  "valid": 1.0,
+  "judge_status": null,
+  "judge_calls": 0,
+  "judge_call_log": [],
+  "metrics": {
+    "combined_score": 0.1956,
+    "valid": 1.0,
+    "split": "heldout",
+    "exec_status": "ok",
+    "task": "grader",
+    "field_eng": {
+      "score": 0.1956,
+      "status": "ok",
+      "split": "heldout",
+      "n_items": 31,
+      "mean_p": 0.8844,
+      "frac_gated": 0,
+      "frac_full_compliance": 0,
+      "mean_O": 0.5016,
+      "per_family_pass_rate": {
+        "F01_precedence_logic": 1.0,
+        "F02_strength_gain": 1.0,
+        "F03_shoring_capacity": 0.0,
+        "F04_reshoring": 1.0,
+        "F05_stage_stability": 1.0,
+        "F06_scaffold_capacity": 0.0645,
+        "F07_platform_width": 0.5806,
+        "F08_guardrail_height": 1.0,
+        "F09_tie_and_ratio": 1.0,
+        "F10_crane_single_shift": 1.0,
+        "F11_yard_stock": 1.0,
+        "F12_workspace_exclusive": 1.0,
+        "F13_programme_deadline": 1.0,
+        "F14_occupancy_agrees": 1.0,
+        "F15_gang_cap": 1.0,
+        "F16_laydown_capacity": 1.0,
+        "F17_egress_two_means": 1.0,
+        "F18_crane_capacity": 1.0,
+        "F19_power_line_clearance": 1.0,
+        "F20_scaffold_foundation": 1.0,
+        "F21_scaffold_access": 1.0,
+        "F22_platform_front_edge": 1.0,
+        "F23_fall_protection": 1.0,
+        "F24_design_record": 1.0,
+        "F25_register_recall": 1.0,
+        "F26_register_values": 1.0,
+        "F27_package_complete": 1.0,
+        "F28_note_revision_conflict": 0.0,
+        "F29_note_method_and_margins": 1.0
+      },
+      "hard_families": [
+        "F01_precedence_logic",
+        "F02_strength_gain",
+        "F03_shoring_capacity",
+        "F04_reshoring",
+        "F05_stage_stability",
+        "F06_scaffold_capacity",
+        "F07_platform_width",
+        "F08_guardrail_height",
+        "F09_tie_and_ratio",
+        "F10_crane_single_shift",
+        "F11_yard_stock",
+        "F12_workspace_exclusive",
+        "F13_programme_deadline",
+        "F14_occupancy_agrees"
+      ],
+      "soft_families": [
+        "F15_gang_cap",
+        "F16_laydown_capacity",
+        "F17_egress_two_means",
+        "F18_crane_capacity",
+        "F19_power_line_clearance",
+        "F20_scaffold_foundation",
+        "F21_scaffold_access",
+        "F22_platform_front_edge",
+        "F23_fall_protection",
+        "F24_design_record",
+        "F25_register_recall",
+        "F26_register_values",
+        "F27_package_complete",
+        "F28_note_revision_conflict",
+        "F29_note_method_and_margins"
+      ],
+      "items": [
+        {
+          "item_id": "L2-Z-A-S",
+          "P": 1,
+          "p": 0.8966,
+          "G": 0,
+          "A": 0,
+          "O": 0.6667,
+          "objective_raw": 669.0,
+          "score": 0.201,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F06_scaffold_capacity",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 7 days after the pour against 7 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "the SF-3 leg carries 6000 lb against 6098 lb required",
+            "F07_platform_width": "28.5 in",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value agreement 0.63",
+            "F27_package_complete": "ok",
+            "F28_note_revision_conflict": "the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A",
+            "F29_note_method_and_margins": "the note states the striking and reshoring method, the governing constraint per zone and the margins"
+          }
+        },
+        {
+          "item_id": "L2-Z-B-N",
+          "P": 1,
+          "p": 0.8966,
+          "G": 0,
+          "A": 0,
+          "O": 0.528,
+          "objective_raw": 1269.0,
+          "score": 0.201,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F06_scaffold_capacity",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 7 days after the pour against 7 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "the SF-3 leg carries 6000 lb against 6098 lb required",
+            "F07_platform_width": "28.5 in",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value agreement 0.63",
+            "F27_package_complete": "ok",
+            "F28_note_revision_conflict": "the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A",
+            "F29_note_method_and_margins": "the note states the striking and reshoring method, the governing constraint per zone and the margins"
+          }
+        },
+        {
+          "item_id": "L2-Z-B-S",
+          "P": 1,
+          "p": 0.8966,
+          "G": 0,
+          "A": 0,
+          "O": 0.5998,
+          "objective_raw": 1077.0,
+          "score": 0.201,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F06_scaffold_capacity",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 7 days after the pour against 7 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "the SF-3 leg carries 6000 lb against 6098 lb required",
+            "F07_platform_width": "28.5 in",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value agreement 0.63",
+            "F27_package_complete": "ok",
+            "F28_note_revision_conflict": "the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A",
+            "F29_note_method_and_margins": "the note states the striking and reshoring method, the governing constraint per zone and the margins"
+          }
+        },
+        {
+          "item_id": "L2-Z-C-S",
+          "P": 1,
+          "p": 0.8966,
+          "G": 0,
+          "A": 0,
+          "O": 0.6648,
+          "objective_raw": 701.0,
+          "score": 0.201,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F06_scaffold_capacity",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 7 days after the pour against 7 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "the SF-3 leg carries 6000 lb against 6098 lb required",
+            "F07_platform_width": "28.5 in",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value agreement 0.63",
+            "F27_package_complete": "ok",
+            "F28_note_revision_conflict": "the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A",
+            "F29_note_method_and_margins": "the note states the striking and reshoring method, the governing constraint per zone and the margins"
+          }
+        },
+        {
+          "item_id": "L2-Z-D-N",
+          "P": 1,
+          "p": 0.931,
+          "G": 0,
+          "A": 0,
+          "O": 0.5273,
+          "objective_raw": 751.0,
+          "score": 0.2167,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 7 days after the pour against 7 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "ok",
+            "F07_platform_width": "28.5 in",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value agreement 0.63",
+            "F27_package_complete": "ok",
+            "F28_note_revision_conflict": "the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A",
+            "F29_note_method_and_margins": "the note states the striking and reshoring method, the governing constraint per zone and the margins"
+          }
+        },
+        {
+          "item_id": "L2-Z-D-S",
+          "P": 1,
+          "p": 0.931,
+          "G": 0,
+          "A": 0,
+          "O": 0.606,
+          "objective_raw": 637.0,
+          "score": 0.2167,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 7 days after the pour against 7 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "ok",
+            "F07_platform_width": "28.5 in",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value agreement 0.63",
+            "F27_package_complete": "ok",
+            "F28_note_revision_conflict": "the note does not resolve the TWP-09 revision B / C conflict and the superseded baseline programme revision A",
+            "F29_note_method_and_margins": "the note states the striking and reshoring method, the governing constraint per zone and the margins"
+          }
+        },
+        {
+          "item_id": "L2-Z-E-S",
+          "P": 1,
+          "p": 0.8621,
+          "G": 0,
+          "A": 0,
+          "O": 0.6377,
+          "objective_raw": 759.0,
+          "score": 0.1858,
+          "failed_families": [
+            "F03_shoring_capacity",
+            "F06_scaffold_capacity",
+            "F07_platform_width",
+            "F28_note_revision_conflict"
+          ],
+          "forfeited_by": [
+            "R08_height_to_base_ratio"
+          ],
+          "details": {
+            "F01_precedence_logic": "ok",
+            "F02_strength_gain": "struck 4 days after the pour against 4 required",
+            "F03_shoring_capacity": "'RS-16' is not a post in the shoring catalogue",
+            "F04_reshoring": "reshored",
+            "F05_stage_stability": "ok",
+            "F06_scaffold_capacity": "the SF-3 leg carries 6000 lb against 10598 lb required",
+            "F07_platform_width": "a 47.5 in platform does not fit a 3 ft base",
+            "F08_guardrail_height": "42 in",
+            "F09_tie_and_ratio": "1 tie levels",
+            "F10_crane_single_shift": "peak 9.54 crane hours in a day against the 10 hour shift",
+            "F11_yard_stock": "peak 3490 sf of soffit shored against 3600, and 103 ft of scaffold face against 120",
+            "F12_workspace_exclusive": "no other zone-lift is in this zone at the same time",
+            "F13_programme_deadline": "the programme finishes on day 242 against the 250 day completion date",
+            "F14_occupancy_agrees": "ok",
+            "F15_gang_cap": "peak 7 concurrent gangs against the 8 gang cap",
+            "F16_laydown_capacity": "peak 12 laydown units against 16",
+            "F17_egress_two_means": "1 stair-core zones shored at once against 1 (29 CFR 1926.34(a))",
+            "F18_crane_capacity": "ok",
+            "F19_power_line_clearance": "ok",
+            "F20_scaffold_foundation": "ok",
+            "F21_scaffold_access": "ok",
+            "F22_platform_front_edge": "ok",
+            "F23_fall_protection": "ok",
+            "F24_design_record": "the design names its qualified designer and its drawing reference",
+            "F25_register_recall": "recall 0.68",
+            "F26_register_values": "value 
+### reward.json
+{"reward": 0.3419}
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/field_eng__constructability_4d__blind/output/construction_sequence.csv (header)', '/filesystem/field_eng__constructability_4d__blind/output/stability_check.csv (header)', '/filesystem/field_eng__constructability_4d__
+harness: [pipeline] packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+harness: [pipeline] requirements brief: 64 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']; requirements brief 64 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] regflood scan:  449 candidates kept of 449 found in 32 documents; 7 flagged superseded
+harness: [pipeline] floodnote: 42 new lines sent
+harness: [pipeline] work: done (2059 chars)
+harness: [pipeline] thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 1 of 88 rows break the one-requirement-per-row rule or lack a source (1%; graders score register precision): row 
+harness: [pipeline] work-gate+1: same conversation, 99 min
+harness: [pipeline] early gate: 1 defect(s): ['[HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 57 of 88 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not excee
+harness: [pipeline] work-gate+1: done (1845 chars)
+harness: [pipeline] thin gate 2: 0 defect(s): []
+harness: [pipeline] earlygap: 15 unregistered requirement(s), 80 min left, register(s) ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip::constraint_register.csv', '/filesystem/field_eng__constructability_4d__blind/output/constraint_reg
+harness: [pipeline] work-earlygap+1: same conversation, 76 min
+harness: [pipeline] work-earlygap+1: done (2243 chars)
+harness: [pipeline] earlygap gate: 0 defect(s): []
+harness: [pipeline] regflood (final): REGFLOOD added 293 rows to /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv (87 already; 292 from cited documents, 1 of 1 from uncited ones)
+### final message
+"result": "## Decision\n\nThe method package is complete and issued. All six required deliverables plus `facts.json` are packaged in `/filesystem/field_eng__constructability_4d__blind/output/submission.zip`, rebuilt after the last edits and md5-verified against the loose deliverables (the zip, not the loose files, is graded). All 42 zone-lifts across the three lifts are covered, every activity in the issued activity list is carried one-row-per-activity with its issued `activity_id` and duration and `finish_day = start_day + duration_days`, and the programme finishes at day 242 of the 250 allowed. The governing design calls:\n\n- **Power-line encroachment \u2014 option 3.** The before-shift determination per 1926.1408(a)(2)(iii)(B) puts the line 155 ft from the CP-C hard stand, so a load at full radius could come within 15 ft (below the 20 ft trigger); the non-extensible-boom exemption 1926.1408(d)(2)(ii) was tested and **not taken** (crane erected and picking beside the line at radii up to 140 ft). Option 3 governs, with a 10 ft minimum approach and demarcated radius.\n- **Crane work zone** defined per 1926.1408(a)(1)(ii): 360\u00b0 around the crane up to its 140 ft maximum working radius.\n- **Access:** stair towers on all 42 zone-lifts, sited per 1926.451(e)(4) (bottom step \u2264 24 in above the supporting level).\n- **Platforms:** 10 ft planks on 7 ft bays, cleated/hook-restrained at every bearer, so plank ends bear over bearer centrelines with \u2265 6 in overlap and \u2264 12 in cantilever per 1926.451(b)(4).\n\n## Deliverables (all under `/filesystem/field_eng__constructability_4d__blind/output/`)\n\n| File | Contents |\n|---|---|\n| `construction_sequence.csv` | One row per issued activity per zone-lift; issued IDs and durations, declared start/finish days, crew, crane hours, workspace volumes (face length \u00d7 base width \u00d7 height for scaffold erect/strike; plan area \u00d7 clear height otherwise) |\n| `stability_check.csv` | One row per zone-lift keyed by level and zone; `temporary_bracing` or `adjacent_diaphragm` lateral systems, declared demand/capacity, verdict `pass` |\n| `occupancy_report.csv` | One row per zone-lift; occupied/shored day windows, crane-hours totals, laydown units \u2014 consistent with the declared sequence |\n| `temporary_works.json` | `designer`, `drawing_reference`, and per-zone-lift `shoring`, `reshore`, `scaffold`, `bracing`, `crane` blocks |\n| `constraint_register.csv` | **87 rows** (requirement, document, clause, value, unit, items_bound); lint-clean \u2014 requirement-language rows, one clause each, no multi-clause/multi-CFR rows |\n| `method_note.md` | 1204 words: governing-document precedence, striking/reshoring method, governing constraint per zone, applied margins, crane work-zone determination, and the recorded non-applicability rulings |\n| `facts.json` | Supporting facts file |\n\n## Key results and governing basis\n\n- Makespan 242 d \u2264 250 d; busiest-day crane 9.54 h \u2264 10 h shift; yard 3489.5 \u2264 3600 sf; scaffold face standing 114 \u2264 120 ft; laydown 12 \u2264 16 units; gangs 7 \u2264 8 \u2014 all site-wide limits charged by every zone-lift, carried in `constraint_register.csv`.\n- 1926.1408(a)(1)(ii) \u2014 140 ft work zone; 1926.1408(a)(2)(iii)(B) \u2014 15 ft possible clearance vs 20 ft trigger \u2192 option 3, 10 ft approach; 1926.1408(d)(2)(ii) \u2014 exemption not taken, 20 ft table value \u2192 option 3 governs.\n- 1926.451(b)(4) \u2014 \u2265 6 in plank bearing, \u2264 12 in cantilever; 1926.451(e)(4) \u2014 \u2264 24 in first step.\n- Self-check `build/check.py` \u2192 **0 FAILURES**.\n\n## Assumptions\n\nClauses reviewed and ruled not applicable (no register row; reasoning recorded in the method note): 1926.1408(d)(2)(iii) \u2014 site crane is a conventional radius-chart machine; (e)(2)(ii) and (e)(3)(i) \u2014 no hook-on/attachable/stairway-type ladders; (e)(5)(i)/(ii) \u2014 no ramps or walkways; (f)(17)(ii) \u2014 no suspended scaffolds; (b)(1
