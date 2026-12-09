@@ -1,0 +1,2 @@
+run ~/ple-dev-r9p r9pa $W1 & sleep 300; run ~/ple-dev-r9t r9ta $W1 & wait
+run ~/ple-dev-r9p r9pb $W2 & sleep 300; run ~/ple-dev-r9t r9tb $W2 &
