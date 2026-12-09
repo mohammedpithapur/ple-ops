@@ -9,3 +9,9 @@
 15:27:37 work: start, 148 min
 15:27:48 regflood scan:  644 candidates kept of 644 found in 40 documents; 0 flagged superseded
 15:27:48 floodnote: 29 new lines sent
+15:50:14 work: done (2877 chars)
+15:50:16 thin gate 1: 0 defect(s): []
+15:50:17 hardbind: no HARD rows found in a register
+15:50:18 hardbind gate: 0 defect(s): []
+15:50:19 earlygap: 15 unregistered requirement(s), 157 min left, register(s) []
+15:50:19 work-earlygap+1: same conversation, 153 min
