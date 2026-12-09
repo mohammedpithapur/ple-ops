@@ -11,3 +11,6 @@
 02:29:02 regflood scan:  600 candidates kept of 600 found in 31 documents; 4 flagged superseded
 02:29:03 floodnote: 42 new lines sent
 03:58:27 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+04:16:56 work: done (3002 chars)
+04:17:05 thin gate 1: 1 defect(s): ["[HARD] traceability: 54 of 54 HARD requirements have no check that reads the delivered value: no check ['R01', 'R02', 'R03', 'R04', 'R05', 'R06', 'R07', 'R08', 'R09', 'R10', 'R11', 'R12', 'R13', 'R14', 'R15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+04:17:06 work-gate+1: same conversation, 63 min

@@ -183,3 +183,11 @@
 04:10:43 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '60,137p' register_data.py"}
 04:11:32 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '1,60p' model.py && grep -n \"CBL = \\|CBL=\\|^CBL\\|DESIGN\\|LU = \\|CREW\\|crew_loaded_rate\\|WC \" model.py | head"}
 04:11:54 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '82,175p' model.py && sed -n '245,312p' model.py"}
+04:13:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && grep -n \"def \\|Tk.m\\|tk.m\\|tk.add\\|mat =\\|mat=\" engine.py | sed -n '1,80p'"}
+04:14:27 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '45,130p' engine.py"}
+04:14:57 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '144,215p' engine.py"}
+04:15:14 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '215,372p' engine.py"}
+04:16:43 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && grep -n \"OH_ROUTE\\|OH_POLES\\|def build_geometry\\|def cedb_alternative\\|def c06_alternatives\\|def fix_structs\\|SPECIAL\\|rein\\|def main\\|n_pb\" build.py | head -40"}
+04:16:49 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '160,260p' build.py"}
+04:16:59 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '342,470p' build.py"}
+04:17:06 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '260,342p' build.py && echo ===== && sed -n '470,575p' build.py"}
