@@ -1,0 +1,22 @@
+##### r3a foundation-strategy
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json (empty)', '/filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_p
+harness: [pipeline] packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+harness: [pipeline] requirements brief: 65 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip']; requirements brief 65 lines
+harness: [pipeline] work: start, 144 min
+harness: [pipeline] regflood scan:  3000 candidates kept of 5716 found in 46 documents; 7 flagged superseded; time budget spent, 2 documents not scanned
+harness: [pipeline] floodnote: 44 new lines sent
+harness: [pipeline] packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+harness: [pipeline] work: done (2481 chars)
+harness: [pipeline] packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+harness: [pipeline] thin gate 1: 1 defect(s): [
+harness: [pipeline] work-gate+1: same conversation, 51 min
+harness: [pipeline] work-gate+1: done (1549 chars)
+harness: [pipeline] thin gate 2: 0 defect(s): []
+harness: [pipeline] regflood (final): REGFLOOD added 2028 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (52 already; 1839 from cited documents, 189 of 365 from un
+harness: [pipeline] packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip

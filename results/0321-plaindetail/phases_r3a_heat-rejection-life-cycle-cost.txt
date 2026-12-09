@@ -1,0 +1,24 @@
+##### r3a heat-rejection-life-cycle-cost
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_P.dxf (empty drawing)', '/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+harness: [pipeline] requirements brief: 34 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 34 lines
+harness: [pipeline] work: start, 144 min
+harness: [pipeline] regflood scan:  3000 candidates kept of 7819 found in 42 documents; 5 flagged superseded
+harness: [pipeline] floodnote: 44 new lines sent
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+harness: [pipeline] packed 4 file(s) into /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip
+harness: [pipeline] work: done (2537 chars)
+harness: [pipeline] thin gate 1: 4 defect(s): [
+harness: [pipeline] work-gate+1: same conversation, 35 min
+harness: [pipeline] work-gate+1: done (2523 chars)
+harness: [pipeline] thin gate 2: 4 defect(s): [
+harness: [pipeline] work-gate+2: same conversation, 3 min
+harness: [pipeline] work-gate+2: done (2610 chars)
+harness: [pipeline] thin gate 3: 4 defect(s): [
+harness: [pipeline] regflood (final): REGFLOOD added 447 rows to /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv (60 already; 401 from cited documents, 46 of 545 fro

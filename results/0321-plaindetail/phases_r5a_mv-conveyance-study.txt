@@ -1,0 +1,26 @@
+##### r5a mv-conveyance-study
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] skeleton: ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md (title)', '/filesystem/final_batch4__electrical_task12_conveyance_study__bli
+harness: [pipeline] packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
+harness: [pipeline] requirements brief: 66 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 66 lines
+harness: [pipeline] work: start, 144 min
+harness: [pipeline] regflood scan:  3000 candidates kept of 8524 found in 63 documents; 7 flagged superseded
+harness: [pipeline] floodnote: 46 new lines sent
+harness: [pipeline] early gate: 5 defect(s): [
+harness: [pipeline] work: done (2443 chars)
+harness: [pipeline] thin gate 1: 5 defect(s): [
+harness: [pipeline] work-gate+1: same conversation, 53 min
+harness: [pipeline] early gate: 4 defect(s): [
+harness: [pipeline] work-gate+1: done (2466 chars)
+harness: [pipeline] thin gate 2: 2 defect(s): [
+harness: [pipeline] work-gate+2: same conversation, 47 min
+harness: [pipeline] work-gate+2: done (1696 chars)
+harness: [pipeline] thin gate 3: 0 defect(s): []
+harness: [pipeline] earlygap: skipped (time used, 46 min left)
+harness: [pipeline] regflood (final): REGFLOOD added 1092 rows to /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx (55 already; 988 from cited documents, 104 of 1
+harness: [pipeline] packed 2 file(s) into /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip

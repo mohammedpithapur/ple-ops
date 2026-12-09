@@ -1,0 +1,13 @@
+##### r4b fire-test-validation-memo
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: regflood.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] requirements brief: 75 lines
+harness: [pipeline] regflood scan: started in the background
+harness: [pipeline] thin: deliverables []; requirements brief 75 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] regflood scan:  644 candidates kept of 644 found in 40 documents; 0 flagged superseded
+harness: [pipeline] floodnote: 29 new lines sent
+harness: [pipeline] work: done (3469 chars)
+harness: [pipeline] thin gate 1: 0 defect(s): []
