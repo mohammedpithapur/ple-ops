@@ -43,3 +43,4 @@
 06:30:30 [work] CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"RESERVE\\|MARGIN =\\|^OPS\\|OPS =\\|'eq'\\|\\\"eq\\\"\" plekit.py | head"}
 06:30:49 [work] SAYS: `RESERVE` defaults to 0, so exact-match checks are fine. Let me look at my facts module to reuse its computed values. || CALLS bash: {"command": "cd /tmp/ple_work && grep -n \"fact_set\\|def \" build_facts.py | head -60"}
 06:31:07 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n 1,23p build_facts.py && sed -n 98,140p build_facts.py && grep -n \"SRC_\" build_facts.py | head -20"}
+06:37:33 [work] SAYS: Now let me check how `build_facts` computed the revised total (to keep the workbook consistent with the memo's 4.21 figure): || CALLS bash: {"command": "cd /tmp/ple_work && sed -n 49,98p build_facts.py && grep -n \"4.21\\|4.20\\|demand_total_new\\|demand_delta\" build_memo.py | head"}
