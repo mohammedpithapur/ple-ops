@@ -11,6 +11,7 @@ Single-run noise: same task, near-identical code, consecutive rounds: lv .807 ->
 | r3 | 0ed29ec | +FLOODNOTE | .245 | .216 | 10 |
 | r4 | ed23317 | +EARLYGAP (did not fire: bug) | .200 | .124 | 9 |
 | r5 | fe3b596 | +EARLYGATE, GATEMORE | .139 | .129 | 9 |
+| r6 | c6e1c35 | +EARLYGAP register finder | .214 | .138 | 9 |
 *s29a fixed-8: data-hall 0, foundation .225, heat .193, lv .25, mv .017, data-center 0, div26 .112, seismic 0.
 
 ## Per task (fixed 8)
@@ -36,3 +37,8 @@ Quick scan before flood; big-PDF skip; in-document scan budget stop; proportiona
 3. flood_register("final") added 2659 rows to one register: drop REGFLOOD in thin, cap it, or keep?
 4. Model empty turns (~10 min each) on IFC/large-file tasks: compaction (#19) enough, or cap read_file size for large text formats (IFC/DXF)?
 5. Declared Stage 2 model and what experiments the writeup still needs (freeze Dec 20).
+
+## r6 and the key finding (Dec 9)
+- r6 fixed 8: data-hall 0, foundation .316, heat .214, lv .278, mv .183, data-center 0, div26 .110, seismic 0. Early finishers: les-mesh .207, spillway .568, fire-test .303, landscape .390.
+- KEY FINDING from grader sub-metrics (48 trials r2-r5): hard_pass_rate = 0 on almost every trial while register_recall_hard is 0.77-1.0 and register precision 0.77-1.0. G = 0, so scores are ~0.4*p^2. Every big score (lv r3 .807, landscape .896, pre-app .923, solar .753) is a trial where all hard requirements passed. Proposal on the table: a code-checked hard-requirement binding gate (model binds each HARD register row to a deliverable location + comparison; harness reads the value and compares).
+- Free sponsored-model access: none via NVIDIA (gpt-oss-120b, Maverick end-of-life). Google Cloud Free Trial ($300, Vertex Gemini) or Vertex express mode is the only free route; user is emailing ple-bench@google.com for dev credits.
