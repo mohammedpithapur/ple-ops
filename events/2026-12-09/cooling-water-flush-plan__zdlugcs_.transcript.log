@@ -74,3 +74,6 @@
 10:33:48 [work] CALLS bash: {"command": "cat /tmp/docs/m601_full.txt"}
 10:39:01 [work] (empty turn)
 10:45:12 [work] CALLS bash: {"command": "cd /tmp/ocr && timeout 500 python3 line_read.py SW-03_Sanitary_Sewer_Discharge_Authorization.png 430:475 470:515 505:550 545:590 585:630 625:670 665:710 705:750 745:790 785:830 825:870 865:910 905:950 945:990 985:1030 1025:1070 1065:1110 1105:1150 1145:1190 1185:1230 1225:1270 1265:1310 2>&1"}
+10:46:23 [work] CALLS bash: {"command": "cd /tmp/ocr && python3 - <<'EOF'\nfrom PIL import Image\nimport numpy as np\nim = Image.open(\"SW-03_Sanitary_Sewer_Discharge_Authorization.png\").convert(\"L\")\na = np.array(im)\ndef zoom(y0,y1,x0,x1,label):\n    seg = a[y0:y1, x0:x1]\n    ink = seg<140\n    ys,xs = np.where(ink)\n    if len(ys)==0: print(label,\"EMPTY\"); return\n    seg = seg[ys.min():ys.max()+1, xs.min():xs.max()
+10:48:02 [work] CALLS bash: {"command": "cd /tmp/ocr && python3 - <<'EOF' 2>&1 | tail -30\nimport numpy as np\nfrom PIL import Image, ImageFont, ImageDraw\nA = np.array(Image.open(\"SW-03_Sanitary_Sewer_Discharge_Authorization.png\").convert(\"L\"))\nFONTS = {\n    \"dv\":  \"/usr/local/lib/python3.12/site-packages/matplotlib/mpl-data/fonts/ttf/DejaVuSans.ttf\",\n    \"dvb\": \"/usr/local/lib/python3.12/site-packages/matplot
+10:48:59 [work] CALLS bash: {"command": "sed -n '25,113p' /tmp/docs/232516.txt"}

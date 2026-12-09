@@ -14,3 +14,7 @@
 10:24:57 thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 1 of 88 rows break the one-requirement-per-row rule or lack a source (1%; graders score register precision): row 76: cites several clauses (one requirement per row)', '[HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 57 of 8
 10:24:57 work-gate+1: same conversation, 99 min
 10:44:03 early gate: 1 defect(s): ['[HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 57 of 88 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [2, 3, 4, 5, 6, 8, 9, 10, 11, 18, 20, 21, 23, 24, 25, 26, 27, 28, 29, 30]. The grader counts each as wrong and voids the whole task below 60% precision
+10:47:19 work-gate+1: done (1845 chars)
+10:47:22 thin gate 2: 0 defect(s): []
+10:47:23 earlygap: 15 unregistered requirement(s), 80 min left, register(s) ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip::constraint_register.csv', '/filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv']
+10:47:23 work-earlygap+1: same conversation, 76 min
