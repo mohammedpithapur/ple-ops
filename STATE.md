@@ -204,3 +204,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 9 03:05 IST: r3 midpoint (floodnote works; 3 early finishers in r2+r3 all below strong baseline). Main: PLE_EARLYGAP. Queued 0050-r4 (FLOODNOTE+EARLYGAP).
 - Dec 9 05:05 IST: r3 final 0.245 (s29a same 12: 0.209); seismic first score 0.143; lv 0.807. Forensics -> EARLYGATE + GATEMORE (main). r4 running since 22:47Z; r5 queued.
 - Dec 9 08:35 IST: r4 final 0.200; EARLYGAP bug (never ran) fixed c6e1c35; r5 running since 02:21Z (EARLYGATE+GATEMORE); r6 queued.
+- Dec 9 11:55 IST: r5 final .139 (3 zeros from stalls/format); #19 empty-turn compaction (main 6e65704, strong); r6 running since 05:41Z; r7 queued; council/r2-r5_summary.md ready for 13:30Z council.
