@@ -90,3 +90,16 @@
 11:13:08 [work] CALLS bash: {"command": "cd /tmp/build && grep -n \"rinse displacements\" build.py | head; grep -n \"cleaner\\\" \\] = \\|c\\[\\\"cleaner\\\"\\]\" build.py | head; sed -n '/^for cid in C:$/,/^# ----/p' build.py | head -40"}
 11:15:49 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '120,150p' build.py"}
 11:16:03 [work] CALLS edit_file: {"path": "/tmp/build/build.py", "old_text": "SET_CHOICES = [[\"FS-600-A\"], [\"FS-600-B\"], [\"FS-600-A\", \"FS-600-B\"], [\"FS-1200-A\"],\n               [\"FS-600-A\", \"FS-1200-A\"], [\"FS-600-B\", \"FS-1200-A\"],\n               [\"FS-600-A\", \"FS-600-B\", \"FS-1200-A\"]]\n\n# candidate sets per circuit (power-filtered), with Q_max and H", "new_text": "SET_CHOICES = [[\"FS-600-A\"], [\"FS-600
+11:16:38 [work] CALLS bash: {"command": "cd /tmp/build && timeout 300 python3 build.py 2>&1 | tail -16"}
+11:18:20 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '620,660p' build.py && grep -n \"kw_used\" build.py"}
+11:18:31 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '658,720p' build.py && grep -n '\"kw_used\"\\|kw_used\\|units_used\\|Q_used' build.py | head -20"}
+11:18:43 [work] CALLS bash: {"command": "cd /tmp/build && grep -n \"chosen\\|ASSIGN\\|for s in CAND\" build.py | sed -n '1,25p' && sed -n '185,235p' build.py"}
+11:19:04 [work] CALLS edit_file: {"path": "/tmp/build/build.py", "old_text": "for k, (s, Q, H) in zip(keys, best[1]):\n    C[k][\"units\"], C[k][\"Q\"], C[k][\"H\"] = list(s), Q, H", "new_text": "for k, (s, Q, H) in zip(keys, best[1]):\n    C[k][\"units\"], C[k][\"Q\"], C[k][\"H\"] = list(s), Q, H\n    C[k][\"kw_used\"] = sum(SKID_KW[u] for u in s)"}
+11:19:12 [work] CALLS bash: {"command": "cd /tmp/build && timeout 300 python3 build.py 2>&1 | tail -40"}
+11:19:35 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '95,120p' build.py && sed -n '600,640p' build.py"}
+11:19:48 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '160,190p' build.py"}
+11:19:58 [work] CALLS bash: {"command": "cd /tmp/build && grep -n '\"Q\"\\] =\\|\\[\"Q\"\\]' build.py | head -20"}
+11:20:09 [work] CALLS bash: {"command": "cd /tmp/build && sed -n '555,600p' build.py"}
+11:20:43 [work] CALLS bash: {"command": "cd /tmp/build && python3 - <<'EOF'\nimport importlib.util, sys\nsys.path.insert(0,'/tmp/build')\nspec = importlib.util.spec_from_file_location(\"b\",\"/tmp/build/data.py\")\nd = importlib.util.module_from_spec(spec); spec.loader.exec_module(d)\nprint(d.PIPES['2023'] if '2023' in d.PIPES else list(d.PIPES)[:5])\nEOF"}
+11:20:52 [work] CALLS bash: {"command": "cd /tmp/build && grep -n \"def run_loss\" -A 14 build.py && grep -n \"def hose_loss\" -A 10 build.py && grep -n \"def curve_head\" -A 8 build.py"}
+11:21:07 [work] CALLS bash: {"command": "cd /tmp/build && cp build.py dbg.py && python3 - <<'EOF'\nsrc = open('/tmp/build/dbg.py').read()\nold = \"MARG = margins()\"\nnew = \"\"\"for cid in ORDER:\n    c = C[cid]\n    Q = c[\"Q\"]\n    lift = c[\"meta\"][\"lift\"]\n    main = sum(run_loss(ln, Q)[0] for ln in c[\"lines\"] if PIPES[ln][5] == 1)\n    comp = sum(EQUIP[t][4] * (Q / EQUIP[t][5]) ** 2 for t in c[\"equip\"]\n       
