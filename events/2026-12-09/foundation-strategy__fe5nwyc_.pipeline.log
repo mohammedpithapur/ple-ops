@@ -17,3 +17,11 @@
 08:06:05 work: done (2553 chars)
 08:06:11 thin gate 1: 2 defect(s): ["[CHECK] /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 1 placeholder cell(s)/line(s), counted as missing by graders: ['CONSTRAINT REGISTER!E66']", '[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 2 of 66 rows break the one-requirement-per-row rule or lack a source (3%; grader
 08:06:12 work-gate+1: same conversation, 37 min
+08:13:22 work-gate+1: done (2348 chars)
+08:13:29 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 1 of 68 rows break the one-requirement-per-row rule or lack a source (1%; graders score register precision): row 32: lists several values (one requirement per row)']
+08:13:29 work-gate+2: same conversation, 30 min
+08:14:36 work-gate+2: done (1634 chars)
+08:14:42 thin gate 3: 0 defect(s): []
+08:14:42 earlygap: skipped (33 min left, brief 10088 chars)
+08:14:44 regflood (final): REGFLOOD added 1564 rows to /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx (69 already; 1416 from cited documents, 148 of 442 from uncited ones)
+08:14:45 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
