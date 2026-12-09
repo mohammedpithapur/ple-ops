@@ -55,3 +55,9 @@
 09:50:12 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11490,11560p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt && sed -n '11100,11160p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
 09:51:39 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i -E \"replacement ratio\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | sed -n '1,25p'"}
 09:52:38 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11035,11070p;11435,11475p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+09:54:49 [work] CALLS bash: {"command": "cd /tmp/txt && ls && grep -n -A4 \"W1\\|SHEAR WALL\" docs/project__structural__column_grid_dxf.txt 2>/dev/null | head -40"}
+09:55:21 [work] CALLS bash: {"command": "cd /tmp/txt/docs && ls && grep -n -i \"W1\\|wall\" project__structural__column_grid_dxf.txt | head -20"}
+09:56:04 [work] CALLS bash: {"command": "cd /tmp/txt/docs && sed -n '1,200p' project__owner__AV-CR-2604_BIM_parameter_standard_md.txt"}
+09:57:12 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && find project -name \"*grid*\" -o -name \"*.dxf\" | head && ls project/structural/"}
+09:58:02 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport re\ntxt=open('project/structural/AV-CR-2604_column_grid.dxf').read()\n# extract TEXT entities\nents=re.findall(r'\\n\\s*1\\n([^\\\\\\n]+)\\n',txt)\nprint(\"TEXTS:\",ents[:60])\nEOF"}
+09:58:55 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport re\ntxt=open('project/structural/AV-CR-2604_column_grid.dxf').read()\nents=re.findall(r'\\n\\s*1\\n([^\\\\\\n]+)\\n',txt)\nfor e in ents:\n    e=e.strip()\n    if e.startswith('CR') or 'STA' in e or 'WALL' in e.upper(): print(e)\nEOF"}
