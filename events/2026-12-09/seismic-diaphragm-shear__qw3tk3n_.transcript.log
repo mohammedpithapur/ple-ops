@@ -102,3 +102,5 @@
 04:00:50 [work] CALLS bash: {"command": "cd /tmp/ple_work && wc -l fe.py gen.py && sed -n '1,120p' fe.py"}
 04:00:56 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '120,300p' fe.py"}
 04:01:16 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '300,532p' fe.py"}
+04:06:28 [work] SAYS: Now I'll patch fe.py (bar forces, erection deck limit, mass variants, case list) and write the design loop. || CALLS bash: {"command": "cd /tmp/ple_work && python3 - <<'EOF'\nimport re\ns = open('fe.py').read()\n# 1) barlines store area\ns = s.replace(\"\"\"                self.barlines[name].append((n1, n2, dircode))\n                L = math.dist(self._xy(n1), self._xy(n2))\n                ke = E_ST*A/L\"\"\",\n\"\"\"                self.barlines[name].append((n1, n2, dircode, A))\n                L = math.dist(sel
+04:06:39 [work] CALLS bash: {"command": "cd /tmp/ple_work && sed -n '44,56p' fe.py"}
