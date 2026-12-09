@@ -1,0 +1,21 @@
+/home/ple/ple/runs/3plain/attempt1/jobs/dev/seismic-diaphragm-shear__V27tLoh/:
+total 48
+drwxrwxrwx  6 ple ple 4096 Dec  7 09:16 .
+drwxr-xr-x 15 ple ple 4096 Dec  7 04:58 ..
+drwxrwxrwx  2 ple ple 4096 Dec  7 09:16 agent
+drwxrwxrwx  4 ple ple 4096 Dec  7 09:16 artifacts
+-rw-r--r--  1 ple ple 3577 Dec  7 04:58 config.json
+drwxr-xr-x  3 ple ple 4096 Dec  7 09:16 deliverables
+-rw-r--r--  1 ple ple 4262 Dec  7 04:58 lock.json
+-rw-r--r--  1 ple ple 7333 Dec  7 09:16 result.json
+-rw-r--r--  1 ple ple  228 Dec  7 09:16 trial.log
+drwxrwxrwx  2 ple ple 4096 Dec  7 09:16 verifier
+
+/home/ple/ple/runs/3plain/attempt1/jobs/dev/seismic-diaphragm-shear__V27tLoh//agent:
+total 2108
+drwxrwxrwx 2 ple ple    4096 Dec  7 09:16 .
+drwxrwxrwx 6 ple ple    4096 Dec  7 09:16 ..
+-rw-r--r-- 1 ple ple  148179 Dec  7 09:16 egress.log
+-rw-r--r-- 1 ple ple      18 Dec  7 09:16 serve.log
+-rw-r--r-- 1 ple ple  392457 Dec  7 09:16 single-loop-baseline.txt
+-rw-r--r-- 1 ple ple 1600401 Dec  7 09:16 trajectory.json
