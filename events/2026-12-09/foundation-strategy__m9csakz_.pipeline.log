@@ -11,3 +11,6 @@
 23:06:48 regflood scan:  3000 candidates kept of 5716 found in 46 documents; 7 flagged superseded; time budget spent, 2 documents not scanned
 23:06:49 floodnote: 44 new lines sent
 23:38:49 packed 6 file(s) into /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
+00:41:27 work: done (166 chars)
+00:41:40 thin gate 1: 1 defect(s): ['[MISSING] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx has a header but no rows']
+00:41:41 work-gate+1: same conversation, 64 min
