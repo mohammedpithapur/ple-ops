@@ -247,3 +247,4 @@
 {"t": "2026-12-10T21:09Z", "tasks": {"wind-diaphragm-shear__a2jrbrs_": {"turns": 395, "kinds": {"read": 253, "write": 95, "run": 50}, "first_write_turn": 6, "read_streak": 9, "flags": [], "phase": "20:56:45 work-gate+3: done (1979 chars)"}}}
 {"t": "2026-12-10T21:14Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 0, "kinds": {}, "first_write_turn": null, "read_streak": 0, "flags": [], "phase": "?"}}}
 {"t": "2026-12-10T21:19Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 16, "kinds": {"read": 15, "other": 1, "run": 3, "write": 2}, "first_write_turn": 8, "read_streak": 4, "flags": [], "phase": "?"}}}
+{"t": "2026-12-10T21:24Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 32, "kinds": {"read": 29, "other": 2, "run": 4, "write": 6}, "first_write_turn": 8, "read_streak": 4, "flags": [], "phase": "?"}}}
