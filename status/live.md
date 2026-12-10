@@ -1,8 +1,8 @@
-# Live tasks — 2026-12-10T15:14Z
+# Live tasks — 2026-12-10T15:19Z
 
 12 task container(s) running. Finished since watcher start: emergency-spillway-check__dghjsjb_ @06:15, division-26-specifications__t5zyrsz_ @06:15, wind-diaphragm-shear__dpwszwa_ @06:15, seismic-diaphragm-shear__gsxzucx_ @06:15, division-26-specifications__ziqwrzc_ @06:15, wind-diaphragm-shear__eqcjc8a_ @06:15, seismic-diaphragm-shear__3bmjy3x_ @06:15, cooling-water-flush-plan__j8uoh6v_ @08:40, frame-extension-method__fj2kgf5_ @08:40, frame-extension-method__x4mxt2r_ @08:40, mv-conveyance-study__9uqnbxp_ @08:56, cooling-water-flush-plan__krqjnhk_ @08:56, mv-conveyance-study__g87x7uf_ @09:06, foundation-strategy__pjkq6xb_ @09:11, lv-cable-sizing__vdsu4mv_ @09:16, heat-rejection-life-cycle-cost__blcjybb_ @09:21, foundation-strategy__2rsx4iy_ @09:21, heat-rejection-life-cycle-cost__xahjyfq_ @09:21, lv-cable-sizing__nxr2r9t_ @09:21, fire-solve-convergence__ftwqzrr_ @09:57, fire-solve-convergence__adgrdkj_ @09:57, emergency-spillway-check__wxsl6zn_ @10:13, emergency-spillway-check__vbmrujt_ @10:23, fire-test-validation-memo__cz7v6an_ @10:28, fire-test-validation-memo__ezsg6jy_ @10:33, division-26-specifications__xx7r7ys_ @12:10, seismic-diaphragm-shear__awjxovu_ @12:16, division-26-specifications__alfa5yd_ @12:26, seismic-diaphragm-shear__av6dked_ @12:31, wind-diaphragm-shear__tkf3xel_ @12:31, wind-diaphragm-shear__naldmxf_ @12:41, fire-solve-convergence__fau9ygw_ @13:52, fire-solve-convergence__mmsyhv2_ @14:48
 
-### frame-extension-method__k2hzf94_  (6 minutes ago)
+### frame-extension-method__k2hzf94_  (11 minutes ago)
 - phase: ?
 - turns 17, calls {'read': 17, 'write': 2, 'run': 2}, first write at turn 1, reads since write 8
 - outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep
@@ -15,85 +15,86 @@
   - `15:13:44 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind; grep -n \"reshor\\|reshor\" rules/29_CFR_1926_703.md | head -20; echo ===; sed -n 1,60p rules/29_CFR_1926_703.md"}`
   - `15:14:09 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind; grep -n \"1926.450\\|Maximum intended load\" rules/29_CFR_1926_450_definitions.md | head; sed -n \"$(grep -n 'Maximum intended load' rules/29_CFR_1926_450_definitions.md | head -1 | cut`
 
-### mv-conveyance-study__beabeq3_  (6 minutes ago)
+### mv-conveyance-study__beabeq3_  (11 minutes ago)
 - phase: 15:08:04 thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 0 lines
-- turns 10, calls {'read': 15, 'write': 2, 'run': 1}, first write at turn 1, reads since write 1
+- turns 17, calls {'read': 20, 'write': 4, 'run': 1}, first write at turn 1, reads since write 3
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:09:54 [work] CALLS bash: {"command": "cat /tmp/txt/Transmittal_T-0117-09.txt; echo \"=========IEDS=========\"; cat /tmp/txt/PCSFA-IEDS_Installation_Electrical_Design_Standard_Rev3.txt"} || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study`
-  - `15:10:17 [work] CALLS bash: {"command": "cd /tmp/txt && cat Supplier_Quote_Q-2608-114.txt TD-15AL-133_Cable_Data_Sheet.txt SUB-33_71_02-07_Cable_Submittal_APPROVED.txt"} || CALLS bash: {"command": "cd /tmp/txt && cat Subcontract_Quote_ADD-26-311_HDD.txt Subcontract_Quote_PJB-8817`
-  - `15:10:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nfor f in ['50_cost/Labor_Unit_Database_PCEC_2026.xlsx','50_cost/Payroll_Burden_and_Insurance_2026.xlsx','50_cost/Government_Estim`
-  - `15:11:09 [work] SAYS: Now I'll build a first complete submission quickly (provisional), then iterate. First the workbook generator skeleton: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && grep -n \"LABO0300\" 00_admin/Attachm`
-  - `15:11:42 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('10_criteria/dod/UFS_3-701-01_2025_Data_Tables.xlsx', data_only=True)\nws = wb['Table 4-1 CONUS']\nfo`
-  - `15:12:17 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport subprocess,re\nt = subprocess.run(['pdftotext','-layout','10_criteria/usace/EP_1110-1-8_2021.pdf','-'],capture_output=True,text=True).stdou`
+  - `15:16:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport subprocess,re\nt = subprocess.run(['pdftotext','-layout','10_criteria/usace/EP_1110-1-8_2021.pdf','-'],capture_output=True,text=True).stdou`
+  - `15:17:11 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport subprocess,re\nt = subprocess.run(['pdftotext','-layout','10_criteria/usace/EP_1110-1-8_2021.pdf','-'],capture_output=True,text=True).stdou`
+  - `15:17:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && grep -rn \"H25CA\\|T30DW\\|L50CA\\|C10BO\\|C80TE\\|P50WC\" --include=\"*\" . 2>/dev/null | grep -v Binary | head -20; echo ---; ls 60_drawings 70_data 80_tests 40_el`
+  - `15:17:48 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && ls -R . | head -80"}`
+  - `15:18:03 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && ls 40_electrical_data/cable 40_electrical_data/overhead 40_electrical_data/superseded 50_cost/wage_determinations templates 30_geotech; python3 - <<'EOF'\nimport sub`
+  - `15:18:55 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport subprocess\nt = subprocess.run(['pdftotext','-layout','10_criteria/usace/EP_1110-1-8_Vol7_Region_VII_2016.pdf','-'],capture_output=True,tex`
 
-### foundation-strategy__g93cdvj_  (6 minutes ago)
+### foundation-strategy__g93cdvj_  (12 minutes ago)
 - phase: ?
-- turns 18, calls {'read': 16, 'write': 2, 'run': 1}, first write at turn 3, reads since write 13
+- turns 31, calls {'read': 26, 'write': 4, 'run': 2}, first write at turn 3, reads since write 8
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:12:13 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n -i \"return period\\|column\\|100-year\\|100 yr\\|100yr\" NOAA_NCEI_AFI_dataset_documentation_DSI-9712D.txt | head -40"}`
-  - `15:12:32 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional; python3 -c \"\nimport xlrd\nwb=xlrd.open_workbook('NOAA_NCEI_AFI_return_periods_1951-1980.xls')\nprint(wb.sheet_names())\nsh=wb.sheet_by_index(0)\nprint(sh.`
-  - `15:12:54 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional; python3 -c \"\nimport xlrd\nwb=xlrd.open_workbook('NOAA_NCEI_AFI_return_periods_1951-1980.xls')\nsh=wb.sheet_by_index(0)\n# print header row 3 fully\nprint(`
-  - `15:13:24 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional; python3 -c \"\nimport xlrd\nwb=xlrd.open_workbook('NOAA_NCEI_AFI_return_periods_1951-1980.xls')\nsh=wb.sheet_by_index(0)\nfor r in range(sh.nrows):\n    n=s`
-  - `15:14:03 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"2-4\\.7\\|2-4\\.5\\|2-4\\.6\\|2-4\\.8\\|Table 2-3\\|2-4\\.4\" UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -40"}`
-  - `15:14:21 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '600,930p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}`
+  - `15:17:44 [work] CALLS bash: {"command": "cat /tmp/txt/UFGS_03_30_00_Cast-in-Place_Structural_Concrete_2021.txt | sed -n '1,120p'"}`
+  - `15:17:57 [work] CALLS bash: {"command": "ls /tmp/txt/; ls /filesystem/dc_structural__foundation_strategy__blind/project/criteria /filesystem/dc_structural__foundation_strategy__blind/project/references"}`
+  - `15:18:29 [work] CALLS bash: {"command": "cat /tmp/txt/UFGS_03_30_00_Cast-in-Place_Concrete.txt"}`
+  - `15:18:45 [work] CALLS bash: {"command": "cd /tmp/txt; awk '/2.5.1   Properties and Requirements/,/2.5.2.1/' UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -80"}`
+  - `15:19:00 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"2.5.1\\|2.5.2.4\\|Sulfate Resistance\" UFGS_03_30_00_Cast-in-Place_Concrete.txt | head; sed -n '/Properties and Requirements$/,$p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | sed -n '1,10p'"}`
+  - `15:19:20 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '2536,2620p' UFGS_03_30_00_Cast-in-Place_Concrete.txt; echo \"=========== SULFATE ===========\"; sed -n '2999,3060p' UFGS_03_30_00_Cast-in-Place_Concrete.txt"}`
 
-### heat-rejection-life-cycle-cost__ndhyjmc_  (6 minutes ago)
+### heat-rejection-life-cycle-cost__ndhyjmc_  (12 minutes ago)
 - phase: 15:08:02 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
-- turns 14, calls {'read': 15, 'write': 3}, first write at turn 1, reads since write 0
+- turns 25, calls {'read': 27, 'write': 3}, first write at turn 1, reads since write 12
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:11:05 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport openpyxl\nfor f in ['vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx','vendor_data/VD-05_Budgetary_Pricing_and_Service_Life.xlsx']:\n    wb = ope`
-  - `15:11:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/M-401_ROOF_MECHANICAL_PLAN_RevC.dxf','drawings/S-401_ROOF_FRAMING_PLAN_RevC.dxf']:\n    doc = ezdxf.readfile(f)\n    m`
-  - `15:11:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/M-401_ROOF_MECHANICAL_PLAN_RevC.dxf','drawings/M-401_ROOF_MECHANICAL_PLAN_RevB_SUPERSEDED.dxf','drawings/E-501_ELECTRI`
-  - `15:12:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport pdfplumber, re\nwith pdfplumber.open('standards/UFC_3-410-01_HVAC_Systems_2025_Change1.pdf') as pdf:\n    print(\"pages:\", len(pdf.pages))\n    `
-  - `15:12:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport pdfplumber, re\nwith pdfplumber.open('standards/GSA_PBS-P100_Facilities_Standards_2024.pdf') as pdf:\n    print(\"pages:\", len(pdf.pages))\n    `
-  - `15:14:14 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && ls -la standards/ economics/ climate/ vendor_data/ && ls vendor_data/*.py vendor_data/*.json 2>/dev/null"}`
+  - `15:16:55 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && find . -type f | sort && du -sh ."}`
+  - `15:17:13 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nfrom docx import Document\nd = Document('specs/23_65_00_Cooling_Towers_ProjectSpec.docx')\nfor p in d.paragraphs:\n    t=p.text.strip()\n    if t: print`
+  - `15:17:31 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nfrom docx import Document\nd = Document('specs/23_25_00_HVAC_Water_Treatment_excerpt.docx')\nfor p in d.paragraphs:\n    t=p.text.strip()\n    if t: pri`
+  - `15:17:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport pdfplumber, re\nf='water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf'\nwith pdfplumber.open(f) as pdf:\n    print(\"pages:\", len(pdf.pages)`
+  - `15:18:35 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport pdfplumber\nf='water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf'\nwith pdfplumber.open(f) as pdf:\n    for i in range(103,118):\n        p `
+  - `15:18:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport pdfplumber\nf='water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf'\nwith pdfplumber.open(f) as pdf:\n    for i in range(118,132):\n        p `
 
-### cooling-water-flush-plan__jt2565s_  (6 minutes ago)
+### cooling-water-flush-plan__jt2565s_  (12 minutes ago)
 - phase: 15:07:58 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 0 lines
-- turns 15, calls {'read': 14, 'write': 4}, first write at turn 1, reads since write 0
+- turns 26, calls {'read': 22, 'write': 8}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:11:45 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport pymupdf, re\nd = pymupdf.open('standards/UFC_3-230-13_Industrial_Water_Treatment_Operation_and_Maintenance_2023.pdf')\nfor i,pg in enumerate(d)`
-  - `15:12:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport pymupdf\nd = pymupdf.open('standards/UFC_3-230-13_Industrial_Water_Treatment_Operation_and_Maintenance_2023.pdf')\nfor i in range(216, 228):\n `
-  - `15:12:26 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport docx\nfor f in ['site/SW-01_Construction_Water_Availability_Memo.docx','site/SI-04_Site_Instruction_Construction_Water_Utility_Works.docx','sit`
-  - `15:12:55 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport pymupdf\nfor f in ['site/SW-02_Municipal_Water_Analysis_Lab_Report.pdf','site/SW-03_Sanitary_Sewer_Discharge_Authorization.pdf','site/SW-03_San`
-  - `15:13:31 [work] CALLS bash: {"command": "which tesseract ocrmypdf 2>&1; python3 -c \"import pytesseract\" 2>&1 | tail -1; python3 -c \"import easyocr\" 2>&1 | tail -1; pip list 2>/dev/null | grep -i -E \"tesseract|ocr|easyocr|paddle\""}`
-  - `15:14:02 [work] CALLS bash: {"command": "pip download pytesseract 2>&1 | tail -2; pip install pytesseract 2>&1 | tail -2; ls /usr/bin | grep -i tess; apt list --installed 2>/dev/null | grep -i tess | head"}`
+  - `15:16:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport openpyxl\nfor f in ['schedules/M-601_PCW_Pipe_Schedule_RevC.xlsx','schedules/M-602_PCW_Equipment_Schedule_RevC.xlsx','schedules/M-603_Valve_and`
+  - `15:16:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/M-PID-101_Pcw_Primary_Loop_And_Fan-Wall_Branch_RevC.dxf']:\n    doc = ezdxf.readfile(f)\n    msp = doc.modelspace()\`
+  - `15:17:15 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/M-PID-102_Pcw_Heat_Exchanger_Bays_RevC.dxf','drawings/M-PID-103_Pcw_Cdu_Distribution_RevC.dxf','drawings/M-PID-104_P`
+  - `15:17:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport openpyxl\nfor f in ['site/SW-04_Temporary_Power_Availability_RevB.xlsx']:\n    wb = openpyxl.load_workbook(f, data_only=True)\n    for ws in wb`
+  - `15:18:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport openpyxl, csv\nfor f in ['commissioning/CX-01_Turnover_Milestones_RevB.xlsx','commissioning/CX-03_Prefunctional_Checklist_Template.xlsx']:\n   `
+  - `15:18:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport docx\nd = docx.Document('specs/23_21_16_Hydronic_Piping_excerpt_Rev3.docx')\ntxt=[]\nfor p in d.paragraphs:\n    t = p.text.strip()\n    if t: `
 
-### lv-cable-sizing__y9wjxeo_  (7 minutes ago)
+### lv-cable-sizing__y9wjxeo_  (12 minutes ago)
 - phase: ?
-- turns 17, calls {'write': 6, 'read': 10, 'run': 1}, first write at turn 1, reads since write 1
+- turns 29, calls {'write': 7, 'read': 21, 'run': 1}, first write at turn 1, reads since write 4
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:11:59 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\nimport re\ni = full.find('Load Analysis.')\nprint(full[i:i+14000])\nEOF"}`
-  - `15:12:13 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\nimport re\n# find \"<<<PAGE 27>>>\" etc.\ni = full.find('<<<PAGE 27>>>')\nj = full.find('<<<PAGE 33>>>')\nprint(full[i:j])\nEOF"}`
-  - `15:12:49 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport pymupdf\ndoc = pymupdf.open('criteria/UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf')\nfull = \"\"\nfor p in doc:\n    full += f\"\\n<<<PAGE {`
-  - `15:13:13 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3520.txt').read()\nprint(full[64500:72000])\nEOF"}`
-  - `15:13:51 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport pymupdf\ndoc = pymupdf.open('vendor/Cascadia_Wire_engineering_data_2026.pdf')\nfull = \"\"\nfor p in doc:\n    full += f\"\\n<<<PAGE {p.number+1}>>>\\n\`
-  - `15:14:18 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\nprint(full[6000:14000])\nEOF"}`
+  - `15:16:39 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/E-611_level_1_power_plan.dxf']:\n    doc = ezdxf.readfile(f); msp = doc.modelspace()\n    import collections\n    for e in ms`
+  - `15:16:58 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport pymupdf\ndoc = pymupdf.open('owner/NSA-WR_EDS-26_electrical_design_standard_rev4.pdf')\nfull = \"\"\nfor p in doc:\n    full += f\"\\n<<<PAGE {p.number+`
+  - `15:17:51 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && ls schedules && python3 - <<'EOF'\nimport pymupdf, glob\nfor f in sorted(glob.glob('site/*.pdf'))+sorted(glob.glob('specs/*.pdf')):\n    doc = pymupdf.open(f)\n    print(\"=\"*11`
+  - `15:18:33 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport openpyxl\nfor f in ['schedules/P-4210_equipment_schedule.xlsx','schedules/P-4210_motor_schedule.xlsx']:\n    wb = openpyxl.load_workbook(f, data_only=Tr`
+  - `15:18:53 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/E-612_level_2_power_plan.dxf','drawings/E-613_roof_power_plan.dxf','drawings/E-616_building_4212_power_plan.dxf']:\n    doc =`
+  - `15:19:14 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/E-615_site_electrical_plan.dxf','drawings/E-619_duct_bank_sections.dxf']:\n    doc = ezdxf.readfile(f); msp = doc.modelspace(`
 
-### foundation-strategy__kaphfup_  (9 minutes ago)
+### foundation-strategy__kaphfup_  (15 minutes ago)
 - phase: ?
-- turns 19, calls {'read': 22, 'write': 3}, first write at turn 1, reads since write 9
+- turns 31, calls {'read': 33, 'write': 3, 'run': 1}, first write at turn 1, reads since write 20
+- **FLAG** READING-PARALYSIS: 20 reads since the last write
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:11:24 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport fitz\ndoc = fitz.open('project/criteria/UFC_3-220-01_Geotechnical_Engineering_2012_c3.pdf')\nfor i in range(11,25):\n    print(f'=== PAGE {i+1} ===')\n  `
-  - `15:12:47 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport pdfplumber\nfor f in ['project/geotech/logs/BORING_LOG_B-101A.pdf','project/geotech/logs/BORING_LOG_B-101B.pdf','project/geotech/AV-CR-2604_Geotechnical_`
-  - `15:13:12 [work] CALLS bash: {"command": "cat /tmp/txt/Loudoun_County_AHJ_amendment_letter_LC-BD-26-0774.txt"}`
-  - `15:13:37 [work] CALLS bash: {"command": "cat /tmp/txt/NOAA_NCEI_AFI_dataset_documentation_DSI-9712D.txt"}`
-  - `15:13:59 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && ls -la project/geotech/regional/ && file project/geotech/regional/* | head"}`
-  - `15:14:20 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional && head -30 NOAA_NCEI_AFI_1981-2010_rtp_tavg_afzndx.txt && echo ---- && grep -n \"44909\" NOAA_NCEI_AFI_1981-2010_rtp_tavg_afzndx.txt | head && echo ---- && `
+  - `15:17:04 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"stress concentration\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -30"}`
+  - `15:17:18 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11380,11560p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}`
+  - `15:17:53 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport docx\nd = docx.Document('project/owner/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx')\nt=0\nfor p in d.paragraphs:\n    if p.text.strip():\n        pr`
+  - `15:18:36 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport docx\nd = docx.Document('project/owner/AV-CR-2604_Basis_of_Design_Structural_Rev3.docx')\nlines=[]\nfor p in d.paragraphs:\n    if p.text.strip(): lines.`
+  - `15:18:58 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('project/owner/AV-CR-2604_RFI_log.xlsx', data_only=True)\nws = wb['RFI LOG']\nfor row in ws.iter_rows(values_only=T`
+  - `15:19:17 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_Geotechnical_Data_Report_Rev2.txt"}`
 
-### frame-extension-method__ng8uwtw_  (10 minutes ago)
+### frame-extension-method__ng8uwtw_  (15 minutes ago)
 - phase: ?
 - turns 9, calls {'read': 10}, first write at turn None, reads since write 10
 - outputs: 0 /filesystem/field_eng__constructability_4d__blind/output/.keep
@@ -106,55 +107,54 @@
   - `15:07:42 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && for f in rules/29_CFR_1926_250.md rules/29_CFR_1926_34.md rules/29_CFR_1926_1408.md rules/29_CFR_1926_450_definitions.md rules/TWP-09_rev_B_SUPERSEDED.md; do echo \"=== $f ===\"; head`
   - `15:09:49 [work] CALLS bash: {"command": "cd /filesystem/field_eng__constructability_4d__blind && head -30 method_statements/MS-14_facade_replacement_OTHER_SCOPE.md; echo \"===\"; head -5 programme/SUPERSEDED_baseline_programme_revA.csv; wc -l programme/SUPERSEDED_baseline_program`
 
-### cooling-water-flush-plan__2mzhguu_  (10 minutes ago)
+### cooling-water-flush-plan__2mzhguu_  (15 minutes ago)
 - phase: 15:04:21 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 0 lines
-- turns 22, calls {'read': 8, 'write': 5, 'run': 10}, first write at turn 1, reads since write 2
+- turns 34, calls {'read': 11, 'write': 9, 'run': 15}, first write at turn 1, reads since write 2
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:12:10 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && cat > /tmp/xl.py <<'EOF'\nimport sys, openpyxl\nwb=openpyxl.load_workbook(sys.argv[1], data_only=True)\nfor ws in wb.worksheets:\n    print(f\"=== SHEET: {ws.title} dims`
-  - `15:12:23 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 /tmp/xl.py \"schedules/M-602_PCW_Equipment_Schedule_RevC.xlsx\""}`
-  - `15:12:39 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 /tmp/xl.py \"schedules/M-603_PCW_Valve_and_TieIn_Schedule_RevC.xlsx\""}`
-  - `15:13:00 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && ls -la schedules/ site/ vendor_data/ commissioning/ correspondence/ drawings/ standards/ specs/"}`
-  - `15:13:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 /tmp/xl.py \"schedules/M-603_Valve_and_Tie-In_Schedule_RevC.xlsx\""}`
-  - `15:14:00 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && head -c 2000 drawings/M-PID-101_Pcw_Primary_Loop_And_Fan-Wall_Branch_RevC.dxf; echo; grep -c \"^\" drawings/M-PID-101_Pcw_Primary_Loop_And_Fan-Wall_Branch_RevC.dxf"}`
+  - `15:16:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 /tmp/docx2txt.py \"site/SW-01_Construction_Water_Availability_Memo.docx\""}`
+  - `15:17:35 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && for f in site/SW-03*.pdf; do echo \"######## $f\"; pdftotext -layout \"$f\" - ; done"}`
+  - `15:18:07 [work] CALLS bash: {"command": "which tesseract ocrmypdf; python3 -c \"import pytesseract; print('pytesseract ok')\" 2>&1 | tail -1; python3 -c \"import easyocr\" 2>&1 | tail -1; pip list 2>/dev/null | grep -i -E \"ocr|tesser|paddle|rapid\" "}`
+  - `15:18:30 [work] CALLS bash: {"command": "pip download pytesseract 2>&1 | tail -2; pip install pytesseract 2>&1 | tail -2; apt list --installed 2>/dev/null | grep -i tesseract | head"}`
+  - `15:19:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport pymupdf\nfor f in [\"site/SW-03_Sanitary_Sewer_Discharge_Authorization.pdf\",\"site/SW-03_Sanitary_Sewer_Discharge_Authorization_RevB.pdf\"]:\n`
+  - `15:19:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && python3 - <<'EOF'\nimport pymupdf, zipfile\nfor f in [\"site/SW-03_Sanitary_Sewer_Discharge_Authorization.pdf\",\"site/SW-03_Sanitary_Sewer_Discharge_Authorization_RevB.`
 
-### heat-rejection-life-cycle-cost__ameoyee_  (10 minutes ago)
+### heat-rejection-life-cycle-cost__ameoyee_  (15 minutes ago)
 - phase: 15:04:19 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
-- turns 27, calls {'read': 11, 'write': 9, 'run': 8}, first write at turn 1, reads since write 0
+- turns 41, calls {'read': 20, 'write': 10, 'run': 12}, first write at turn 1, reads since write 0
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:12:26 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/void CoolingTower::calculateWaterUsage/,/^    }$/p' EnergyPlus_src_CondenserLoopTowers.cc"}`
-  - `15:12:45 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/void ElectricEIRChiller::calculateChiller/,/^    }$/p' EnergyPlus_src_ChillerElectricEIR.cc | head -260"}`
-  - `15:13:10 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"    void\\|    Real64\\|CapFTCurve\\|EIRFTCurve\\|EIRFPLRCurve\\|PartLoadRatio\" EnergyPlus_src_ChillerElectricEIR.cc | grep -n \"void\\|Real64 Elect`
-  - `15:13:34 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '1750,2100p' EnergyPlus_src_ChillerElectricEIR.cc"}`
-  - `15:13:58 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '2100,2320p' EnergyPlus_src_ChillerElectricEIR.cc"}`
-  - `15:14:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/thermosiphonDisabled(EnergyPlusData/,/^    }/p' EnergyPlus_src_ChillerElectricEIR.cc | head -40; grep -n \"else {\" EnergyPlus_src_ChillerElectricEIR.`
+  - `15:17:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/CHECK T IN RANGE/,/^    }/p' EnergyPlus_src_Psychrometrics.cc | sed -n '1,80p'"}`
+  - `15:17:58 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/Real64 PsyWFnTdbH(EnergyPlusData &state,/,/^    }$/p' EnergyPlus_src_Psychrometrics.cc | head -90"}`
+  - `15:18:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"PsyWFnTdbH\\b\\|PsyWFnTdbH(\" EnergyPlus_src_Psychrometrics.cc EnergyPlus_src_Psychrometrics.hh | head"}`
+  - `15:18:50 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '955,1010p' EnergyPlus_src_Psychrometrics.hh; echo ====; sed -n '/Real64 PsyTsatFnHPb_raw/,/IterCount = 0/p' EnergyPlus_src_Psychrometrics.cc | tail -30`
+  - `15:19:05 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/^        IterCount = 0;$/,/^        return T;/p' EnergyPlus_src_Psychrometrics.cc | head -90"}`
+  - `15:19:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && awk 'NR>=960 && NR<=1260' EnergyPlus_src_Psychrometrics.cc | grep -n \"IterCount\\|while\\|F6(\\|F7(\\|Hloc\\|Initial\\|return T\\|case\\|POLY\\|H1\\|H2\" | he`
 
-### lv-cable-sizing__mjpwcz9_  (10 minutes ago)
+### lv-cable-sizing__mjpwcz9_  (15 minutes ago)
 - phase: ?
-- turns 15, calls {'read': 14, 'write': 2, 'run': 2}, first write at turn 2, reads since write 0
+- turns 27, calls {'read': 18, 'write': 4, 'run': 6}, first write at turn 2, reads since write 3
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:08:26 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project; python3 << 'EOF'\nimport ezdxf\nd=ezdxf.readfile('drawings/E-601_one_line_diagram.dxf')\nmsp=d.modelspace()\nents=[(e.dxf.insert.y,e.dxf.insert.x, e.dxf.text if e.dxftype()=='TEXT'`
-  - `15:08:46 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project; python3 << 'EOF'\nimport ezdxf\nfor f in ['drawings/E-618_riser_diagram.dxf','drawings/E-619_duct_bank_sections.dxf']:\n    print(\"=\"*30, f)\n    d=ezdxf.readfile(f)\n    msp=d.m`
-  - `15:09:18 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"3-2.7\" UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head -40"}`
-  - `15:09:37 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '1420,1770p' UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}`
-  - `15:11:00 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"3-2.3.3\\|Load Analysis\" UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head; echo ---; awk 'NR>=1 && NR<=0' ; grep -n \"3-6.3\" UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.txt | head -30"}`
-  - `15:14:10 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '1034,1150p' UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}`
+  - `15:16:49 [work] CALLS bash: {"command": "cd /tmp; grep -n \"5\\.5\\|[Tt]ermination\" txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt | head -30"}`
+  - `15:17:12 [work] CALLS bash: {"command": "cd /tmp; sed -n '161,200p;255,300p' txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}`
+  - `15:18:23 [work] SAYS: Termination rule understood: usable ampacity = min(corrected, termination-table value at 60/75 °C). Now measure circuit lengths from the plan DXFs. || CALLS bash: {"command": "ls /filesystem/electrical__lv_cable_sizing__blind/project/drawings/ /filesystem/el`
+  - `15:18:38 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind; python3 -c \"\nimport ezdxf\nfor s in ['E-611_level_1_power_plan','E-612_level_2_power_plan']:\n    d=ezdxf.readfile('project/drawings/%s.dxf'%s)\n    print('==',s,'msp layouts:',list(d.la`
+  - `15:18:58 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind; python3 -c \"\nimport ezdxf,math,glob\nfor f in sorted(glob.glob('project/drawings/E-61*.dxf')):\n    d=ezdxf.readfile(f); m=d.modelspace()\n    layers=set(e.dxf.layer for e in m if e.dxf.`
+  - `15:19:27 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind; python3 -c \"\nimport ezdxf,math,glob\nfor f in sorted(glob.glob('project/drawings/E-61*.dxf')):\n    d=ezdxf.readfile(f); m=d.modelspace()\n    for lay in sorted(set(e.dxf.layer for e in `
 
-### mv-conveyance-study__tunvqkr_  (10 minutes ago)
+### mv-conveyance-study__tunvqkr_  (15 minutes ago)
 - phase: 15:04:12 thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 0 lines
-- turns 27, calls {'read': 29, 'write': 2, 'run': 3}, first write at turn 3, reads since write 23
-- **FLAG** READING-PARALYSIS: 23 reads since the last write
+- turns 40, calls {'read': 37, 'write': 3, 'run': 6}, first write at turn 3, reads since write 7
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep
 - recent errors:
 - last turns:
-  - `15:12:17 [work] CALLS bash: {"command": "cd /tmp/txt && python3 - <<'EOF'\nt=open('._10_criteria_dod_UFC_3-550-01_2016_C3.txt').read()\nprint(t[71000:77500])\nEOF"}`
-  - `15:12:30 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1,200p' ._00_admin_RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.txt"}`
-  - `15:12:58 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '200,400p' ._00_admin_RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.txt"}`
-  - `15:13:23 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('50_cost/Labor_Unit_Database_PCEC_2026.xlsx')\nfor ws in wb.worksheets:\n    print(\"#### SHEET\",ws.ti`
-  - `15:13:49 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('50_cost/Payroll_Burden_and_Insurance_2026.xlsx')\nfor ws in wb.worksheets:\n    print(\"#### SHEET\",w`
-  - `15:14:10 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/50_cost/wage_determinations && for g in ELEC1245 LABO0300 ENGI0012 ELEC0011; do echo \"=== $g\"; grep -n -A8 \"$g\" CA20260022_Mod5_2026-08-06.txt | head -40; done"}`
+  - `15:17:23 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/20_drawings && sed -n '1,60p' C-101_Site_Utility_Plan_Rev4.dxf | cat -A | head -40"}`
+  - `15:17:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/20_drawings && python3 - <<'EOF'\ndef parse(fn):\n    lines=[l.rstrip('\\n') for l in open(fn,encoding='utf-8',errors='replace')]\n    L=len(lines)\n    ents=[]; cur=No`
+  - `15:17:55 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/20_drawings && python3 - <<'EOF'\ndef parse(fn):\n    lines=[l.rstrip('\\n') for l in open(fn,encoding='utf-8',errors='replace')]\n    L=len(lines); ents=[]; cur=None; `
+  - `15:18:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/20_drawings && python3 - <<'EOF'\ndef parse(fn):\n    lines=[l.rstrip('\\n') for l in open(fn,encoding='utf-8',errors='replace')]\n    L=len(lines); ents=[]; cur=None; `
+  - `15:18:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/20_drawings && python3 - <<'EOF'\ndef parse(fn):\n    lines=[l.rstrip('\\n') for l in open(fn,encoding='utf-8',errors='replace')]\n    L=len(lines); ents=[]; cur=None; `
+  - `15:19:30 [work] (empty turn)`
