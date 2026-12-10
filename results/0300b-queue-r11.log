@@ -1,0 +1,8 @@
+src=/home/ple/queue/done/0100-r9-paired.sh
+2:# r11: paired, 3 h, same 12 tasks as r9: A = plain loop, B = plain start + end gate
+8:EXTRA_ENV="" MIN_INTERVAL=6 bash ~/ple-r11/dev/make_dev_entry.sh ~/ple-dev-r11p $M single 10800 >> ~/plan.log 2>&1
+9:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=6 bash ~/ple-r11/dev/make_dev_entry.sh ~/ple-dev-r11t $M pipeline 10800 >> ~/plan.log 2>&1
+15:run ~/ple-dev-r11p r11pa $W1 & sleep 300; run ~/ple-dev-r11t r11ta $W1 & wait
+16:run ~/ple-dev-r11p r11pb $W2 & sleep 300; run ~/ple-dev-r11t r11tb $W2 &
+0110-r10-checkers.sh
+0120-r11-paired.sh
