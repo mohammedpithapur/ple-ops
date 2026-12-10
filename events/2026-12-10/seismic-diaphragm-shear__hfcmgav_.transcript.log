@@ -49,3 +49,7 @@
 18:32:33 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/project; python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('70_procurement/PROC-114_Lateral_Scope_Cost_Plan_REV2.xlsx')\nfor ws in wb.worksheets:\n    print('==',ws.title)\n    for row in ws.iter_rows():\n        vals=[c.value for c in row]\n        if any(v is not None for v in vals): print(vals)
 18:34:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/library; pdftotext -layout UFC_3-301-01_Structural_Engineering_2023_Change6.pdf /tmp/ufc.txt; grep -n -i \"precast shear wall\" /tmp/ufc.txt | head -20; wc -l /tmp/ufc.txt"}
 18:34:36 [work] CALLS bash: {"command": "sed -n '3235,3290p' /tmp/ufc.txt"}
+18:36:10 [work] CALLS bash: {"command": "cat /tmp/sdc.txt"}
+18:38:02 [work] (empty turn)
+18:38:05 [work] CALLS bash: {"command": "cat /tmp/pr07.txt; echo \"=====DAP head\"; sed -n '1,20p' /tmp/dap.txt; echo \"=====DAP tail\"; sed -n '66,90p' /tmp/dap.txt"}
+18:39:53 [work] CALLS bash: {"command": "cat /tmp/erc07.txt"}
