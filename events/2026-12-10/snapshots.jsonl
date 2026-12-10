@@ -149,3 +149,4 @@
 {"t": "2026-12-10T12:46Z", "tasks": {}}
 {"t": "2026-12-10T12:51Z", "tasks": {}}
 {"t": "2026-12-10T12:56Z", "tasks": {"fire-solve-convergence__fau9ygw_": {"turns": 1, "kinds": {"read": 2}, "first_write_turn": null, "read_streak": 2, "flags": [], "phase": "?"}}}
+{"t": "2026-12-10T13:01Z", "tasks": {"fire-solve-convergence__fau9ygw_": {"turns": 5, "kinds": {"read": 7, "write": 2}, "first_write_turn": 4, "read_streak": 0, "flags": [], "phase": "?"}}}
