@@ -70,3 +70,27 @@
 15:43:40 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport ezdxf\nfor f in ['drawings/E-618_riser_diagram.dxf','drawings/E-615_site_electrical_plan.dxf']:\n    doc = ezdxf.readfile(f); msp=doc.modelspace()\n    print(\"=\"*90); print(f)\n    for e in msp:\n        if e.dxftype() in ('TEXT','MTEXT'):\n            t = e.dxf.text if e.dxftype()=='TEXT' else e.
 15:43:56 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\ni = full.find('3-2.7.4.1')\nj = full.find('3-2.7.4.4')\nprint(full[i:j])\nEOF"}
 15:44:08 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[8994:12667])\nEOF"}
+15:45:55 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[15808:18337])\nprint(\"#### 8\")\nprint(full[19216:])\nEOF"}
+15:46:06 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 - <<'EOF'\nimport openpyxl, json\nwb = openpyxl.load_workbook('schedules/P-4210_connected_load_schedule.xlsx', data_only=True)\nws = wb['Connected loads']\nrows = list(ws.iter_rows(values_only=True))\nhdr = rows[0]; out=[dict(zip(hdr,r)) for r in rows[1:]]\njson.dump(out, open('/tmp/loads.json','w'), indent=1, defaul
+15:46:27 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\ni = full.find('3-2.7.4.4')\nj = full.find('3-2.7.5')\nprint(full[i:j][:7000])\nEOF"}
+15:46:41 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\ni = full.find('3-2.7.4.6')\nj = full.find('3-2.8')\nprint(full[i:j][:4500])\nEOF"}
+15:46:45 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\ni = full.find('3-2.7.4.6')\nprint(full[i:i+4200])\nEOF"}
+15:46:54 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/ufc3501.txt').read()\ni = full.find('Voltage Drop.', 63000)\nprint(full[i:i+3000])\nEOF"}
+15:47:04 [work] (empty turn)
+15:47:10 [work] CALLS bash: {"command": "python3 - <<'EOF' > /tmp/cascadia_p23.txt\nfull = open('/tmp/cascadia.txt').read()\nprint(full[750:3000])\nEOF\nhead -c 2200 /tmp/cascadia_p23.txt"}
+15:47:15 [work] CALLS bash: {"command": "python3 - <<'EOF' > /tmp/cascadia_p24.txt\nfull = open('/tmp/cascadia.txt').read()\nprint(full[3000:5000])\nEOF\ncat /tmp/cascadia_p24.txt"}
+15:47:25 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\ni = full.find('4.4 Reference raceway sizes')\nprint(full[i:i+1200])\ni = full.find('4.6.1')\nprint(\"#### 4.6.1\")\nprint(full[i:i+1500])\nEOF"}
+15:47:31 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\nimport re\ni = full.find('4.4')\nprint(full[i:i+1500])\nEOF"}
+15:47:41 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\nimport re\nfor m in re.finditer(r'4\\.5[^\\n]*', full): print(m.group(0))\nprint(full[5350:6300])\nEOF"}
+15:48:05 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\ni = full.find('4.3 Aluminium')\nj = full.find('4.5 Ambient')\nseg = full[i:j]\nk = seg.find('469')  # last Al free air 75C value\nprint(seg[k:k+1200])\nEOF"}
+15:48:19 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\ni = full.find('5.3 Duct bank')\nj = full.find('5.5 Termination')\nprint(full[i:j])\nEOF"}
+15:48:36 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nimport re\nprint([(m.start(), full[m.start():m.start()+50].split('\\n')[0]) for m in re.finditer(r'^5\\.[0-9.]+ ', full, re.M)])\nEOF"}
+15:48:45 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[9705:11975])\nEOF"}
+15:48:59 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[11975:14658])\nEOF"}
+15:49:45 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[14658:18337])\nEOF"}
+15:49:51 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[18337:19216])\nprint(\"=== 8 ===\")\nprint(full[19216:])\nEOF"}
+15:50:01 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[472:2025])\nprint(\"### 3-4\")\nprint(full[3331:472+153])\nEOF"}
+15:50:06 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[3331:472+153])\nEOF"}
+15:50:13 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[3331:4725])\nprint(\"####4.1-4.6.2\")\nprint(full[4725:7153])\nEOF"}
+15:50:20 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[7756:8994])\nEOF"}
+15:50:26 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[7153:7756])\nEOF"}
