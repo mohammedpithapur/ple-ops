@@ -22,3 +22,20 @@
 05:13:57 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/20_guide_specifications/UFGS_Division_26_SpecsIntact && python3 - <<'EOF'\nimport re\nfor f in [\"26 32 15.SEC\",\"26 51 00.SEC\"]:\n    data=open(f,encoding='cp1252',errors='replace').read()\n    print('='*20,f)\n    for tag in ['MET','ENG','SBS','SPS','TST','NED','STY','ALN','CAU','WRN','HSD','FPT','TBL','DTE','ST
 05:14:40 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && mkdir -p /tmp/work/txt && python3 - <<'EOF'\nimport pdfplumber, openpyxl, sys\nsys.path.insert(0,'/tmp/work')\nfrom extract import docx_text\nimport os\nout='/tmp/work/txt'\n# pdfs\nfor root,dirs,files in os.walk('.'):\n    for fn in files:\n        p=os.path.join(root,fn)\n        if fn.endswith('.pdf'):\n      
 05:17:33 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && ls /tmp/work/txt 2>/dev/null; du -sh 10_criteria 2>/dev/null"}
+05:18:21 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind && python3 - <<'EOF'\nimport pdfplumber, openpyxl, sys, os\nsys.path.insert(0,'/tmp/work')\nfrom extract import docx_text\nout='/tmp/work/txt'\ndirs=['40_studies','01_owner','30_drawings','40_product_data','00_contract']\nfor d in dirs:\n    for fn in sorted(os.listdir(d)):\n        p=os.path.join(d,fn)\n        if 
+05:18:49 [work] CALLS read_file: {"path": "/tmp/work/txt/SOW_W912XX-27-C-0418_AE_Scope_of_Work_Electrical.txt"}
+05:19:17 [work] CALLS read_file: {"path": "/tmp/work/txt/DD-03_Design_Directive_Service_Transformer.txt"}
+05:19:36 [work] CALLS read_file: {"path": "/tmp/work/txt/OPR_Building_4410_RevB.txt"}
+05:19:50 [work] CALLS read_file: {"path": "/tmp/work/txt/SCB-01_Short-Circuit_Study_Basis_Rev1.txt"}
+05:20:00 [work] CALLS read_file: {"path": "/tmp/work/txt/FDB-01_Feeder_Design_Basis_Rev1.txt"}
+05:20:13 [work] CALLS read_file: {"path": "/tmp/work/txt/PCB-01_Photometric_Calculation_Basis_Rev1.txt"}
+05:20:26 [work] CALLS read_file: {"path": "/tmp/work/txt/GSB-01_Generator_Step-Load_Basis_Rev1.txt"}
+05:20:36 [work] CALLS read_file: {"path": "/tmp/work/txt/UP-4410_Utility_Service_Letter_Rev2.txt"}
+05:20:51 [work] CALLS read_file: {"path": "/tmp/work/txt/CDS-7_Copper_Conductor_Data_Sheet.txt"}
+05:21:16 [work] CALLS read_file: {"path": "/tmp/work/txt/RDS-1_Raceway_Data_Sheet.txt"}
+05:21:33 [work] CALLS read_file: {"path": "/tmp/work/txt/GEN-1_Engine-Generator_Data_Sheet.txt"}
+05:21:58 [work] CALLS read_file: {"path": "/tmp/work/txt/G-001_Code_Analysis_Sheet.txt"}
+05:22:07 [work] CALLS read_file: {"path": "/tmp/work/txt/A-601_Room_Finish_Schedule.txt"} || CALLS read_file: {"path": "/tmp/work/txt/65pct_Design_Review_Comments_Electrical.txt"}
+05:22:21 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/50_bim && ls -la && python3 - <<'EOF'\nimport ifcopenshell\nm=ifcopenshell.open('BLDG4410-E_RevC.ifc')\nprint(m.schema)\nfrom collections import Counter\nc=Counter(e.is_a() for e in m)\nfor k,v in sorted(c.items(), key=lambda x:-x[1]): print(k,v)\nEOF"}
+05:22:30 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/50_bim && python3 - <<'EOF'\nimport ifcopenshell\nm=ifcopenshell.open('BLDG4410-E_RevC.ifc')\ndef props(e):\n    d={}\n    for rel in getattr(e,'IsDefinedBy',[]):\n        if rel.is_a('IfcRelDefinesByProperties'):\n            p=rel.RelatingPropertyDefinition\n            if p.is_a('IfcPropertySet'):\n              
+05:22:44 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task8_electrical_specs__blind/50_bim && python3 - <<'EOF'\nimport ifcopenshell\nm=ifcopenshell.open('BLDG4410-E_RevC.ifc')\ndef props(e):\n    d={}\n    for rel in getattr(e,'IsDefinedBy',[]):\n        if rel.is_a('IfcRelDefinesByProperties'):\n            p=rel.RelatingPropertyDefinition\n            if p.is_a('IfcPropertySet'):\n              
