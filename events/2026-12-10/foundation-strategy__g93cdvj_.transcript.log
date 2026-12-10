@@ -40,3 +40,13 @@
 15:23:18 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '1842,2010p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
 15:23:46 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"Table 2-3\" UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt; sed -n '/Table 2-3/,+40p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -60"}
 15:24:08 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '660,710p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+15:24:43 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_Basis_of_Design_Structural_Rev3.txt"}
+15:26:31 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n -i \"stress concentration\\|replacement ratio\\|5-14\\|modulus, kg\\|kg (pci\\|stress ratio\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -60"}
+15:26:57 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '11420,11600p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+15:27:20 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_RFI_log.txt"}
+15:27:38 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_RFI_log.txt"}
+15:27:56 [work] CALLS bash: {"command": "ls /tmp/txt/ | cat"}
+15:28:20 [work] CALLS bash: {"command": "cat /tmp/txt/Loudoun_County_AHJ_amendment_letter_LC-BD-26-0774.txt; echo \"=== BOD REV1 SUPERSEDED ===\"; cat /tmp/txt/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+15:28:57 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '/2-4.7        Section 1808 FOUNDATIONS/,/2-4.7.4/p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+15:29:20 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"2-4.7\" UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head; sed -n '715,900p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
+15:29:38 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('cost/AV-CR-2604_bid_schedule_Rev1.xlsx')\nfor ws in wb:\n    print('--sheet:',ws.title)\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n            print(' | '.join('' if v is None else str(v) for v in row))\n\""}
