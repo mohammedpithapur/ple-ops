@@ -12,3 +12,6 @@
 19:19:30 check-recompute: done (5416 chars)
 19:19:30 checker recompute: 3 finding(s) in 7 min: ["Memo attributes case-log designations that do not exist on the file server: '(D0", "Memo cites the drawing as 'OAS-WA-305mm-DW Rev A (09/15/2025)'. The identifier O", 'Acceptance criterion is cited to the wrong clause of the Validation Procedure: m']
 19:19:31 check-statements: start, 10 min
+19:28:11 check-statements: done (2364 chars)
+19:28:11 checker statements: 2 finding(s) in 8 min: ["The memo misdates Ocotillo's launch-materials deadline by one week: it twice say", 'The acceptance criterion is attributed to the wrong clause of the governing proc']
+19:28:11 work-checks+1: same conversation, 111 min
