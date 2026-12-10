@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# r13: paired, 3 h, same 12 tasks: A = plain start + end gate, B = A + PLE_SPECLIST (spec reader + code-checked closure)
+# SPECGUARD
+if ! grep -rqE "spec: [1-9][0-9]* requirement" /home/ple/ple/runs/specsmoke 2>/dev/null || ! grep -rqE "closure [0-9]+:" /home/ple/ple/runs/specsmoke 2>/dev/null; then echo "$(date -u +%FT%TZ) r13 skipped: speclist smoke did not show a spec list and closure round" >> ~/plan.log; exit 0; fi
+set -u; log() { echo "$(date -u +%FT%TZ) $*" >> ~/plan.log; }
+cd ~/ple && source ~/.local/bin/env
