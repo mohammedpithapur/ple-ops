@@ -23,3 +23,6 @@
 17:24:52 check-recompute: done (0 chars)
 17:24:53 checker recompute: 0 finding(s) in 10 min: []
 17:24:53 check-statements: start, 10 min
+17:34:48 check-statements: done (6990 chars)
+17:34:48 checker statements: 6 finding(s) in 9 min: ['Forbidden conveyance method used in the recommended C04 design: segment 4 is an ', 'Every site admissibility determination cites the wrong document: all governing-c', 'Findings row F-03 reports a nonexistent document revision and a wrong document n', 'Findings row F-04 cites superseded and current revisions that do not match the w']
+17:34:48 work-checks+1: same conversation, 29 min

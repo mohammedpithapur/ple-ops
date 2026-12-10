@@ -12,3 +12,6 @@
 17:28:28 check-requirements: done (9066 chars)
 17:28:29 checker requirements: 10 finding(s) in 9 min: ['RINSE gate pH thresholds are wrong: the acceptance matrix carries the SW-03 disc', 'TURNOVER total aerobic bacteria threshold is 10× too loose: 10,000 CFU/mL filed ', 'Registered requirement R-85 (C8 galvanized circuit pH ≤ 8.5 at turnover) is regi', 'Authorised sewer discharge total taken as 500,000 gal; the readable authorisatio']
 17:28:29 check-recompute: start, 10 min
+17:38:47 check-recompute: done (0 chars)
+17:38:48 checker recompute: 0 finding(s) in 10 min: []
+17:38:48 check-statements: start, 10 min
