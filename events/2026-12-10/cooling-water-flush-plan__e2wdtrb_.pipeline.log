@@ -13,3 +13,7 @@
 22:57:09 work-gate+1: done (2095 chars)
 22:57:12 thin gate 2: 3 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv lacks column(s) ['MAKEUP', 'SEWER', 'HAUL', 'NONE']", '[CHECK] register /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv: 17 of 56 rows break the one-requirement-per-row rule or lack a source (30%; graders score regi
 22:57:12 work-gate+2: same conversation, 6 min
+23:01:54 work-gate+2: done (2203 chars)
+23:01:57 thin gate 3: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv: 2 of 107 rows break the one-requirement-per-row rule or lack a source (2%; graders score register precision): row 2: lists several values (one requirement per row); row 10: lists several values (one requirement per row)']
+23:01:57 work-gate+3: same conversation, 2 min
+23:02:58 work-gate+3: done (1554 chars)
