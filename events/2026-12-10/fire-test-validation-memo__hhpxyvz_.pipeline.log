@@ -6,3 +6,6 @@
 19:02:32 work: done (3087 chars)
 19:02:32 thin gate 1: 0 defect(s): []
 19:02:32 check-requirements: start, 10 min
+19:11:52 check-requirements: done (4771 chars)
+19:11:53 checker requirements: 5 finding(s) in 9 min: ['Acceptance criterion attributed to the wrong procedure clause', 'No constraint/requirements register accompanies the deliverable; every mandatory', 'Quoted certification text altered inside quotation marks', 'Release bar of procedure §5 narrowed from disjunctive to conjunctive']
+19:11:53 check-recompute: start, 10 min
