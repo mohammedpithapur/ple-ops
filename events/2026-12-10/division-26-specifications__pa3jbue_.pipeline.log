@@ -9,3 +9,6 @@
 19:58:38 check-requirements: done (11906 chars)
 19:58:38 checker requirements: 12 finding(s) in 10 min: ['Unresolved placeholders: fuel tank capacity blank, training hours blank, vibrati', 'Emergency/optional-standby roles of the transfer switches are inverted: ATS-E is', 'No bypass-isolation requirement for the life-safety transfer switch ATS-L anywhe', 'Submittal lists are empty in all six sections and no reviewer codes appear: each']
 19:58:38 check-recompute: start, 10 min
+20:07:42 check-recompute: done (3033 chars)
+20:07:42 checker recompute: 0 finding(s) in 9 min: []
+20:07:42 check-statements: start, 10 min
