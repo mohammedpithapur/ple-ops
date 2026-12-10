@@ -69,3 +69,23 @@
 02:05:16 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('vendor_data/VD-05_Budgetary_Pricing_and_Service_Life.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('--- sheet:', ws.title, ws.dimensions)\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n        
 02:06:00 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('--- sheet:', ws.title, ws.dimensions)\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n            print(
 02:06:29 [work] CALLS bash: {"command": "grep -n -i \"fan\\|motor\" /tmp/dc02.txt | head -30"}
+02:06:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"CalcCoolingTowerVarSpeed\\|void CalcCoolingTower\" EnergyPlus_src_CondenserLoopTowers.cc | head"}
+02:07:04 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && head -60 EnergyPlus_src_CondenserLoopTowers.cc && grep -n \"^[A-Za-z].*(\" EnergyPlus_src_CondenserLoopTowers.cc | head -40"}
+02:07:07 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"    void \\|    Real64 \\|    Real64 calc\" EnergyPlus_src_CondenserLoopTowers.cc | head -40 && grep -n \"CalcTower\\|VarSpeed\\|VarSpd\" EnergyPlus_src_CondenserLoopTowers.cc | head -30"}
+02:07:15 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '2905,3260p' EnergyPlus_src_CondenserLoopTowers.cc"}
+02:07:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"void CoolingTower::\\|Real64 CoolingTower::\" EnergyPlus_src_CondenserLoopTowers.cc | head -30"}
+02:07:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '4900,5240p' EnergyPlus_src_CondenserLoopTowers.cc"}
+02:07:51 [work] CALLS bash: {"command": "grep -n \"fan\" /tmp/dc02.txt | sed -n '1,40p'"}
+02:07:55 [work] CALLS bash: {"command": "sed -n '/6.11 Fan power/,/6.13/p' /tmp/dc02.txt"}
+02:08:08 [work] CALLS bash: {"command": "sed -n '/6.11/,/7\\. /p' /tmp/dc02.txt"}
+02:08:11 [work] CALLS bash: {"command": "grep -n \"6.1[0-9]\\|6\\.[0-9] \\|6\\.[0-9]$\" /tmp/dc02.txt | head -20; grep -n \"Fan electrical\\|shaft power\\|0.7457\" /tmp/dc02.txt"}
+02:08:35 [work] CALLS bash: {"command": "sed -n '/6.4 Condenser water pump power/,/6.5 Chiller staging/p' /tmp/dc02.txt"}
+02:08:41 [work] CALLS bash: {"command": "sed -n '20,60p' /tmp/dc02.txt"}
+02:08:43 [work] CALLS bash: {"command": "sed -n '/6.5 Chiller staging/,/6.6 Cell staging/p' /tmp/dc02.txt; sed -n '/6.6 Cell staging/,/6.8 Validity/p' /tmp/dc02.txt | head -30"}
+02:08:52 [work] CALLS bash: {"command": "sed -n '/6.8 Validity/,/6.9 Design point/p' /tmp/dc02.txt | head -14; sed -n '/6.9 Design point/,/6.11/p' /tmp/dc02.txt | head -20; grep -n \"6.11\\|6.12\\|6.13\\|6.14\" /tmp/dc02.txt | head"}
+02:08:59 [work] CALLS bash: {"command": "sed -n '/9. Design basis content/,/8. Deliverable/p' /tmp/dc02.txt | head -30; grep -n \"GOVERNING\" /tmp/dc02.txt | head; sed -n '/9. Design basis content/,$p' /tmp/dc02.txt | head -60"}
+02:09:25 [work] CALLS bash: {"command": "sed -n '/5.2 Outdoor/,/6.1 Cells/p' /tmp/dc02.txt"}
+02:09:28 [work] CALLS bash: {"command": "sed -n '/^5. Climatic/,/^6.1/p' /tmp/dc02.txt"}
+02:09:50 [work] CALLS bash: {"command": "sed -n '/6.1 Cells/,/^7. Water/p' /tmp/dc02.txt"}
+02:09:52 [work] CALLS bash: {"command": "sed -n '/^7. Water/,/^8. Deliverable/p' /tmp/dc02.txt"}
+02:09:58 [work] CALLS bash: {"command": "sed -n '/Appendix A - Deliverable formats/,$p' /tmp/dc02.txt"}

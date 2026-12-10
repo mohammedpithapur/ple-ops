@@ -73,3 +73,4 @@
 02:06:01 [work] CALLS bash: {"command": "cd /tmp && sed -n '2060,2200p' ref_EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
 02:06:16 [work] CALLS bash: {"command": "cd /tmp && grep -n -i \"groundwater\\|water table\\|submerged\" ref_EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | sed -n '1,25p'"}
 02:06:18 [work] CALLS bash: {"command": "cd /tmp && sed -n '676,730p' ref_EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+02:07:53 [work] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/owner/AV-CR-2604_BIM_parameter_standard.md"}
