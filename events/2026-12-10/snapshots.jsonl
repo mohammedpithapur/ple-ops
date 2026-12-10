@@ -250,3 +250,4 @@
 {"t": "2026-12-10T21:24Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 32, "kinds": {"read": 29, "other": 2, "run": 4, "write": 6}, "first_write_turn": 8, "read_streak": 4, "flags": [], "phase": "?"}}}
 {"t": "2026-12-10T21:29Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 39, "kinds": {"read": 30, "other": 2, "run": 8, "write": 10}, "first_write_turn": 8, "read_streak": 0, "flags": [], "phase": "?"}}}
 {"t": "2026-12-10T21:35Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 45, "kinds": {"read": 32, "other": 2, "run": 8, "write": 14}, "first_write_turn": 8, "read_streak": 0, "flags": [], "phase": "?"}}}
+{"t": "2026-12-10T21:40Z", "tasks": {"fire-solve-convergence__esy49wp_": {"turns": 61, "kinds": {"read": 43, "other": 2, "run": 11, "write": 23}, "first_write_turn": 8, "read_streak": 0, "flags": [], "phase": "21:35:39 thin gate 1: 0 defect(s): []"}}}
