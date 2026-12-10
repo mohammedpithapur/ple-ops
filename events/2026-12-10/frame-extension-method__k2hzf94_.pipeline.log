@@ -9,3 +9,6 @@
 16:39:20 work-gate+1: done (2221 chars)
 16:39:23 thin gate 2: 0 defect(s): []
 16:39:23 check-requirements: start, 10 min
+16:49:11 check-requirements: done (6886 chars)
+16:49:12 checker requirements: 8 finding(s) in 9 min: ["Registered hard site limit 'no more than 3600 sf of soffit formwork in the yard'", "Registered hard site limit 'scaffold face in the yard shall not exceed 120 ft' i", "Registered hard site limit 'laydown area shall not exceed 16 units of material' ", "Registered hard constraint 'no more than one stair core shall be shored at any o"]
+16:49:12 check-recompute: start, 10 min
