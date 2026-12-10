@@ -123,3 +123,7 @@
 19:46:38 [work] CALLS bash: {"command": "sed -n '1,60p' /tmp/cds7.txt"}
 19:46:41 [work] CALLS bash: {"command": "cat /tmp/rds1.txt"}
 19:47:37 [work] (empty turn)
+19:47:42 [work] CALLS bash: {"command": "sed -n '/2. Method/,/^ 3/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt | head -60; echo ====; sed -n '/Table 2/,$p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt | head -40"}
+19:49:34 [work] CALLS bash: {"command": "cat /tmp/up1.txt | head -30"}
+19:49:50 [work] CALLS bash: {"command": "sed -n '/^ 3. Minimum ratings/,/^ 4/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt; sed -n '/^ 1. Purpose/,/^ 2/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt"}
+19:52:10 [work] CALLS bash: {"command": "sed -n '/^ 4. Motor contribution/,/^ 5/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt"}
