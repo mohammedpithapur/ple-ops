@@ -53,3 +53,5 @@
 05:30:16 [work] CALLS bash: {"command": "cd /tmp/work/txt && fold -s -w 105 IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.txt | sed -n '1,180p'"}
 05:34:34 [work] CALLS bash: {"command": "cd /tmp/work/txt && fold -s -w 105 IES-26_Fort_Calder_Installation_Electrical_Design_Standard_Rev4.txt | sed -n '180,330p'"}
 05:34:52 [work] CALLS bash: {"command": "cd /tmp/work/txt && fold -s -w 105 SOW_W912XX-27-C-0418_AE_Scope_of_Work_Electrical.txt | sed -n '1,190p'"}
+05:39:45 [work] CALLS bash: {"command": "cd /tmp/work/txt && for f in OPR_Building_4410_RevB.txt UP-4410_Utility_Service_Letter_Rev2.txt GEN-1_Engine-Generator_Data_Sheet.txt G-001_Code_Analysis_Sheet.txt DD-03_Design_Directive_Service_Transformer.txt 65pct_Design_Review_Comments_Electrical.txt S-001_Structural_General_Notes.txt; do echo \"######## $f\"; fold -s -w 105 $f; done"}
+05:42:50 [work] CALLS bash: {"command": "cd /tmp/work/txt && for f in SCB-01_Short-Circuit_Study_Basis_Rev1.txt GSB-01_Generator_Step-Load_Basis_Rev1.txt GLC-01_Generator_Load_Calculation.txt M-601_Mechanical_Equipment_Schedule.txt; do echo \"######## $f\"; fold -s -w 105 $f; done"}
