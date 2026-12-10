@@ -15,3 +15,6 @@
 20:20:48 check-requirements: done (69 chars)
 20:20:49 checker requirements: 0 finding(s) in 10 min: []
 20:20:49 check-recompute: start, 10 min
+20:30:02 check-recompute: done (3419 chars)
+20:30:03 checker recompute: 1 finding(s) in 9 min: ['submission.zip contains an extra file beyond the five required deliverables: a c']
+20:30:03 check-statements: start, 10 min
