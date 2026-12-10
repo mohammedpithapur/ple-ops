@@ -9,3 +9,6 @@
 21:45:57 check-requirements: done (0 chars)
 21:45:57 checker requirements: 0 finding(s) in 10 min: []
 21:45:57 check-recompute: start, 10 min
+21:54:30 check-recompute: done (4485 chars)
+21:54:30 checker recompute: 6 finding(s) in 8 min: ["Overrun percentage mislabelled: 'an overrun of 2 h 14 m (150 % of a production c", 'Authorized block sets runTimeModifiable false and cites the firm reference dicti', "Table2 period row lists 'Difference 0.05 %' for the puffing period (1.15 s vs 1.", 'Shortest conforming end time derived as 8.00 + 20 × 1.15 = 31.00 s using the sta']
+21:54:30 check-statements: start, 10 min
