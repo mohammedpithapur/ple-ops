@@ -18,3 +18,6 @@
 20:30:02 check-recompute: done (3419 chars)
 20:30:03 checker recompute: 1 finding(s) in 9 min: ['submission.zip contains an extra file beyond the five required deliverables: a c']
 20:30:03 check-statements: start, 10 min
+20:40:03 check-statements: done (9856 chars)
+20:40:04 checker statements: 10 finding(s) in 10 min: ["design_record.json does not use the template's exact keys; the machine-readable ", "A non-existent document 'PROB-002' is cited as a governing document and the sour", "The 'installed cost vs budget' statement is built on unit rates and a quantity b", 'Tie-down BA2 nominal shear stated as 76 kip; the record value is 88 kip']
+20:40:04 work-checks+1: same conversation, 39 min
