@@ -130,3 +130,6 @@
 07:40:33 [work] CALLS bash: {"command": "sed -n '/3-11.6  *LOCATIONS/,/3-11.7/p' /tmp/UFC_3-550-01_2016_C3.txt | grep -v \"^$\" | head -50"}
 07:41:32 [work] CALLS bash: {"command": "grep -n \"3-11.6\" /tmp/UFC_3-550-01_2016_C3.txt | head; sed -n '1300,1320p' /tmp/UFC_3-550-01_2016_C3.txt"}
 07:42:00 [work] CALLS bash: {"command": "sed -n '/^3-11.5.5/,/^3-11.6/p' /tmp/UFC_3-550-01_2016_C3.txt | grep -v \"^$\" | head -30"}
+07:53:16 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('50_cost/Labor_Unit_Database_PCEC_2026.xlsx', data_only=True)\nws=wb['LaborUnits']\nfor r in ws.iter_rows(values_only=True):\n    vals=['' if c is None else str(c) for c in r]\n    if vals[0] and vals[0]!='Code':\n        print(' | '.join(vals[:6]))
+07:53:38 [work] CALLS bash: {"command": "grep -E \"1/0|4/0|500\" /tmp/cbl.txt | head -20; echo ====; grep -n \"DUCT\\|CONC\\|SAND\\|CEMENT\\|CE\\|500\\|1/0\\|4/0\\|TRENCH\\|REBAR\\|GROUND\\|TAX\\|WASTE\\|escalat\\|FREIGHT\" /tmp/cost_Supplier_Quote_Q-2608-114.txt | head -40"}
+07:53:57 [work] CALLS bash: {"command": "sed -n '1,60p' /tmp/cost_Supplier_Quote_Q-2608-114.txt; sed -n '95,140p' /tmp/cost_Supplier_Quote_Q-2608-114.txt"}
