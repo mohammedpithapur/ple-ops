@@ -84,3 +84,4 @@
 02:16:10 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && ls 30_geotech/ && pdftotext -layout 30_geotech/GEO-24-0117_Geotechnical_Report.pdf /tmp/txt/geo.txt 2>/dev/null; wc -l /tmp/txt/geo.txt; grep -n -i \"thermal\\|groundwater\\|granular\\|OSHA\\|soil type\\|fill\" /tmp/txt/geo.txt | head -30"}
 02:16:14 [work] CALLS bash: {"command": "sed -n 40,130p /tmp/txt/geo.txt"}
 02:16:19 [work] CALLS bash: {"command": "sed -n 137,200p /tmp/txt/geo.txt"}
+02:21:56 [work] CALLS bash: {"command": "cat /tmp/txt/40_electrical_data_overhead_ACSR_Conductor_Data.pdf.txt 2>/dev/null || pdftotext -layout \"/filesystem/final_batch4__electrical_task12_conveyance_study__blind/40_electrical_data/overhead/ACSR_Conductor_Data.pdf\" /tmp/txt/acsr.txt && cat /tmp/txt/acsr.txt"}
