@@ -25,3 +25,4 @@
 18:26:11 [work] CALLS bash: {"command": "cd /filesystem && python3 -c \"\nfrom docx import Document\nd = Document('Meeting Notes/DSR_Ph3_Weekly_Meeting_Notes.docx')\nfor p in d.paragraphs:\n    if p.text.strip(): print(p.text)\nfor t in d.tables:\n    print('--- TABLE ---')\n    for r in t.rows:\n        print(' | '.join(c.text for c in r.cells))\n\""}
 18:27:26 [work] CALLS bash: {"command": "sed -n '/===== PAGE 2 =====/,/===== PAGE 5 =====/p' /tmp/plans.txt"}
 18:27:32 [work] CALLS bash: {"command": "sed -n '/===== PAGE 9 =====/,/===== PAGE 13 =====/p' /tmp/plans.txt"}
+18:32:36 [work] CALLS bash: {"command": "sed -n '/===== PAGE 13 =====/,/===== PAGE 16 =====/p' /tmp/plans.txt"}
