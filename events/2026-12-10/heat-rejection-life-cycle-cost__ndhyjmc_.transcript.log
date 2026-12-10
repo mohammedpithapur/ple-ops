@@ -85,3 +85,13 @@
 16:05:36 [work] CALLS bash: {"command": "cat /tmp/txt/UT-01_Electric_Rate_Schedule_Confirmation.docx.txt 2>/dev/null | head -50; echo ====WT01; sed -n 1,40p \"/tmp/txt/WT-01_Water_Treatment_Program_Memorandum.docx.txt\""}
 16:05:45 [work] CALLS bash: {"command": "ls /tmp/txt/ | head -50"}
 16:05:55 [work] CALLS bash: {"command": "cat /tmp/txt/UT-01_Electric_Service_Rate_Confirmation.docx.txt; echo ===VD05; cat \"/tmp/txt/VD-05_Budgetary_Pricing_and_Service_Life.xlsx.txt\"; echo ===WT01; cat /tmp/txt/WT-01_Water_Treatment_Program_Memo.docx.txt"}
+16:06:08 [work] CALLS bash: {"command": "cat /tmp/txt/VD-01_Cooling_Tower_Submittal_CTX_Series_C.pdf.txt"}
+16:06:18 [work] CALLS bash: {"command": "cat /tmp/txt/VD-02_Tower_Fan_and_Motor_Data.xlsx.txt; echo ===VD04; cat \"/tmp/txt/VD-04_Drift_Eliminator_and_Fill_Options.pdf.txt\""}
+16:06:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && find vendor_data -type f | head -60"}
+16:08:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"York\\|yorkCoef\\|CalcYorkCalcApproach\" EnergyPlus_src_CondenserLoopTowers.cc | head; echo ---; grep -n -m1 -A40 \"void CalcYorkCalcApproachTemp\" EnergyPlus_src_CondenserLoopTowers.cc"}
+16:08:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n 1080,1130p EnergyPlus_src_CondenserLoopTowers.cc; grep -n \"CalcVariableSpeedTowerModel\\|Approach = \\|Real64 const m\\|LG = \" EnergyPlus_src_CondenserLoopTowers.cc | head -20"}
+16:08:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"CalcVariableSpeedTowerModel\" EnergyPlus_src_CondenserLoopTowers.cc | head -3"}
+16:08:51 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"ApproachTemp = \\|Approach =\\|LG\\b.*=\\|Real64 const m\\b\\|Twet \\* \\|TowerModelType == ModelType::YorkCalcModel\" EnergyPlus_src_CondenserLoopTowers.cc | sed -n 1,40p"}
+16:09:07 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n 5960,6140p EnergyPlus_src_CondenserLoopTowers.cc"}
+16:09:15 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"Coeff\\[\\|CalcTowerVariableSpeedModel\\|Real64 const m\\b\\|LG =\" EnergyPlus_src_CondenserLoopTowers.cc | head -20"}
+16:09:21 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n 5680,5850p EnergyPlus_src_CondenserLoopTowers.cc"}

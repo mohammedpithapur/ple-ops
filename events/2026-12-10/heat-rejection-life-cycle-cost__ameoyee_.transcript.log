@@ -121,3 +121,14 @@
 16:01:18 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && pdftotext -layout vendor_data/VD-01_Cooling_Tower_Submittal_CTX.pdf - 2>/dev/null || pdftotext -layout vendor_data/VD-01*.pdf - 2>/dev/null || ls vendor_data/"}
 16:05:33 [work] CALLS bash: {"command": "cat /tmp/work/PW-LTR-014_Reclaimed_Water_Allocation.txt; echo ====SITE; ls site/; echo ====WT01; python3 -c \"\nimport docx2txt\" 2>/dev/null; python3 /tmp/work/docx2txt.py site/WT-01_Water_Treatment_Program_Memo.docx 2>/dev/null || ls /tmp/work/"}
 16:05:49 [work] CALLS bash: {"command": "cat /tmp/work/WT-01_Water_Treatment_Program_Memo.txt; echo =====UT01; cat /tmp/work/UT-01_Electric_Service_Rate_Confirmation.txt; echo ====PW019; cat /tmp/work/PW-LTR-019_Amendment_1_ANNEX_Allocation.txt"}
+16:06:04 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && ls standards/; pdftotext -layout standards/UFC_3-230-13_Industrial_Water_Treatment_2026.pdf /tmp/work/ufm2026.txt 2>/dev/null; wc -c /tmp/work/ufm2026.txt"}
+16:09:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && find . -iname \"*230*\" -o -iname \"*water*treatment*\" | head; ls; ls water/ 2>/dev/null | head -20"}
+16:09:49 [work] CALLS bash: {"command": "pdftotext -layout water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf /tmp/work/ufm2026.txt && grep -n -i \"silica\\|cycles of concentration\\|Puckorius\\|Practical\" /tmp/work/ufm2026.txt | head -30"}
+16:09:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && pdftotext -layout water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf /tmp/work/ufm2026.txt && grep -n -i \"silica\\|cycles of concentration\\|Puckorius\\|Practical\" /tmp/work/ufm2026.txt | head -40"}
+16:10:05 [work] CALLS bash: {"command": "grep -n -i \"cooling tower\\|recirculating\\|evaporation\" /tmp/work/ufm2026.txt | sed -n '1,40p'"}
+16:10:14 [work] CALLS bash: {"command": "grep -n \"5-2.1\\|5-2.2\\|5-2.3\\|5-2.4\\|5-2.5\\|5-2.6\\|5-2.7\" /tmp/work/ufm2026.txt | sed -n '1,25p'"}
+16:10:20 [work] CALLS bash: {"command": "sed -n '5291,5440p' /tmp/work/ufm2026.txt"}
+16:10:37 [work] CALLS bash: {"command": "grep -n -i \"evaporation loss\\|percent of the circulating\\|1 % of\\|one percent\" /tmp/work/ufm2026.txt | head -10; echo ====SILICA; awk 'NR>5265 && NR<7600 && /ilica/' /tmp/work/ufm2026.txt | head; grep -n \"Silica\" /tmp/work/ufm2026.txt | awk -F: '$1>5265 && $1<7800' | head"}
+16:10:43 [work] CALLS bash: {"command": "sed -n '5617,5680p' /tmp/work/ufm2026.txt; echo =====; sed -n '5862,5915p' /tmp/work/ufm2026.txt"}
+16:10:52 [work] CALLS bash: {"command": "grep -n -i \"evaporat\" /tmp/work/ufm2026.txt | awk -F: '$1>5440 && $1<5600'; echo ===; sed -n '/5-2.2/,/5-2.3/p' /tmp/work/ufm2026.txt | head -80"}
+16:11:06 [work] CALLS bash: {"command": "sed -n '5440,5535p' /tmp/work/ufm2026.txt"}
