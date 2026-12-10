@@ -94,3 +94,6 @@
 15:50:13 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[3331:4725])\nprint(\"####4.1-4.6.2\")\nprint(full[4725:7153])\nEOF"}
 15:50:20 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[7756:8994])\nEOF"}
 15:50:26 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[7153:7756])\nEOF"}
+15:50:43 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\ni = full.find('4.2 Conductor')\nprint(full[i:i+900])\nEOF"}
+15:52:55 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\nimport re\ni = full.find('<<<PAGE 2>>>')\nprint(full[i:i+1400])\nEOF"}
+15:55:32 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/cascadia.txt').read()\nimport re\n# Parse CU table (page 2) and AL table (page 3)\ndef parse(seg):\n    toks = seg.split()\n    rows=[]; i=0\n    names = ['12','10','8','6','4','3','2','1','1/0','2/0','3/0','4/0','250 kcmil','300 kcmil','350 kcmil','400 kcmil','500 kcmil','600 kcmil','750 kcmil']\n    # build tokens stream\n    vals = toks\n    # f
