@@ -214,3 +214,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 9 22:35 IST: built PLE_CHECKERS (#25, 116 tests). Not yet hooked into plain (single) mode; do that if r9 picks plain.
 - Dec 10 06:50 IST: r9 verdict: plain 0.290 vs thin 0.254 -> base = plain. r10 (checkers on thin, d8c90ac) running since 22:34Z. r11 queued (plain vs plain+gate). Then checkers on plain.
 - Dec 10 08:45 IST: r10 checkers did not run (format bug, fixed 3c158f1). r11 running since 01:41Z; r12 queued (checkers on plain start).
+- Dec 10 14:40 IST: r11 wave 1 done (plain .251 vs plain+gate .224); upgrade restart incident fixed; r11 rerun in progress (wave 1 again, then wave 2); r12 queued.
