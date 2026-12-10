@@ -111,3 +111,4 @@
 16:14:50 [work] CALLS bash: {"command": "sed -n 7245,7290p /tmp/ufc.txt; grep -n -i \"circulate\\|circulation\" /tmp/ufc.txt | sed -n 1,25p"}
 16:16:33 [work] CALLS bash: {"command": "grep -n -i \"static\\|lift\\|head\" /tmp/spec_232516.txt | head -20; sed -n 28,40p /tmp/spec_232516.txt"}
 16:17:12 [work] CALLS bash: {"command": "sed -n 55,100p /tmp/spec_232516.txt"}
+16:25:14 [work] CALLS bash: {"command": "sed -n 100,113p /tmp/spec_232516.txt; sed -n 40,55p /tmp/spec_232516.txt"}
