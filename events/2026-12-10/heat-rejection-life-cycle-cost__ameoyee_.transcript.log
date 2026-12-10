@@ -157,3 +157,5 @@
 16:28:52 [work] CALLS bash: {"command": "cat /tmp/work/PW-LTR-014_Reclaimed_Water_Allocation.txt; echo =====WT01; cat /tmp/work/WT-01_Water_Treatment_Program_Memo.txt; echo ====WQP; head -5 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/water/WQP_USGS-332255112182101_results.csv"}
 16:29:12 [work] CALLS bash: {"command": "grep -n -i \"puckorius\\|equilibrium pH\\|PSI\" /tmp/work/ufm2026.txt | head -20"}
 16:29:34 [work] CALLS bash: {"command": "grep -n \"APPENDIX A\" /tmp/work/ufm2026.txt | tail -3; awk 'NR>8700' /tmp/work/ufm2026.txt | grep -n \"Puckorius\" | head"}
+16:33:36 [work] CALLS bash: {"command": "sed -n '1240,1290p' /tmp/work/ufm2026.txt"}
+16:36:37 [work] CALLS bash: {"command": "sed -n '9931,10010p' /tmp/work/ufm2026.txt"}
