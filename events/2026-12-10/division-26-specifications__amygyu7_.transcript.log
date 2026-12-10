@@ -147,3 +147,6 @@
 20:04:59 [work] CALLS bash: {"command": "sed -n '/PART 1    GENERAL/,/1.2   SYSTEM DESCRIPTION/p' /tmp/gs260573.txt | sed -n '30,120p'"}
 20:06:47 [work] CALLS bash: {"command": "grep -n \"PART 1\" /tmp/gs260573.txt | head; sed -n '55,140p' /tmp/gs260573.txt"}
 20:06:58 [work] CALLS bash: {"command": "for f in /tmp/gs260573.txt /tmp/gs262413.txt /tmp/gs263623.txt; do echo \"== $f\"; grep -o \"\\[[A-Za-z0-9 /.,%-]*\\]\" $f | sort | uniq -c | sort -rn | head -14; done"}
+20:09:52 [work] CALLS write_file: {"path": "/tmp/build_specs.py", "content": "import re, os, math\n\nGS = {'26 05 73':'/tmp/gs260573.txt','26 20 00':'/tmp/gs262000.txt','26 24 13':'/tmp/gs262413.txt',\n      '26 32 15':'/tmp/gs263215.txt','26 36 23':'/tmp/gs263623.txt','26 51 00':'/tmp/gs265100.txt'}\nTITLES = {'26 05 73':'POWER SYSTEM STUDIES','26 20 00':'INTERIOR DISTRIBUTION SYSTEMS',\n '26 24 13':'SWITCHBOARDS AND SWITCHGEAR',
+20:10:56 [work] CALLS bash: {"command": "cd /tmp && python3 build_specs.py"}
+20:12:10 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nfrom docx import Document\nd = Document('/tmp/specs/UFGS 26 24 13.docx')\nps = [p.text for p in d.paragraphs]\nfor t in ps[:12]: print(repr(t))\nprint('...')\nfor t in ps:\n    if 'DESIGN REQUIREMENTS' in t or 'Project application' in t or 'End of Section' in t: print(repr(t[:110]))\nprint('total', len(ps))\nEOF"}
