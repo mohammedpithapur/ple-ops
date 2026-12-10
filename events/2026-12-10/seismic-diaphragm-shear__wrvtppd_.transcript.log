@@ -83,3 +83,6 @@
 18:55:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/library && pdftotext -layout FEMA_P-2082-1_2020_NEHRP_Provisions_Ch12_Modifications.pdf - 2>/dev/null | grep -n -i -A4 \"12.11.2\\|anchorage\" | head -60"}
 18:55:33 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/library && pdftotext -layout FEMA_P-2192-V1_Ch7_Horizontal_Diaphragm_Design.pdf - 2>/dev/null | grep -n -i -B2 -A6 \"12.11.2.1\\|wall anchorage force\\|fp =\" /tmp/f2192_full.txt 2>/dev/null | head -40; pdftotext -layout FEMA_P-2192-V1_Ch7_Horizontal_Diaphragm_Design.pdf /tmp/f2192_full.txt 2>/dev/null; grep 
 18:55:37 [work] CALLS bash: {"command": "grep -n -i -B3 -A8 \"12.11.2\" /tmp/f2192_full.txt | head -60"}
+18:57:31 [work] CALLS bash: {"command": "sed -n '20,75p' /tmp/dap2.txt"}
+18:57:35 [work] CALLS bash: {"command": "sed -n '75,132p' /tmp/dap2.txt"}
+18:58:21 [work] CALLS bash: {"command": "cat /tmp/sdc2.txt"}

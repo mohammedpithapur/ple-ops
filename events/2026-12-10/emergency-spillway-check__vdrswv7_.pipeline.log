@@ -9,3 +9,6 @@
 18:52:13 check-requirements: done (5121 chars)
 18:52:13 checker requirements: 3 finding(s) in 6 min: ["The third task question ('what the spillway detail and the basin notes have to s", "G-4 is presented as quoted 'verbatim' but the quotation adds text not in the sou", 'Internal contradiction on a designated record: §4 declares the storm drain HGL w']
 18:52:13 check-recompute: start, 10 min
+19:00:56 check-recompute: done (5709 chars)
+19:00:56 checker recompute: 4 finding(s) in 8 min: ['Wrong detail cross-reference: the memo cites the basin outlet-control detail as ', 'Razor-thin capacity margin not flagged: the recomputed basin storage 6.4015 ac-f', "Quotation fidelity: the memo labels the G-4 quotation 'verbatim' but inserts '(H", 'Apron velocity is reported to 4 significant figures on a formula-dependent basis']
+19:00:56 check-statements: start, 10 min

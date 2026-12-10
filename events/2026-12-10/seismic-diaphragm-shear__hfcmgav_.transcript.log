@@ -65,3 +65,5 @@
 18:50:27 [work] CALLS bash: {"command": "cd /tmp/w && sed -i 's/def panel_props(L_ft, h_ft, t_in=8.0/def panel_props(L_ft, h_ft=28.0, t_in=8.0/' stageA.py && python3 stageA.py"}
 18:51:46 [work] CALLS bash: {"command": "cd /tmp/w && sed -i 's|Ig=t_in\\*\\*3\\*L/12.0; I=cracked\\*Ig|Ig=t_in*L**3/12.0; I=cracked*Ig|' stageA.py && python3 stageA.py"}
 18:53:45 [work] CALLS bash: {"command": "cd /tmp/w && python3 - <<'EOF'\nimport numpy as np\nfrom stageA import *\npanels=[{'L':10.0}]*4\nr=recover(panels,[3,3,3])\nu=r['u']; th=r['th']; v=r['v']\npr=panel_props(10.0)\nprint('u',u,'th',th)\nKuu,Kut,Ktt=pr['Kuu'],pr['Kut'],pr['Ktt']\nF=Kuu*u+Kut*th; Mtop=Kut*u+Ktt*th\nMbase=F*336+Mtop\nprint('F_i',F,'sum',F.sum())\nprint('Mtop',Mtop)\nprint('Mbase',Mbase, 'sum', Mbase.sum())\
+18:56:59 [work] CALLS bash: {"command": "cat /tmp/pr07.txt; echo \"=====ERC07\"; cat /tmp/erc07.txt; echo \"=====WM\"; cat /tmp/wm.txt"}
+19:00:33 [work] CALLS bash: {"command": "cat /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/templates/design_record.json"}
