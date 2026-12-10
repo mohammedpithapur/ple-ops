@@ -75,3 +75,8 @@
 06:54:20 [work] CALLS bash: {"command": "sed -n '/^13-3.2/,/^13-4/p' /tmp/UFC_3-740-05_2022_C1.txt | grep -v \"^$\" | head -50"}
 06:54:39 [work] CALLS bash: {"command": "grep -n \"T30DW022\\|P50WC002\\|C10BO003\\|C80TE008\\|H25CA040\" /tmp/ep7.txt; sed -n '5590,5598p' /tmp/ep7.txt"}
 06:55:12 [work] CALLS bash: {"command": "sed -n '2900,3035p' /tmp/ep7.txt | grep -v \"^$\" | head -40"}
+06:57:34 [work] CALLS bash: {"command": "sed -n '2700,2900p' /tmp/ep7.txt | grep -v \"^$\" | head -30"}
+07:00:35 [work] CALLS bash: {"command": "grep -n -i \"CWT\\|standby\" /tmp/ep7.txt | head -20; grep -n \"LAST COLUMN\\|FINAL COLUMN\\|column headed\" /tmp/ep7.txt | head"}
+07:00:50 [work] CALLS bash: {"command": "sed -n '1385,1440p' /tmp/ep7.txt | grep -v \"^$\""}
+07:01:15 [work] CALLS bash: {"command": "sed -n '/3.9. Changes in Fuel Cost/,/3.11/p' /tmp/epmain.txt | grep -v \"^$\" | head -60"}
+07:01:53 [work] CALLS bash: {"command": "cat /tmp/cost_Fuel_Supplier_Invoice_FSI-0826-2207.txt; echo ====SURETY; cat /tmp/cost_Surety_Bond_Rate_Letter_2026.txt"}
