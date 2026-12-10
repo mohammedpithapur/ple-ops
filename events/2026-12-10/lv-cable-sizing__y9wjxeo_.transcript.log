@@ -182,3 +182,4 @@
 17:40:58 [work] CALLS bash: {"command": "sed -n 260,420p /tmp/ple_work/plekit.py"}
 17:42:57 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && python3 - <<'EOF'\nimport openpyxl\nreg=openpyxl.load_workbook('output/constraint_register.xlsx').active\nfor r in reg.iter_rows(min_row=2,values_only=True):\n    print(r[0],'|',r[6],'|',repr(r[2])[:45],'|val=',repr(r[4])[:40],'|',str(r[3])[:130])\nEOF"}
 17:43:03 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && python3 - <<'EOF'\nimport csv\nfor r in csv.DictReader(open('output/wire_schedule.csv')):\n    print(f\"{r['circuit']:5}|{r['install_class']:3}|len={r['length_ft']:5}|sets={r['sets']}|{r['size']:10}|{r['material']}|egc={r['egc_size']:9}|DI={r['design_current_a']:7}|AMP={r['corrected_ampacity_a']:7}|VDL={r['vd_load_a']:7}|vd={r['vd_p
+17:46:23 [work] (empty turn)
