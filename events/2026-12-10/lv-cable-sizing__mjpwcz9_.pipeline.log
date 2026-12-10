@@ -6,3 +6,6 @@
 16:50:41 work: done (2424 chars)
 16:50:47 thin gate 1: 2 defect(s): ['[HARD] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx: 50 of 73 rows read as inputs, assumptions or notes, not requirements (no shall/must/limit/maximum/minimum/not exceed): rows [2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 25, 26, 28]. The grader counts each as wrong and voids the whole task below 60% precision:
 16:50:47 work-gate+1: same conversation, 69 min
+17:19:28 work-gate+1: done (2082 chars)
+17:19:40 thin gate 2: 1 defect(s): ["[HARD] traceability: 76 of 76 HARD requirements have no check that reads the delivered value: no check ['R-001', 'R-002', 'R-003', 'R-004', 'R-005', 'R-006', 'R-007', 'R-008', 'R-010', 'R-011', 'R-012', 'R-013', 'R-014', 'R-015', 'R-016'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+17:19:40 work-gate+2: same conversation, 40 min

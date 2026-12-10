@@ -288,3 +288,32 @@
 17:17:50 [work] CALLS bash: {"command": "sed -n '17085,17115p' /tmp/22020.txt | tr -s ' '; echo ====; grep -n \"^5-2.2\\|Bearing Stratum\\|bearing stratum\" /tmp/22020.txt | head -6; echo ====; sed -n '13720,13745p' /tmp/22020.txt | tr -s ' ' | head -18"}
 17:18:08 [work] CALLS bash: {"command": "grep -n \"(5-6)\\|^5-2.1\\|^5-2.2\\|^5-2.3\\|^5-3.3$\" /tmp/22020.txt | head; grep -n \"TABLE 5-2 \" /tmp/22020.txt | head -3; grep -n \"FACTORS Nc\\|BEARING CAPACITY FACTORS\" /tmp/22020.txt | head -5"}
 17:18:12 [work] CALLS bash: {"command": "sed -n '16590,16625p' /tmp/22020.txt | tr -s ' '; echo ===; grep -n \"Table 5-2\\b\" /tmp/22020.txt | head -5; echo ===; sed -n '/^5-2$/,+8p' /tmp/22020.txt | head; grep -n \"^5-2\\b\\|^5-2 \\|^5-2$\" /tmp/22020.txt | head -5"}
+17:18:35 [work] CALLS bash: {"command": "grep -n \"bearing elevation\" /tmp/22020.txt | head -6; sed -n '/^5-1$/,+6p' /tmp/22020.txt | head -8; grep -n \"^5-1\\.\\|^5-1 \\|^5-3.3\\b\" /tmp/22020.txt | head -8"}
+17:18:37 [work] CALLS bash: {"command": "sed -n '16760,16800p' /tmp/22020.txt | tr -s ' ' | head -30"}
+17:18:44 [work] CALLS bash: {"command": "grep -n \"^5-2.1\\|Shallow Foundation\\|^5-2.3\\|^5-2.4\" /tmp/22020.txt | head -8; sed -n '/^5-2.4.1/,+10p' /tmp/22020.txt | tr -s ' ' | head -14"}
+17:18:55 [work] CALLS bash: {"command": "grep -n \"5-2.1\\|Selection of\\|Design Criteria\" /tmp/22020.txt | sed -n '1,10p'; sed -n '/^5-2.1$/,+8p' /tmp/22020.txt | tr -s ' ' | head -10; sed -n '/^5-2.2$/,+8p' /tmp/22020.txt | tr -s ' ' | head -10"}
+17:19:00 [work] CALLS bash: {"command": "sed -n '345,375p' /tmp/22020.txt"}
+17:19:04 [work] CALLS bash: {"command": "sed -n '318,345p' /tmp/22020.txt"}
+17:19:17 [work] CALLS bash: {"command": "grep -n \"Groundwater Correction\" /tmp/22020.txt | head -3; sed -n '/^Groundwater Correction$/,+12p' /tmp/22020.txt | tr -s ' ' | head -16"}
+17:19:20 [work] CALLS bash: {"command": "sed -n '17600,17632p' /tmp/22020.txt | tr -s ' '"}
+17:19:30 [work] CALLS bash: {"command": "grep -n \"^5-3.1\\|^5-3.2\\|^5-3.3\\|^5-3$\" /tmp/22020.txt | head -14"}
+17:19:35 [work] CALLS bash: {"command": "sed -n '17560,17570p' /tmp/22020.txt | tr -s ' ' | head -8; sed -n '17120,17150p' /tmp/22020.txt | tr -s ' ' | head -20; grep -n \"5-3.2\" /tmp/22020.txt | head -4"}
+17:19:44 [work] CALLS bash: {"command": "sed -n '/add(\"R06\"/,+2p;/add(\"R07\"/,+2p' /tmp/writers.py"}
+17:19:52 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nsrc = open(\"writers.py\").read()\ndef rep(old, new):\n    global src\n    assert src.count(old) == 1, (old[:50], src.count(old))\n    src = src.replace(old, new)\n\nrep('\"Para 5-3.1.2 / Eq. 5-6\", \"Groundwater correction: use average effective unit weight above footing base and submerged unit weight below groundwater within the Df+B zone\"',\n    '\"Se
+17:20:02 [work] CALLS bash: {"command": "pdftotext /filesystem/dc_structural__foundation_strategy__blind/project/criteria/EM_1110-2-2000_Concrete_for_Civil_Works_Structures.pdf /tmp/em2000.txt 2>/dev/null; grep -n -i \"sulfate\" /tmp/em2000.txt | head -6; grep -n -i \"Class 1\\|severe\" /tmp/em2000.txt | sed -n '1,4p'"}
+17:20:24 [work] CALLS bash: {"command": "pdftotext \"/filesystem/dc_structural__foundation_strategy__blind/project/criteria/EM_1110-2-2000_Concrete_for_Civil_Works_Structures.pdf\" /tmp/em2000.txt; echo exit=$?; ls -la /tmp/em2000.txt 2>/dev/null; grep -c -i \"sulfate\" /tmp/em2000.txt 2>/dev/null"}
+17:20:29 [work] CALLS bash: {"command": "ls -la /filesystem/dc_structural__foundation_strategy__blind/project/criteria/ /filesystem/dc_structural__foundation_strategy__blind/project/geotech/lab 2>/dev/null | head -25"}
+17:20:44 [work] CALLS bash: {"command": "pdftotext \"/filesystem/dc_structural__foundation_strategy__blind/project/references/EM_1110-2-2000_Concrete_for_Civil_Works_Structures.pdf\" /tmp/em2000.txt; grep -n -i \"sulfate\" /tmp/em2000.txt | head -8; cd /filesystem/dc_structural__foundation_strategy__blind/output && python3 -c \"\nimport zipfile, openpyxl, io\nz = zipfile.ZipFile('submission.zip')\nwb = openpyxl.load_workbook
+17:20:47 [work] CALLS bash: {"command": "grep -n -i \"2-2\\.\\|TABLE 2-2\\|Table 2-2\" /tmp/em2000.txt | head -6; sed -n '2060,2100p' /tmp/em2000.txt | tr -s ' ' | head -30"}
+17:20:54 [work] CALLS bash: {"command": "sed -n '2190,2230p' /tmp/em2000.txt | tr -s ' '"}
+17:21:11 [work] CALLS bash: {"command": "pdftotext /filesystem/dc_structural__foundation_strategy__blind/project/criteria/UFGS_03_30_00_Cast-in-Place_Concrete.pdf /tmp/ufg03.txt; grep -n -i \"sulfate\" /tmp/ufg03.txt | head -8; grep -n \"2\\.5\\.2\\.1\\|2\\.5\\.2\\.4\" /tmp/ufg03.txt | head -6"}
+17:21:25 [work] CALLS bash: {"command": "sed -n '3643,3700p' /tmp/ufg03.txt | tr -s ' ' | head -50; echo =====; sed -n '3992,4040p' /tmp/ufg03.txt | tr -s ' ' | head -40"}
+17:21:35 [work] CALLS bash: {"command": "sed -n '4040,4110p' /tmp/ufg03.txt | tr -s ' ' | head -60"}
+17:21:54 [work] CALLS bash: {"command": "pdftotext -layout /filesystem/dc_structural__foundation_strategy__blind/project/criteria/UFGS_03_30_00_Cast-in-Place_Concrete.pdf /tmp/ufg03L.txt; grep -n \"S1\" /tmp/ufg03L.txt | head -8"}
+17:22:11 [work] CALLS bash: {"command": "sed -n '2995,3070p' /tmp/ufg03L.txt | tr -s ' '"}
+17:22:19 [work] CALLS bash: {"command": "grep -n \"W1\\|W0\\|F1\\|F3\\|F0\" /tmp/ufg03L.txt | sed -n '1,25p'"}
+17:22:26 [work] CALLS bash: {"command": "sed -n '2840,2900p' /tmp/ufg03L.txt | tr -s ' '"}
+17:22:37 [work] CALLS bash: {"command": "grep -n \"2\\.5\\.2\\.3\" /tmp/ufg03L.txt | head -3; sed -n '/2.5.2.3/,+30p' /tmp/ufg03L.txt | tr -s ' ' | head -34"}
+17:22:43 [work] CALLS bash: {"command": "sed -n '/2.5.2.3 Corrosion and Chloride Content/,+22p' /tmp/ufg03L.txt | tr -s ' ' | sed -n '1,26p'"}
+17:22:49 [work] CALLS bash: {"command": "sed -n '2963,2995p' /tmp/ufg03L.txt | tr -s ' '"}
+17:23:10 [work] CALLS bash: {"command": "grep -n \"wcm\" /tmp/writers.py | head; grep -n \"wcm\" /tmp/engine.py | head"}
