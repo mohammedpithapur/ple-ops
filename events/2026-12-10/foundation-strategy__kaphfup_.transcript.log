@@ -48,3 +48,11 @@
 15:27:40 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport docx\nd = docx.Document('project/structural/AV-CR-2604_load_combination_memo.docx')\nlines=[]\nfor p in d.paragraphs:\n    if p.text.strip(): lines.append(p.text)\nfor ti,tb in enumerate(d.tables):\n    lines.append(f'--- TABLE {ti} ---')\n    for r in tb.rows:\n        lines.append(' || '.join(c.tex
 15:29:19 [work] CALLS bash: {"command": "cat /tmp/txt/BORING_LOG_B-101A.txt; echo =====; cat /tmp/txt/BORING_LOG_B-101B.txt"}
 15:29:38 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_Geotechnical_Data_Report_Rev2.txt"}
+15:30:14 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"PAGE\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -5; grep -n -i \"shape factor\\|4-1\\|equation 4-1\\|N gamma\\|N\u03b3\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -40"}
+15:30:37 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '2580,2830p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+15:31:42 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"general bearing capacity\\|ultimate bearing capacity\" UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt | head -20; echo ====; grep -n \"PAGE\" UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt | wc -l"}
+15:32:06 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '16417,16560p' UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt"}
+15:32:56 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '16560,16800p' UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt"}
+15:33:29 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"5-3.3\\|Shape, Depth\\|\u03a8\\|Psi\\|psi c\" UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt | sed -n '1,40p'"}
+15:33:49 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '17048,17320p' UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt"}
+15:34:14 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '17320,17480p' UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt"}

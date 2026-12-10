@@ -50,3 +50,8 @@
 15:28:57 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '/2-4.7        Section 1808 FOUNDATIONS/,/2-4.7.4/p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
 15:29:20 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"2-4.7\" UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head; sed -n '715,900p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
 15:29:38 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('cost/AV-CR-2604_bid_schedule_Rev1.xlsx')\nfor ws in wb:\n    print('--sheet:',ws.title)\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n            print(' | '.join('' if v is None else str(v) for v in row))\n\""}
+15:30:00 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n -i \"factor of safety\\|FS =\\|1.5\\|minimum depth\" UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt | head -40; wc -l UFC_3-220-20_Foundations_and_Earth_Structures_DM7-2_2025.txt"}
+15:30:19 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '/APPENDIX B BEST PRACTICES/,/APPENDIX C/p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | sed -n '1,120p'"}
+15:30:50 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '1930,2000p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+15:33:32 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/structural; grep \"W1\" AV-CR-2604_base_reactions.csv | head -20; echo ...; awk -F, 'NR>4 && $1==\"CR-P1\"' AV-CR-2604_base_reactions.csv"}
+15:34:41 [work] CALLS bash: {"command": "sed -n '1,200p' /tmp/txt/AV-CR-2604_Geotechnical_Data_Report_Rev2.txt | sed -n '30,200p'"}
