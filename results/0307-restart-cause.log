@@ -1,0 +1,17 @@
+Dec 10 06:09:26 ple-vm systemd[1]: Starting apt-daily-upgrade.service - Daily apt upgrade and clean activities...
+Dec 10 06:09:35 ple-vm apt.systemd.daily[3205534]: /usr/bin/unattended-upgrade:567: DeprecationWarning: This process (pid=3205534) is multi-threaded, use of fork() may lead to deadlocks in the child.
+Dec 10 06:09:35 ple-vm apt.systemd.daily[3205534]:   pid = os.fork()
+Dec 10 06:09:41 ple-vm systemd[1]: Reloading requested from client PID 3208036 ('systemctl') (unit apt-daily-upgrade.service)...
+Dec 10 06:09:49 ple-vm apt.systemd.daily[3205534]: /usr/bin/unattended-upgrade:567: DeprecationWarning: This process (pid=3205534) is multi-threaded, use of fork() may lead to deadlocks in the child.
+Dec 10 06:09:49 ple-vm apt.systemd.daily[3205534]:   pid = os.fork()
+Dec 10 06:09:51 ple-vm systemd[1]: Reloading requested from client PID 3209699 ('systemctl') (unit apt-daily-upgrade.service)...
+Dec 10 06:09:57 ple-vm apt.systemd.daily[3205534]: /usr/bin/unattended-upgrade:567: DeprecationWarning: This process (pid=3205534) is multi-threaded, use of fork() may lead to deadlocks in the child.
+Dec 10 06:09:57 ple-vm apt.systemd.daily[3205534]:   pid = os.fork()
+Dec 10 06:10:02 ple-vm apt.systemd.daily[3205534]: /usr/bin/unattended-upgrade:567: DeprecationWarning: This process (pid=3205534) is multi-threaded, use of fork() may lead to deadlocks in the child.
+Dec 10 06:10:02 ple-vm apt.systemd.daily[3205534]:   pid = os.fork()
+Dec 10 06:10:05 ple-vm systemd[1]: Reexecuting requested from client PID 3212362 ('systemctl') (unit apt-daily-upgrade.service)...
+Dec 10 06:10:15 ple-vm dockerd[1178]: time="2026-12-10T06:10:15.124599211Z" level=info msg="Waiting for containerd to be ready to restart event processing" module=libcontainerd namespace=plugins.moby
+Dec 10 06:10:15 ple-vm dockerd[1178]: time="2026-12-10T06:10:15.127243556Z" level=info msg="Waiting for containerd to be ready to restart event processing" module=libcontainerd namespace=moby
+Dec 10 06:10:15 ple-vm systemd[1]: Stopping ple-batchq.service - PLE run queue (independent of the ops job runner)...
+grep: write error: Broken pipe
+README.needrestart
