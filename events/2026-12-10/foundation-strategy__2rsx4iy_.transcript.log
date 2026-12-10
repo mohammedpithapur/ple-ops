@@ -203,3 +203,10 @@
 08:55:06 [work] CALLS bash: {"command": "grep -n \"Aggregate Pier\\|aggregate pier\" /tmp/gec13.txt | sed -n 1,25p; echo ===; sed -n 12180,12300p /tmp/gec13.txt | grep -n \"5\\.[0-9]\\|5-[0-9]\" | head -20"}
 08:55:19 [work] CALLS bash: {"command": "awk 'NR>=12300 && NR<=13800' /tmp/gec13.txt | grep -n \"^5\\.[0-9]\\|^5\\.[0-9]*\\.[0-9]\\|Bearing\\|Settlement\\|Stiffness\\|Quality\" | head -30"}
 08:55:36 [work] CALLS bash: {"command": "awk 'NR>=13300 && NR<=13800' /tmp/gec13.txt | grep -n \"^4\\.[0-9]\" | head -20; echo ===; awk 'NR>=13360 && NR<=13470' /tmp/gec13.txt | head -80"}
+08:56:04 [work] CALLS bash: {"command": "sed -n 13600,13720p /tmp/gec13.txt"}
+08:56:38 [work] CALLS bash: {"command": "sed -n 13720,13830p /tmp/gec13.txt"}
+08:57:10 [work] CALLS bash: {"command": "grep -n \"18,000\\|18000\\|25 ft\\|30-in\\|30 in\" /tmp/gec13.txt | head; echo ===KETT; cd /filesystem/dc_structural__foundation_strategy__blind/project/cost && pdftotext Kettleridge_Ground_Systems_budget_proposal.pdf /tmp/ket.txt && grep -n \"18,000\\|18000\\|8 ft\\|25 ft\\|30-in\\|30 inch\\|mobilis\\|mobiliz\\|rig\\|modulus test\\|verification\" /tmp/ket.txt | head -25"}
+08:57:34 [work] CALLS bash: {"command": "sed -n 1,100p /tmp/ket.txt"}
+08:58:05 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && sed -n 513,642p emit.py"}
+08:58:59 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && python3 -c \"\nimport sys; sys.path.insert(0,'.')\nimport solve\nprint('MINW', solve.MINW)\n\" 2>&1 | tail -2; echo ===; grep -n \"middle third\\|B/6\" /tmp/dm72.txt | head -4; cd /filesystem/dc_structural__foundation_strategy__blind/project/references && pdftotext EM_1110-2-2502_Retaining_and_Flood_Walls.pdf /tmp/em2502
+08:59:47 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/references && ls; grep -n \"610 mm\\|457 mm\\|24 in\\|18 in\" /tmp/ufc.txt | head -6; sed -n 15710,15730p /tmp/em2502.txt; awk 'NR>=14590 && NR<=14610' /tmp/em2502.txt | head -20"}
