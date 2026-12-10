@@ -1,0 +1,11 @@
+22:37:34 tools: plekit.py installed
+22:37:37 tools: reqscan.py installed
+22:37:41 tools: drawkit installed
+22:37:45 skeleton: ['/filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv (header)', '/filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf (empty drawing)', '/filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx (sheets)', '/filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md (title)', '/filesystem/electrical__lv_cable_sizing__blin
+22:37:47 packed 5 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
+22:38:46 requirements brief: 65 lines
+22:38:47 thin: deliverables ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip']; requirements brief 65 lines
+22:38:47 work: start, 100 min
+23:59:30 work: done (2948 chars)
+23:59:35 thin gate 1: 1 defect(s): ["[HARD] traceability: 45 of 45 HARD requirements have no check that reads the delivered value: no check ['CR-01', 'CR-02', 'CR-03', 'CR-04', 'CR-05', 'CR-06', 'CR-07', 'CR-08', 'CR-09', 'CR-10', 'CR-11', 'CR-12', 'CR-13', 'CR-14', 'CR-15'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+23:59:35 work-gate+1: same conversation, 93 min
