@@ -86,3 +86,4 @@
 07:08:31 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11600,11780p' project_references_FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt"}
 07:08:58 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"4.2.1\\|4.2.2\\|Rigid Footings\\|rigid footings\\|stiffness modulus\\|Top of Pier\\|top of pier\\|Two-Layer\\|two-layer\" project_references_FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt | head -30"}
 07:09:19 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11419,11545p' project_references_FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt"}
+07:17:28 [work] CALLS bash: {"command": "cd /tmp/txt && awk '/2-4.7.1 *1808.2/,/2-4.7.2 *1808.2.2/' project_criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.pdf.txt; echo ===========; awk '/2-4.7.7 *1808.8/,/2-4.8 *Section 1809/' project_criteria_UFC_3-220-01_Geotechnical_Engineering_2012_c3.pdf.txt | head -30"}
