@@ -58,3 +58,9 @@
 06:38:59 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF' 2>&1 | head -30\nimport openpyxl\nwb = openpyxl.load_workbook('50_cost/Labor_Unit_Database_PCEC_2026.xlsx', data_only=True)\nws=wb['Crews']\nfor row in ws.iter_rows(values_only=True):\n    vals=['' if c is None else str(c) for c in row]\n    if any(v.strip() for v in vals): print(' ; '.join(val
 06:39:21 [work] CALLS bash: {"command": "grep -n \"H25CA040\\|T30DW022\\|L50CA001\\|C10BO003\\|C80TE008\\|P50WC002\" /tmp/ep7.txt | head; echo ---; grep -n -i \"3-9\\.\\|Fuel\\b\" /tmp/ep7.txt | sed -n '1,10p'"}
 06:42:48 [work] CALLS bash: {"command": "sed -n '/^ *3-9/,/^ *3-11/p' /tmp/ep7.txt | sed -n '1,120p' | grep -v \"^$\" | head -90"}
+06:47:32 [work] CALLS bash: {"command": "sed -n '5570,5600p' /tmp/ep7.txt; echo ====; awk '/^ *3-9 *CHANGE/{f=1} f' /tmp/ep7.txt | head -60"}
+06:47:51 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && pdftotext -layout 10_criteria/usace/EP_1110-1-8_2021.pdf /tmp/epmain.txt && grep -n \"3-9\\|3-10\" /tmp/epmain.txt | head -20"}
+06:51:07 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && ls -la 10_criteria/usace/; pdfinfo 10_criteria/usace/EP_1110-1-8_2021.pdf 2>&1 | head -5"}
+06:51:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && pdftotext -layout 10_criteria/usace/EP_1110-1-8_2021.pdf /tmp/epmain.txt && grep -n -i \"fuel\" /tmp/epmain.txt | head -20 && wc -l /tmp/epmain.txt"}
+06:51:41 [work] CALLS bash: {"command": "sed -n '/Changes in Fuel Cost/,$p' /tmp/epmain.txt | sed -n '/^ *3-9 /,/^ *3-11/p' | grep -v \"^$\" | head -70"}
+06:51:51 [work] CALLS bash: {"command": "grep -n \"3-9\\|3-10\\|3-11 \" /tmp/epmain.txt | head; sed -n '/3-9\\./,$p' /tmp/epmain.txt | head -80"}
