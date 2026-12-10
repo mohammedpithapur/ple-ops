@@ -53,3 +53,9 @@
 18:38:02 [work] (empty turn)
 18:38:05 [work] CALLS bash: {"command": "cat /tmp/pr07.txt; echo \"=====DAP head\"; sed -n '1,20p' /tmp/dap.txt; echo \"=====DAP tail\"; sed -n '66,90p' /tmp/dap.txt"}
 18:39:53 [work] CALLS bash: {"command": "cat /tmp/erc07.txt"}
+18:42:46 [work] CALLS bash: {"command": "cat /tmp/obd.txt"}
+18:42:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/project; python3 - <<'EOF'\nimport zipfile, re\nz=zipfile.ZipFile('00_admin/OBD-CDDC-B_Owners_Basis_of_Design_extract.docx')\nxml=z.read('word/document.xml').decode('utf8')\ntxt=re.sub(r'</w:p>','\\n',xml); txt=re.sub(r'<[^>]+>','',txt); txt=re.sub(r'\\n{2,}','\\n',txt)\nprint(txt)\nEOF"}
+18:44:24 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/project; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('10_drawings/M-601_Mechanical_Equipment_Schedule_REV3.xlsx')\nfor ws in wb.worksheets:\n    for row in ws.iter_rows():\n        vals=[c.value for c in row]\n        if any(v is not None for v in vals): print(vals)\n\"; echo ====BDS====; cat /t
+18:44:29 [work] CALLS bash: {"command": "grep -n \"7.6\" /tmp/fema2192.txt | head; sed -n \"$(grep -n '7.6 Worked Example\\|7.6.1' /tmp/fema2192.txt | head -1 | cut -d: -f1),+80p\" /tmp/fema2192.txt"}
+18:44:41 [work] CALLS bash: {"command": "sed -n \"$(( $(grep -n '7.6.1 Example' /tmp/fema2192.txt | head -1 | cut -d: -f1) + 80 )),+75p\" /tmp/fema2192.txt"}
+18:44:51 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind; for f in project/00_admin/T-2026-118_Document_Transmittal.pdf project/20_geotech/GEO-2026-071_Geotechnical_Building_B.pdf project/20_geotech/GEO-2019-118_Geotechnical_Parcel4B.pdf project/20_geotech/WM-2026-09_Wind_Load_Memorandum.pdf project/20_geotech/SM-2019-04_Building_A_Lateral_Summary.pdf; do b=$(basen

@@ -50,3 +50,18 @@
 18:39:48 [work] CALLS bash: {"command": "sed -n '3580,3620p' /tmp/ufc.txt; echo \"=== footnotes ===\"; sed -n '5395,5470p' /tmp/ufc.txt"}
 18:40:21 [work] CALLS bash: {"command": "grep -n \"Intermediate precast\\|Ordinary precast\\|Special precast\\|Bearing Wall Systems\\|A\\. Bearing\" /tmp/ufc.txt | head -20; echo ===; sed -n '3100,3130p' /tmp/ufc.txt"}
 18:40:24 [work] CALLS bash: {"command": "sed -n '3130,3270p' /tmp/ufc.txt"}
+18:41:44 [work] CALLS bash: {"command": "grep -n \"^   [a-z]\\. \\|^   [a-z]\\.\\b\" /tmp/ufc.txt | sed -n '1,40p'"}
+18:42:43 [work] CALLS bash: {"command": "awk 'NR>3280 && NR<3420' /tmp/ufc.txt | grep -n \"^[a-z]\\.\\|   [a-z]\\.\" | head; echo ===; grep -n \"height of the structure\\|40 ft\\|footnote i\\|  i\\. \" /tmp/ufc.txt | head -20"}
+18:43:52 [work] CALLS bash: {"command": "awk 'NR>=3395 && NR<=3480' /tmp/ufc.txt"}
+18:44:02 [work] CALLS bash: {"command": "grep -n \"Footnotes to Table 3-1\\|^Footnotes\\|Table 3-1:\" /tmp/ufc.txt | head; grep -n \"   i\\. \" /tmp/ufc.txt | head"}
+18:44:04 [work] CALLS bash: {"command": "grep -n \"NOTES:\\|Notes:\\|footnote\" /tmp/ufc.txt | sed -n '1,30p'; echo ===; grep -n \"prohibited in structures where\\|Interstory Drift Ratio\\|drift ratio of\\|stories above\" /tmp/ufc.txt | head -10"}
+18:44:09 [work] CALLS bash: {"command": "awk 'NR>=3520 && NR<=3600' /tmp/ufc.txt | tr -s ' ' | head -80"}
+18:44:35 [work] CALLS bash: {"command": "awk 'NR>=3600 && NR<=3700' /tmp/ufc.txt | tr -s ' '"}
+18:44:51 [work] CALLS bash: {"command": "cat /tmp/notes.md | head -150"}
+18:44:53 [work] CALLS bash: {"command": "ls -la /tmp/ 2>/dev/null | head -30; echo ====; find /filesystem -name \"*.md\" -newer /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/task.md 2>/dev/null | head -20; echo ====; ls -la /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/ 2>/dev/null"}
+18:45:18 [work] CALLS bash: {"command": "head -50 /tmp/dap2.txt; echo =====SDC2; head -60 /tmp/sdc2.txt; echo =====RPC; cat /tmp/rpc.txt; echo =====BDS; cat /tmp/bds.txt"}
+18:45:20 [work] CALLS bash: {"command": "sed -n '/6. STRUCTURAL WALLS/,$p' /tmp/sdc2.txt; echo ====ERC07; cat /tmp/erc07.txt"}
+18:45:27 [work] CALLS bash: {"command": "ls -la /tmp/ple_work/; echo ====; head -40 /tmp/ple_work/* 2>/dev/null | head -80"}
+18:45:32 [work] CALLS bash: {"command": "ls /tmp/ple_work/*.json 2>/dev/null; echo ===; tail -120 /tmp/ple_work/transcript.log"}
+18:45:56 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/project && { python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('70_procurement/PROC-114_Lateral_Scope_Cost_Plan_REV2.xlsx')\nfor ws in wb.worksheets:\n    print('=== sheet',ws.title)\n    for row in ws.iter_rows(values_only=True): print(row)\n\"; echo \"=====USGS\"; cat 30_seismic/USGS_ASCE7-22_RiskCa || CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/project && { pdftotext -layout 30_seismic/PR-07_Peer_Review_Comment_7.pdf - ; echo \"=====OBD\"; python3 -c \"\nfrom docx import Document\nd=Document('00_admin/OBD-CDDC-B_Owners_Basis_of_Design_extract.docx')\nfor p in d.paragraphs:\n    if p.text.strip(): print(p.text)\nfor t in d.tables:\n    for r in t.row
+18:45:59 [work] CALLS bash: {"command": "cat /tmp/pr07_obd_rfi.txt; echo \"=====PROC114 head\"; head -60 /tmp/proc_usgs.txt"}
