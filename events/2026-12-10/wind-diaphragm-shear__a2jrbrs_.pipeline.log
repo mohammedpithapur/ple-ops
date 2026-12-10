@@ -15,3 +15,6 @@
 20:56:11 work-gate+3: same conversation, 23 min
 20:56:45 work-gate+3: done (1979 chars)
 20:56:45 check-requirements: start, 10 min
+21:07:03 check-requirements: done (59 chars)
+21:07:04 checker requirements: 0 finding(s) in 10 min: []
+21:07:04 checker recompute: skipped, 16 min left
