@@ -20,3 +20,6 @@
 17:14:33 check-requirements: done (5663 chars)
 17:14:34 checker requirements: 0 finding(s) in 10 min: []
 17:14:34 check-recompute: start, 10 min
+17:24:52 check-recompute: done (0 chars)
+17:24:53 checker recompute: 0 finding(s) in 10 min: []
+17:24:53 check-statements: start, 10 min

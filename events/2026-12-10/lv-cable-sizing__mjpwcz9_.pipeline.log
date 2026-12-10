@@ -9,3 +9,7 @@
 17:19:28 work-gate+1: done (2082 chars)
 17:19:40 thin gate 2: 1 defect(s): ["[HARD] traceability: 76 of 76 HARD requirements have no check that reads the delivered value: no check ['R-001', 'R-002', 'R-003', 'R-004', 'R-005', 'R-006', 'R-007', 'R-008', 'R-010', 'R-011', 'R-012', 'R-013', 'R-014', 'R-015', 'R-016'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
 17:19:40 work-gate+2: same conversation, 40 min
+17:24:35 work-gate+2: done (1726 chars)
+17:24:42 thin gate 3: 1 defect(s): ["[HARD] traceability: 76 of 76 HARD requirements have no check that reads the delivered value: no check ['R-001', 'R-002', 'R-003', 'R-004', 'R-005', 'R-006', 'R-007', 'R-008', 'R-010', 'R-011', 'R-012', 'R-013', 'R-014', 'R-015', 'R-016'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+17:24:42 work-gate+3: same conversation, 35 min
+17:27:17 work-gate+3: done (2246 chars)
