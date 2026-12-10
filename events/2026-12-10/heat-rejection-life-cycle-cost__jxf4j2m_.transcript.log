@@ -56,3 +56,16 @@
 02:00:58 [work] CALLS bash: {"command": "grep -n -i \"factor b\\|temperature factor\\|9.3\\|pHeq\\|equilibrium pH\\|pHs\\|pHs =\" /tmp/wt.txt | head -30"}
 02:01:01 [work] CALLS bash: {"command": "grep -n \"A-2.1\\|A-2.2\\|Appendix B\" /tmp/wt.txt | head; sed -n '/^A-2.1\\|A-2.1        Calculating/,+40p' /tmp/wt.txt | head -5"}
 02:01:06 [work] CALLS bash: {"command": "sed -n '9964,10100p' /tmp/wt.txt"}
+02:02:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 /tmp/docx2txt.py site/PW-LTR-014_Reclaimed_Water_Allocation.docx > /tmp/pw014.txt && python3 /tmp/docx2txt.py site/PW-LTR-019_Amendment_1_ANNEX_Allocation.docx > /tmp/pw019.txt && python3 /tmp/docx2txt.py site/UT-01_Electric_Service_Rate_Confirmation.docx > /tmp/ut01.txt && python3 /tmp/docx2txt.py corresponde
+02:04:04 [work] CALLS bash: {"command": "cat /tmp/rfi031.txt"}
+02:04:13 [work] CALLS bash: {"command": "sed -n '/CONFLICT/,$p' /tmp/dc02.txt | head -30; grep -n \"5.1\\|5.2\\|period of record\" /tmp/dc02.txt | head -20"}
+02:04:22 [work] CALLS bash: {"command": "sed -n '60,120p' /tmp/dc02.txt"}
+02:04:26 [work] CALLS bash: {"command": "sed -n '120,160p' /tmp/dc02.txt"}
+02:04:37 [work] CALLS bash: {"command": "sed -n '1,60p' /tmp/dc02.txt"}
+02:04:43 [work] CALLS bash: {"command": "sed -n '/A.2 CT_CALC_P.xlsx/,/^A.1\\|^$/p' /tmp/dc02.txt | sed -n '1,40p'"}
+02:04:47 [work] CALLS bash: {"command": "cat /tmp/ec01.txt"}
+02:05:05 [work] CALLS bash: {"command": "sed -n '233,300p' /tmp/cfr436.txt"}
+02:05:08 [work] CALLS bash: {"command": "sed -n '300,420p' /tmp/cfr436.txt"}
+02:05:16 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('vendor_data/VD-05_Budgetary_Pricing_and_Service_Life.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('--- sheet:', ws.title, ws.dimensions)\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n        
+02:06:00 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('--- sheet:', ws.title, ws.dimensions)\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n            print(
+02:06:29 [work] CALLS bash: {"command": "grep -n -i \"fan\\|motor\" /tmp/dc02.txt | head -30"}
