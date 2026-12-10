@@ -1,0 +1,1 @@
+12:56:27 [work] CALLS bash: {"command": "find /filesystem -type f | head -100; echo \"---\"; ls -la /filesystem"} || CALLS mcp_find: {"query": "filesystem list files directory tree"}
