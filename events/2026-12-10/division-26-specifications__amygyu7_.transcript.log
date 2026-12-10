@@ -127,3 +127,6 @@
 19:49:34 [work] CALLS bash: {"command": "cat /tmp/up1.txt | head -30"}
 19:49:50 [work] CALLS bash: {"command": "sed -n '/^ 3. Minimum ratings/,/^ 4/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt; sed -n '/^ 1. Purpose/,/^ 2/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt"}
 19:52:10 [work] CALLS bash: {"command": "sed -n '/^ 4. Motor contribution/,/^ 5/p' /tmp/SCB-01_Short-Circuit_Study_Basis_Rev1.txt"}
+19:54:55 [work] CALLS write_file: {"path": "/tmp/power.py", "content": "import json, math\n\n# ---------- CDS-7 ----------\nCDS7 = [  # size, R, X (ohm/1000ft, 75C steel), overall area in2, amp75, maxOCPD\n ('12',2.000,0.068,0.0181,20,20),('10',1.200,0.063,0.0243,35,30),('8',0.780,0.065,0.0437,50,50),\n ('6',0.490,0.064,0.0590,65,60),('4',0.310,0.060,0.0814,85,85),('3',0.250,0.059,0.0962,100,100),\n ('2',0.190,0.057,0.1146,115,110
+19:54:58 [work] CALLS bash: {"command": "cd /tmp && python3 power.py"}
+19:56:19 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\np = open('/tmp/power.py').read()\np = p.replace(\"\"\"runs[ref].append((dia, L))\nRUNS = {ref: (round(max(d for d,_ in v),2), round(sum(l for _,l in v),2), len(v)) for ref, v in runs.items()}\"\"\",\n\"\"\"runs[ref].append((s['name'], dia, L))\n# group by run id: CND-<FEED>-<set>-<seg>\nruns2 = defaultdict(lambda: defaultdict(float))\ndias = defaultdict(d
