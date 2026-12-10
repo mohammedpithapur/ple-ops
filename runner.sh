@@ -8,12 +8,13 @@ cd "$HOME/ple-ops" || exit 1
 export GIT_SSH_COMMAND="ssh -i $HOME/.ssh/ple_ops -o StrictHostKeyChecking=accept-new"
 git config user.name "ple-vm"; git config user.email "ple-vm@localhost"
 push() {
-  git push -q origin HEAD:main 2>>"$HOME/ple-ops-runner.err" \
-    || { git pull -q --rebase origin main 2>>"$HOME/ple-ops-runner.err" && git push -q origin HEAD:main 2>>"$HOME/ple-ops-runner.err"; }
+  timeout 120 git push -q origin HEAD:main 2>>"$HOME/ple-ops-runner.err" \
+    || { timeout 120 git pull -q --rebase origin main 2>>"$HOME/ple-ops-runner.err" && timeout 120 git push -q origin HEAD:main 2>>"$HOME/ple-ops-runner.err"; }
 }
 last_beat=0
 while true; do
-  git pull -q --rebase origin main 2>>"$HOME/ple-ops-runner.err" || git rebase --abort 2>/dev/null
+  # Dec 10: the runner hung (no heartbeat after 09:17Z) with git calls that had no time limit
+  timeout 120 git pull -q --rebase origin main 2>>"$HOME/ple-ops-runner.err" || git rebase --abort 2>/dev/null
   for j in $(ls jobs/*.sh 2>/dev/null | sort); do
     n=$(basename "$j" .sh)
     [ -e "results/$n.done" ] && continue
