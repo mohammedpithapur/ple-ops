@@ -7,3 +7,6 @@
 16:46:30 packed 3 file(s) into /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 16:46:35 thin gate 1: 3 defect(s): ["[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip lacks required entry 'design_basis.md'; it holds: ['calc_book.xlsx', 'e-621_wire_schedule.dxf', 'wire_schedule.csv']", "[MISSING] /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip lacks required entry 'constraint_register.xlsx'; it holds: ['calc_book.xlsx', 'e-621_wire_sche
 16:46:35 work-gate+1: same conversation, 77 min
+17:39:59 work-gate+1: done (2314 chars)
+17:40:05 thin gate 2: 3 defect(s): ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx: 5 of 54 rows break the one-requirement-per-row rule or lack a source (9%; graders score register precision): row 21: cites several clauses (one requirement per row); row 22: cites several clauses (one requirement per row); row 43: lists several values (one requirement per ro
+17:40:05 work-gate+2: same conversation, 23 min
