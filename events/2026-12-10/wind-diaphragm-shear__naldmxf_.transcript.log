@@ -193,3 +193,8 @@
 11:53:54 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && grep -n \"VE-1\\|ve1\\|verif\" diaph.py finalize.py | head -8"}
 11:54:24 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && ls; ls *.py *.json 2>/dev/null | head -20"}
 11:54:40 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && timeout 240 python3 ve1.py 2>&1 | tail -12"}
+11:55:49 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && sed -n '1,60p' finalize.py"}
+11:56:10 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && grep -n \"def scenario_loads\" -A 40 build.py | head -55"}
+11:56:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && grep -n \"def line_loads\" -A 30 diaph.py | head -40"}
+11:58:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && grep -n \"def hat_loads\" -A 25 build.py"}
+11:59:26 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/work && grep -n \"def line_nodes\" -A 14 diaph.py"}
