@@ -1,0 +1,10 @@
+src=/home/ple/queue/0130-r12-checkers-paired.sh
+2:# r13: paired, 3 h, same 12 tasks: A = plain start + end gate, B = A + PLE_SPECLIST (spec reader + code-checked closure)
+6:rm -rf ~/ple-r13; git clone -q https://github.com/mohammedpithapur/ple-harness ~/ple-r13
+7:log "r13 paired start code $(git -C ~/ple-r13 log --oneline -1 | cut -c1-40)"
+8:EXTRA_ENV="" MIN_INTERVAL=6 bash ~/ple-r13/dev/make_dev_entry.sh ~/ple-dev-r13p $M single 10800 >> ~/plan.log 2>&1
+9:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0 PLE_THINGATE=0 PLE_SPECLIST=1" MIN_INTERVAL=6 bash ~/ple-r13/dev/make_dev_entry.sh ~/ple-dev-r13t $M pipeline 10800 >> ~/plan.log 2>&1
+14:  log "$OUT graded"; bash ~/evidence_pack.sh $OUT >> ~/plan.log 2>&1; }
+0130-r12-checkers-paired.sh
+0135-speclist-smoke.sh
+0140-r13-speclist-paired.sh
