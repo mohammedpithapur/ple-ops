@@ -163,3 +163,15 @@
 03:09:59 [work] CALLS bash: {"command": "sed -n '11080,11115p' /tmp/txt/FHWA_GEC13_Vol1_Ground_Modification_Methods.txt; grep -n \"5-13\\|5-14\\|upper zone\\|lower zone\" /tmp/txt/FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | sed -n '1,25p'"}
 03:12:17 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"replacement ratio\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -20; echo ===; sed -n '/area replacement ratio/I{=;p}' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | head -5; grep -n \"0\\.3\\b\\|0\\.30\\|0\\.33\\|15 to 35\\|10 to 30\\|typical\" FHWA_GEC13_Vol1_Ground_Modification_Methods.txt | sed -n '1,30p'"}
 03:12:21 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '10540,10600p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt; echo =====; sed -n '10990,11015p' FHWA_GEC13_Vol1_Ground_Modification_Methods.txt"}
+03:14:18 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/layout/,+2p' Kettleridge_Soils_RAP_Proposal.txt | head -30; echo =====; grep -n -i \"edge\\|offset\\|face\\|spacing\\|layout\" Kettleridge_Soils_RAP_Proposal.txt | head -20; echo =====; sed -n '1,40p' Kettleridge_Soils_RAP_Proposal.txt"}
+03:14:20 [work] CALLS bash: {"command": "ls /tmp/txt/ | head -40"}
+03:14:35 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"edge\\|offset\\|face\\|spacing\\|layout\\|grid\" Kettleridge_Ground_Systems_budget_proposal.txt | head -25"}
+03:14:36 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1,60p' Kettleridge_Ground_Systems_budget_proposal.txt"}
+03:16:59 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && sed -n '1,80p' inputs.py"}
+03:17:14 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && sed -n '80,200p' inputs.py; ls"}
+03:17:59 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"sulfate\\|S0\\|S1\\|S2\\|exposure class\\|w/cm\\|water-cement\" UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -30"}
+03:18:02 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '120,175p' UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+03:18:11 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/2.5.2.4   Sulfate Resistance/,/2.5.2.5/p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | sed -n '1,40p'; echo ====; grep -n \"0.10 to 0.20\\|0.00 to 0.10\\|0.20 to 0.30\\|Exposure Category S\" UFGS_03_30_00_Cast-in-Place_Concrete.txt EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head"}
+03:18:32 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/S1$/,+8p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | sed -n '1,14p'; echo ===F2F3===; grep -n -A3 -B3 \"F3\" UFGS_03_30_00_Cast-in-Place_Concrete.txt | sed -n '1,40p'"}
+03:18:36 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/^S2$/,/^S3$/p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -12; echo \"=== freezing table ===\"; sed -n '/2.5.2.2   Freezing and Thawing Resistance/,/2.5.2.3/p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -30"}
+03:18:47 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/^F2$/,/^C[012]$/p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -14"}
