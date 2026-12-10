@@ -177,3 +177,7 @@
 08:38:44 [work] CALLS bash: {"command": "sed -n 280,380p /tmp/ple_work/plekit.py && cat /tmp/ple_work/gate.py | head -60 && cat /tmp/ple_work/pipeline.log"}
 08:39:30 [work] CALLS bash: {"command": "sed -n 60,140p /tmp/ple_work/gate.py; grep -n \"class Value\\|def cell\\|def csv_value\\|def csv_column\\|def convert\\|def requirements\\|def add_requirement\\|def write_register\\|def fact_set\\|RESULTS *=\" /tmp/ple_work/plekit.py | head; cat /tmp/ple_work/untouched.py"}
 08:40:13 [work] CALLS bash: {"command": "sed -n 183,275p /tmp/ple_work/plekit.py"}
+08:43:19 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && grep -n \"REG_ROWS\\|REG *=\" emit.py | head -3 && sed -n \"$(grep -n 'REG_ROWS\\|^REG' emit.py | head -1 | cut -d: -f1),+8p\" emit.py"}
+08:43:41 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && grep -n \"constraint_register\\|register\" emit.py | head -10 && grep -n \"'HARD'\" emit.py | head -5"}
+08:43:52 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && sed -n 505,560p emit.py"}
+08:44:35 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && sed -n 560,640p emit.py"}
