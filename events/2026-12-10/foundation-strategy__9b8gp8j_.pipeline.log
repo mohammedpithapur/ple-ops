@@ -9,3 +9,17 @@
 00:14:21 work: done (2195 chars)
 00:14:26 thin gate 1: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 14 of 50 rows break the one-requirement-per-row rule or lack a source (28%; graders score register precision): row 2: lists several values (one requirement per row); row 4: cites several clauses (one requirement per row); row 5: cites several clauses (one requirement 
 00:14:26 work-gate+1: same conversation, 79 min
+00:54:05 work-gate+1: done (2774 chars)
+00:54:09 thin gate 2: 0 defect(s): []
+00:54:09 check-requirements: start, 10 min
+00:54:09 check-requirements: failed: KeyError: '"issue"'
+00:54:09 check-requirements: done (0 chars)
+00:54:10 checker requirements: 0 finding(s) in 0 min: []
+00:54:10 check-recompute: start, 10 min
+00:54:10 check-recompute: failed: KeyError: '"issue"'
+00:54:10 check-recompute: done (0 chars)
+00:54:11 checker recompute: 0 finding(s) in 0 min: []
+00:54:11 check-statements: start, 10 min
+00:54:11 check-statements: failed: KeyError: '"issue"'
+00:54:11 check-statements: done (0 chars)
+00:54:12 checker statements: 0 finding(s) in 0 min: []
