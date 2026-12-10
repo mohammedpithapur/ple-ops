@@ -55,3 +55,10 @@
 15:30:50 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '1930,2000p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
 15:33:32 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/structural; grep \"W1\" AV-CR-2604_base_reactions.csv | head -20; echo ...; awk -F, 'NR>4 && $1==\"CR-P1\"' AV-CR-2604_base_reactions.csv"}
 15:34:41 [work] CALLS bash: {"command": "sed -n '1,200p' /tmp/txt/AV-CR-2604_Geotechnical_Data_Report_Rev2.txt | sed -n '30,200p'"}
+15:35:02 [work] CALLS bash: {"command": "sed -n '1,45p' /tmp/txt/AV-CR-2604_Geotechnical_Data_Report_Rev2.txt"}
+15:37:26 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_Civil_Grading_Groundwater_Record.txt; echo ===RFI===; cat /tmp/txt/owner_RFI_log.txt 2>/dev/null || ls /tmp/txt/ | head -50"}
+15:37:36 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_grading_and_groundwater_record.txt; echo ===MEMO===; cat /tmp/txt/AV-CR-2604_load_combination_memo.txt"}
+15:38:29 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_Basis_of_Design_Structural_Rev3.txt"}
+15:38:50 [work] CALLS bash: {"command": "cat /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt; echo ===BID===; cat /tmp/txt/cost_bid_schedule.txt 2>/dev/null || ls /tmp/txt | grep -i -E \"bid|sched\""}
+15:39:33 [work] CALLS bash: {"command": "head -40 /tmp/txt/BORING_LOG_B-101A.txt; echo ====; grep -l -i \"bearing elevation\\|bearing depth\\|BDE\" /tmp/txt/*.txt | head; echo ====; grep -i -n \"bearing elevation\\|bearing depth\" /tmp/txt/BORING_LOG_B-105A.txt /tmp/txt/BORING_LOG_B-101A.txt | head"}
+15:39:58 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n -i \"bearing elevation\\|bearing depth\\|founded\\|bearing stratum\" *.txt | grep -v -i \"1905\\|GEC6\\|GEC13\\|2502\\|220-20\\|2104\\|220-01\\|220-10N\\|UFGS\\|NOAA\\|EM_1110-2-2000\\|301-01\\|CANCELLED\" | head -40"}
