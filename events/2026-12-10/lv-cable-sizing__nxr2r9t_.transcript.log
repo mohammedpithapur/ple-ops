@@ -78,3 +78,4 @@
 07:05:30 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && sed -n '330,416p' NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
 07:05:55 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && grep -n -B2 -A20 \"3-2.7.1\\|3-2.7.2\" UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head -60"}
 07:06:17 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && grep -n -i \"voltage drop\" UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head; grep -n \"3-2.7\" UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head -20"}
+07:11:57 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && sed -n '1433,1533p' UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
