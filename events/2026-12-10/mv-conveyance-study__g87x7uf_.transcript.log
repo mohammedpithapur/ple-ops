@@ -114,3 +114,13 @@
 07:22:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && pdftotext -layout 40_electrical_data/one_lines/E-001_13kV_Site_One_Line_RevB.pdf /tmp/e001.txt && cat /tmp/e001.txt | head -80"}
 07:22:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && find . -name \"E-001*\" -o -name \"*one_line*\" | head; "}
 07:22:59 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && pdftotext -layout 20_drawings/E-001_One-Line_Diagram_RevB.pdf /tmp/e001.txt && cat /tmp/e001.txt | head -90"}
+07:23:16 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('40_electrical_data/Protective_Device_Settings_Schedule_RevD.xlsx', data_only=True)\nws = wb['Settings']\nfor r in ws.iter_rows(values_only=True):\n    print(' | '.join('' if c is None else str(c) for c in r))\nEOF"}
+07:24:12 [work] CALLS bash: {"command": "cat /tmp/PCSFA-IEDS_Installation_Electrical_Design_Standard_Rev3.txt"}
+07:25:10 [work] CALLS bash: {"command": "sed -n '1104,1136p' /tmp/UFC_3-550-01_2016_C3.txt"}
+07:25:36 [work] CALLS bash: {"command": "sed -n '/^ *3.7.9    Duct Encased in Concrete/,/3.7.9.1/p' /tmp/u337102.txt | grep -v \"^$\" | head -30"}
+07:25:56 [work] CALLS bash: {"command": "grep -n \"36 inches\\|305 mm 12\\|610 mm 24\\|914 mm 36\\|depths to the top of the concrete\" /tmp/u337102.txt | head -10; sed -n '/3.7.9    Duct Encased in Concrete/,+8p' /tmp/u337102.txt"}
+07:26:07 [work] CALLS bash: {"command": "sed -n '2390,2415p' /tmp/u337102.txt"}
+07:26:18 [work] CALLS bash: {"command": "grep -n -B3 -A6 \"915 mm 36 inches below finished\\|36 inches below finished\" /tmp/u337102.txt | head -40"}
+07:26:31 [work] CALLS bash: {"command": "grep -n \"below finished grade\\|minimum depth\\|Minimum cover\\|cover of\" /tmp/u337102.txt | head -20"}
+07:26:41 [work] CALLS bash: {"command": "sed -n '2725,2760p' /tmp/u337102.txt"}
+07:27:31 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF' > /tmp/ampdump.txt\nimport openpyxl\nwb = openpyxl.load_workbook('40_electrical_data/cable/TD-15AL-133_Ampacity_Tables.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('='*12, ws.title, ws.max_row)\n    for r in ws.iter_rows(values_only=True):\n        vals=['' if c is None else str(
