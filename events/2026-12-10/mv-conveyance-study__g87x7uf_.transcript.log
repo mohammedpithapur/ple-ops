@@ -124,3 +124,4 @@
 07:26:31 [work] CALLS bash: {"command": "grep -n \"below finished grade\\|minimum depth\\|Minimum cover\\|cover of\" /tmp/u337102.txt | head -20"}
 07:26:41 [work] CALLS bash: {"command": "sed -n '2725,2760p' /tmp/u337102.txt"}
 07:27:31 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF' > /tmp/ampdump.txt\nimport openpyxl\nwb = openpyxl.load_workbook('40_electrical_data/cable/TD-15AL-133_Ampacity_Tables.xlsx', data_only=True)\nfor ws in wb.worksheets:\n    print('='*12, ws.title, ws.max_row)\n    for r in ws.iter_rows(values_only=True):\n        vals=['' if c is None else str(
+07:33:00 [work] CALLS bash: {"command": "sed -n '/Earth_Ambient_Correction/,+20p' /tmp/ampdump.txt; sed -n '/Depth_Correction/,+14p' /tmp/ampdump.txt; sed -n '/============/!d' /tmp/ampdump.txt | head; grep -n \"============\" /tmp/ampdump.txt"}
