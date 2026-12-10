@@ -6,3 +6,6 @@
 19:48:28 work: done (2119 chars)
 19:48:31 thin gate 1: 0 defect(s): []
 19:48:32 check-requirements: start, 10 min
+19:58:38 check-requirements: done (11906 chars)
+19:58:38 checker requirements: 12 finding(s) in 10 min: ['Unresolved placeholders: fuel tank capacity blank, training hours blank, vibrati', 'Emergency/optional-standby roles of the transfer switches are inverted: ATS-E is', 'No bypass-isolation requirement for the life-safety transfer switch ATS-L anywhe', 'Submittal lists are empty in all six sections and no reviewer codes appear: each']
+19:58:38 check-recompute: start, 10 min
