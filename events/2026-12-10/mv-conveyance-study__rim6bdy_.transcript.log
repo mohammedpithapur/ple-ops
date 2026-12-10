@@ -85,3 +85,5 @@
 02:16:14 [work] CALLS bash: {"command": "sed -n 40,130p /tmp/txt/geo.txt"}
 02:16:19 [work] CALLS bash: {"command": "sed -n 137,200p /tmp/txt/geo.txt"}
 02:21:56 [work] CALLS bash: {"command": "cat /tmp/txt/40_electrical_data_overhead_ACSR_Conductor_Data.pdf.txt 2>/dev/null || pdftotext -layout \"/filesystem/final_batch4__electrical_task12_conveyance_study__blind/40_electrical_data/overhead/ACSR_Conductor_Data.pdf\" /tmp/txt/acsr.txt && cat /tmp/txt/acsr.txt"}
+02:24:04 [work] CALLS bash: {"command": "awk '/5  CONDUITS, CABLE TRAY AND INSIDE WIRING/,/^6 /' /tmp/txt/10_criteria_installation_PCSFA-IEDS_Installation_Electrical_Design_Standard_Rev3.pdf.txt | head -75"}
+02:26:08 [work] CALLS bash: {"command": "grep -n \"5\\.\" /tmp/txt/10_criteria_installation_PCSFA-IEDS_Installation_Electrical_Design_Standard_Rev3.pdf.txt | sed -n 1,40p; wc -l /tmp/txt/10_criteria_installation_PCSFA-IEDS_Installation_Electrical_Design_Standard_Rev3.pdf.txt"}
