@@ -1,0 +1,39 @@
+262:2026-12-10T01:34:08Z r10a graded
+264:2026-12-10T01:34:13Z queue: done 0110-r10-checkers exit 0
+269:2026-12-10T01:41:41Z cleanup: disk 63% used, 186G free, mem 30 G available, containers 0, networks 3
+270:2026-12-10T01:41:41Z queue: start 0120-r11-paired
+271:2026-12-10T01:41:42Z r11 paired start code b14b391 PLE_PLAINSTART: run the plain lo
+274:2026-12-10T04:38:04Z r11pa graded
+276:2026-12-10T04:48:11Z r11ta graded
+278:2026-12-10T06:13:38Z cleanup: disk 71% used, 144G free, mem 27 G available, containers 14, networks 11
+279:2026-12-10T06:13:38Z queue: start 0120-r11-paired
+280:2026-12-10T06:13:39Z r11 paired start code 3c158f1 checkers: escape JSON braces in 
+ 08:51:13 up 1 day, 23:39,  0 user,  load average: 0.91, 1.49, 1.78
+● ple-batchq.service - PLE run queue (independent of the ops job runner)
+     Loaded: loaded (/etc/systemd/system/ple-batchq.service; enabled; preset: enabled)
+     Active: active (running) since Thu 2026-12-10 06:10:15 UTC; 2h 40min ago
+   Main PID: 3214560 (bash)
+      Tasks: 32 (limit: 35474)
+     Memory: 1.6G (peak: 2.5G)
+        CPU: 8min 7.987s
+     CGroup: /system.slice/ple-batchq.service
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Deactivated successfully.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Unit process 2574618 (python) remains running after unit stopped.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Unit process 2574619 (harbor) remains running after unit stopped.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Unit process 2579240 (python) remains running after unit stopped.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Unit process 2579449 (python) remains running after unit stopped.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Unit process 2579450 (harbor) remains running after unit stopped.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Unit process 2579237 (uv) remains running after unit stopped.
+Dec 10 06:10:15 ple-vm systemd[1]: Stopped ple-batchq.service - PLE run queue (independent of the ops job runner).
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Consumed 2h 33min 14.310s CPU time, 2.5G memory peak, 0B memory swap peak.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: Found left-over process 2579450 (harbor) in control group while starting unit. Ignoring.
+Dec 10 06:10:15 ple-vm systemd[1]: ple-batchq.service: This usually indicates unclean termination of a previous run, or service implementation deficiencies.
+Dec 10 06:10:15 ple-vm systemd[1]: Started ple-batchq.service - PLE run queue (independent of the ops job runner).
+Dec 10 06:13:26 ple-vm sudo[3219063]:      ple : PWD=/home/ple ; USER=root ; COMMAND=/usr/bin/sh -c 'echo 3 > /proc/sys/vm/drop_caches'
+Dec 10 06:13:26 ple-vm sudo[3219063]: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Dec 10 06:13:37 ple-vm sudo[3219063]: pam_unix(sudo:session): session closed for user root
+runlevel (to lvl 5)   7.0.0-1020-azure Tue Dec  8 09:12   still running
+reboot   system boot  7.0.0-1020-azure Tue Dec  8 09:11   still running
+shutdown system down  7.0.0-1020-azure Tue Dec  8 06:42 - 09:11  (02:29)
+ple      pts/1        tmux(2239).%10   Tue Dec  8 03:55 - 06:21  (02:26)
+ple      pts/0        tmux(2239).%9    Mon Dec  7 21:05 - 06:21  (09:16)
