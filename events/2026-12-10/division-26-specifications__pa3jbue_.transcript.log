@@ -167,3 +167,6 @@
 19:30:49 [work] CALLS bash: {"command": "cd /tmp/work && echo ==2413titles; grep -E \"^art1|^sub[23]\" dump_26_24_13.txt | cut -c1-60; echo ==3215br; grep -o '\\[[^][]*\\]\\(?:\\[[^][]*\\]\\)*' dump_26_32_15.txt | sort -u | head -70"}
 19:30:51 [work] CALLS bash: {"command": "cd /tmp/work && grep -o '\\[[^][]*\\]\\(?:\\[[^][]*\\]\\)*' dump_26_32_15.txt | sort -u | sed -n '70,200p'"}
 19:30:59 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"kVA\\|kW\" dump_26_32_15.txt | grep '\\[' | cut -c1-200 | head -25"}
+19:32:59 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '95,140p' dump_26_32_15.txt | cut -c1-400"}
+19:34:15 [work] CALLS bash: {"command": "cd /tmp/work && grep -o 'text[^|]*' /dev/null; grep -n \"volts\\|Volt\" dump_26_32_15.txt | grep '\\[' | cut -c1-230 | head -12; echo ====51; grep -o '\\[[^][]*\\]\\(?:\\[[^][]*\\]\\)*' dump_26_51_00.txt | sort -u | sed -n '1,80p' | tr '\\n' ';' | fold -w 200"}
+19:36:13 [work] CALLS bash: {"command": "cd /tmp/work && grep -o '.\\{120\\}\\[125\\].\\{160\\}' dump_26_51_00.txt | cut -c1-300; echo ---; grep -o '.\\{80\\}\\[80\\].\\{140\\}' dump_26_51_00.txt | head -4 | cut -c1-240"}
