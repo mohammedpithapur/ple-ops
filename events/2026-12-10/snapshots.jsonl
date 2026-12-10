@@ -153,3 +153,4 @@
 {"t": "2026-12-10T13:06Z", "tasks": {"fire-solve-convergence__fau9ygw_": {"turns": 9, "kinds": {"read": 10, "write": 5}, "first_write_turn": 4, "read_streak": 3, "flags": [], "phase": "?"}}}
 {"t": "2026-12-10T13:12Z", "tasks": {"fire-solve-convergence__fau9ygw_": {"turns": 13, "kinds": {"read": 15, "write": 6}, "first_write_turn": 4, "read_streak": 2, "flags": [], "phase": "?"}}}
 {"t": "2026-12-10T13:17Z", "tasks": {"fire-solve-convergence__fau9ygw_": {"turns": 18, "kinds": {"read": 20, "write": 8}, "first_write_turn": 4, "read_streak": 1, "flags": [], "phase": "?"}}}
+{"t": "2026-12-10T13:22Z", "tasks": {"fire-solve-convergence__fau9ygw_": {"turns": 22, "kinds": {"read": 25, "write": 8}, "first_write_turn": 4, "read_streak": 6, "flags": [], "phase": "?"}}}
