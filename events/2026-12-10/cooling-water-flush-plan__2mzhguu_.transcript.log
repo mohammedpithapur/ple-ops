@@ -112,3 +112,10 @@
 16:16:33 [work] CALLS bash: {"command": "grep -n -i \"static\\|lift\\|head\" /tmp/spec_232516.txt | head -20; sed -n 28,40p /tmp/spec_232516.txt"}
 16:17:12 [work] CALLS bash: {"command": "sed -n 55,100p /tmp/spec_232516.txt"}
 16:25:14 [work] CALLS bash: {"command": "sed -n 100,113p /tmp/spec_232516.txt; sed -n 40,55p /tmp/spec_232516.txt"}
+16:27:50 [work] CALLS bash: {"command": "sed -n 7219,7244p /tmp/ufc.txt; echo \"=== 5-15\"; grep -n \"Table 5-15\" /tmp/ufc.txt | tail -2"}
+16:28:18 [work] CALLS bash: {"command": "sed -n 7565,7660p /tmp/ufc.txt"}
+16:28:47 [work] CALLS bash: {"command": "grep -n -i \"CFU\\|bacteria count\\|aerobic\" /tmp/ufc.txt | head; grep -n -i \"before sampl\\|sample while\\|sampling should\\|sample after\" /tmp/ufc.txt | head"}
+16:28:57 [work] CALLS bash: {"command": "sed -n 6370,6400p /tmp/ufc.txt; grep -n \"Table 6-3\\|Table 6-2\" /tmp/ufc.txt | tail -4"}
+16:29:09 [work] CALLS bash: {"command": "sed -n 7489,7545p /tmp/ufc.txt"}
+16:31:13 [work] CALLS bash: {"command": "grep -n -i \"7-4\\|SAMPLING\" /tmp/ufc.txt | sed -n 1,15p; sed -n 7660,7690p /tmp/ufc.txt"}
+16:31:39 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport sys; sys.path.insert(0,'/tmp')\nfrom glyphlib import load, find_bands\nimport numpy as np\nb=load('/tmp/sw03b-1.png')\nbands=find_bands(b)\nprint(len(bands))\nfor i,(y0,y1) in enumerate(bands):\n    col=b[y0:y1].sum(axis=0)>0\n    xs=np.where(col)[0]\n    print(i,(y0,y1),'h',y1-y0,'x',xs.min() if len(xs) else '-',xs.max() if len(xs) else '-')\nEOF"
