@@ -73,3 +73,15 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - r12 (6 tasks, 3 h; A = thin plain start + end gate, B = A + checkers): A .178 (heat = ERR_NO_SUBMISSION), B .223. Without heat: A .213 vs B .218. G=0 on every task, both arms.
   - Checkers ran on 3/6 tasks (cooling 10 findings, frame 8+1+4, mv 0+0+6); skipped on foundation, heat, lv ("skipped, 4-6 min left"): the end-gate rounds still eat the reserve.
   - On the 3 tasks where they ran: A .197 vs B .190 (cooling .203 -> .114, frame .291 -> .313, mv .097 -> .144). Frame fix cost 59 min of a 3 h budget. No evidence that checkers help at this model and budget.
+
+## Dec 11 ~01:30 IST: #30 PLE_SPECLIST (harness b9bf363)
+- Hypothesis: G=0 because the builder never sees, or never meets, hard limits it did not register itself. HARDBIND checked only the builder's own register and limits.
+- Build (flag, off by default):
+  1. Spec reader: a fresh read-only conversation runs IN PARALLEL with the work step (no wall time taken), reads the task documents and returns up to 40 hard requirements as JSON (kind max/min/range/equals/required_text/forbidden_text/choice, limit, source). Keeps a draft list on disk in case it runs out of time.
+  2. Mid-run note: when the reader finishes (~30 min in at 3 h), its list goes into the builder's running conversation once.
+  3. Closure round before the end gate (15% of budget, cap 40 min): the builder binds each requirement to the cell/key/regex holding the governing value; code reads it and compares with the READER's limit, not the builder's; text rows checked for presence/absence across xlsx/docx/pdf/zip text; up to 2 fix rounds in the builder's conversation.
+- Tests: 126 pass (parse/clean, limits from spec not builder, present/absent BINDCHECK, closure round end to end on local files, note waits for reader, reader does not touch the builder conversation).
+- Mechanism metric (new, /home/claude/hardpass.py): failed grader families per graded item from the evidence packs; G=1 needs 0. Baseline r12: gate arm 8.6 fails/item, checkers arm 8.9; no item has ever reached 0 (best 1, lv). Judge #30 on this, then on mean.
+- Queued: 0135 speclist smoke (cooling + lv, 45 min) after r12 wave 2; 0140 r13 paired (A = plain start + end gate, B = A + PLE_SPECLIST), guarded to run only if the smoke shows a spec list and a closure round.
+- Runner: rebase.autoStash=true on the VM repo, so modified evidence files can no longer block the runner's pull.
+- Correction: r12 wave 2 started 18:23Z, minutes after I told the user nothing was running. VM must stay on.
