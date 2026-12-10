@@ -6,3 +6,6 @@
 17:30:21 work: done (2421 chars)
 17:30:26 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
 17:30:26 work-gate+1: same conversation, 29 min
+17:57:50 work-gate+1: done (74 chars)
+17:57:52 thin gate 2: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
+17:57:52 work-gate+2: same conversation, 2 min
