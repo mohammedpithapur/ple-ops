@@ -1,0 +1,21 @@
+8:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=6 bash ~/ple-r13/dev/make_dev_entry.sh ~/ple-dev-r13p $M pipeline 10800 >> ~/plan.log 2>&1
+9:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0 PLE_SPECLIST=1" MIN_INTERVAL=6 bash ~/ple-r13/dev/make_dev_entry.sh ~/ple-dev-r13t $M pipeline 10800 >> ~/plan.log 2>&1
+error: Please commit or stash them.
+2026-12-10T18:10:08Z r12ta graded
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+      4 division-26-specifications
+      1 plebench-egress-60941df023d7
+      1 plebench-egress-83b0fb9708f0
+      1 plebench-egress-9149ef00f762
+      1 plebench-egress-a8e69d966123
+      1 plebench-egress-bd9812f6c112
+      1 plebench-egress-f98c5c47cc8d
+      1 plebench-serve-60941df023d7
+      1 plebench-serve-83b0fb9708f0
+      1 plebench-serve-9149ef00f762
+      1 plebench-serve-a8e69d966123
+      1 plebench-serve-bd9812f6c112
+      1 plebench-serve-f98c5c47cc8d
+      4 seismic-diaphragm-shear
+      4 wind-diaphragm-shear
