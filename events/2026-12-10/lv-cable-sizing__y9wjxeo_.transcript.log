@@ -112,3 +112,6 @@
 16:05:33 [work] CALLS bash: {"command": "python3 - <<'EOF'\nfull = open('/tmp/eds26.txt').read()\nprint(full[9705:12670])\nEOF"}
 16:07:20 [work] (empty turn)
 16:07:27 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && cat vendor/Cascadia_Wire_price_list_2026.csv; echo ====; sed -n '1,40p' vendor/Trident_Networks_data_4.4_2026.csv 2>/dev/null; ls vendor"}
+16:16:37 [work] (empty turn)
+16:17:37 [work] CALLS bash: {"command": "mkdir -p /filesystem/electrical__lv_cable_sizing__blind/work && cat > /filesystem/electrical__lv_cable_sizing__blind/work/engine.py <<'PYEOF'\nimport json, math, re, ezdxf, openpyxl\n\nBASE='/filesystem/electrical__lv_cable_sizing__blind/project/'\nP='/filesystem/electrical__lv_cable_sizing__blind/work/'\n\n# ---------- materials ----------\nSIZES=['12','10','8','6','4','3','2','1','1
+16:18:15 [work] CALLS bash: {"command": "cat >> /filesystem/electrical__lv_cable_sizing__blind/work/engine.py <<'PYEOF'\n\n# ---------- ampacity ----------\ndef amp_raceway(mat,size,amb,ccc):\n    b=CASC[mat][size]['rw90']; ka=math.sqrt((90-amb)/(90-30)); kg=math.sqrt(3/ccc)\n    return b*ka*kg\ndef amp_tray(mat,size,amb,ntot):\n    p=CASC[mat][size]; R75=p['r75']; a=ALPHA[mat]\n    Rac=R75*(1+a*(90-20))/(1+a*(75-20))/1000.0
