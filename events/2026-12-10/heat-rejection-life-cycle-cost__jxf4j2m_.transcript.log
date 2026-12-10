@@ -139,3 +139,8 @@
 02:35:14 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/calculateVariableSpeedApproach/,/^    Real64 CoolingTower::calculateVariableSpeedApproach/p' EnergyPlus_src_CondenserLoopTowers.cc | head -5; sed -n '3119,3320p' EnergyPlus_src_CondenserLoopTowers.cc"}
 02:35:21 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/Real64 CoolingTower::calculateVariableSpeedApproach/,/^    }$/p' EnergyPlus_src_CondenserLoopTowers.cc"}
 02:35:26 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '/void CoolingTower::calculateVariableSpeedTower/,/^    }$/p' EnergyPlus_src_CondenserLoopTowers.cc | head -260"}
+02:37:59 [work] CALLS bash: {"command": "cat /tmp/vd01.txt"}
+02:38:16 [work] CALLS bash: {"command": "grep -n \"6\\.[0-9]\\|fan\\|pump\\|Pump\\|Fan\" /tmp/dc02.txt | sed -n 1,60p"}
+02:42:15 [work] CALLS bash: {"command": "sed -n 80,113p /tmp/dc02.txt"}
+02:42:21 [work] CALLS bash: {"command": "sed -n 113,128p /tmp/dc02.txt; sed -n 128,150p /tmp/dc02.txt"}
+02:42:27 [work] CALLS bash: {"command": "sed -n 150,180p /tmp/dc02.txt"}
