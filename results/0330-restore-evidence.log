@@ -1,0 +1,8 @@
+stash@{0}: On main: before-fix
+
+no changes added to commit (use "git add" and/or "git commit -a")
+Dropped refs/stash@{0} (2a81e51535ff4ea5a0a09fbe09d738ddbe2ee9fe)
+committed
+?? results/0330-restore-evidence.log
+?? results/0330-restore-evidence.running
+5.7M	results/runs
