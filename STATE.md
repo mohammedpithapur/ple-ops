@@ -216,3 +216,9 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 10 08:45 IST: r10 checkers did not run (format bug, fixed 3c158f1). r11 running since 01:41Z; r12 queued (checkers on plain start).
 - Dec 10 14:40 IST: r11 wave 1 done (plain .251 vs plain+gate .224); upgrade restart incident fixed; r11 rerun in progress (wave 1 again, then wave 2); r12 queued.
 - Dec 10 16:20 IST: ops runner hung since 09:17Z (jobs 0309/0310 pending); queue + watcher still running. Asked user to restart ple-ops. r11 rerun wave 2 running; r12 queued as A gate vs B gate+checkers.
+
+## Dec 10 night (IST) status
+- Runner fixed (git stash of tracked evidence files); r11 rerun and r12 packs committed; results logged in changes.md.
+- r12 done (6 tasks): checkers ran on 3/6, no gain; end gate prevents no-submission zeros (0/12 vs 2/12). G=0 everywhere.
+- Azure credit Rs 2,827 (Dec 10): VM only on for queued rounds, deallocate otherwise (~Rs 51/day idle). ~65 VM-hours to Jan 5, ~16 h reserved for final 29-task run.
+- Waiting on user: deallocate VM now; next round plan to be written against credit budget.
