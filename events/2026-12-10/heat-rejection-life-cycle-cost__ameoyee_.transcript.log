@@ -103,3 +103,18 @@
 15:54:52 [work] CALLS bash: {"command": "python3 /tmp/work/xlsx2txt.py vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx"}
 15:54:59 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 /tmp/work/xlsx2txt.py vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx"}
 15:55:27 [work] CALLS bash: {"command": "python3 /tmp/work/xlsx2txt.py schedules/M-601_CHILLER_SCHEDULE_RevC.xlsx; echo =====; python3 /tmp/work/xlsx2txt.py schedules/M-603_PLANT_LOAD_PROFILE.xlsx; echo =====; python3 /tmp/work/xlsx2txt.py schedules/E-601_PANEL_SCHEDULE_MCC-R_RevC.xlsx"}
+15:55:41 [work] CALLS bash: {"command": "python3 /tmp/work/xlsx2txt.py schedules/M-601_CHILLER_SCHEDULE_RevC.xlsx; echo =====; python3 /tmp/work/xlsx2txt.py schedules/M-603_PLANT_LOAD_PROFILE.xlsx; echo =====; python3 /tmp/work/xlsx2txt.py schedules/E-601_PANEL_SCHEDULE_MCC-R_RevC.xlsx"}
+15:55:51 [work] CALLS bash: {"command": "pwd; ls /filesystem/ 2>/dev/null | head; find / -name \"M-601*\" -not -path \"*/proc/*\" 2>/dev/null | head"}
+15:56:30 [work] CALLS bash: {"command": "P=/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind; python3 /tmp/work/xlsx2txt.py $P/schedules/M-601_CHILLER_SCHEDULE_RevC.xlsx; echo =====; python3 /tmp/work/xlsx2txt.py $P/schedules/M-603_PLANT_LOAD_PROFILE.xlsx; echo =====; python3 /tmp/work/xlsx2txt.py $P/schedules/E-601_PANEL_SCHEDULE_MCC-R_RevC.xlsx"}
+15:56:46 [work] CALLS bash: {"command": "pdftotext -layout vendor_data/VD-03_Chiller_Submittal_Condenser_Side.pdf -"}
+15:56:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && pdftotext -layout vendor_data/VD-03_Chiller_Submittal_Condenser_Side.pdf -"}
+15:57:01 [work] CALLS bash: {"command": "sed -n '/^6.4 /,/^6.5 /p' /tmp/work/DC-02.txt"}
+15:57:15 [work] CALLS bash: {"command": "sed -n '/^5. Design outdoor conditions/,/^6.1 /p' /tmp/work/DC-02.txt"}
+15:57:18 [work] CALLS bash: {"command": "grep -n \"^[0-9]\\.\" /tmp/work/DC-02.txt; wc -l /tmp/work/DC-02.txt"}
+15:57:24 [work] CALLS bash: {"command": "sed -n '32,50p' /tmp/work/DC-02.txt"}
+15:57:34 [work] CALLS bash: {"command": "sed -n '63,83p' /tmp/work/DC-02.txt"}
+15:57:40 [work] CALLS bash: {"command": "sed -n '83,139p' /tmp/work/DC-02.txt"}
+15:58:06 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"calculateVariableSpeedApproach\\|Real64 YorkCalc\\|CoolToolsUserParam\\|Real64 CoolingTower::\\|void CoolingTower::\" EnergyPlus_src_CondenserLoopTowers.cc | head -40"}
+15:58:14 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '5698,5757p' EnergyPlus_src_CondenserLoopTowers.cc"}
+15:58:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '4990,5125p' EnergyPlus_src_CondenserLoopTowers.cc"}
+16:00:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '85,135p' EnergyPlus_datasets_PerfCurves.idf"}
