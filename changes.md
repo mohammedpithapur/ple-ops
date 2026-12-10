@@ -85,3 +85,4 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - Queued: 0135 speclist smoke (cooling + lv, 45 min) after r12 wave 2; 0140 r13 paired (A = plain start + end gate, B = A + PLE_SPECLIST), guarded to run only if the smoke shows a spec list and a closure round.
 - Runner: rebase.autoStash=true on the VM repo, so modified evidence files can no longer block the runner's pull.
 - Correction: r12 wave 2 started 18:23Z, minutes after I told the user nothing was running. VM must stay on.
+- Queued (user can't stop the VM until ~Dec 12 morning): 0150 r14 = r13 replicate (24 paired trials total for the speclist decision); 0160 r15 = 6 h budget on wave-1 tasks, both configs (B only if smoke passed), to compare with 3 h trials in r13/r14. Expected end ~01:00 IST Dec 12; ~24 VM-hours, about Rs 550 of credit.
