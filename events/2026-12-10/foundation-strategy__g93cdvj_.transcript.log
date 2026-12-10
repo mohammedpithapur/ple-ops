@@ -29,3 +29,14 @@
 15:18:45 [work] CALLS bash: {"command": "cd /tmp/txt; awk '/2.5.1   Properties and Requirements/,/2.5.2.1/' UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -80"}
 15:19:00 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"2.5.1\\|2.5.2.4\\|Sulfate Resistance\" UFGS_03_30_00_Cast-in-Place_Concrete.txt | head; sed -n '/Properties and Requirements$/,$p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | sed -n '1,10p'"}
 15:19:20 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '2536,2620p' UFGS_03_30_00_Cast-in-Place_Concrete.txt; echo \"=========== SULFATE ===========\"; sed -n '2999,3060p' UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
+15:19:49 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n -i \"sulfate\" EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt | head -40"}
+15:20:07 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '760,900p' EM_1110-2-2000_Concrete_for_Civil_Works_Structures.txt"}
+15:20:38 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_grading_and_groundwater_record.txt; echo \"=========LOADCOMBO=========\"; cat /tmp/txt/AV-CR-2604_load_combination_memo.txt"}
+15:21:12 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_Geotechnical_Data_Report_Rev2.txt"}
+15:21:37 [work] CALLS bash: {"command": "cat /tmp/txt/BORING_LOG_B-101A.txt; echo \"=========LAB=========\"; cd /filesystem/dc_structural__foundation_strategy__blind/project; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('geotech/lab/AV-CR-2604_laboratory_test_summary.xlsx')\nfor ws in wb:\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row):\n            print(' | '.join(''
+15:22:14 [work] CALLS bash: {"command": "cat /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt"}
+15:22:36 [work] CALLS bash: {"command": "cat /tmp/txt/Adjacent_Parcel_Report_Broadview_Commons_2023.txt; echo ====ADDENDUM====; cat /tmp/txt/AV-CR-2604_Geotechnical_Addendum_1_SUPERSEDED.txt"}
+15:22:57 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"Table 4-1\\|Table 4-2\\|Table 4-3\\|Table 4-4\\|Table 5-1\\|Table 4-5\\|4-1\\.\" EM_1110-1-1905_Bearing_Capacity_of_Soils.txt | head -30; wc -l EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+15:23:18 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '1842,2010p' EM_1110-1-1905_Bearing_Capacity_of_Soils.txt"}
+15:23:46 [work] CALLS bash: {"command": "cd /tmp/txt; grep -n \"Table 2-3\" UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt; sed -n '/Table 2-3/,+40p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt | head -60"}
+15:24:08 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '660,710p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
