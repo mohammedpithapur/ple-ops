@@ -117,3 +117,6 @@
 07:42:44 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && sed -n '270,340p' NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
 07:42:57 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && sed -n '340,416p' NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
 07:43:48 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && sed -n '1,119p' Cascadia_Wire_engineering_data_2026.txt"}
+07:44:09 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/work/txt && sed -n '119,200p' Cascadia_Wire_engineering_data_2026.txt"}
+07:44:57 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && ls project/site project/procurement project/criteria project/specs; echo ====; for f in project/site/*; do echo \"##### $f\"; head -c 400 \"$f\"; echo; done"}
+07:45:27 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('project/site/NOAA_daily_normals_1991-2020_USW00003145.csv')))\nprint(len(rows), rows[0]['STATION'], rows[0]['NAME'])\ntmax=max(rows,key=lambda r: float(r['DLY-TMAX-NORMAL']))\nprint('max TMAX normal:',tmax['DLY-TMAX-NORMAL'],'on',tmax['month'],tmax['day'])\ntavg=[float(r[
