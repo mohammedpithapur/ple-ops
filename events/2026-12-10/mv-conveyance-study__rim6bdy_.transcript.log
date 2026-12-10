@@ -141,3 +141,8 @@
 03:02:16 [work] CALLS bash: {"command": "cat /tmp/txt/50_cost_Subcontract_Quote_PJB-8817_Jack_and_Bore.pdf.txt"}
 03:02:31 [work] CALLS bash: {"command": "cat /tmp/txt/50_cost_Subcontract_Quote_ADD-26-311_HDD.pdf.txt"}
 03:03:12 [work] CALLS bash: {"command": "grep -n -i -E \"thermal resist|rho|\u00b0C-cm|ohm-cm\" /tmp/txt/30_geotech_GEO-24-0117_Geotechnical_Report.pdf.txt | head -20; echo ====; grep -n -i -E \"thermal resist\" /tmp/txt/geo.txt | head"}
+03:03:18 [work] CALLS bash: {"command": "sed -n '130,160p' /tmp/txt/30_geotech_GEO-24-0117_Geotechnical_Report.pdf.txt"}
+03:04:08 [work] CALLS bash: {"command": "grep -n -i -E \"OSHA|type c|type b|type a|excavat|slope\" /tmp/txt/30_geotech_GEO-24-0117_Geotechnical_Report.pdf.txt | head -25"}
+03:04:11 [work] CALLS bash: {"command": "sed -n '160,196p' /tmp/txt/30_geotech_GEO-24-0117_Geotechnical_Report.pdf.txt"}
+03:06:01 [work] CALLS bash: {"command": "cat /tmp/txt/50_cost_Surety_Bond_Rate_Letter_2026.pdf.txt | tr -s ' \\n' ' \\n' | head -40"}
+03:06:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '1,200p' run.py"}
