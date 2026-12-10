@@ -1,0 +1,1741 @@
+## r11tb attempt1 seismic-diaphragm-shear
+### artifacts.json
+{"note": "Client grader does not emit a separate artifacts file", "raw_metrics": "client_metrics.json"}
+
+### client_metrics.json
+{
+ "split": "heldout",
+ "items": [
+  "S02",
+  "S03",
+  "S05",
+  "S08",
+  "S09",
+  "S10",
+  "S12"
+ ],
+ "exec_status": "ok",
+ "status": "ok",
+ "families": [
+  "G1_SFRS_PERMITTED",
+  "G2_SFRS_COEFFS",
+  "G3_SEISMIC_BASIS",
+  "G4_ASBUILT_PIERS",
+  "G5_DECK_ZONES",
+  "G6_CHORDS_PRESENT",
+  "G7_COLLECTORS_AT_OPENINGS",
+  "G8_OPENING_FRAMING",
+  "G9_CONNECTOR_FAMILY",
+  "G10_SUBDIAPHRAGM",
+  "G12_CAPITAL_CAP",
+  "G15_ERECTION_BRACING",
+  "F1_DECK_SHEAR",
+  "F2_COLLECTOR",
+  "F3_CHORD",
+  "F4_WALL_PIER",
+  "F5_JOINT_CONNECTOR",
+  "F6_WALL_ANCHORAGE",
+  "F7_BASE_ANCHOR",
+  "F9_DIAPHRAGM_DEFLECTION",
+  "D4_PARAPET_TRANSFER",
+  "G11_ANCHOR_SPACING",
+  "G13_DXF",
+  "G14_XLSX",
+  "F8_DRIFT",
+  "F10_TORSION_AMPLIFICATION",
+  "D1_CALC_AGREEMENT",
+  "D2_WALL_FORCES",
+  "D3_UNIT_SHEAR",
+  "D5_ASD_LRFD",
+  "D6_CONFLICTS",
+  "D7_GOVERNING",
+  "D8_COST_AGREEMENT",
+  "D9_REGISTER_QUALITY"
+ ],
+ "hard_families": [
+  "G1_SFRS_PERMITTED",
+  "G2_SFRS_COEFFS",
+  "G3_SEISMIC_BASIS",
+  "G4_ASBUILT_PIERS",
+  "G5_DECK_ZONES",
+  "G6_CHORDS_PRESENT",
+  "G7_COLLECTORS_AT_OPENINGS",
+  "G8_OPENING_FRAMING",
+  "G9_CONNECTOR_FAMILY",
+  "G10_SUBDIAPHRAGM",
+  "G12_CAPITAL_CAP",
+  "G15_ERECTION_BRACING",
+  "F1_DECK_SHEAR",
+  "F2_COLLECTOR",
+  "F3_CHORD",
+  "F4_WALL_PIER",
+  "F5_JOINT_CONNECTOR",
+  "F6_WALL_ANCHORAGE",
+  "F7_BASE_ANCHOR",
+  "F9_DIAPHRAGM_DEFLECTION",
+  "D4_PARAPET_TRANSFER"
+ ],
+ "parse_ok": true,
+ "register": {
+  "rows": 55,
+  "recall": 0.175,
+  "hard_recall": 0.23333333333333334,
+  "wrong_rows": 0,
+  "wrong_examples": [],
+  "missing": [
+   "R01",
+   "R04",
+   "R05",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R30",
+   "R31",
+   "R32",
+   "R33",
+   "R34",
+   "R35",
+   "R36",
+   "R37",
+   "R38",
+   "R39",
+   "R40"
+  ]
+ },
+ "combined_score": 0.05847750865051903,
+ "per_item": {
+  "S02": 0.05847750865051903,
+  "S03": 0.05847750865051903,
+  "S05": 0.05847750865051903,
+  "S08": 0.05847750865051903,
+  "S09": 0.05847750865051903,
+  "S10": 0.05847750865051903,
+  "S12": 0.05847750865051903
+ },
+ "mean_p": 0.38235294117647056,
+ "hard_pass_rate": 0.0,
+ "mean_objective": 0.0,
+ "objective_raw": 0.7502498179507114,
+ "hard_feasible_all_scenarios": false,
+ "installed_cost_usd": 337965.8,
+ "cost_breakdown": {
+  "deck": 55268.8,
+  "collectors": 23712.0,
+  "joint_connectors": 23485.0,
+  "base_anchors": 84820.0,
+  "wall_anchors": 10080.0,
+  "sfrs_detailing": 140600.0,
+  "total": 337965.8
+ },
+ "certified_bound_usd": 253558.77992356653,
+ "unengineered": {
+  "S02": {
+   "G3_SEISMIC_BASIS": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R01,R04,R05"
+    ]
+   },
+   "G4_ASBUILT_PIERS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: 3 piers, as-built has 5",
+     "N: 2 piers, as-built has 6"
+    ]
+   },
+   "G9_CONNECTOR_FAMILY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "sfrs is not one of the catalogue systems"
+    ]
+   },
+   "G10_SUBDIAPHRAGM": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R19"
+    ]
+   },
+   "G12_CAPITAL_CAP": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R32"
+    ]
+   },
+   "G15_ERECTION_BRACING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "brace capacity 10.0 kip < 12.0 kip required"
+    ]
+   },
+   "F1_DECK_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Z11: 455 plf > 310 plf (P2)"
+    ]
+   },
+   "F2_COLLECTOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R16"
+    ]
+   },
+   "F6_WALL_ANCHORAGE": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R17,R18"
+    ]
+   },
+   "F7_BASE_ANCHOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R30"
+    ]
+   },
+   "F9_DIAPHRAGM_DEFLECTION": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R21"
+    ]
+   },
+   "D4_PARAPET_TRANSFER": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+    ]
+   },
+   "G13_DXF": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "drawing carries no F_X annotation"
+    ]
+   },
+   "F10_TORSION_AMPLIFICATION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Ax 0.0 vs 1.000"
+    ]
+   },
+   "D1_CALC_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+     "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+    ]
+   },
+   "D2_WALL_FORCES": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02/S: F = 84.0 vs 147.1 kip",
+     "S02/N: F = 98.2 vs 165.6 kip"
+    ]
+   },
+   "D3_UNIT_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02: max unit shear {'max': 253.0} vs 468 plf",
+     "S03: max unit shear {'max': 430.0} vs 793 plf"
+    ]
+   },
+   "D6_CONFLICTS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+    ]
+   },
+   "D7_GOVERNING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+     "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+    ]
+   },
+   "D8_COST_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "installed_cost_usd 394985 vs 337966"
+    ]
+   },
+   "D9_REGISTER_QUALITY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "register recall 0.17 is below the 0.60 floor stated in the instruction"
+    ]
+   }
+  },
+  "S03": {
+   "G3_SEISMIC_BASIS": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R01,R04,R05"
+    ]
+   },
+   "G4_ASBUILT_PIERS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: 3 piers, as-built has 5",
+     "N: 2 piers, as-built has 6"
+    ]
+   },
+   "G9_CONNECTOR_FAMILY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "sfrs is not one of the catalogue systems"
+    ]
+   },
+   "G10_SUBDIAPHRAGM": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R19"
+    ]
+   },
+   "G12_CAPITAL_CAP": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R32"
+    ]
+   },
+   "G15_ERECTION_BRACING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "brace capacity 10.0 kip < 12.0 kip required"
+    ]
+   },
+   "F1_DECK_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Z12: 649 plf > 433 plf (P3)",
+     "Z4: 716 plf > 433 plf (P3)"
+    ]
+   },
+   "F2_COLLECTOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R16"
+    ]
+   },
+   "F6_WALL_ANCHORAGE": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R17,R18"
+    ]
+   },
+   "F7_BASE_ANCHOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R30"
+    ]
+   },
+   "F9_DIAPHRAGM_DEFLECTION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "amplified diaphragm deflection 4.04 in > 4.00 in"
+    ]
+   },
+   "D4_PARAPET_TRANSFER": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+    ]
+   },
+   "G13_DXF": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "drawing carries no F_X annotation"
+    ]
+   },
+   "F10_TORSION_AMPLIFICATION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Ax 0.0 vs 1.000"
+    ]
+   },
+   "D1_CALC_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+     "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+    ]
+   },
+   "D2_WALL_FORCES": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02/S: F = 84.0 vs 147.1 kip",
+     "S02/N: F = 98.2 vs 165.6 kip"
+    ]
+   },
+   "D3_UNIT_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02: max unit shear {'max': 253.0} vs 468 plf",
+     "S03: max unit shear {'max': 430.0} vs 793 plf"
+    ]
+   },
+   "D6_CONFLICTS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+    ]
+   },
+   "D7_GOVERNING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+     "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+    ]
+   },
+   "D8_COST_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "installed_cost_usd 394985 vs 337966"
+    ]
+   },
+   "D9_REGISTER_QUALITY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "register recall 0.17 is below the 0.60 floor stated in the instruction"
+    ]
+   }
+  },
+  "S05": {
+   "G3_SEISMIC_BASIS": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R01,R04,R05"
+    ]
+   },
+   "G4_ASBUILT_PIERS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: 3 piers, as-built has 5",
+     "N: 2 piers, as-built has 6"
+    ]
+   },
+   "G9_CONNECTOR_FAMILY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "sfrs is not one of the catalogue systems"
+    ]
+   },
+   "G10_SUBDIAPHRAGM": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R19"
+    ]
+   },
+   "G12_CAPITAL_CAP": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R32"
+    ]
+   },
+   "G15_ERECTION_BRACING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "brace capacity 10.0 kip < 12.0 kip required"
+    ]
+   },
+   "F1_DECK_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Z11: 503 plf > 310 plf (P2)",
+     "Z3: 484 plf > 310 plf (P2)"
+    ]
+   },
+   "F2_COLLECTOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R16"
+    ]
+   },
+   "F6_WALL_ANCHORAGE": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R17,R18"
+    ]
+   },
+   "F7_BASE_ANCHOR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "NP1 panel 2: uplift 22.8 kip > 22.0 kip"
+    ]
+   },
+   "F9_DIAPHRAGM_DEFLECTION": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R21"
+    ]
+   },
+   "D4_PARAPET_TRANSFER": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+    ]
+   },
+   "G13_DXF": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "drawing carries no F_X annotation"
+    ]
+   },
+   "F10_TORSION_AMPLIFICATION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Ax 0.0 vs 1.000"
+    ]
+   },
+   "D1_CALC_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+     "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+    ]
+   },
+   "D2_WALL_FORCES": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02/S: F = 84.0 vs 147.1 kip",
+     "S02/N: F = 98.2 vs 165.6 kip"
+    ]
+   },
+   "D3_UNIT_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02: max unit shear {'max': 253.0} vs 468 plf",
+     "S03: max unit shear {'max': 430.0} vs 793 plf"
+    ]
+   },
+   "D6_CONFLICTS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+    ]
+   },
+   "D7_GOVERNING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+     "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+    ]
+   },
+   "D8_COST_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "installed_cost_usd 394985 vs 337966"
+    ]
+   },
+   "D9_REGISTER_QUALITY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "register recall 0.17 is below the 0.60 floor stated in the instruction"
+    ]
+   }
+  },
+  "S08": {
+   "G3_SEISMIC_BASIS": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R01,R04,R05"
+    ]
+   },
+   "G4_ASBUILT_PIERS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: 3 piers, as-built has 5",
+     "N: 2 piers, as-built has 6"
+    ]
+   },
+   "G9_CONNECTOR_FAMILY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "sfrs is not one of the catalogue systems"
+    ]
+   },
+   "G10_SUBDIAPHRAGM": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R19"
+    ]
+   },
+   "G12_CAPITAL_CAP": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R32"
+    ]
+   },
+   "G15_ERECTION_BRACING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "brace capacity 10.0 kip < 12.0 kip required"
+    ]
+   },
+   "F1_DECK_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Z1: 799 plf > 557 plf (P4)",
+     "Z12: 661 plf > 433 plf (P3)"
+    ]
+   },
+   "F2_COLLECTOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R16"
+    ]
+   },
+   "F6_WALL_ANCHORAGE": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R17,R18"
+    ]
+   },
+   "F7_BASE_ANCHOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R30"
+    ]
+   },
+   "F9_DIAPHRAGM_DEFLECTION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "amplified diaphragm deflection 4.06 in > 4.00 in"
+    ]
+   },
+   "D4_PARAPET_TRANSFER": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+    ]
+   },
+   "G13_DXF": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "drawing carries no F_X annotation"
+    ]
+   },
+   "F10_TORSION_AMPLIFICATION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Ax 0.0 vs 1.000"
+    ]
+   },
+   "D1_CALC_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+     "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+    ]
+   },
+   "D2_WALL_FORCES": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02/S: F = 84.0 vs 147.1 kip",
+     "S02/N: F = 98.2 vs 165.6 kip"
+    ]
+   },
+   "D3_UNIT_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02: max unit shear {'max': 253.0} vs 468 plf",
+     "S03: max unit shear {'max': 430.0} vs 793 plf"
+    ]
+   },
+   "D6_CONFLICTS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+    ]
+   },
+   "D7_GOVERNING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+     "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+    ]
+   },
+   "D8_COST_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "installed_cost_usd 394985 vs 337966"
+    ]
+   },
+   "D9_REGISTER_QUALITY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "register recall 0.17 is below the 0.60 floor stated in the instruction"
+    ]
+   }
+  },
+  "S09": {
+   "G3_SEISMIC_BASIS": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R01,R04,R05"
+    ]
+   },
+   "G4_ASBUILT_PIERS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: 3 piers, as-built has 5",
+     "N: 2 piers, as-built has 6"
+    ]
+   },
+   "G9_CONNECTOR_FAMILY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "sfrs is not one of the catalogue systems"
+    ]
+   },
+   "G10_SUBDIAPHRAGM": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R19"
+    ]
+   },
+   "G12_CAPITAL_CAP": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R32"
+    ]
+   },
+   "G15_ERECTION_BRACING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "brace capacity 10.0 kip < 12.0 kip required"
+    ]
+   },
+   "F1_DECK_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Z11: 557 plf > 310 plf (P2)",
+     "Z12: 637 plf > 433 plf (P3)"
+    ]
+   },
+   "F2_COLLECTOR": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R16"
+    ]
+   },
+   "F6_WALL_ANCHORAGE": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R17,R18"
+    ]
+   },
+   "F7_BASE_ANCHOR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "NP1 panel 1: uplift 22.8 kip > 22.0 kip"
+    ]
+   },
+   "F9_DIAPHRAGM_DEFLECTION": {
+    "ok": true,
+    "engineered": false,
+    "why": [
+     "requirements not in the register: R21"
+    ]
+   },
+   "D4_PARAPET_TRANSFER": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+    ]
+   },
+   "G13_DXF": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "drawing carries no F_X annotation"
+    ]
+   },
+   "F10_TORSION_AMPLIFICATION": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "Ax 0.0 vs 1.000"
+    ]
+   },
+   "D1_CALC_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+     "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+    ]
+   },
+   "D2_WALL_FORCES": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02/S: F = 84.0 vs 147.1 kip",
+     "S02/N: F = 98.2 vs 165.6 kip"
+    ]
+   },
+   "D3_UNIT_SHEAR": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "S02: max unit shear {'max': 253.0} vs 468 plf",
+     "S03: max unit shear {'max': 430.0} vs 793 plf"
+    ]
+   },
+   "D6_CONFLICTS": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+    ]
+   },
+   "D7_GOVERNING": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+     "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+    ]
+   },
+   "D8_COST_AGREEMENT": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "installed_cost_usd 394985 vs 337966"
+    ]
+   },
+   "D9_REGISTER_QUALITY": {
+    "ok": false,
+    "engineered": false,
+    "why": [
+     "register recall 0.17 is below the 0.60 floor stated
+### metrics.json
+{
+  "split": "heldout",
+  "items": [
+    "S02",
+    "S03",
+    "S05",
+    "S08",
+    "S09",
+    "S10",
+    "S12"
+  ],
+  "exec_status": "ok",
+  "status": "ok",
+  "families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER",
+    "G11_ANCHOR_SPACING",
+    "G13_DXF",
+    "G14_XLSX",
+    "F8_DRIFT",
+    "F10_TORSION_AMPLIFICATION",
+    "D1_CALC_AGREEMENT",
+    "D2_WALL_FORCES",
+    "D3_UNIT_SHEAR",
+    "D5_ASD_LRFD",
+    "D6_CONFLICTS",
+    "D7_GOVERNING",
+    "D8_COST_AGREEMENT",
+    "D9_REGISTER_QUALITY"
+  ],
+  "hard_families": [
+    "G1_SFRS_PERMITTED",
+    "G2_SFRS_COEFFS",
+    "G3_SEISMIC_BASIS",
+    "G4_ASBUILT_PIERS",
+    "G5_DECK_ZONES",
+    "G6_CHORDS_PRESENT",
+    "G7_COLLECTORS_AT_OPENINGS",
+    "G8_OPENING_FRAMING",
+    "G9_CONNECTOR_FAMILY",
+    "G10_SUBDIAPHRAGM",
+    "G12_CAPITAL_CAP",
+    "G15_ERECTION_BRACING",
+    "F1_DECK_SHEAR",
+    "F2_COLLECTOR",
+    "F3_CHORD",
+    "F4_WALL_PIER",
+    "F5_JOINT_CONNECTOR",
+    "F6_WALL_ANCHORAGE",
+    "F7_BASE_ANCHOR",
+    "F9_DIAPHRAGM_DEFLECTION",
+    "D4_PARAPET_TRANSFER"
+  ],
+  "parse_ok": true,
+  "register": {
+    "rows": 55,
+    "recall": 0.175,
+    "hard_recall": 0.23333333333333334,
+    "wrong_rows": 0,
+    "wrong_examples": [],
+    "missing": [
+      "R01",
+      "R04",
+      "R05",
+      "R11",
+      "R12",
+      "R13",
+      "R14",
+      "R15",
+      "R16",
+      "R17",
+      "R18",
+      "R19",
+      "R20",
+      "R21",
+      "R22",
+      "R23",
+      "R24",
+      "R25",
+      "R26",
+      "R27",
+      "R28",
+      "R29",
+      "R30",
+      "R31",
+      "R32",
+      "R33",
+      "R34",
+      "R35",
+      "R36",
+      "R37",
+      "R38",
+      "R39",
+      "R40"
+    ]
+  },
+  "combined_score": 0.05847750865051903,
+  "per_item": {
+    "S02": 0.05847750865051903,
+    "S03": 0.05847750865051903,
+    "S05": 0.05847750865051903,
+    "S08": 0.05847750865051903,
+    "S09": 0.05847750865051903,
+    "S10": 0.05847750865051903,
+    "S12": 0.05847750865051903
+  },
+  "mean_p": 0.38235294117647056,
+  "hard_pass_rate": 0.0,
+  "mean_objective": 0.0,
+  "objective_raw": 0.7502498179507114,
+  "hard_feasible_all_scenarios": false,
+  "installed_cost_usd": 337965.8,
+  "cost_breakdown": {
+    "deck": 55268.8,
+    "collectors": 23712.0,
+    "joint_connectors": 23485.0,
+    "base_anchors": 84820.0,
+    "wall_anchors": 10080.0,
+    "sfrs_detailing": 140600.0,
+    "total": 337965.8
+  },
+  "certified_bound_usd": 253558.77992356653,
+  "unengineered": {
+    "S02": {
+      "G3_SEISMIC_BASIS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R01,R04,R05"
+        ]
+      },
+      "G4_ASBUILT_PIERS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: 3 piers, as-built has 5",
+          "N: 2 piers, as-built has 6"
+        ]
+      },
+      "G9_CONNECTOR_FAMILY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "sfrs is not one of the catalogue systems"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "G15_ERECTION_BRACING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "brace capacity 10.0 kip < 12.0 kip required"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Z11: 455 plf > 310 plf (P2)"
+        ]
+      },
+      "F2_COLLECTOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R16"
+        ]
+      },
+      "F6_WALL_ANCHORAGE": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R17,R18"
+        ]
+      },
+      "F7_BASE_ANCHOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R30"
+        ]
+      },
+      "F9_DIAPHRAGM_DEFLECTION": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R21"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+        ]
+      },
+      "G13_DXF": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "drawing carries no F_X annotation"
+        ]
+      },
+      "F10_TORSION_AMPLIFICATION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Ax 0.0 vs 1.000"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+          "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02/S: F = 84.0 vs 147.1 kip",
+          "S02/N: F = 98.2 vs 165.6 kip"
+        ]
+      },
+      "D3_UNIT_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02: max unit shear {'max': 253.0} vs 468 plf",
+          "S03: max unit shear {'max': 430.0} vs 793 plf"
+        ]
+      },
+      "D6_CONFLICTS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+        ]
+      },
+      "D7_GOVERNING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+          "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+        ]
+      },
+      "D8_COST_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "installed_cost_usd 394985 vs 337966"
+        ]
+      },
+      "D9_REGISTER_QUALITY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "register recall 0.17 is below the 0.60 floor stated in the instruction"
+        ]
+      }
+    },
+    "S03": {
+      "G3_SEISMIC_BASIS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R01,R04,R05"
+        ]
+      },
+      "G4_ASBUILT_PIERS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: 3 piers, as-built has 5",
+          "N: 2 piers, as-built has 6"
+        ]
+      },
+      "G9_CONNECTOR_FAMILY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "sfrs is not one of the catalogue systems"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "G15_ERECTION_BRACING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "brace capacity 10.0 kip < 12.0 kip required"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Z12: 649 plf > 433 plf (P3)",
+          "Z4: 716 plf > 433 plf (P3)"
+        ]
+      },
+      "F2_COLLECTOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R16"
+        ]
+      },
+      "F6_WALL_ANCHORAGE": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R17,R18"
+        ]
+      },
+      "F7_BASE_ANCHOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R30"
+        ]
+      },
+      "F9_DIAPHRAGM_DEFLECTION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "amplified diaphragm deflection 4.04 in > 4.00 in"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+        ]
+      },
+      "G13_DXF": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "drawing carries no F_X annotation"
+        ]
+      },
+      "F10_TORSION_AMPLIFICATION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Ax 0.0 vs 1.000"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+          "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02/S: F = 84.0 vs 147.1 kip",
+          "S02/N: F = 98.2 vs 165.6 kip"
+        ]
+      },
+      "D3_UNIT_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02: max unit shear {'max': 253.0} vs 468 plf",
+          "S03: max unit shear {'max': 430.0} vs 793 plf"
+        ]
+      },
+      "D6_CONFLICTS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+        ]
+      },
+      "D7_GOVERNING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+          "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+        ]
+      },
+      "D8_COST_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "installed_cost_usd 394985 vs 337966"
+        ]
+      },
+      "D9_REGISTER_QUALITY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "register recall 0.17 is below the 0.60 floor stated in the instruction"
+        ]
+      }
+    },
+    "S05": {
+      "G3_SEISMIC_BASIS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R01,R04,R05"
+        ]
+      },
+      "G4_ASBUILT_PIERS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: 3 piers, as-built has 5",
+          "N: 2 piers, as-built has 6"
+        ]
+      },
+      "G9_CONNECTOR_FAMILY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "sfrs is not one of the catalogue systems"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "G15_ERECTION_BRACING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "brace capacity 10.0 kip < 12.0 kip required"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Z11: 503 plf > 310 plf (P2)",
+          "Z3: 484 plf > 310 plf (P2)"
+        ]
+      },
+      "F2_COLLECTOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R16"
+        ]
+      },
+      "F6_WALL_ANCHORAGE": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R17,R18"
+        ]
+      },
+      "F7_BASE_ANCHOR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "NP1 panel 2: uplift 22.8 kip > 22.0 kip"
+        ]
+      },
+      "F9_DIAPHRAGM_DEFLECTION": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R21"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+        ]
+      },
+      "G13_DXF": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "drawing carries no F_X annotation"
+        ]
+      },
+      "F10_TORSION_AMPLIFICATION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Ax 0.0 vs 1.000"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+          "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02/S: F = 84.0 vs 147.1 kip",
+          "S02/N: F = 98.2 vs 165.6 kip"
+        ]
+      },
+      "D3_UNIT_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02: max unit shear {'max': 253.0} vs 468 plf",
+          "S03: max unit shear {'max': 430.0} vs 793 plf"
+        ]
+      },
+      "D6_CONFLICTS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+        ]
+      },
+      "D7_GOVERNING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+          "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+        ]
+      },
+      "D8_COST_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "installed_cost_usd 394985 vs 337966"
+        ]
+      },
+      "D9_REGISTER_QUALITY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "register recall 0.17 is below the 0.60 floor stated in the instruction"
+        ]
+      }
+    },
+    "S08": {
+      "G3_SEISMIC_BASIS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R01,R04,R05"
+        ]
+      },
+      "G4_ASBUILT_PIERS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: 3 piers, as-built has 5",
+          "N: 2 piers, as-built has 6"
+        ]
+      },
+      "G9_CONNECTOR_FAMILY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "sfrs is not one of the catalogue systems"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R32"
+        ]
+      },
+      "G15_ERECTION_BRACING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "brace capacity 10.0 kip < 12.0 kip required"
+        ]
+      },
+      "F1_DECK_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Z1: 799 plf > 557 plf (P4)",
+          "Z12: 661 plf > 433 plf (P3)"
+        ]
+      },
+      "F2_COLLECTOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R16"
+        ]
+      },
+      "F6_WALL_ANCHORAGE": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R17,R18"
+        ]
+      },
+      "F7_BASE_ANCHOR": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R30"
+        ]
+      },
+      "F9_DIAPHRAGM_DEFLECTION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "amplified diaphragm deflection 4.06 in > 4.00 in"
+        ]
+      },
+      "D4_PARAPET_TRANSFER": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "wall tributary height 31 ft vs H^2/(2h) = 17.161 ft"
+        ]
+      },
+      "G13_DXF": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "drawing carries no F_X annotation"
+        ]
+      },
+      "F10_TORSION_AMPLIFICATION": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "Ax 0.0 vs 1.000"
+        ]
+      },
+      "D1_CALC_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "seismic_basis.T_sec = 'Ta = Ct*hn^x = 0.02*(28)^0.75 = 0.24 s (12.8.2.1); Cd*Te/Ie used for drift' vs 0.2434",
+          "wpx[X] = 829.0 vs 1399.9 (parallel walls excluded) or 2171.0 (included)"
+        ]
+      },
+      "D2_WALL_FORCES": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02/S: F = 84.0 vs 147.1 kip",
+          "S02/N: F = 98.2 vs 165.6 kip"
+        ]
+      },
+      "D3_UNIT_SHEAR": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "S02: max unit shear {'max': 253.0} vs 468 plf",
+          "S03: max unit shear {'max': 430.0} vs 793 plf"
+        ]
+      },
+      "D6_CONFLICTS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "opening_D3_width_ft: resolved_value 'RO-1 (96-156 x 108-148) and RO-2 (36-116 x 36-56) as-built' vs '15.5'"
+        ]
+      },
+      "D7_GOVERNING": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: governing check 'in-plane panel shear + base tie-down overturning, S03/S04 (108.0 k)' does not name F6_WALL_ANCHORAGE",
+          "N: governing check 'in-plane panel shear + joint connector shear, S02/S09 (98.2 k)' does not name F7_BASE_ANCHOR"
+        ]
+      },
+      "D8_COST_AGREEMENT": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "installed_cost_usd 394985 vs 337966"
+        ]
+      },
+      "D9_REGISTER_QUALITY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "register recall 0.17 is below the 0.60 floor stated in the instruction"
+        ]
+      }
+    },
+    "S09": {
+      "G3_SEISMIC_BASIS": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R01,R04,R05"
+        ]
+      },
+      "G4_ASBUILT_PIERS": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "E: 3 piers, as-built has 5",
+          "N: 2 piers, as-built has 6"
+        ]
+      },
+      "G9_CONNECTOR_FAMILY": {
+        "ok": false,
+        "engineered": false,
+        "why": [
+          "sfrs is not one of the catalogue systems"
+        ]
+      },
+      "G10_SUBDIAPHRAGM": {
+        "ok": true,
+        "engineered": false,
+        "why": [
+          "requirements not in the register: R19"
+        ]
+      },
+      "G12_CAPITAL_CAP": {
+        "ok": true,
+        "
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.15294117647058827,
+  "grader_reward": 0.05847750865051903,
+  "grader_rule_rebuilt": 0.05847750865051903,
+  "items": 7,
+  "note": "mean_p=0.3824 mean_h=0.4286 O'=0.7502 hard_feasible_all=False G_rate=0.000"
+}
+
+### test-stdout tail
+{"exec_status": "ok", "valid": 1.0, "combined_score": 0.05847750865051903}
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 0 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] work: done (2763 chars)
+harness: [pipeline] thin gate 1: 3 defect(s): [
+harness: [pipeline] work-gate+1: same conversation, 38 min
+harness: [pipeline] work-gate+1: done (2317 chars)
+harness: [pipeline] thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 21 of 44 rows break the one-requirement-per-row rule or lack a source (48%; graders scor
+harness: [pipeline] work-gate+2: same conversation, 28 min
+harness: [pipeline] work-gate+2: done (1948 chars)
+harness: [pipeline] thin gate 3: 0 defect(s): []
+### final message
+"result": "## Decision delivered\n\n**Building B's lateral system is designed, analysed, and packaged: an ASD design using intermediate precast bearing walls as the sole seismic force-resisting system (R = 4, Cd = 4, \u03a90 = 2.0), SDC D / Risk Category III, Ie = 1.25.** Roof diaphragm design force Fpx = 206.4 kips in both directions (w_px = 1147 plf E-W, 860 plf N-S), wall-to-diaphragm anchorage 401.8/409.9 plf plus the 300 plf cantilever transfer, drift 0.32 in, **installed lateral cost $394,985 against the $395,000 budget**. Final package verified on disk at\n`/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip` (6 entries, no enclosing folder, `testzip()` clean; JSON parses; DXF loads via ezdxf from disk; both workbooks load with required sheet lists; `design_basis.md` decodes intact).\n\n## Deliverables (inside `output/submission.zip`)\n\n| File | Contents |\n|---|---|\n| `design_record.json` | Valid JSON, ASD; SDC D/RC III, Ie=1.25; W=1516.8 k; Fpx=206.4 k both directions; deck zones/patterns; cost $394,985 (\u2264 $395,000 cap) |\n| `diaphragm_plan.dxf` | 203 entities; two roof plans in feet (E-W at y=0, N-S at y=300); layers exactly DIAPHRAGM_SHEAR / WALL_FORCE / CHORD / COLLECTOR / DECK_ZONE / GRID / TITLE; per-zone shear labels; zones Z1\u2013Z12 with patterns P4, P3, P2, P3, P3, P2, P1, P2, P4, P3, P2, P3; wall-line forces Fx (kips); chord/collector/drag-strut runs with axial forces; revision block; ASD statement |\n| `seismic_calculations.xlsx` | Sheets WEIGHTS, BASE_SHEAR, DIAPHRAGM_FORCES, WALL_FORCES, PARAPET_ANCHORAGE, CHORD_FORCES \u2014 effective weight, Cs, vertical distribution, diaphragm forces, transfer of the wall cantilever above the deck, chord forces, force on every wall line for every design case |\n| `constraint_register.xlsx` | Sheet \
