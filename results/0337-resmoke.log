@@ -1,0 +1,8 @@
+0135-speclist-smoke.sh
+0137-speclist-smoke2.sh
+0140-r13-speclist-paired.sh
+0150-r14-speclist-replicate.sh
+0160-r15-6h.sh
+2026-12-10T22:20:48Z queue: start 0135-speclist-smoke
+DEV-ENTRY-READY at /home/ple/ple-dev-spec (model z-ai/glm-5.3-flash, mode pipeline, budget 2700)
+2026-12-10T22:20:49Z speclist smoke start code b9bf363 PLE_
