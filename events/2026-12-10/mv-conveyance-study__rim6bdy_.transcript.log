@@ -131,3 +131,13 @@
 02:55:14 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '6,71p' est.py && echo ---MAT--- && sed -n '155,182p' est.py && echo ---SEG--- && sed -n '240,300p' est.py"}
 02:55:20 [work] CALLS bash: {"command": "sed -n '300,420p' est.py"}
 02:56:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '300,420p' est.py"}
+02:59:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '182,240p' est.py"}
+02:59:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && cat run.py && echo ===== && wc -l sub.py wb.py est.py"}
+02:59:43 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '71,155p' est.py"}
+02:59:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '1,6p' est.py && echo ---- && sed -n '303,306p' est.py && echo ====SUB==== && sed -n '1,120p' sub.py"}
+02:59:52 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && sed -n '120,324p' sub.py"}
+03:02:07 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind/work && cat wb.py"}
+03:02:13 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && ls 50_cost/ 2>/dev/null | head -30; f=$(ls | grep -i PJB); echo \"F=$f\"; ls *.txt 2>/dev/null; ls /tmp/txt 2>/dev/null | head -50"}
+03:02:16 [work] CALLS bash: {"command": "cat /tmp/txt/50_cost_Subcontract_Quote_PJB-8817_Jack_and_Bore.pdf.txt"}
+03:02:31 [work] CALLS bash: {"command": "cat /tmp/txt/50_cost_Subcontract_Quote_ADD-26-311_HDD.pdf.txt"}
+03:03:12 [work] CALLS bash: {"command": "grep -n -i -E \"thermal resist|rho|\u00b0C-cm|ohm-cm\" /tmp/txt/30_geotech_GEO-24-0117_Geotechnical_Report.pdf.txt | head -20; echo ====; grep -n -i -E \"thermal resist\" /tmp/txt/geo.txt | head"}

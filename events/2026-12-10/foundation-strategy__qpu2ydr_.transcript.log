@@ -142,3 +142,7 @@
 02:55:48 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/work && sed -n '1,132p' inputs.py | tail -110 && echo ============ && cat optimize.py"}
 02:57:56 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && cat structural/AV-CR-2604_base_reactions.csv | grep -v '^#'"}
 02:58:04 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && python3 - <<'EOF'\nimport docx\nd=docx.Document('structural/AV-CR-2604_load_combination_memo.docx')\nfor p in d.paragraphs:\n    if p.text.strip(): print(p.text)\nfor t in d.tables:\n    for r in t.rows: print(' | '.join(c.text for c in r.cells))\nEOF"}
+03:00:59 [work] CALLS bash: {"command": "sed -n '/^3. DESIGN/,/^6\\./p' /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt"}
+03:01:06 [work] CALLS bash: {"command": "awk 'NR>40 && NR<140' /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt"}
+03:01:11 [work] CALLS bash: {"command": "awk 'NR<42' /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt"}
+03:02:00 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && python3 - <<'EOF'\nt=open('structural/AV-CR-2604_column_grid.dxf').read().splitlines()\n# collect TEXT entities with position\ncur=None; ent=None; x=y=None\nfor i in range(0,len(t)-1,2):\n    c=t[i].strip(); v=t[i+1]\n    if c=='0':\n        ent=v; x=y=None\n    elif c=='10': x=v\n    elif c=='20': y=v\n    elif c=='1
