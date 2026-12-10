@@ -1,0 +1,8 @@
+22:23:37 tools: plekit.py installed
+22:23:39 tools: reqscan.py installed
+22:23:40 tools: drawkit installed
+22:23:40 thin: deliverables ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip']; requirements brief 0 lines
+22:23:40 work: start, 19 min
+22:23:41 spec: start, 8 min, in parallel with the work step
+22:23:41 spec: failed: KeyError: '"id"'
+22:23:41 spec: 0 requirement(s) {}
