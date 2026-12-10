@@ -9,3 +9,8 @@
 17:49:28 work-gate+1: done (2052 chars)
 17:49:34 thin gate 2: 2 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 1 of 90 rows break the one-requirement-per-row rule or lack a source (1%; graders score register precision): row 65: cites several clauses (one requirement per row)', "[HARD] traceability: 12 of 68 HARD requirements have no check that reads the delivered value: no che
 17:49:34 work-gate+2: same conversation, 14 min
+18:01:36 work-gate+2: done (2462 chars)
+18:01:41 thin gate 3: 1 defect(s): ["[HARD] traceability: 1 of 68 HARD requirements have no check that reads the delivered value: no check ['REQ-082'], literal values []. Add check_read(<id>, lambda: <read the deliverable>, op, limit, unit) to /tmp/ple_work/checks.py for each"]
+18:01:41 work-gate+3: same conversation, 2 min
+18:03:34 work-gate+3: done (2052 chars)
+18:03:35 checker requirements: skipped, 4 min left
