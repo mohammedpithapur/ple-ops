@@ -1,0 +1,5 @@
+2:# r12: paired, 3 h, same 12 tasks: A = plain start + end gate, B = A + independent checkers
+8:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=6 bash ~/ple-r12/dev/make_dev_entry.sh ~/ple-dev-r12p $M pipeline 10800 >> ~/plan.log 2>&1
+9:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0 PLE_CHECKERS=requirements,recompute,statements" MIN_INTERVAL=6 bash ~/ple-r12/dev/make_dev_entry.sh ~/ple-dev-r12t $M pipeline 10800 >> ~/plan.log 2>&1
+0120-r11-paired.sh
+0130-r12-checkers-paired.sh
