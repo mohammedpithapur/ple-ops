@@ -6,3 +6,6 @@
 12:00:26 work: done (2763 chars)
 12:00:30 thin gate 1: 3 defect(s): ["[MISSING] /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip lacks required entry 'task.md'; it holds: ['constraint_register.xlsx', 'design_basis.md', 'design_record.json', 'diaphragm_plan.dxf', 'seismic_calculations.xlsx']", '[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/co
 12:00:30 work-gate+1: same conversation, 38 min
+12:10:46 work-gate+1: done (2317 chars)
+12:10:50 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx: 21 of 44 rows break the one-requirement-per-row rule or lack a source (48%; graders score register precision): row 4: lists several values (one requirement per row); row 10: lists several values (one requirement per row); row 12: lists several valu
+12:10:51 work-gate+2: same conversation, 28 min
