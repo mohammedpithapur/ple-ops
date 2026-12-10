@@ -118,3 +118,6 @@
 15:58:14 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '5698,5757p' EnergyPlus_src_CondenserLoopTowers.cc"}
 15:58:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '4990,5125p' EnergyPlus_src_CondenserLoopTowers.cc"}
 16:00:47 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n '85,135p' EnergyPlus_datasets_PerfCurves.idf"}
+16:01:18 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && pdftotext -layout vendor_data/VD-01_Cooling_Tower_Submittal_CTX.pdf - 2>/dev/null || pdftotext -layout vendor_data/VD-01*.pdf - 2>/dev/null || ls vendor_data/"}
+16:05:33 [work] CALLS bash: {"command": "cat /tmp/work/PW-LTR-014_Reclaimed_Water_Allocation.txt; echo ====SITE; ls site/; echo ====WT01; python3 -c \"\nimport docx2txt\" 2>/dev/null; python3 /tmp/work/docx2txt.py site/WT-01_Water_Treatment_Program_Memo.docx 2>/dev/null || ls /tmp/work/"}
+16:05:49 [work] CALLS bash: {"command": "cat /tmp/work/WT-01_Water_Treatment_Program_Memo.txt; echo =====UT01; cat /tmp/work/UT-01_Electric_Service_Rate_Confirmation.txt; echo ====PW019; cat /tmp/work/PW-LTR-019_Amendment_1_ANNEX_Allocation.txt"}
