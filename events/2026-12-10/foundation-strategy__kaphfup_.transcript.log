@@ -328,3 +328,13 @@
 17:27:19 [work] CALLS bash: {"command": "sed -n '/^def check(/,/^def check_read/p' /tmp/ple_work/plekit.py | head -45; echo ====; sed -n '1,40p' /tmp/ple_work/gate.py"}
 17:27:45 [work] CALLS bash: {"command": "sed -n '1,60p' /tmp/ple_work/plekit.py; grep -n \"def cell\\|def csv_value\\|def csv_column\\|def requirements\\|def xlsx\\|def Value\\|class Value\" /tmp/ple_work/plekit.py"}
 17:27:48 [work] CALLS bash: {"command": "sed -n '120,260p' /tmp/ple_work/plekit.py"}
+17:30:12 [work] CALLS bash: {"command": "sed -n '258,300p' /tmp/ple_work/plekit.py; echo ===; grep -n \"checks.py\\|check_results\\|reglint\\|trace\" /tmp/ple_work/gate.py | head; echo ===; ls /tmp/ple_work/"}
+17:30:21 [work] CALLS bash: {"command": "sed -n '/^def check_read/,/^def summary/p' /tmp/ple_work/plekit.py; echo ====TRACE; cat /tmp/ple_work/trace.py | head -60"}
+17:30:29 [work] CALLS bash: {"command": "python3 - <<'EOF'\nimport json\nrows=json.load(open('/tmp/ple_work/register.json'))\nprint(len(rows))\nfor r in rows: print(r['req_id'], r['kind'], r['document'][:40], '|', r['clause'][:30], '|', r['value'][:40])\nEOF"}
+17:30:40 [work] CALLS bash: {"command": "tail -5 /tmp/ple_work/pipeline.log; echo ===; grep -n \"trace.py\\|reglint.py\\|checks.py\" /tmp/ple_work/transcript.log | tail -8; echo ===; ls -la /filesystem/dc_structural__foundation_strategy__blind/output/ 2>/dev/null; ls /tmp/*.py 2>/dev/null"}
+17:30:51 [work] CALLS bash: {"command": "grep -n \"def add\\|add(\" /tmp/writers.py | head -60; wc -l /tmp/writers.py"}
+17:30:59 [work] CALLS bash: {"command": "sed -n 135,260p /tmp/writers.py"}
+17:31:39 [work] CALLS bash: {"command": "grep -n \"182\\|228\\|1.42\\|38\\|46\\|CY\\|lb\" /tmp/engine.py | head -20; grep -n \"CONC\\|conc_price\\|PRICE\" /tmp/engine.py | head"}
+17:33:25 [work] CALLS bash: {"command": "cat > /tmp/newreg.py <<'PYEOF'\n# -*- coding: utf-8 -*-\nNEW = r'''\nR = []\ndef add(req_id, doc, clause, req, val, unit, kind, appl, res):\n    R.append([req_id, doc, clause, req, val, unit, kind, appl, res])\n\nadd(\"R01\", \"UFC 3-220-01\", \"Table 2-3\",\n    \"Minimum factor of safety on bearing capacity by occupancy class shall be at least the tabulated value for each pad\",\n  
+17:33:29 [work] CALLS bash: {"command": "cd /tmp && python3 writers.py 2>&1 | tail -12"}
+17:33:33 [work] CALLS bash: {"command": "cd /tmp && rm -rf xtract && mkdir xtract && cd xtract && python3 -c \"\nimport zipfile; zipfile.ZipFile('/filesystem/dc_structural__foundation_strategy__blind/output/submission.zip').extractall()\" && python3 /tmp/ple_work/reglint.py '[\"/tmp/xtract/constraint_register.xlsx\"]' 2>&1 | tail -6"}
