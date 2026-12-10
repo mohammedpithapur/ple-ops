@@ -12,3 +12,6 @@
 20:10:25 work-gate+2: done (1906 chars)
 20:10:30 thin gate 3: 0 defect(s): []
 20:10:30 check-requirements: start, 10 min
+20:20:48 check-requirements: done (69 chars)
+20:20:49 checker requirements: 0 finding(s) in 10 min: []
+20:20:49 check-recompute: start, 10 min
