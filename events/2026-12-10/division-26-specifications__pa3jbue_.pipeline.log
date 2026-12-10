@@ -12,3 +12,6 @@
 20:07:42 check-recompute: done (3033 chars)
 20:07:42 checker recompute: 0 finding(s) in 9 min: []
 20:07:42 check-statements: start, 10 min
+20:17:58 check-statements: done (13309 chars)
+20:17:59 checker statements: 12 finding(s) in 10 min: ["Every section's SUBMITTALS article is empty: the sentence 'Submit the following ", "Every section's 1.1 REFERENCES article retains only the lead-in sentence 'The pu", 'SI/metric units are retained in the spec text although SOW 3.3 requires English ', '26 20 00 retains full articles for systems the project does not have, contrary t']
+20:17:59 work-checks+1: same conversation, 61 min
