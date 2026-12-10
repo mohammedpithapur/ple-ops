@@ -106,3 +106,9 @@
 16:09:06 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '2845,2895p' UFGS_03_30_00_Cast-in-Place_Concrete.txt; sed -n '2960,3000p' UFGS_03_30_00_Cast-in-Place_Concrete.txt"}
 16:09:14 [work] CALLS bash: {"command": "cd /tmp/txt; sed -n '2997,3060p' UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -50; grep -n -B4 -A14 \"W0\\|W1 \" UFGS_03_30_00_Cast-in-Place_Concrete.txt | head -40"}
 16:10:47 [work] SAYS: All parameters pinned. Now I write the build script: || CALLS write_file: {"path": "/tmp/build/analysis.py", "content": "\"\"\"Cattail Run Data Campus - Phase 1 foundation strategy analysis engine.\"\"\"\nimport json, math, csv, re, os\n\nFT3_PER_CY = 27.0\nPCF_RC = 150.0\nPCF_STEEL = 490.0\nGAMMA_W = 62.4\n\n# ---------------- source data (verified against data room) ----------------\nPADS = [\"CR-P1\",\"CR-P2\",\"CR-P3\",\"CR-P4\",\"CR-P5\",\"CR-P6\"]\n\n# geotechnica
+16:11:55 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind; cat project/structural/AV-CR-2604_base_reactions.csv | sed 's/#.*//' | grep -v '^$'"}
+16:12:41 [work] (empty turn)
+16:12:49 [work] CALLS bash: {"command": "grep -n -i \"replacement\\|Ra \\|diameter\\|treatment\\|mobilis\\|mobiliz\\|rig\" /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt | head -30"}
+16:12:57 [work] CALLS bash: {"command": "sed -n '10,60p' /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt"}
+16:14:17 [work] CALLS write_file: {"path": "/tmp/build/build.py", "content": "\"\"\"Cattail Run Data Campus - Phase 1 foundation strategy: full deliverable builder.\"\"\"\nimport json, math, csv, os, zipfile\nimport openpyxl\nfrom openpyxl.styles import Font\n\nOUT = \"/filesystem/dc_structural__foundation_strategy__blind/output\"\nos.makedirs(OUT, exist_ok=True)\nPADS = [\"CR-P1\",\"CR-P2\",\"CR-P3\",\"CR-P4\",\"CR-P5\",\"CR-P6\"
+16:16:03 [work] CALLS bash: {"command": "cd /tmp/build && timeout 600 python3 build.py 2>&1 | tail -40"}

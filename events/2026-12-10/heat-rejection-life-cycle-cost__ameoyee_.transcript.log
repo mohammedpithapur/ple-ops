@@ -132,3 +132,7 @@
 16:10:43 [work] CALLS bash: {"command": "sed -n '5617,5680p' /tmp/work/ufm2026.txt; echo =====; sed -n '5862,5915p' /tmp/work/ufm2026.txt"}
 16:10:52 [work] CALLS bash: {"command": "grep -n -i \"evaporat\" /tmp/work/ufm2026.txt | awk -F: '$1>5440 && $1<5600'; echo ===; sed -n '/5-2.2/,/5-2.3/p' /tmp/work/ufm2026.txt | head -80"}
 16:11:06 [work] CALLS bash: {"command": "sed -n '5440,5535p' /tmp/work/ufm2026.txt"}
+16:11:18 [work] CALLS bash: {"command": "sed -n '/^6.6 /,/^6.7 /p' /tmp/work/DC-02.txt"}
+16:11:23 [work] CALLS bash: {"command": "sed -n '/^6.8 /,/^6.10 /p' /tmp/work/DC-02.txt"}
+16:11:38 [work] CALLS bash: {"command": "sed -n '/^6.11 /,/^6.12 /p' /tmp/work/DC-02.txt; sed -n '/^6.12 /,/^7\\./p' /tmp/work/DC-02.txt | head -60"}
+16:16:07 [work] CALLS bash: {"command": "awk 'NR>=44 && NR<=100' /tmp/work/DC-02.txt | grep -n \"6.1[0-9]\\|6\\.[0-9] \" ; grep -n \"6\\.[0-9]\" /tmp/work/DC-02.txt | head -30"}
