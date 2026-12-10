@@ -1,0 +1,43 @@
+Thu Dec 10 08:45:42 UTC 2026
+/dev/root       495G  356G  140G  72% /
+0120-r11-paired.sh
+0130-r12-checkers-paired.sh
+2026-12-10T06:13:39Z r11 paired start code 3c158f1 checkers: escape JSON braces in 
+DEV-ENTRY-READY at /home/ple/ple-dev-r11p (model z-ai/glm-5.3-flash, mode single, budget 10800)
+DEV-ENTRY-READY at /home/ple/ple-dev-r11t (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+== r11pa
+cooling-water-flush-plan 06:15 08:40 reward=0.208  in=10.1M out=0.21M
+foundation-strategy running
+frame-extension-method 06:15 08:38 reward=0.308  in=5.0M out=0.25M
+heat-rejection-life-cycle-cost running
+lv-cable-sizing running
+mv-conveyance-study running
+== r11ta
+cooling-water-flush-plan running
+foundation-strategy running
+frame-extension-method 06:20 08:39 reward=0.339  in=4.3M out=0.24M
+    thin gate 1: 1 defect
+    thin gate 1: 1 defect
+    thin gate 2: 0 defect
+    thin gate 2: 0 defect
+heat-rejection-life-cycle-cost running
+lv-cable-sizing running
+mv-conveyance-study running
+== r11pb
+division-26-specifications running
+emergency-spillway-check 04:48 05:14 reward=None InfraError in=0.0M out=0.00M
+fire-solve-convergence 04:48 05:14 reward=None HealthcheckError in=0.0M out=0.00M
+fire-test-validation-memo 04:48 05:42 reward=0.644  in=1.9M out=0.06M
+seismic-diaphragm-shear running
+wind-diaphragm-shear running
+== r11tb
+division-26-specifications running
+emergency-spillway-check running
+fire-solve-convergence 04:53 05:54 reward=None EnvironmentStartTimeoutError in=0.0M out=0.00M
+fire-test-validation-memo 04:53 06:09 reward=0.755  in=3.5M out=0.10M
+    thin gate 1: 0 defect
+    thin gate 1: 0 defect
+seismic-diaphragm-shear running
+wind-diaphragm-shear running
+== r12pa
+== r12ta
