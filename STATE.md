@@ -215,3 +215,4 @@ E4ds_v4 4vCPU/32GB (DASv5 quota 0; fallback E2ds_v4). 3 NVIDIA builder keys (MOD
 - Dec 10 06:50 IST: r9 verdict: plain 0.290 vs thin 0.254 -> base = plain. r10 (checkers on thin, d8c90ac) running since 22:34Z. r11 queued (plain vs plain+gate). Then checkers on plain.
 - Dec 10 08:45 IST: r10 checkers did not run (format bug, fixed 3c158f1). r11 running since 01:41Z; r12 queued (checkers on plain start).
 - Dec 10 14:40 IST: r11 wave 1 done (plain .251 vs plain+gate .224); upgrade restart incident fixed; r11 rerun in progress (wave 1 again, then wave 2); r12 queued.
+- Dec 10 16:20 IST: ops runner hung since 09:17Z (jobs 0309/0310 pending); queue + watcher still running. Asked user to restart ple-ops. r11 rerun wave 2 running; r12 queued as A gate vs B gate+checkers.
