@@ -1,29 +1,29 @@
-# Live tasks — 2026-12-10T23:16Z
+# Live tasks — 2026-12-10T23:22Z
 
 2 task container(s) running. Finished since watcher start: emergency-spillway-check__dghjsjb_ @06:15, division-26-specifications__t5zyrsz_ @06:15, wind-diaphragm-shear__dpwszwa_ @06:15, seismic-diaphragm-shear__gsxzucx_ @06:15, division-26-specifications__ziqwrzc_ @06:15, wind-diaphragm-shear__eqcjc8a_ @06:15, seismic-diaphragm-shear__3bmjy3x_ @06:15, cooling-water-flush-plan__j8uoh6v_ @08:40, frame-extension-method__fj2kgf5_ @08:40, frame-extension-method__x4mxt2r_ @08:40, mv-conveyance-study__9uqnbxp_ @08:56, cooling-water-flush-plan__krqjnhk_ @08:56, mv-conveyance-study__g87x7uf_ @09:06, foundation-strategy__pjkq6xb_ @09:11, lv-cable-sizing__vdsu4mv_ @09:16, heat-rejection-life-cycle-cost__blcjybb_ @09:21, foundation-strategy__2rsx4iy_ @09:21, heat-rejection-life-cycle-cost__xahjyfq_ @09:21, lv-cable-sizing__nxr2r9t_ @09:21, fire-solve-convergence__ftwqzrr_ @09:57, fire-solve-convergence__adgrdkj_ @09:57, emergency-spillway-check__wxsl6zn_ @10:13, emergency-spillway-check__vbmrujt_ @10:23, fire-test-validation-memo__cz7v6an_ @10:28, fire-test-validation-memo__ezsg6jy_ @10:33, division-26-specifications__xx7r7ys_ @12:10, seismic-diaphragm-shear__awjxovu_ @12:16, division-26-specifications__alfa5yd_ @12:26, seismic-diaphragm-shear__av6dked_ @12:31, wind-diaphragm-shear__tkf3xel_ @12:31, wind-diaphragm-shear__naldmxf_ @12:41, fire-solve-convergence__fau9ygw_ @13:52, fire-solve-convergence__mmsyhv2_ @14:48, frame-extension-method__ng8uwtw_ @17:18, lv-cable-sizing__mjpwcz9_ @17:33, frame-extension-method__k2hzf94_ @17:33, foundation-strategy__kaphfup_ @17:44, cooling-water-flush-plan__2mzhguu_ @17:49, mv-conveyance-study__tunvqkr_ @17:49, mv-conveyance-study__beabeq3_ @17:54, heat-rejection-life-cycle-cost__ameoyee_ @18:04, cooling-water-flush-plan__jt2565s_ @18:04, foundation-strategy__g93cdvj_ @18:09, heat-rejection-life-cycle-cost__ndhyjmc_ @18:09, lv-cable-sizing__y9wjxeo_ @18:09, fire-solve-convergence__wudmpre_ @18:40, emergency-spillway-check__wn5dwxh_ @18:56, fire-solve-convergence__pzlsjmd_ @18:56, fire-test-validation-memo__3ytzypv_ @19:01, emergency-spillway-check__vdrswv7_ @19:22, fire-test-validation-memo__hhpxyvz_ @19:47, seismic-diaphragm-shear__hfcmgav_ @20:28, division-26-specifications__amygyu7_ @20:33, wind-diaphragm-shear__qsskj7r_ @20:49, division-26-specifications__pa3jbue_ @20:59, seismic-diaphragm-shear__wrvtppd_ @21:09, wind-diaphragm-shear__a2jrbrs_ @21:14, fire-solve-convergence__esy49wp_ @22:15, lv-cable-sizing__3udvyn3_ @23:06, cooling-water-flush-plan__e2wdtrb_ @23:11
 
-### cooling-water-flush-plan__zih2mml_  (6 minutes ago)
+### cooling-water-flush-plan__zih2mml_  (11 minutes ago)
 - phase: 23:10:54 spec: start, 8 min, in parallel with the work step
-- turns 51, calls {'read': 25, 'write': 26, 'run': 5}, first write at turn 2, reads since write 1
+- turns 72, calls {'read': 34, 'write': 37, 'run': 6}, first write at turn 2, reads since write 6
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep
 - recent errors:
 - last turns:
-  - `23:16:03 [work] CALLS bash: {"command": "cd /tmp && python3 ascii_read.py /tmp/imgs/SW-02_Municipal_Water_Analysis_Lab_Report_0.png 540 935 150 790 2 2>/dev/null | head -40"}`
-  - `23:16:08 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && python3 - <<'EOF'\nimport numpy as np, pickle\nsrc=open(\"ocr2.py\").read()\nsrc=src.replace('if __name__==\"__main__\":','if False:')\nns={}\nexec(src, ns)\n# instrument\nfrom scipy import ndimage\nfrom PIL import`
-  - `23:16:12 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF' 2>/dev/null\nimport numpy as np\nfrom PIL import Image\nfrom scipy import ndimage\nim=np.array(Image.open('/tmp/imgs/SW-02_Municipal_Water_Analysis_Lab_Report_0.png').convert('L'))\nink=im<140\nlab,n=ndimage.la`
-  - `23:16:25 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF' 2>/dev/null\nimport numpy as np\nfrom PIL import Image\nfrom scipy import ndimage\nim=np.array(Image.open('/tmp/imgs/SW-02_Municipal_Water_Analysis_Lab_Report_0.png').convert('L'))\nink=im<140\nlab,n=ndimage.la`
-  - `23:16:39 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && cat > ocr3.py <<'EOF'\nimport sys, numpy as np\nfrom scipy import ndimage\nfrom PIL import Image, ImageFont, ImageDraw\n\nFONTS = {\n 'vera':\"/usr/local/lib/python3.12/site-packages/reportlab/fonts/Vera.ttf\",\n '`
-  - `23:16:56 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && python3 - <<'EOF'\nimport pymupdf\nfor name,out in [(\"SW-03_Sanitary_Sewer_Discharge_Authorization\",\"sw03a_raw.png\"),\n                 (\"SW-02_Municipal_Water_Analysis_Lab_Report\",\"sw02_raw.png\")]:\n    do`
+  - `23:21:28 [work] CALLS bash: {"command": "sed -n '/CHAPTER 6 CLOSED INDUSTRIAL WATER SYSTEMS/,$p' /tmp/ufc.txt | sed -n '1,400p' | grep -v \"^$\" | head -260"}`
+  - `23:21:36 [work] CALLS bash: {"command": "grep -n \"6-2.2\\|Table 6-2\\|Table 6-1\\|Table 6-3\\|6-2.1 \" /tmp/ufc.txt | tail -20; echo ----; grep -n \"Pre-Operational Cleaning\\|10-1.1\" /tmp/ufc.txt | tail -5"}`
+  - `23:21:40 [work] CALLS bash: {"command": "sed -n '7440,7700p' /tmp/ufc.txt | grep -v \"^$\" | head -200"}`
+  - `23:21:48 [work] CALLS bash: {"command": "grep -n -i \"passivat\\|film\" /tmp/ufc.txt | head -30; echo \"=== rinse/flush velocity\"; grep -n -i \"flushing velocity\\|rinse\" /tmp/ufc.txt | head -20"}`
+  - `23:21:53 [work] CALLS bash: {"command": "grep -n \"Table 5-11\\|5-2.4\\|Guidelines for Passive\" /tmp/ufc.txt | tail; grep -n -i \"keep.*suspension\\|suspension\" /tmp/ufc.txt | head -10; grep -n -i \"6-2.5\\|Layup\" /tmp/ufc.txt | tail -5"}`
+  - `23:22:04 [work] CALLS bash: {"command": "sed -n '5960,6000p' /tmp/ufc.txt | grep -v \"^$\"; echo \"=== 7040\"; sed -n '7040,7075p' /tmp/ufc.txt | grep -v \"^$\"; echo \"=== 6780-6900 Table 5-11\"; sed -n '6700,6800p' /tmp/ufc.txt | grep -v \"^$\""}`
 
-### lv-cable-sizing__6yvunff_  (6 minutes ago)
+### lv-cable-sizing__6yvunff_  (11 minutes ago)
 - phase: 23:10:50 spec: start, 8 min, in parallel with the work step
-- turns 48, calls {'write': 17, 'read': 31, 'run': 6}, first write at turn 1, reads since write 14
+- turns 64, calls {'write': 18, 'read': 45, 'run': 8}, first write at turn 1, reads since write 1
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep
 - recent errors:
 - last turns:
-  - `23:16:28 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec/txt && grep -n \"3-2.3.3\\|Load Analysis\" criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.pdf.txt | head; grep -n \"3-6.3\\|3-2.1 \" criteria_UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf.txt | head`
-  - `23:16:31 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec/txt && sed -n '1237,1345p' criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.pdf.txt"}`
-  - `23:16:38 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec/txt && grep -n -i \"spare\" criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.pdf.txt | head -20; echo ====; sed -n '677,760p' criteria_UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf.txt"}`
-  - `23:16:42 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec/txt && sed -n '1380,1440p' criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.pdf.txt"}`
-  - `23:16:53 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec/txt && sed -n '1828,1930p' criteria_UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf.txt"}`
-  - `23:16:57 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec/txt && sed -n '1930,1960p' criteria_UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.pdf.txt; echo ===MEMO===; cat site_M-501-C_ambient_temperature_coordination_memo.pdf.txt; echo ===GEO===; cat site_GEO-4210-T_the`
+  - `23:19:46 [work] CALLS bash: {"command": "sed -n '/^ 4/,$p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}`
+  - `23:19:51 [work] CALLS bash: {"command": "cat /filesystem/electrical__lv_cable_sizing__blind/project/vendor/Cascadia_Wire_price_list_2026.csv; echo ======; sed -n '/^ 1/,$p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt | head -40"}`
+  - `23:19:58 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project; python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook(\"schedules/P-4210_equipment_schedule.xlsx\")\nws=wb.worksheets[0]\nfor r in ws.iter_rows(values_only=True):\n    if r`
+  - `23:20:03 [work] CALLS bash: {"command": "cat /tmp/txt/Cascadia_Wire_engineering_data_2026.txt | sed -n '30,201p'"}`
+  - `23:20:22 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/drawings; python3 - <<'EOF' > /tmp/e619.txt 2>&1\nimport ezdxf\nfor f in [\"E-619_duct_bank_sections.dxf\",\"E-618_riser_diagram.dxf\"]:\n    d=ezdxf.readfile(f)\n    print(\"=====\`
+  - `23:21:38 [work] CALLS bash: {"command": "sed -n '60,106p' /tmp/e619.txt; echo =====; cd /filesystem/electrical__lv_cable_sizing__blind/project; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('schedules/P-4210_connected_load_schedule.xlsx')\nws=wb.worksheets[0]\nfor r i`
