@@ -86,3 +86,9 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - Runner: rebase.autoStash=true on the VM repo, so modified evidence files can no longer block the runner's pull.
 - Correction: r12 wave 2 started 18:23Z, minutes after I told the user nothing was running. VM must stay on.
 - Queued (user can't stop the VM until ~Dec 12 morning): 0150 r14 = r13 replicate (24 paired trials total for the speclist decision); 0160 r15 = 6 h budget on wave-1 tasks, both configs (B only if smoke passed), to compare with 3 h trials in r13/r14. Expected end ~01:00 IST Dec 12; ~24 VM-hours, about Rs 550 of credit.
+
+## Dec 11 04:25 IST: smoke 1 failed, fixed, re-queued
+- Smoke 0135: spec reader died at start with KeyError '"id"' on both tasks: serve.Agent .format()s the system prompt, and I had un-doubled the JSON braces (same class of bug as r10's checkers). My unit test used a stub that never formatted the prompt, so it passed. Fix (harness 1a94d15): keep braces doubled; the test now formats the prompt exactly as serve does. A broken commit (2386db4, syntax) was on main for ~3 min; nothing cloned it.
+- Re-queued as 0137 (same smoke) ahead of r13, so r13/r14 still run if it passes. Schedule shifts ~1 h (r15 ends ~02:00 IST Dec 12).
+- r12 wave 2 (6 tasks): gate .352 vs gate+checkers .232 (fire-solve in B had no reward line; spillway .541 -> .270, fire-test .620 -> .476). Full r12 (12 tasks, A vs B): checkers do not help; they hurt on wave 2. Checkers stay off.
+- Lesson for the writeup: every new prompt now gets a test that renders it the way the agent loop does.
