@@ -54,3 +54,6 @@
 06:48:59 [work] CALLS bash: {"command": "cd /tmp/work && grep -n -i \"suspend\\|flushing velocity\\|minimum velocity\" ufc.txt | head -30"}
 06:49:17 [work] CALLS bash: {"command": "cd /tmp/work && grep -n -i \"closed system\\|closed-loop\\|closed loop\" ufc.txt | head -40"}
 06:49:31 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '8500,8900p' ufc.txt"}
+06:52:20 [work] CALLS bash: {"command": "cd /tmp/work && grep -n -i \"passivat\" ufc.txt | head -40"}
+06:52:33 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '8280,8470p' ufc.txt"}
+06:52:59 [work] CALLS read_file: {"path": "/tmp/work/spec232516.txt"}

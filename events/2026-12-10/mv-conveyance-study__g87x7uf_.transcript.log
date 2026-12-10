@@ -64,3 +64,14 @@
 06:51:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && pdftotext -layout 10_criteria/usace/EP_1110-1-8_2021.pdf /tmp/epmain.txt && grep -n -i \"fuel\" /tmp/epmain.txt | head -20 && wc -l /tmp/epmain.txt"}
 06:51:41 [work] CALLS bash: {"command": "sed -n '/Changes in Fuel Cost/,$p' /tmp/epmain.txt | sed -n '/^ *3-9 /,/^ *3-11/p' | grep -v \"^$\" | head -70"}
 06:51:51 [work] CALLS bash: {"command": "grep -n \"3-9\\|3-10\\|3-11 \" /tmp/epmain.txt | head; sed -n '/3-9\\./,$p' /tmp/epmain.txt | head -80"}
+06:52:02 [work] CALLS bash: {"command": "grep -n \"Fuel\" /tmp/epmain.txt | sed -n '8,25p'; awk 'NR>1700 && NR<2108' /tmp/epmain.txt | grep -n -i \"chapter 3\\|adjust\\|fuel\" | head -20"}
+06:52:14 [work] CALLS bash: {"command": "sed -n '1137,1200p' /tmp/epmain.txt"}
+06:52:28 [work] CALLS bash: {"command": "cat /tmp/cost_Fuel_Supplier_Invoice_FSI-0826-2207.txt; echo =====; cat /tmp/cost_Surety_Bond_Rate_Letter_2026.txt; echo =====; python3 -c \"\nimport json;d=json.load(open('/filesystem/final_batch4__electrical_task12_conveyance_study__blind/50_cost/BLS_PPI_WPU102603_2024-2026.json'));print(json.dumps(d)[:1200])\""}
+06:52:39 [work] CALLS bash: {"command": "grep -n -B2 -A6 -i \"escalat\" /tmp/rfp.txt | head -60"}
+06:52:59 [work] CALLS bash: {"command": "sed -n '99,117p' /tmp/rfp.txt"}
+06:53:21 [work] CALLS bash: {"command": "grep -n \"11-2.1\\|11-2.2\\|11-2.3\\|Value Adjustment\" /tmp/UFC_3-740-05_2022_C1.txt | head"}
+06:53:39 [work] CALLS bash: {"command": "sed -n '2645,2760p' /tmp/UFC_3-740-05_2022_C1.txt"}
+06:54:07 [work] CALLS bash: {"command": "sed -n '117,132p' /tmp/rfp.txt"}
+06:54:20 [work] CALLS bash: {"command": "sed -n '/^13-3.2/,/^13-4/p' /tmp/UFC_3-740-05_2022_C1.txt | grep -v \"^$\" | head -50"}
+06:54:39 [work] CALLS bash: {"command": "grep -n \"T30DW022\\|P50WC002\\|C10BO003\\|C80TE008\\|H25CA040\" /tmp/ep7.txt; sed -n '5590,5598p' /tmp/ep7.txt"}
+06:55:12 [work] CALLS bash: {"command": "sed -n '2900,3035p' /tmp/ep7.txt | grep -v \"^$\" | head -40"}
