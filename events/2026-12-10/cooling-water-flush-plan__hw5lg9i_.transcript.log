@@ -126,3 +126,4 @@
 03:36:26 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && sed -n 100,145p work/docx_dump.txt"}
 03:41:25 [work] (empty turn)
 03:41:34 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind && sed -n 60,100p work/docx_dump.txt"}
+03:45:08 [work] CALLS write_file: {"path": "/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/work/build2.py", "content": "#!/usr/bin/env python3\n\"\"\"Build the Tull Creek PCW turnover package (7 deliverables + zip).\"\"\"\nimport math, os, json, csv, zipfile\nimport sys\nsys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))\nfrom eng import (CIRCUITS, LINES, EQUIP, SKID, SKID_CURVE, POWER, PROD, volumes,\
