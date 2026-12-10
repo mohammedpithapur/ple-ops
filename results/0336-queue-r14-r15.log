@@ -1,0 +1,13 @@
+/home/ple/queue/0150-r14-speclist-replicate.sh:2:# r14: replicate of r13 (A = plain start + end gate, B = A + PLE_SPECLIST), 3 h, same 12 tasks
+/home/ple/queue/0150-r14-speclist-replicate.sh:3:# SPECGUARD
+/home/ple/queue/0150-r14-speclist-replicate.sh:10:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=6 bash ~/ple-r14/dev/make_dev_entry.sh ~/ple-dev-r14p $M pipeline 10800 >> ~/plan.log 2>&1
+/home/ple/queue/0150-r14-speclist-replicate.sh:11:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0 PLE_SPECLIST=1" MIN_INTERVAL=6 bash ~/ple-r14/dev/make_dev_entry.sh ~/ple-dev-r14t $M pipeline 10800 >> ~/plan.log 2>&1
+/home/ple/queue/0160-r15-6h.sh:2:# r15: 6 h budget on the 6 wave-1 tasks: A = plain start + end gate, B = A + PLE_SPECLIST (B skipped if the smoke failed)
+/home/ple/queue/0160-r15-6h.sh:8:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=6 bash ~/ple-r15/dev/make_dev_entry.sh ~/ple-dev-r15p $M pipeline 21600 >> ~/plan.log 2>&1
+/home/ple/queue/0160-r15-6h.sh:9:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0 PLE_SPECLIST=1" MIN_INTERVAL=6 bash ~/ple-r15/dev/make_dev_entry.sh ~/ple-dev-r15t $M pipeline 21600 >> ~/plan.log 2>&1
+0130-r12-checkers-paired.sh
+0135-speclist-smoke.sh
+0140-r13-speclist-paired.sh
+0150-r14-speclist-replicate.sh
+0160-r15-6h.sh
+/dev/root       495G  311G  185G  63% /
