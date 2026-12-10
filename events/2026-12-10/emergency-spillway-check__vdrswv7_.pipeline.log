@@ -12,3 +12,6 @@
 19:00:56 check-recompute: done (5709 chars)
 19:00:56 checker recompute: 4 finding(s) in 8 min: ['Wrong detail cross-reference: the memo cites the basin outlet-control detail as ', 'Razor-thin capacity margin not flagged: the recomputed basin storage 6.4015 ac-f', "Quotation fidelity: the memo labels the G-4 quotation 'verbatim' but inserts '(H", 'Apron velocity is reported to 4 significant figures on a formula-dependent basis']
 19:00:56 check-statements: start, 10 min
+19:08:46 check-statements: done (4527 chars)
+19:08:46 checker statements: 4 finding(s) in 7 min: ["Wrong detail number cited: the memo attributes the outlet-control detail to 'Det", "The memo mischaracterizes the QA/QC checklist's scope to explain why the freeboa", "The amendment-trigger analysis presents the FCD letter's illustrative list as ex", 'The computed 30-inch RCP full-flow capacity of 20.51 cfs is stated without namin']
+19:08:47 work-checks+1: same conversation, 138 min
