@@ -6,3 +6,6 @@
 18:45:27 work: done (2656 chars)
 18:45:27 thin gate 1: 0 defect(s): []
 18:45:27 check-requirements: start, 10 min
+18:52:13 check-requirements: done (5121 chars)
+18:52:13 checker requirements: 3 finding(s) in 6 min: ["The third task question ('what the spillway detail and the basin notes have to s", "G-4 is presented as quoted 'verbatim' but the quotation adds text not in the sou", 'Internal contradiction on a designated record: §4 declares the storm drain HGL w']
+18:52:13 check-recompute: start, 10 min
