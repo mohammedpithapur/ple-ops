@@ -285,3 +285,15 @@
 01:29:17 [work] CALLS bash: {"command": "grep -n -i -E \"stress concentration|replacement ratio|5-11|5-12|5-13|5-14|modulus, kg|kg =\" /tmp/txt/project__references__FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt | head -40"}
 01:29:19 [work] CALLS bash: {"command": "sed -n '10540,10640p' /tmp/txt/project__references__FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt"}
 01:29:26 [work] CALLS bash: {"command": "sed -n '10980,11140p' /tmp/txt/project__references__FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt"}
+01:30:54 [work] CALLS bash: {"command": "cat /tmp/txt2/AV-CR-2604_RFI_log.xlsx.txt"}
+01:32:29 [work] CALLS bash: {"command": "grep -n -E \"4-1|shape|Shape|depth factor|s_c|s_q|s_\\x3B3|tilt|inclination\" /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt | sed -n '1,40p'"}
+01:32:32 [work] CALLS bash: {"command": "sed -n '2600,2760p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt"}
+01:32:49 [work] CALLS bash: {"command": "sed -n '2760,2960p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt"}
+01:34:04 [work] (empty turn)
+01:34:07 [work] CALLS bash: {"command": "sed -n '/TABLE 4-5/,/TABLE 4-6/p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt | head -60"}
+01:34:12 [work] CALLS bash: {"command": "sed -n '/TABLE 4-5/,/TABLE 4-7/p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt | sed -n '60,140p'"}
+01:34:19 [work] CALLS bash: {"command": "sed -n '/TABLE 4-6/,/4-12/p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt | head -80"}
+01:34:24 [work] CALLS bash: {"command": "sed -n '/TABLE 4-6/,/4-12/p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt | sed -n '80,160p'"}
+01:34:56 [work] CALLS bash: {"command": "grep -n \"0.2 K\\|0.2k\\|0.1 K\\|0.1k\\|0.4 B\\|0.4B\\|1 - 0.4\\|1-0.4\\|1 + 0.2\\|1+0.2\\|1 + 0.4\\|1+0.4\\|2tan\\|2 tan\" /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt | head -30"}
+01:34:59 [work] CALLS bash: {"command": "sed -n '4650,4760p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt"}
+01:35:11 [work] CALLS bash: {"command": "sed -n '4480,4650p' /tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt"}
