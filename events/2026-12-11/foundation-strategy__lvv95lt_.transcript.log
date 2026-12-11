@@ -240,3 +240,4 @@
 01:13:06 [work] CALLS bash: {"command": "python3 - <<'EOF'\nt=open('/tmp/txt/project__references__FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt').read()\nimport re\nfor m in re.finditer(r'Aggregate Pier|aggregate pier', t):\n    print(m.start(), t[m.start()-60:m.start()+60].replace('\\n',' | '))\nEOF"}
 01:13:11 [work] CALLS bash: {"command": "python3 - <<'EOF'\nt=open('/tmp/txt/project__references__FHWA_GEC13_Vol1_Ground_Modification_Methods.pdf.txt').read()\nseg=t[606393:614200]\nopen('/tmp/gec13_rap.txt','w').write(seg)\nEOF\nsed -n '1,220p' /tmp/gec13_rap.txt"}
 01:14:03 [work] CALLS bash: {"command": "cat /tmp/txt2/AV-CR-2604_RFI_log.xlsx.txt"}
+01:19:36 [work] CALLS bash: {"command": "cat /tmp/txt/project__cost__Kettleridge_Ground_Systems_budget_proposal.pdf.txt"}

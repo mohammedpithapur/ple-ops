@@ -269,3 +269,25 @@
 01:14:33 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2999,3010p ufg03.txt; echo ====; grep -n \"0.10 percent\\|0.20 percent\\|0.00200\\|sulfate concentration\\|S0 \" ufg03.txt | head"}
 01:14:41 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/references && pdftotext -layout EM_1110-2-2000_Concrete_for_Civil_Works_Structures.pdf /tmp/txt/em2000.txt 2>/dev/null; grep -n -i \"sulfate\" /tmp/txt/em2000.txt | head -20"}
 01:14:43 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 860,935p em2000.txt"}
+01:15:05 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 840,862p em2000.txt; echo ====UFC301; grep -n -i \"sulfate\\|exposure categ\\|S1\\|S2\\|19.3\" ufc30101.txt | sed -n 1,30p"}
+01:15:08 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2360,2420p ufc30101.txt"}
+01:15:15 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"Section 1904\\|1904\" ufc30101.txt | head; echo ===; sed -n 2228,2260p ufc30101.txt"}
+01:15:20 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2452,2520p ufc30101.txt"}
+01:15:27 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"ppm\\|percent by weight\\|by mass of soil\\|in soil\\|soil, %\\|0.10 - 0.20\\|0.10 to 0.20\" ufg03.txt | head; echo ===31; grep -n -i \"sulfate\" ufg31.txt | head"}
+01:15:37 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech && ls lab logs regional; python3 - <<'EOF'\nimport openpyxl, glob\nfor f in glob.glob('lab/*.xlsx'):\n    wb=openpyxl.load_workbook(f)\n    for ws in wb:\n        print('SHEET',ws.title,ws.dimensions)\n        for row in ws.iter_rows(values_only=True):\n            print(' | '.join('' if v is None else str(v) for
+01:15:57 [work] CALLS bash: {"command": "cat /tmp/txt/gdr.txt | sed -n 1,120p"}
+01:16:01 [work] CALLS bash: {"command": "cat /tmp/txt/civil.txt"}
+01:16:06 [work] CALLS bash: {"command": "cat /tmp/txt/kett.txt; echo ====BID; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('/filesystem/dc_structural__foundation_strategy__blind/project/cost/AV-CR-2604_bid_schedule_Rev1.xlsx')\nfor ws in wb:\n    print('SHEET',ws.title,ws.dimensions)\n    for row in ws.iter_rows(values_only=True):\n        print(' | '.join('' if v is None else str(v) for v in row))\n\""}
+01:16:17 [work] CALLS bash: {"command": "cat /tmp/dxf_parse.py 2>/dev/null || (cd /filesystem/dc_structural__foundation_strategy__blind/project/structural && python3 - <<'EOF'\nimport re\ntxt=open('AV-CR-2604_column_grid.dxf').read()\n# parse entities: TEXT with coordinates\nlines=[l.rstrip('\\n') for l in txt.split('\\n')]\nents=[]\ni=0\nwhile i<len(lines):\n    if lines[i].strip()=='TEXT' and i>0 and lines[i-1].strip()=='E
+01:16:22 [work] CALLS write_file: {"path": "/tmp/dxf_parse.py", "content": "import ezdxf\ndoc = ezdxf.readfile('/filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_column_grid.dxf')\nmsp = doc.modelspace()\nrows = []\nfor e in msp:\n    if e.dxftype() == 'TEXT':\n        rows.append((e.dxf.text, round(e.dxf.insert.x, 2), round(e.dxf.insert.y, 2)))\nrows.sort(key=lambda r: (r[2], r[1]))\nfor r in row
+01:16:31 [work] CALLS bash: {"command": "python3 /tmp/dxf_parse.py 2>&1 | head -70"}
+01:17:13 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/logs && pdftotext -layout BORING_LOG_B-101A.pdf /tmp/txt/log_101a.txt && sed -n 1,60p /tmp/txt/log_101a.txt"}
+01:17:39 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/references && for f in EM_1110-1-1905 EM_1110-2-2104 EM_1110-2-2502 FHWA_GEC6 FHWA_GEC13_Vol1; do ls | grep -i \"$f\" ; done"}
+01:17:44 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/references && pdftotext -layout EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf /tmp/txt/em1905full.txt && pdftotext -layout EM_1110-2-2104_Strength_Design_for_Reinforced_Concrete.pdf /tmp/txt/em2104full.txt && pdftotext -layout EM_1110-2-2502_Retaining_and_Flood_Walls.pdf /tmp/txt/em2502full.txt && wc -l /tmp/txt/em1905ful
+01:17:47 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"5-1\\|General Bearing Capacity\\|Shape Factor\\|Depth Factor\\|N\u03b3\\|water table\\|Water Table\" em1905full.txt | sed -n 1,40p"}
+01:17:53 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 3280,3320p em1905full.txt; echo ====; sed -n 660,730p em1905full.txt"}
+01:18:09 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"Equation 4-1\\|4-1      \\|(4-1)\\|TABLE 4-2\\|TABLE 4-3\\|TABLE 4-4\\|TABLE 4-5\\|TABLE 1-2\\|1-2  \" em1905full.txt | sed -n 1,30p"}
+01:18:14 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 1860,2000p em1905full.txt"}
+01:18:30 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2000,2130p em1905full.txt"}
+01:18:32 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2130,2250p em1905full.txt"}
+01:18:45 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2250,2380p em1905full.txt | grep -v \"^ *$\" | head -110"}
