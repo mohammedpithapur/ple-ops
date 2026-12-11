@@ -96,3 +96,4 @@
 00:57:54 [work] CALLS bash: {"command": "cd /tmp && sed -n '75,95p' spec232516.txt | cut -c1-3000"}
 00:57:59 [work] CALLS bash: {"command": "cd /tmp && sed -n '95,113p' spec232516.txt | cut -c1-3000"}
 00:58:36 [work] CALLS bash: {"command": "cd /tmp && sed -n '30,55p' spec232516.txt | cut -c1-3000"}
+01:04:10 [work] CALLS bash: {"command": "cd /tmp && cat >> model.py <<'EOF'\n\nimport itertools\nUNITS = ['FS-600-A','FS-600-B','FS-1200-A']\ndef unit_type(u): return 'FS-600' if '600' in u else 'FS-1200'\ndef rate(u): return 430.0 if '600' in u else 790.0\ndef kw(u): return 30.0 if '600' in u else 75.0\n\ndef max_Q(cid, combo):\n    d = circuit_calc(cid)\n    static, main = d['static'], d['main']\n    baseQ = d['Qreq']\n   
