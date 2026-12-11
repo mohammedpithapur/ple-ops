@@ -3,3 +3,6 @@
 23:58:57 tools: drawkit installed
 23:58:57 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 0 lines
 23:58:58 work: start, 310 min
+05:09:09 work: done (82 chars)
+05:09:12 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
+05:09:12 work-gate+1: same conversation, 45 min

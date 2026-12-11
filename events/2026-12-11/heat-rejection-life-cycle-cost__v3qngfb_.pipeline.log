@@ -3,3 +3,6 @@
 23:59:12 tools: drawkit installed
 23:59:12 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
 23:59:12 work: start, 310 min
+05:09:28 work: done (54 chars)
+05:09:30 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
+05:09:30 work-gate+1: same conversation, 45 min
