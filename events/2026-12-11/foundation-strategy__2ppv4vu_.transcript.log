@@ -292,3 +292,6 @@
 01:18:32 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2130,2250p em1905full.txt"}
 01:18:45 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2250,2380p em1905full.txt | grep -v \"^ *$\" | head -110"}
 01:24:03 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 2380,2470p em1905full.txt | grep -v \"^ *$\" | head -60; echo ===FS; sed -n 340,420p em1905full.txt | grep -v \"^ *$\" | head -50"}
+01:27:44 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"Table 2-3\\|TABLE 2-3\" ufc22001.txt | head; sed -n 655,720p ufc22001.txt"}
+01:27:50 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 760,850p ufc22001.txt"}
+01:27:54 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n 1140,1225p ufc22001.txt"}
