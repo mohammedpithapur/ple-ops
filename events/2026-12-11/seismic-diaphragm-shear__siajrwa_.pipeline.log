@@ -6,3 +6,5 @@
 12:19:37 work: done (0 chars)
 12:19:42 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
 12:19:42 work-gate+1: same conversation, 27 min
+12:46:17 work-gate+1: done (0 chars)
+12:46:20 thin gate 2: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
