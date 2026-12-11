@@ -6,3 +6,5 @@
 09:06:46 work: done (0 chars)
 09:06:49 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/field_eng__constructability_4d__blind/output/submission.zip', '[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
 09:06:49 work-gate+1: same conversation, 27 min
+09:33:25 work-gate+1: done (0 chars)
+09:33:28 thin gate 2: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/field_eng__constructability_4d__blind/output/submission.zip', '[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
