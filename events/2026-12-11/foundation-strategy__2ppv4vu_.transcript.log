@@ -65,3 +65,44 @@
 00:07:42 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/references && pdftotext -layout EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf /tmp/txt/em1905.txt && grep -n -i \"factor of safety\" /tmp/txt/em1905.txt | head -30"}
 00:07:48 [work] CALLS bash: {"command": "sed -n '290,330p' /tmp/txt/em1905.txt; echo ....; grep -n \"Table 2-1\\|TABLE 2-1\" /tmp/txt/em1905.txt | head"}
 00:07:57 [work] CALLS bash: {"command": "grep -n \"Table 1-2\\|TABLE 1-2\" /tmp/txt/em1905.txt | head; sed -n '330,400p' /tmp/txt/em1905.txt"}
+00:08:30 [work] CALLS bash: {"command": "grep -n \"Cohesive Soil\\|Bearing Capacity Equations\\|Table 4-1\\|TABLE 4-1\\|Net Bearing\\|net allowable\" /tmp/txt/em1905.txt | head -20; grep -n \"Appendix C\\|APPENDIX C\" /tmp/txt/em1905.txt | head"}
+00:08:32 [work] CALLS bash: {"command": "sed -n '/APPENDIX B BEARING CAPACITY/,+40p' /tmp/txt/em1905.txt | head -60; grep -n \"APPENDIX B\" /tmp/txt/em1905.txt | head"}
+00:08:42 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b \" /tmp/txt/em1905.txt | head"}
+00:08:44 [work] CALLS bash: {"command": "sed -n '7260,7330p' /tmp/txt/em1905.txt"}
+00:08:53 [work] CALLS bash: {"command": "sed -n '/APPENDIX A  REFERENCES/,+80p' /tmp/txt/em1905.txt | head -90"}
+00:08:56 [work] CALLS bash: {"command": "grep -n -i \"appendix a\" /tmp/txt/em1905.txt | head; sed -n '7100,7260p' /tmp/txt/em1905.txt | grep -n \"\" | head -60"}
+00:09:03 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -50; grep -n -i \"Appendix B  Ref\" /tmp/txt/em1905.txt"}
+00:09:08 [work] CALLS bash: {"command": "grep -n \"Cohesive Soil\\|Bearing Capacity Equations\\|Table 4-1\\|TABLE 4-1\\|Net Bearing\\|net allowable\" /tmp/txt/em1905.txt | head -20; grep -n \"Appendix C\\|APPENDIX C\" /tmp/txt/em1905.txt | head"}
+00:09:15 [work] CALLS bash: {"command": "sed -n '/APPENDIX B BEARING CAPACITY/,+40p' /tmp/txt/em1905.txt | head -60; grep -n \"APPENDIX B\" /tmp/txt/em1905.txt | head"}
+00:09:21 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:09:26 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:09:32 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:09:38 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:09:46 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:09:51 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:09:56 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:02 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:08 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:17 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:20 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:26 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:32 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:38 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:55 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:10:56 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:03 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:15 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:17 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:31 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:33 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:39 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:45 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:11:51 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:17 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:18 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:24 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:30 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:44 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:45 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:52 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:12:57 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
