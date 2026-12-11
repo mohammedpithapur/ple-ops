@@ -1,0 +1,4 @@
+2
+2
+7:#   MIN_INTERVAL=5 dev/make_dev_entry.sh ...   keep 5 s between one task's model calls (shared free tiers)
+23:if [ -n "${MIN_INTERVAL:-}" ]; then sed -i "s/^env:/env:\n  MODEL_MIN_INTERVAL_SEC: \"${MIN_INTERVAL}\"/" submission.yaml; fi
