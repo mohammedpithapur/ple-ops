@@ -92,3 +92,8 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - Re-queued as 0137 (same smoke) ahead of r13, so r13/r14 still run if it passes. Schedule shifts ~1 h (r15 ends ~02:00 IST Dec 12).
 - r12 wave 2 (6 tasks): gate .352 vs gate+checkers .232 (fire-solve in B had no reward line; spillway .541 -> .270, fire-test .620 -> .476). Full r12 (12 tasks, A vs B): checkers do not help; they hurt on wave 2. Checkers stay off.
 - Lesson for the writeup: every new prompt now gets a test that renders it the way the agent loop does.
+
+## Dec 11 06:00 IST: smoke 2, r15 B arm started late, r13/r14 re-queued
+- Smoke 2 (fixed code): no crash. With a 45 min budget the reader got 8 min (20% share) and was still reading the documents correctly when time ran out: 0 requirements, so the guard skipped r13/r14 and r15 started with A only. Not a code bug: the smoke budget was too short for the check it guarded. Lesson: a smoke must give each new phase the time it gets in the real run.
+- Started r15's B arm (PLE_SPECLIST, 6 h, wave-1 tasks) at 00:33Z as a separate systemd unit (ple-r15t), 38 min after A. Re-queued r13 (0170) and r14 (0180) without the guard; each waits for ple-r15t to end so no more than 12 containers run.
+- New timeline: r15 A ends ~06:00Z, B ~06:40Z; r13 ~06:45-13:50Z; r14 ~13:50-21:00Z (02:30 IST Dec 12).
