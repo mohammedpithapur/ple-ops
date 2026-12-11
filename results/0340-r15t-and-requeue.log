@@ -1,0 +1,19 @@
+/home/ple/ple-dev-r15t/harness.py
+/home/ple/ple-dev-r15t/submission.yaml
+Running as unit: ple-r15t.service; invocation ID: fc59432928b24dc8a6ba4de71950113b
+active
+src /home/ple/queue/done/0140-r13-speclist-paired.sh
+#!/usr/bin/env bash
+# r13: paired, 3 h, same 12 tasks: A = plain start + end gate, B = A + PLE_SPECLIST (spec reader + code-checked closure)
+while systemctl is-active -q ple-r15t; do sleep 120; done
+set -u; log() { echo "$(date -u +%FT%TZ) $*" >> ~/plan.log; }
+cd ~/ple && source ~/.local/bin/env
+src /home/ple/queue/done/0150-r14-speclist-replicate.sh
+#!/usr/bin/env bash
+# r14: replicate of r13 (A = plain start + end gate, B = A + PLE_SPECLIST), 3 h, same 12 tasks
+while systemctl is-active -q ple-r15t; do sleep 120; done
+set -u; log() { echo "$(date -u +%FT%TZ) $*" >> ~/plan.log; }
+cd ~/ple && source ~/.local/bin/env
+0160-r15-6h.sh
+0170-r13-speclist-paired.sh
+0180-r14-speclist-replicate.sh
