@@ -214,3 +214,7 @@
 00:40:48 [work] CALLS bash: {"command": "grep -n -A12 \"TABLE 2-3\" /tmp/txt/ufc22001.txt | head -40"}
 00:43:44 [work] CALLS bash: {"command": "sed -n '675,720p' /tmp/txt/ufc22001.txt"}
 00:43:53 [work] CALLS bash: {"command": "sed -n '/APPENDIX B BEST PRACTICES/,+60p' /tmp/txt/ufc22001.txt | grep -n \"\" | head -70"}
+00:46:22 [work] CALLS bash: {"command": "sed -n '/B-2/,/APPENDIX C/p' /tmp/txt/ufc22001.txt | grep -n -i \"frost\\|freezing\" | head; grep -n \"B-2\\.\\|B-3\\.\" /tmp/txt/ufc22001.txt | head"}
+00:46:33 [work] CALLS bash: {"command": "sed -n '/B-2.3/,+30p' /tmp/txt/ufc22001.txt | head -40; grep -n \"B-2.3\\|FREEZING AND THAWING\" /tmp/txt/ufc22001.txt"}
+00:46:35 [work] CALLS bash: {"command": "sed -n '/B-2.3  FREEZING/,+40p' /tmp/txt/ufc22001.txt; grep -n \"FREEZING AND THAWING CONDITIONS\" /tmp/txt/ufc22001.txt"}
+00:46:41 [work] CALLS bash: {"command": "sed -n '/APPENDIX B BEST PRACTICES/,$p' /tmp/txt/ufc22001.txt | sed -n '30,80p'"}
