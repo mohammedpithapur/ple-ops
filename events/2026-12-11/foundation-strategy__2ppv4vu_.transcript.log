@@ -154,3 +154,42 @@
 00:17:54 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
 00:18:02 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
 00:18:06 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:12 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:19 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:24 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:33 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:45 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:46 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:18:59 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:01 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:12 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:13 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:19 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:36 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:37 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:43 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:19:49 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:06 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:07 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:13 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:29 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:30 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:36 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:42 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:20:48 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:21:01 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:21:02 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b  ref\" /tmp/txt/em1905.txt"}
+00:21:10 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; \u03b3"}
+00:21:14 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60"}
+00:21:21 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"appendix b\" /tmp/txt/em1905.txt | head"}
+00:21:27 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; grep -n -i \"Bachelier\\|Bachus\" /tmp/txt/em1905.txt | head"}
+00:21:35 [work] CALLS bash: {"command": "sed -n '/Appendix B  Referenced/,+40p' /tmp/txt/em1905.txt | head -60; sed -n '6900,6960p' /tmp/txt/em1905.txt"}
+00:21:54 [work] CALLS bash: {"command": "cat /tmp/txt/Loudoun_County_AHJ_amendment_letter_LC-BD-26-0774.txt"}
+00:21:56 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && python3 - <<'EOF'\nimport openpyxl\nfor f in [\"owner/AV-CR-2604_RFI_log.xlsx\"]:\n    wb=openpyxl.load_workbook(f,data_only=True)\n    for ws in wb.worksheets:\n        for row in ws.iter_rows(values_only=True):\n            if any(v is not None for v in row):\n                print(\" || \".join(\"\" if v is None el
+00:22:15 [work] CALLS bash: {"command": "sed -n '1,45p' /tmp/txt/gdr.txt"}
+00:22:21 [work] CALLS bash: {"command": "sed -n '45,78p' /tmp/txt/gdr.txt"}
+00:22:33 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_grading_and_groundwater_record.txt"}
+00:22:35 [work] CALLS bash: {"command": "cat /tmp/txt/log_BORING_LOG_B-101A.txt; echo \"#####B-101B\"; cat /tmp/txt/log_BORING_LOG_B-101B.txt"}
+00:22:41 [work] CALLS bash: {"command": "cat /tmp/txt/Kettleridge_Ground_Systems_budget_proposal.txt"}
+00:22:47 [work] CALLS bash: {"command": "cat /tmp/txt/kett.txt"}
+00:22:53 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && python3 - <<'EOF'\nimport docx\nd = docx.Document(\"structural/AV-CR-2604_load_combination_memo.docx\")\nfor p in d.paragraphs:\n    t=p.text.strip()\n    if t: print(t)\nfor i,tb in enumerate(d.tables):\n    print(f\"--- table {i} ---\")\n    for r in tb.rows:\n        print(\" | \".join(c.text.strip() for c in r.cel
