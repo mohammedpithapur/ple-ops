@@ -218,3 +218,6 @@
 00:46:33 [work] CALLS bash: {"command": "sed -n '/B-2.3/,+30p' /tmp/txt/ufc22001.txt | head -40; grep -n \"B-2.3\\|FREEZING AND THAWING\" /tmp/txt/ufc22001.txt"}
 00:46:35 [work] CALLS bash: {"command": "sed -n '/B-2.3  FREEZING/,+40p' /tmp/txt/ufc22001.txt; grep -n \"FREEZING AND THAWING CONDITIONS\" /tmp/txt/ufc22001.txt"}
 00:46:41 [work] CALLS bash: {"command": "sed -n '/APPENDIX B BEST PRACTICES/,$p' /tmp/txt/ufc22001.txt | sed -n '30,80p'"}
+00:52:17 [work] CALLS bash: {"command": "sed -n '/B-2.3  FREEZING/,+45p' /tmp/txt/ufc22001.txt; grep -n \"B-2.3\" /tmp/txt/ufc22001.txt"}
+00:52:22 [work] CALLS bash: {"command": "grep -n \"FREEZING\" /tmp/txt/ufc22001.txt; sed -n '1255,1300p' /tmp/txt/ufc22001.txt"}
+00:52:34 [work] CALLS bash: {"command": "sed -n '/B-2.3  FREEZING/,+40p' /tmp/txt/ufc22001.txt; awk 'NR>=1180 && NR<=1215' /tmp/txt/ufc22001.txt"}
