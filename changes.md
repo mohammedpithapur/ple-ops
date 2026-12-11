@@ -97,3 +97,7 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - Smoke 2 (fixed code): no crash. With a 45 min budget the reader got 8 min (20% share) and was still reading the documents correctly when time ran out: 0 requirements, so the guard skipped r13/r14 and r15 started with A only. Not a code bug: the smoke budget was too short for the check it guarded. Lesson: a smoke must give each new phase the time it gets in the real run.
 - Started r15's B arm (PLE_SPECLIST, 6 h, wave-1 tasks) at 00:33Z as a separate systemd unit (ple-r15t), 38 min after A. Re-queued r13 (0170) and r14 (0180) without the guard; each waits for ple-r15t to end so no more than 12 containers run.
 - New timeline: r15 A ends ~06:00Z, B ~06:40Z; r13 ~06:45-13:50Z; r14 ~13:50-21:00Z (02:30 IST Dec 12).
+
+## Dec 11 07:00 IST: r15 B arm reader check, fix (harness 9570a67)
+- r15ta (6 h, 30 min reader): 3/6 readers produced lists (heat 37, mv 35, frame 30 requirements, in 11-23 min; note sent to the builder each time). 3/6 (cooling, foundation, lv) were still reading at 29 min and had written no draft list: 0 requirements, so those tasks get no closure.
+- Fix: prompt asks for a first list after ~10 min of reading, rewritten as it reads; if the reader still has no list at its deadline, the same conversation is asked for the list now (8 extra min, runs beside the builder). Test added (127 pass). r13 clones main at its start (~06:45Z), so it gets the fix; r15ta keeps the old code (3/6 lists).
