@@ -6,3 +6,8 @@
 05:09:14 work: done (52 chars)
 05:09:17 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx cannot be read: FileNotFoundError']
 05:09:17 work-gate+1: same conversation, 45 min
+05:53:54 work-gate+1: done (52 chars)
+05:53:57 thin gate 2: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx cannot be read: FileNotFoundError']
+05:53:57 work-gate+2: same conversation, 1 min
+05:54:49 work-gate+2: done (52 chars)
+05:54:52 thin gate 3: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx cannot be read: FileNotFoundError']
