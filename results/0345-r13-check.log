@@ -1,0 +1,54 @@
+evidence pack r15ta pushed
+2026-12-11T06:34:24Z cleanup: disk 53% used, 234G free, mem 30 G available, containers 0, networks 3
+2026-12-11T06:34:24Z queue: start 0170-r13-speclist-paired
+2026-12-11T06:34:25Z r13 paired start code 9570a67 PLE_SPECLIST: reader writes its 
+DEV-ENTRY-READY at /home/ple/ple-dev-r13p (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+DEV-ENTRY-READY at /home/ple/ple-dev-r13t (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+== heat-rejection-life-cycle-cost__i3jhgml__env-main-1
+06:42:10 work: start, 121 min
+06:42:10 spec: start, 29 min, in parallel with the work step
+07:11:25 spec: no list at the deadline, asking for it now (8 min)
+07:18:02 spec: 0 requirement(s) {}
+== cooling-water-flush-plan__rypacbm__env-main-1
+06:42:08 work: start, 121 min
+06:42:09 spec: start, 29 min, in parallel with the work step
+07:10:51 spec: no list at the deadline, asking for it now (8 min)
+07:17:28 spec: 0 requirement(s) {}
+== foundation-strategy__xjspfk2__env-main-1
+06:42:07 work: start, 121 min
+06:42:08 spec: start, 29 min, in parallel with the work step
+07:10:50 spec: no list at the deadline, asking for it now (8 min)
+07:17:27 spec: 0 requirement(s) {}
+== lv-cable-sizing__txfednv__env-main-1
+06:42:05 work: start, 121 min
+06:42:06 spec: start, 29 min, in parallel with the work step
+07:10:49 spec: no list at the deadline, asking for it now (8 min)
+07:17:26 spec: 0 requirement(s) {}
+== mv-conveyance-study__sgj3zn2__env-main-1
+06:42:06 work: start, 121 min
+06:42:07 spec: start, 29 min, in parallel with the work step
+07:10:50 spec: no list at the deadline, asking for it now (8 min)
+07:17:27 spec: 0 requirement(s) {}
+== frame-extension-method__da67c9x__env-main-1
+06:42:06 work: start, 121 min
+06:42:07 spec: start, 29 min, in parallel with the work step
+07:10:49 spec: no list at the deadline, asking for it now (8 min)
+07:17:27 spec: 0 requirement(s) {}
+== foundation-strategy__zasqxqg__env-main-1
+06:38:31 work: start, 148 min
+== lv-cable-sizing__7stgrsg__env-main-1
+06:38:28 work: start, 148 min
+== frame-extension-method__xesmfme__env-main-1
+06:38:27 work: start, 148 min
+== heat-rejection-life-cycle-cost__mkueh9k__env-main-1
+06:38:21 work: start, 148 min
+== mv-conveyance-study__zxiesbb__env-main-1
+06:38:20 work: start, 148 min
+== cooling-water-flush-plan__ldlimmf__env-main-1
+06:38:20 work: start, 148 min
+r15ta/cooling-water-flus 429s=18
+r15ta/foundation-strateg 429s=21
+r15ta/frame-extension-me 429s=26
+r15ta/heat-rejection-lif 429s=32
+r15ta/lv-cable-sizing__9 429s=16
+r15ta/mv-conveyance-stud 429s=27
