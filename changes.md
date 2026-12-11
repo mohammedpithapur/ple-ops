@@ -101,3 +101,10 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 ## Dec 11 07:00 IST: r15 B arm reader check, fix (harness 9570a67)
 - r15ta (6 h, 30 min reader): 3/6 readers produced lists (heat 37, mv 35, frame 30 requirements, in 11-23 min; note sent to the builder each time). 3/6 (cooling, foundation, lv) were still reading at 29 min and had written no draft list: 0 requirements, so those tasks get no closure.
 - Fix: prompt asks for a first list after ~10 min of reading, rewritten as it reads; if the reader still has no list at its deadline, the same conversation is asked for the list now (8 extra min, runs beside the builder). Test added (127 pass). r13 clones main at its start (~06:45Z), so it gets the fix; r15ta keeps the old code (3/6 lists).
+
+## Dec 11 11:45 IST: r15 A arm (6 h) mostly invalid: NVIDIA rate limits
+- r15pa (plain start + end gate, 6 h): frame .283, lv .200, cooling/foundation/heat/mv 0 (ERR_NO_SUBMISSION). Logs: ~100 HTTP 429 per task (frame: 0, and it scored). Heat's work step ran 23:59-05:09Z and ended with "Now I'll build the simulator", no files; the gate rounds then got only 429s.
+- Cause (likely): 12 containers (r15 A + late B arm) at one call per 6 s each is ~120 req/min, the free-tier ceiling for our keys. r12 ran 12 containers with almost no 429s, so the parallel spec readers and the 6 h length may have pushed it over; not proven.
+- Not a harness score result: the 6 h comparison is void. r15ta (still running) is likely hit the same way.
+- r13/r14: both arms slowed to one call per 9 s per container (same for A and B, so the pair stays fair).
+- Second finding: at 6 h, heat spent 5 h without writing a deliverable. More time is not used well by the plain loop on GLM; a code-side "write something by 40% of the budget" check may matter at 6 h.
