@@ -9,3 +9,10 @@
 04:55:53 work: done (88 chars)
 04:55:54 closure 0: 37 spec rows, 0 bound, 0 pass, 0 defect(s): []
 04:55:54 work-closure+1: same conversation, 63 min
+05:58:25 work-closure+1: done (88 chars)
+05:58:25 closure 1: 37 spec rows, 0 bound, 0 pass, 35 defect(s): ['[HARD] R1 has no binding: R1 | Each plant selected for HIGHEST life-cycle net savings vs EC-01 basic design; NS=LCC(basic)-LCC(design); NS within 1% of best feasible NS* | <= 0.01 fraction short of NS | governs: plant selection (hard family) | source: EC-01 Rev0 para 1; 10 CFR 436.18(e); DC-02 Rev3 para 4', '[HARD] R2 has no binding: R2 | C
+05:58:26 work-closure+2: same conversation, 1 min
+05:59:19 work-closure+2: done (88 chars)
+05:59:20 closure 2: 37 spec rows, 0 bound, 0 pass, 35 defect(s): ['[HARD] R1 has no binding: R1 | Each plant selected for HIGHEST life-cycle net savings vs EC-01 basic design; NS=LCC(basic)-LCC(design); NS within 1% of best feasible NS* | <= 0.01 fraction short of NS | governs: plant selection (hard family) | source: EC-01 Rev0 para 1; 10 CFR 436.18(e); DC-02 Rev3 para 4', '[HARD] R2 has no binding: R2 | C
+05:59:22 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
+05:59:22 work-gate+1: same conversation, 22 min

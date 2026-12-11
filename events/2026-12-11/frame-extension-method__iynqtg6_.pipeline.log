@@ -10,3 +10,10 @@
 04:56:20 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
 04:56:21 closure 0: 30 spec rows, 0 bound, 0 pass, 0 defect(s): []
 04:56:21 work-closure+1: same conversation, 62 min
+05:58:51 work-closure+1: done (277 chars)
+05:58:51 closure 1: 30 spec rows, 0 bound, 0 pass, 27 defect(s): ['[HARD] R1 has no binding: R1 | whole extension complete by day 250 | <= 250 day | governs: site completion date (latest finish_day) | source: TWP-09_temporary_works_procedure.md rev C, programme clause', '[HARD] R2 has no binding: R2 | one crane, at most 10 crane hours per shift | <= 10 h/day | governs: daily crane_hours summed over all zon
+05:58:51 work-closure+2: same conversation, 0 min
+05:59:15 work-closure+2: done (277 chars)
+05:59:15 closure 2: 30 spec rows, 0 bound, 0 pass, 27 defect(s): ['[HARD] R1 has no binding: R1 | whole extension complete by day 250 | <= 250 day | governs: site completion date (latest finish_day) | source: TWP-09_temporary_works_procedure.md rev C, programme clause', '[HARD] R2 has no binding: R2 | one crane, at most 10 crane hours per shift | <= 10 h/day | governs: daily crane_hours summed over all zon
+05:59:18 thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 2 of 100 rows break the one-requirement-per-row rule or lack a source (2%; graders score register precision): row 48: lists several values (one requirement per row); row 49: lists several values (one requirement per row)', '[HARD] register /filesystem/field_eng__constructa
+05:59:18 work-gate+1: same conversation, 22 min
