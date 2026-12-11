@@ -87,3 +87,5 @@
 00:38:20 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 -c \"\nimport pymupdf\nd=pymupdf.open('vendor/Cascadia_Wire_engineering_data_2026.pdf')\nt=d[0].get_text()\nk=t.find('4/0')\nprint(t[k:k+2600])\n\""}
 00:38:38 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 -c \"\nimport pymupdf\nd=pymupdf.open('vendor/Cascadia_Wire_engineering_data_2026.pdf')\nfor i in (1,2):\n    print('=== PAGE',i+1)\n    print(d[i].get_text()[:3000])\n\""}
 00:38:43 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 -c \"\nimport pymupdf\nd=pymupdf.open('vendor/Cascadia_Wire_engineering_data_2026.pdf')\nprint('pages',d.page_count)\nprint(d[2].get_text()[2500:6000])\nprint('=== PAGE 4 ===')\nprint(d[3].get_text()[:4000])\n\""}
+00:39:10 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 -c \"\nimport pymupdf\nd=pymupdf.open('vendor/Cascadia_Wire_engineering_data_2026.pdf')\nprint(d[4].get_text()[:3500])\n\""}
+00:39:24 [work] CALLS bash: {"command": "cat /tmp/eqsched.txt"}

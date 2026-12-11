@@ -114,3 +114,49 @@
 00:37:58 [work] CALLS bash: {"command": "ls /filesystem/dc_structural__foundation_strategy__blind/project/references/ /filesystem/dc_structural__foundation_strategy__blind/project/criteria/ /filesystem/dc_structural__foundation_strategy__blind/project/owner/ /filesystem/dc_structural__foundation_strategy__blind/project/geotech/ /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional/ /filesystem/dc_str
 00:38:08 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nfrom docx import Document\nd=Document('project/structural/AV-CR-2604_load_combination_memo.docx')\nt=d.tables[0] if d.tables else None\nfor tb in d.tables:\n    for r in tb.rows: print(' | '.join(c.text.strip() for c in r.cells))\nEOF\necho \"=== TEMPLATE instructions\"\npython3 - <<'EOF'\nimport openpyxl\n
 00:38:30 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('project/owner/AV-CR-2604_foundation_schedule_TEMPLATE.xlsx')\nws=wb['FOUNDATION SCHEDULE']\nhdr=[c.value for c in ws[1]]\nprint(hdr)\nws2=openpyxl.load_workbook('project/owner/constraint_register_template.xlsx')\nfor s in ws2.worksheets:\n    print('---',s.title,s
+00:38:51 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/load_memo.txt; echo; wc -l /tmp/ple_work/spec/text/load_memo.txt"}
+00:38:55 [spec] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && python3 - <<'EOF'\nimport csv\nrows=list(csv.reader(l for l in open('structural/AV-CR-2604_base_reactions.csv') if l.startswith(('CR-','pad'))))\nhdr=rows[0]; rows=rows[1:]\nprint(hdr)\nfor r in rows: print(r)\nEOF"}
+00:39:00 [spec] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/owner/AV-CR-2604_BIM_parameter_standard.md"}
+00:39:10 [work] CALLS bash: {"command": "cat /tmp/txt/project__geotech__AV-CR-2604_Geotechnical_Addendum_1_SUPERSEDED.pdf.txt; echo \"=========ADJACENT\"; cat /tmp/txt/project__geotech__Adjacent_Parcel_Report_Broadview_Commons_2023.pdf.txt"}
+00:39:12 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/BoD_Rev1_SUPERSEDED.txt"}
+00:39:13 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nprint(len(t))\nimport re\nfor m in re.finditer(r'equation 5', t, re.I):\n    pass\n# find the general bearing capacity equation section\ni=t.find('GENERAL BEARING CAPACITY EQUATION')\nprint(i)\nidx=[m.start() fo
+00:39:19 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/Basis_of_Design_Structural_Rev1_SUPERSEDED.txt 2>/dev/null || ls /tmp/ple_work/spec/text/"}
+00:39:24 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/BoD_Rev1_SUPERSEDED.txt"}
+00:39:29 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nprint(t[:6000])\nEOF"}
+00:39:30 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/BoD_Rev1_SUPERSEDED.txt"}
+00:39:42 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nimport re\ni=t.find('BEARING CAPACITY EQUATION')\nidx=[m.start() for m in re.finditer('Hansen', t)]\nprint(idx[:20])\nidx2=[m.start() for m in re.finditer('Meyerhof', t)]\nprint(idx2[:20])\ni=t.find('Table 4-1')
+00:39:44 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nprint(t[73500:86000])\nEOF"}
+00:39:52 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nimport re\nidx=[m.start() for m in re.finditer('roundwater', t)]\nprint(idx)\ni=idx[3]\nprint(t[i-3000:i+2500])\nEOF"}
+00:40:03 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nprint(t[49500:54500])\nEOF"}
+00:40:06 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:07 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nt=open('/tmp/txt/project__references__EM_1110-1-1905_Bearing_Capacity_of_Soils.pdf.txt').read()\nprint(t[109000:118000])\nEOF"}
+00:40:18 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/BoD_Rev3.txt"}
+00:40:20 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:27 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:32 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'EOF'\nimport fitz\nd=fitz.open('project/cost/Kettleridge_Ground_Systems_budget_proposal.pdf')\nprint(d[0].get_text())\nEOF"}
+00:40:35 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:42 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:44 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:50 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:40:55 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:02 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:07 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:17 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:20 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:27 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:34 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:55 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:41:56 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:03 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:09 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:17 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:27 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:29 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:35 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:47 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:42:52 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:43:00 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:43:02 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:43:08 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:43:14 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
+00:43:20 [spec] CALLS bash: {"command": "cat /tmp/ple_work/spec/text/AV-CR-2604_Basis_of_Design_Structural_Rev1_SUPERSEDED.txt"}
