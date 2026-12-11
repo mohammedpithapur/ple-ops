@@ -206,3 +206,8 @@
 00:32:30 [work] CALLS bash: {"command": "cat /tmp/txt/log_BORING_LOG_B-101A.txt | head -40"}
 00:32:37 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_grading_and_groundwater_record.txt | sed -n '10,30p'"}
 00:32:43 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_grading_and_groundwater_record.txt | sed -n '5,12p'"}
+00:37:15 [work] CALLS bash: {"command": "cat /tmp/txt/log_BORING_LOG_B-101B.txt | sed -n '1,40p'"}
+00:37:22 [work] CALLS bash: {"command": "cd /tmp/txt && for n in 102 103 104 105 106; do echo \"### B-${n}A\"; grep -E \"^I |^II |^III \" log_BORING_LOG_B-${n}A.txt; echo \"### B-${n}B\"; grep -E \"^I |^II |^III \" log_BORING_LOG_B-${n}B.txt; done"}
+00:37:27 [work] CALLS bash: {"command": "cat /tmp/txt/log_BORING_LOG_B-101B.txt | tail -10"}
+00:37:42 [work] CALLS bash: {"command": "cat /tmp/txt/gdr.txt | sed -n '1,45p'"}
+00:37:43 [work] CALLS bash: {"command": "cat /tmp/txt/gdr.txt | sed -n '55,78p'"}
