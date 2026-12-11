@@ -6,3 +6,6 @@
 00:26:18 spec: start, 29 min, in parallel with the work step
 00:39:34 spec: 37 requirement(s) {'max': 9, 'equals': 10, 'forbidden_text': 1, 'range': 1, 'required_text': 10, 'min': 4, 'choice': 2}
 00:39:41 spec: note sent (37 lines)
+04:55:53 work: done (88 chars)
+04:55:54 closure 0: 37 spec rows, 0 bound, 0 pass, 0 defect(s): []
+04:55:54 work-closure+1: same conversation, 63 min

@@ -6,3 +6,7 @@
 00:26:13 spec: start, 29 min, in parallel with the work step
 00:49:05 spec: 30 requirement(s) {'max': 13, 'min': 6, 'range': 3, 'choice': 3, 'equals': 2, 'required_text': 2, 'forbidden_text': 1}
 00:49:09 spec: note sent (30 lines)
+04:56:20 work: done (277 chars)
+04:56:20 packed 6 file(s) into /filesystem/field_eng__constructability_4d__blind/output/submission.zip
+04:56:21 closure 0: 30 spec rows, 0 bound, 0 pass, 0 defect(s): []
+04:56:21 work-closure+1: same conversation, 62 min
