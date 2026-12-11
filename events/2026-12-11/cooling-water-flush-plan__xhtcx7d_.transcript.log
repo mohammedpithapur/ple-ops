@@ -103,3 +103,5 @@
 01:31:01 [work] CALLS bash: {"command": "cd /tmp && python3 build.py 2>&1 | tail -35"}
 01:32:10 [work] CALLS write_file: {"path": "/tmp/build.py", "content": "#!/usr/bin/env python3\n\"\"\"Build the Tull Creek PCW turnover package deliverables.\"\"\"\nimport math, json, csv, os\nfrom model import (CIR, EQ, L, LINE_NAME, circuit_calc, skid_head, hose_loss,\n                   strainer_loss, max_Q, POWER, UNITS, unit_type, rate, kw)\n\nOUT = '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output'\nMK 
 01:32:11 [work] CALLS bash: {"command": "cd /tmp && python3 build.py 2>&1 | tail -50"}
+01:37:29 [work] CALLS edit_file: {"path": "/tmp/build.py", "old_text": "def place(cid, stage, skid, crew, t0, dur, water, day_aligned=False):\n    \"\"\"earliest start >= t0: crew+skid free, whole activity in one calendar day, water fits that day\"\"\"\n    t = t0\n    for _ in range(200):\n        while not free(crew, skid, t, dur):\n            t = min([a['finish'] for a in ACTS if a['stage']!='HOLD' and\n                     (
+01:38:01 [work] CALLS bash: {"command": "cd /tmp && timeout 60 python3 build.py 2>&1 | tail -60"}
