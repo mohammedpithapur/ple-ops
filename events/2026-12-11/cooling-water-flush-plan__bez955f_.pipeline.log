@@ -9,3 +9,9 @@
 01:37:47 closure: no spec requirements
 01:37:50 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
 01:37:50 work-gate+1: same conversation, 284 min
+06:20:51 work-gate+1: done (105 chars)
+06:20:51 packed 7 file(s) into /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip
+06:20:54 thin gate 2: 5 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv lacks column(s) ['MAKEUP', 'SEWER', 'HAUL', 'NONE']", "[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv: 8 placeholder cell(s)/line(s), counted as missing by graders: ['line 2', 'line 6', 'line 10', 'line 14', 'li
+06:20:54 work-gate+2: same conversation, 1 min
+06:21:45 work-gate+2: done (105 chars)
+06:21:48 thin gate 3: 5 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv lacks column(s) ['MAKEUP', 'SEWER', 'HAUL', 'NONE']", "[CHECK] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv: 8 placeholder cell(s)/line(s), counted as missing by graders: ['line 2', 'line 6', 'line 10', 'line 14', 'li
