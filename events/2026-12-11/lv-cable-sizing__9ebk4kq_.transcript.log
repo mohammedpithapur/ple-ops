@@ -206,3 +206,6 @@
 02:16:01 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/schedules && python3 - <<'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('P-4210_connected_load_schedule.xlsx')\nprint(wb.sheetnames)\nfor ws in wb.worksheets:\n    print('==',ws.title, ws.dimensions)\n    for r in ws.iter_rows(values_only=True):\n        print(' | '.join('' if v is None else str(v) for v in r))\nEOF"}
 02:16:38 [work] CALLS bash: {"command": "cd /tmp/txt && cat M-501-C_ambient_temperature_coordination_memo.txt"}
 02:16:48 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\nimport circuits as CC\nfor cid in sorted(CC.C):\n    c = CC.C[cid]\n    print(cid, 'amb',c['amb'],'tray',c['tray'],'db',c['ductbank'],'Ides',c['Ides'],'Ivd',c['Ivd'],'L',c['plan']+c['rise']+16,'maxsize',c['maxsize'],'tA/tB',c['tA'],c['tB'],'ocpd',c['ocpd'],'pf',c['pf'],'V',c['V'],'ph',c['ph'],'ph_n',c.get('ph_n'),'egcb',c['egc_base'],'lug',c['lugA'],
+02:18:41 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '1,60p' run_design.py"}
+02:18:42 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '60,200p' run_design.py"}
+02:18:50 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '200,300p' run_design.py"}
