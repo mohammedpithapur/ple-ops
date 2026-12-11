@@ -1,0 +1,21 @@
+== cooling-water-flush-plan__Bez955f
+== foundation-strategy__LVV95LT
+== frame-extension-method__iynqtG6
+== heat-rejection-life-cycle-cost__KaSfnkZ
+== lv-cable-sizing__9Ebk4KQ
+== mv-conveyance-study__e6p3Aqv
+heat-rejection-life-cycle-cost__kasfnkz__env-main-1: 00:26:18 spec: start, 29 min, in parallel with the work step
+heat-rejection-life-cycle-cost__kasfnkz__env-main-1: 00:39:34 spec: 37 requirement(s) {'max': 9, 'equals': 10, 'forbidden_text': 1, 'range': 1, 'required_text': 10, 'min': 4, 'choice': 2}
+heat-rejection-life-cycle-cost__kasfnkz__env-main-1: 00:39:41 spec: note sent (37 lines)
+foundation-strategy__lvv95lt__env-main-1: 00:26:14 spec: start, 29 min, in parallel with the work step
+foundation-strategy__lvv95lt__env-main-1: 00:53:31 spec: 0 requirement(s) {}
+cooling-water-flush-plan__bez955f__env-main-1: 00:26:16 spec: start, 29 min, in parallel with the work step
+cooling-water-flush-plan__bez955f__env-main-1: 00:53:47 spec: 0 requirement(s) {}
+mv-conveyance-study__e6p3aqv__env-main-1: 00:26:15 spec: start, 29 min, in parallel with the work step
+mv-conveyance-study__e6p3aqv__env-main-1: 00:37:20 spec: 35 requirement(s) {'required_text': 12, 'choice': 3, 'equals': 5, 'forbidden_text': 4, 'max': 3, 'min': 8}
+mv-conveyance-study__e6p3aqv__env-main-1: 00:39:44 spec: note sent (35 lines)
+lv-cable-sizing__9ebk4kq__env-main-1: 00:26:17 spec: start, 29 min, in parallel with the work step
+lv-cable-sizing__9ebk4kq__env-main-1: 00:53:20 spec: 0 requirement(s) {}
+frame-extension-method__iynqtg6__env-main-1: 00:26:13 spec: start, 29 min, in parallel with the work step
+frame-extension-method__iynqtg6__env-main-1: 00:49:05 spec: 30 requirement(s) {'max': 13, 'min': 6, 'range': 3, 'choice': 3, 'equals': 2, 'required_text': 2, 'forbidden_text': 1}
+frame-extension-method__iynqtg6__env-main-1: 00:49:09 spec: note sent (30 lines)
