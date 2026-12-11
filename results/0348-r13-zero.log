@@ -1,0 +1,49 @@
+155 /home/ple/ple/runs/r13pa/attempt1/jobs/dev/heat-rejection-life-cycle-cost__MKUeH9K//agent/verify-gated-engineer.txt
+harness: [pipeline] work: start, 148 min
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '06:38:21 work: start, 148 min' >> /tmp/ple_work/pipeline.log", "timeout_sec": 30} -> 'exit_code=0\n' (0.3s)
+harness: rate limited (429); again in 30s
+harness: rate limited (429); again in 60s
+harness: rate limited (429); again in 90s
+harness: rate limited (429); again in 120s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+harness: rate limited (429); again in 150s
+     67 harness: rate limited (429); again in 150s
+      5 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+      4 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+      3 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 30s
+      2 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 120s
+      2 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 60s
+      1 harness: rate limited (429); again in 90s
+      1 harness: rate limited (429); again in 60s
+      1 harness: rate limited (429); again in 30s
+      1 harness: rate limited (429); again in 120s
+egress.log
+serve.log
+trajectory.json
+verify-gated-engineer.txt
+DEV-ENTRY-READY at /home/ple/ple-dev-r13t (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+2026-12-11T09:38:57Z r13pa graded
+evidence pack r13pa pushed
+2026-12-11T09:42:38Z r13ta graded
+evidence pack r13ta pushed
+NVIDIA_API_KEY http=429 {"status":429,"title":"Too Many Requests"}
+NVIDIA_API_KEY_2 http=429 {"status":429,"title":"Too Many Requests"}
+NVIDIA_API_KEY_3 http=429 {"status":429,"title":"Too Many Requests"}
