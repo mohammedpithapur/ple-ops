@@ -300,3 +300,4 @@
 02:31:01 [work] CALLS bash: {"command": "cat /tmp/txt/wt01.txt"}
 02:31:13 [work] CALLS bash: {"command": "grep -n \"Table A-2\" /tmp/txt/ufm2026.txt | head; awk 'NR>2000 && NR<2100' /tmp/txt/ufm2026.txt | grep -n \"1.8\\|1.7\\|Deg F\\|Temp\" | head"}
 02:31:16 [work] CALLS bash: {"command": "sed -n 10011,10075p /tmp/txt/ufm2026.txt"}
+02:33:17 [work] CALLS bash: {"command": "grep -n -i \"basic\" /tmp/txt/ec01.txt | head; echo ====; sed -n \"$(grep -n 'Basic design' /tmp/txt/ec01.txt | head -1 | cut -d: -f1),+30p\" /tmp/txt/ec01.txt"}
