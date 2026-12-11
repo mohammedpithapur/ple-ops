@@ -1,0 +1,28 @@
+## r13pa attempt1 heat-rejection-life-cycle-cost
+### metrics.json
+{"combined_score": 0.0, "valid": 0.0, "exec_status": "ERR_NO_SUBMISSION"}
+
+### paper_score.json
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.0,
+  "grader_reward": 0.0,
+  "grader_rule_rebuilt": 0.0,
+  "items": 0,
+  "note": "not gradable: exec_status=ERR_NO_SUBMISSION valid=0.0"
+}
+
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] work: done (0 chars)
+harness: [pipeline] thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/outp
+harness: [pipeline] work-gate+1: same conversation, 28 min
+harness: [pipeline] work-gate+1: done (0 chars)
+harness: [pipeline] thin gate 2: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/outp
+### final message
+"result": "Work incomplete.
