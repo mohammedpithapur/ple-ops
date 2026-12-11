@@ -108,3 +108,10 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - Not a harness score result: the 6 h comparison is void. r15ta (still running) is likely hit the same way.
 - r13/r14: both arms slowed to one call per 9 s per container (same for A and B, so the pair stays fair).
 - Second finding: at 6 h, heat spent 5 h without writing a deliverable. More time is not used well by the plain loop on GLM; a code-side "write something by 40% of the budget" check may matter at 6 h.
+
+## Dec 11 21:40 IST: r13 void, r14 stopped: NVIDIA free GLM endpoint refuses all calls
+- From ~06:38Z every call on all 3 NVIDIA keys to z-ai/glm-5.3-flash returns HTTP 429, including a single test request at 16:07Z (no Retry-After header). Other free NVIDIA models we tried are end-of-life (410). So this is an account/model-level cap or an overloaded free endpoint, not our request rate.
+- r13 (both arms, 12 trials): 0 model calls succeeded, ERR_NO_SUBMISSION everywhere. Void. r14 was running into the same wall; stopped by hand (queue service stopped, containers stopped, r14 file held at ~/queue-held-0180.sh).
+- r15ta (6 h, PLE_SPECLIST, ~20-30 429s per task): cooling .222, frame .324, others 0. Also mostly void.
+- My failure: I did not check the r13 start (scheduled check at 07:50Z was cut short mid-diagnosis), so the VM ran ~9 h with no model access. Rule from now: every round starts with a one-request key check and aborts if it fails.
+- The spec readers in r13 "failed" for the same reason (no calls), not a code bug.
