@@ -5,3 +5,4 @@
 08:31:39 work: start, 121 min
 08:31:40 spec: start, 29 min, in parallel with the work step
 08:56:14 spec: 37 requirement(s) {'min': 9, 'max': 6, 'required_text': 4, 'forbidden_text': 6, 'equals': 9, 'range': 2, 'choice': 1}
+09:01:39 spec: note sent (37 lines)
