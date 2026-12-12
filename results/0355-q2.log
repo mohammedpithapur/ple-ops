@@ -1,0 +1,10 @@
+Dec 11 16:07:39 ple-vm systemd[1]: ple-batchq.service: Deactivated successfully.
+Dec 11 16:07:39 ple-vm systemd[1]: ple-batchq.service: Unit process 65475 (python) remains running after unit stopped.
+Dec 11 16:07:39 ple-vm systemd[1]: ple-batchq.service: Unit process 65476 (harbor) remains running after unit stopped.
+Dec 11 16:07:39 ple-vm systemd[1]: ple-batchq.service: Unit process 66186 (python) remains running after unit stopped.
+Dec 11 16:07:39 ple-vm systemd[1]: ple-batchq.service: Unit process 66187 (harbor) remains running after unit stopped.
+Dec 11 16:07:39 ple-vm systemd[1]: Stopped ple-batchq.service - PLE run queue (independent of the ops job runner).
+Dec 11 16:07:39 ple-vm systemd[1]: ple-batchq.service: Consumed 1h 4min 49.727s CPU time, 2.5G memory peak, 0B memory swap peak.
+-- Boot cc837d731002406eb097935fc8f9bae2 --
+Dec 12 08:12:11 ple-vm systemd[1]: Started ple-batchq.service - PLE run queue (independent of the ops job runner).
+ple         1941       1  0 08:12 ?        00:00:00 /bin/bash /home/ple/batchq.sh
