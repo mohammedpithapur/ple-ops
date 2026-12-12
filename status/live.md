@@ -1,4 +1,4 @@
-# Live tasks — 2026-12-12T10:31Z
+# Live tasks — 2026-12-12T10:36Z
 
 10 task container(s) running. Finished since watcher start: frame-extension-method__ru5br8e_ @09:39, frame-extension-method__cusyune_ @09:50
 
@@ -118,6 +118,7 @@
 ### heat-rejection-life-cycle-cost__lua49cp_  (2 hours ago)
 - phase: 08:28:43 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
 - turns 385, calls {'read': 220, 'write': 50, 'run': 115}, first write at turn 1, reads since write 7
+- **FLAG** STALL: no new turn for 10 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep
 - recent errors:
 - last turns:
