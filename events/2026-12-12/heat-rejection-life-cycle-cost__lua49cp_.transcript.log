@@ -319,3 +319,25 @@
 09:51:11 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '7,57p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt; sed -n '128,134p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt"}
 09:54:10 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n \"class Tower\" -A 60 core.py | head -100; grep -n \"YorkCalc\\|27\\|coeff\" core.py | head -20"}
 09:54:15 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '167,260p' core.py"}
+09:55:36 [work] CALLS bash: {"command": "cd /filesystem/work && cat EC-01_Life_Cycle_Cost_Analysis_Criteria.txt"}
+09:55:46 [work] CALLS bash: {"command": "cd /filesystem/work && cat VD-05_Budgetary_Pricing_and_Service_Life.txt | head -120"}
+09:55:49 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('VD-05_Budgetary_Pricing_and_Service_Life.xlsx',data_only=True)\nfor ws in wb.worksheets:\n    print('=== sheet',ws.title, ws.dimensions)\n    for r in ws.iter_rows(values_only=True):\n        if any(v is not None for v in r): print(r)\nEOF"}
+09:56:53 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -i \"drift\\|sound\\|dBA\\|clearance\\|stainless\\|SS-3\\|FRP\\|galvan\\|basin\\|heater\\|equaliz\\|blowdown\\|corrosi\" P100.txt | head -40; echo ====SPEC; grep -n -i \"drift\\|sound\\|dBA\\|stainless\\|FRP\\|galvan\\|basin\\|heater\\|equaliz\\|blowdown\\|eliminator\\|material\\|clearance\" 23_65_00_Cooling_Towers_ProjectSpec.txt | head -40"}
+09:57:06 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -i \"cooling tower\\|cooling towers\" P100.txt | head; echo ===; grep -n -i \"roof.*equipment\\|equipment.*roof\" P100.txt | head"}
+09:57:10 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '13285,13300p' P100.txt; echo ...; sed -n '13405,13460p' P100.txt"}
+09:57:33 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n \"5.3.5\" P100.txt | head; echo ===; awk '/5.3.5.3/,/5.3.5.5/' P100.txt | head -30"}
+09:57:35 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '13945,14010p' P100.txt"}
+09:57:46 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -i \"reclaimed\\|water contact\\| galvanis\\|hot-dip\\|siting\\|air intake\" P100.txt | sed -n '1,25p'"}
+09:57:56 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '13740,13800p' P100.txt; echo ....; sed -n '13855,13885p' P100.txt"}
+09:58:10 [work] CALLS bash: {"command": "cd /filesystem/work && ls | head -40; grep -n -i \"psi\\|silica\\|cycle\\|conductiv\\|blowdown\\|chemical\\|feed\" WT-01_Water_Treatment_Programme.txt | head -30"}
+09:58:16 [work] CALLS bash: {"command": "cd /filesystem/work && head -60 PW-LTR-019_Amendment_1_ANNEX_Allocation.txt; echo ====014; grep -n -i \"allocation\\|peak\\|kgal\\|sewer\\|daily\\|limit\\|charge\" PW-LTR-014_Reclaimed_Water_Allocation.txt | head -30"}
+09:58:35 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -i \"silica\\|psI\\|cycles\\|maximum\\|conductivity\\|pH\\|calcium\\|alkalin\\|sulfate\\|TDS\\|150\\|5.6\" WT-01_Water_Treatment_Program_Memo.txt | head -40"}
+09:58:42 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -i \"practical\\|puckorius\\|B =\\|stiff\\|davis\\|saturation\" UFM.txt | head -20; wc -l UFM.txt"}
+09:58:46 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -i \"appendix a\" UFM.txt | head; awk 'NR>=12900 && NR<=13725' UFM.txt | grep -n -i \"b =\\|b=\\|temperature\\|table\\|index\\|pH\" | head -40"}
+09:58:55 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '11239,11330p' UFM.txt"}
+09:59:04 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '11330,11480p' UFM.txt"}
+09:59:35 [work] CALLS bash: {"command": "cd /filesystem/work && grep -n -A4 -i \"margin\" DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt | sed -n '1,80p'"}
+09:59:37 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '145,151p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt; sed -n '159,200p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt"}
+10:00:08 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '/^5.3/,/^5.4/p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt; sed -n '/^5.2/,/^5.3/p' DC-02_Mechanical_Design_Criteria_Memorandum_Rev3.txt"}
+10:00:11 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '55,165p' core.py"}
+10:00:22 [work] CALLS bash: {"command": "cd /filesystem/work && sed -n '167,230p' core.py; python3 -c \"\nimport sys; sys.path.insert(0,'/filesystem/work')\nfrom core import Weather\nw=Weather(); w.load()\nprint('n',w.n,'P',w.P_mean_inHg,'1%WB',w.wb_1pct(),'0.4%DP',w.dew_04pct(),'99.6DB',w.db_996())\nbins=w.bins(); print('nbins',len(bins),'sum h',sum(b[2] for b in bins))\nprint(bins[-8:])\n\""}
