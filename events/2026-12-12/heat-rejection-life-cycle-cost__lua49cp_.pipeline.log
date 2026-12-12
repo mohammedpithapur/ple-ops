@@ -1,8 +1,0 @@
-08:28:37 tools: plekit.py installed
-08:28:39 tools: reqscan.py installed
-08:28:42 tools: drawkit installed
-08:28:43 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
-08:28:43 work: start, 148 min
-10:56:35 work: done (50 chars)
-10:56:37 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv cannot be read: FileNotFoundError']
-10:56:37 work-gate+1: same conversation, 27 min

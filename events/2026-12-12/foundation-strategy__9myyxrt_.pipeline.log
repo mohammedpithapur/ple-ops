@@ -16,3 +16,5 @@
 11:13:49 closure 2: 37 spec rows, 0 bound, 0 pass, 36 defect(s): ['[HARD] R1 has no binding: R1 | Minimum FS on bearing for foundations in soil by occupancy (Light Industrial, Public 3.5; Apartments, Office 3.0; Warehouse 2.5) | >= 2.5 - | governs: FS on bearing at every pad (occupancy per BOD Rev 3) | source: UFC 3-220-01 (2012, Ch 3), Table 2-3', '[HARD] R2 has no binding: R2 | Net allowable bearing pres
 11:13:53 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
 11:13:54 work-gate+1: same conversation, 13 min
+11:26:26 work-gate+1: done (2575 chars)
+11:26:29 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']

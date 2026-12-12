@@ -6,3 +6,5 @@
 10:57:03 work: done (116 chars)
 10:57:08 thin gate 1: 4 defect(s): ["[CHECK] /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 6 placeholder cell(s)/line(s), counted as missing by graders: ['CONSTRAINT REGISTER!E58', 'CONSTRAINT REGISTER!E59', 'CONSTRAINT REGISTER!E60', 'CONSTRAINT REGISTER!E61', 'CONSTRAINT REGISTER!E64', 'CONSTRAINT REGISTER!E65']", '[CHECK] register /filesystem/dc_structural__found
 10:57:08 work-gate+1: same conversation, 27 min
+11:23:43 work-gate+1: done (116 chars)
+11:23:47 thin gate 2: 4 defect(s): ["[CHECK] /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 6 placeholder cell(s)/line(s), counted as missing by graders: ['CONSTRAINT REGISTER!E58', 'CONSTRAINT REGISTER!E59', 'CONSTRAINT REGISTER!E60', 'CONSTRAINT REGISTER!E61', 'CONSTRAINT REGISTER!E64', 'CONSTRAINT REGISTER!E65']", '[CHECK] register /filesystem/dc_structural__found
