@@ -97,3 +97,4 @@
 09:15:51 [work] CALLS write_file: {"path": "/tmp/work/eng.py", "content": "\"\"\"PCW flush/passivation engineering core: circuits, hydraulics, durations, cascade, chemistry.\"\"\"\nimport math\n\nG = 32.174\nRHO = 62.30          # lbm/ft3 design water (spec 23 25 16 3.2)\nNU = 1.08e-5         # ft2/s\nGPM2CFS = 1.0/448.831\nCF2GAL = 7.48052\nLB_PER_GAL_PER_PPM = 8.34/1e6   # lb active per gal per ppm\n\ndef colebrook(f_guess, e_ov
 09:15:55 [work] CALLS bash: {"command": "cd /tmp/work && python3 eng.py"}
 09:18:37 [work] CALLS bash: {"command": "cd /tmp/work && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/CX-01_Turnover_Milestones_RevB.xlsx')\nws = wb.active\nfor row in ws.iter_rows(values_only=True):\n    print(row)\n\""}
+09:19:33 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '/3.10/,/^4/p' 23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.txt | head -80"}
