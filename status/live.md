@@ -1,11 +1,11 @@
-# Live tasks — 2026-12-12T11:02Z
+# Live tasks — 2026-12-12T11:07Z
 
 10 task container(s) running. Finished since watcher start: frame-extension-method__ru5br8e_ @09:39, frame-extension-method__cusyune_ @09:50
 
 ### foundation-strategy__9myyxrt_  (3 hours ago)
 - phase: 08:31:40 spec: start, 29 min, in parallel with the work step
 - turns 321, calls {'read': 216, 'write': 74, 'run': 45}, first write at turn 1, reads since write 2
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 35423 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip
 - recent errors:
   - `10:20:28 closure 0: 37 spec rows, 0 bound, 0 pass, 0 defect(s): []`
@@ -20,7 +20,7 @@
 ### cooling-water-flush-plan__wzwyt7s_  (3 hours ago)
 - phase: 08:31:41 spec: start, 29 min, in parallel with the work step
 - turns 277, calls {'read': 140, 'write': 90, 'run': 48}, first write at turn 1, reads since write 1
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 5737 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 10018 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 4324 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 12311 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 16918 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 16142 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/MOP.md; 8103 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv; 7939 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json
 - recent errors:
   - `10:22:48 closure 0: 23 spec rows, 0 bound, 0 pass, 0 defect(s): []`
@@ -35,7 +35,7 @@
 ### mv-conveyance-study__ovjdqxh_  (3 hours ago)
 - phase: 08:31:39 spec: start, 29 min, in parallel with the work step
 - turns 362, calls {'read': 227, 'write': 78, 'run': 67}, first write at turn 1, reads since write 3
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 20331 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 54650 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 58404 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
   - `10:14:12 closure 0: 34 spec rows, 0 bound, 0 pass, 0 defect(s): []`
@@ -50,7 +50,7 @@
 ### heat-rejection-life-cycle-cost__s8mvxoc_  (3 hours ago)
 - phase: 08:31:36 spec: start, 29 min, in parallel with the work step
 - turns 371, calls {'read': 227, 'write': 90, 'run': 68}, first write at turn 1, reads since write 0
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 65615 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf; 27885 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_LAB.xlsx; 65925 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf; 108680 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 65861 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf; 5646 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 8237 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md; 27243 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx; 26959 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx
 - recent errors:
   - `10:23:41 closure 0: 30 spec rows, 0 bound, 0 pass, 0 defect(s): []`
@@ -65,7 +65,7 @@
 ### lv-cable-sizing__w76zwtw_  (3 hours ago)
 - phase: 08:31:34 spec: start, 29 min, in parallel with the work step
 - turns 257, calls {'write': 83, 'read': 157, 'run': 27}, first write at turn 1, reads since write 1
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 11109 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 10286 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 42780 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 149024 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 9864 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 7015 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
   - `10:13:25 closure 0: 35 spec rows, 0 bound, 0 pass, 0 defect(s): []`
@@ -80,7 +80,7 @@
 ### foundation-strategy__rmazvcw_  (3 hours ago)
 - phase: 10:57:08 work-gate+1: same conversation, 27 min
 - turns 294, calls {'read': 191, 'write': 63, 'run': 43}, first write at turn 1, reads since write 0
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 15495 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8286 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 2327 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 34725 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 10136 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 25435 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 14851 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
   - `10:57:08 thin gate 1: 4 defect(s): ["[CHECK] /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 6 placeholder cell(s)/line(s), counted as missing by graders: ['CONS`
@@ -96,7 +96,7 @@
 ### lv-cable-sizing__xe2ubz6_  (3 hours ago)
 - phase: 10:23:56 work-gate+1: same conversation, 60 min
 - turns 275, calls {'read': 163, 'write': 56, 'run': 59}, first write at turn 1, reads since write 7
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 11399 /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx; 9552 /filesystem/electrical__lv_cable_sizing__blind/output/calc_book.xlsx; 34479 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip; 28672 /filesystem/electrical__lv_cable_sizing__blind/output/E-621_wire_schedule.dxf; 7229 /filesystem/electrical__lv_cable_sizing__blind/output/wire_schedule.csv; 10685 /filesystem/electrical__lv_cable_sizing__blind/output/design_basis.md
 - recent errors:
   - `10:23:56 thin gate 1: 3 defect(s): ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx: 1 of 57 rows break the one-requirement-per-row rule or lack a sour`
@@ -112,7 +112,7 @@
 ### mv-conveyance-study__ramdqxw_  (3 hours ago)
 - phase: 10:22:19 work-gate+1: same conversation, 62 min
 - turns 257, calls {'read': 153, 'write': 56, 'run': 49}, first write at turn 3, reads since write 0
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 21483 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 50948 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 55576 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
   - `10:22:19 thin gate 1: 6 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', `
@@ -128,7 +128,7 @@
 ### heat-rejection-life-cycle-cost__lua49cp_  (3 hours ago)
 - phase: 10:56:37 work-gate+1: same conversation, 27 min
 - turns 385, calls {'read': 220, 'write': 50, 'run': 115}, first write at turn 1, reads since write 7
-- **FLAG** STALL: no new turn for 35 min
+- **FLAG** STALL: no new turn for 41 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep
 - recent errors:
   - `10:56:37 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /filesystem/final`
@@ -144,7 +144,7 @@
 ### cooling-water-flush-plan__xlgdavv_  (3 hours ago)
 - phase: 10:56:23 work-gate+1: same conversation, 27 min
 - turns 187, calls {'read': 84, 'write': 76, 'run': 30}, first write at turn 1, reads since write 3
-- **FLAG** STALL: no new turn for 30 min
+- **FLAG** STALL: no new turn for 35 min
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 3317 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 8452 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 5232 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 10089 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 13052 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 3317 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chk/schedule.csv; 8452 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chk/flush_plan.csv; 5232 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chk/chemistry_plan.csv; 10089 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chk/acceptance_matrix.csv; 7701 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chk/MOP.md; 7134 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chk/constraint_register.csv
 - recent errors:
   - `10:56:23 thin gate 1: 4 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv lacks column(s) ['MAKEUP', 'SEWER', 'HAUL', 'NONE']",`
