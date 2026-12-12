@@ -85,3 +85,11 @@
 09:00:24 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '4565,4590p' ufc.txt; echo ---5440-5470---; sed -n '5440,5470p' ufc.txt; echo ---5-7.3.2.2---; sed -n '5554,5620p' ufc.txt"}
 09:00:43 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '5170,5330p' ufc.txt"}
 09:00:46 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '5780,5975p' ufc.txt"}
+09:04:26 [work] CALLS bash: {"command": "cd /tmp/work && cat M601.txt"}
+09:04:30 [work] CALLS bash: {"command": "cd /tmp/work && cat M602.txt; echo ====DRAWINGS====; ls -la /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/drawings/"}
+09:05:20 [work] (empty turn)
+09:05:24 [work] CALLS bash: {"command": "cd /tmp/work && cat 23_21_16_Hydronic_Piping_excerpt_Rev3.txt | head -60; echo ===CX02===; cat \"/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/CX-02_Hydrostatic_Test_Record_partial.csv\"; echo ===LIFTS===; for f in /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/drawings/M-ISO-2*.dxf; do echo \"-- $f\"; grep -o \"STATIC LIFT[^\\\\\\\\]*\
+09:05:35 [work] CALLS bash: {"command": "cd /tmp/work && for n in TR-0412 TR-0413 TR-0415 TR-0419; do echo \"== $n\"; python3 ocr2.py $n.png 20 28 2>/dev/null | head -14; done", "timeout_sec": 600}
+09:05:42 [work] CALLS bash: {"command": "cd /tmp/work && ls TR*.png; python3 ocr.py \"/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/TR-0412_Hydrostatic_Pressure_Chart.pdf\" 2>/dev/null | head -12", "timeout_sec": 300}
+09:05:52 [work] CALLS bash: {"command": "cd /tmp/work && head -20 ocr.py; echo ====; python3 ocr2.py TR-0412_Hydrostatic_Pressure_Chart.png 20 28 2>/dev/null | head -12", "timeout_sec": 300}
+09:06:10 [work] CALLS bash: {"command": "cd /tmp/work && for n in TR-0413 TR-0415 TR-0419; do echo \"== $n\"; python3 ocr2.py ${n}_Hydrostatic_Pressure_Chart.png 20 28 2>/dev/null | sed -n '3,6p'; done", "timeout_sec": 600}

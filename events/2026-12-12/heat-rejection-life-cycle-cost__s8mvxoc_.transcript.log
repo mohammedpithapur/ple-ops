@@ -160,3 +160,16 @@
 09:03:17 [work] CALLS bash: {"command": "sed -n 5291,5440p /tmp/ufm2026.txt"}
 09:03:27 [work] CALLS bash: {"command": "grep -n -i \"silica\" /tmp/ufm2026.txt | head -25"}
 09:03:35 [work] CALLS bash: {"command": "grep -n -i \"silica\\|SiO2\" /tmp/ufm2026.txt | sed -n 25,60p"}
+09:03:46 [work] CALLS bash: {"command": "sed -n 5610,5650p /tmp/ufm2026.txt"}
+09:04:03 [work] CALLS bash: {"command": "grep -n -i \"puckorius\\|PSI\\|Practical Scaling\" /tmp/ufm2026.txt | head -20"}
+09:04:08 [work] CALLS bash: {"command": "grep -n \"APPENDIX A\" /tmp/ufm2026.txt | head -3; awk 'NR>=10700 && NR<=10820' /tmp/ufm2026.txt | grep -n . | head -80"}
+09:04:15 [work] CALLS bash: {"command": "sed -n 9931,10040p /tmp/ufm2026.txt"}
+09:04:42 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/site && for f in *.docx; do echo \"== $f\"; done; python3 - <<'EOF'\nimport zipfile,re\nf='WT-01_Water_Treatment_Program_Memorandum.docx'\nd=zipfile.ZipFile(f).read('word/document.xml').decode('utf8')\nt=re.sub(r'<w:p [^>]*>|<w:p>','\\n',d)\nt=re.sub(r'<[^>]+>','',t)\nimport html\nt=html.unescape(t)\nprint(t[:6500])\nEOF
+09:04:50 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/site && python3 - <<'EOF'\nimport zipfile,re,html\nd=zipfile.ZipFile('WT-01_Water_Treatment_Program_Memo.docx').read('word/document.xml').decode('utf8')\nt=re.sub(r'<w:p [^>]*>|<w:p>','\\n',d); t=re.sub(r'<[^>]+>','',t); t=html.unescape(t)\nprint(t)\nEOF"}
+09:05:06 [work] CALLS bash: {"command": "grep -n \"1.465\\|1.54\\|pHeq\\|pH eq\\|equilibrium pH\\|A-7\" /tmp/ufm2026.txt | head -15"}
+09:05:17 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/climate && head -1 LCD_72278023183_PHOENIX_AIRPORT_AZ_2022.csv | tr ',' '\\n' | grep -n \"\" | head -50"}
+09:05:19 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/climate && python3 - <<'EOF'\nimport csv\nf='LCD_72278023183_PHOENIX_AIRPORT_AZ_2022.csv'\nrt=set(); n=0\nwith open(f) as fh:\n    r=csv.DictReader(fh)\n    for row in r:\n        n+=1\n        if len(rt)<12: rt.add((row['REPORT_TYPE'],row['HourlyWetBulbTemperature'][:8],row['HourlyDryBulbTemperature'][:8],row['HourlySta
+09:05:54 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/climate && python3 - <<'EOF'\nimport csv, glob, math\ndef collect():\n    rows=[]\n    for y in (2022,2023,2024):\n        f=f'LCD_72278023183_PHOENIX_AIRPORT_AZ_{y}.csv'\n        with open(f) as fh:\n            for row in csv.DictReader(fh):\n                if not row['REPORT_TYPE'].startswith('FM-15') and not row['RE
+09:07:15 [work] CALLS bash: {"command": "wc -l /tmp/dc02.txt; sed -n 260,340p /tmp/dc02.txt"}
+09:07:38 [work] CALLS bash: {"command": "sed -n 60,110p /tmp/dc02.txt"}
+09:08:00 [work] CALLS bash: {"command": "sed -n 110,199p /tmp/dc02.txt"}
