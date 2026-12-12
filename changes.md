@@ -119,3 +119,10 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 ## Dec 12 14:55 IST: r13 rerun started (08:23Z), readers work
 - NVIDIA keys answered again at 08:12Z (block lasted ~16-26 h). r13 rerun with key-check guard and one call per 9 s per container.
 - Spec reader, all 6 B-arm tasks: lists of 37 (foundation), 23 (cooling, via the late-list request), 34 (mv), 30 (heat), 26 (frame), 35 (lv) requirements in 9-27 min; note delivered to the builder each time. The late-list fix (9570a67) rescued cooling.
+
+## Dec 12 17:30 IST: r13 wave 1 results; #31 PLE_BINDER (harness c254e4f); r14 queued
+- r13 wave 1 (6 tasks, 3 h, no 429 trouble): A (plain start + end gate) .183 vs B (+ spec list + closure) .156. Heat 0 in both (no submission). Failed families per item (graded items with family data): A 8.24, B 7.71. No item at 0.
+- Closure mechanism mostly did not engage: on 5/6 tasks the builder never wrote closure_bindings.json. Given the request it went back to investigating and redesigning (lv: re-read the design standard, DXFs for tray widths) for the whole closure time. Only frame bound (21 of 26; 20 pass after one fix round).
+- So r13 tests "spec list note" more than "closure". The note alone: no clear gain.
+- #31 PLE_BINDER: a fresh read-only agent (12 min) writes the bindings from the spec list and the deliverables; code checks them; the builder gets only the failures (and rows not found), in its own conversation. Test added (128 pass).
+- r14 queued after r13 (0190): A = plain start + end gate, B = A + SPECLIST + BINDER, same 12 tasks, key guard, 9 s pacing. Ends ~04:00 IST Dec 13.
