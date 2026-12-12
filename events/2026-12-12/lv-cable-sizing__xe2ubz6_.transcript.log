@@ -46,3 +46,15 @@
 08:41:48 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/3-2.7.4.3.2   Feeder Loads./,/3-2.7.4.4/p' ._criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
 08:42:13 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/drawings && python3 << 'EOF'\nimport ezdxf\nfor name in ['E-618_riser_diagram.dxf','E-612_level_2_power_plan.dxf','E-616_building_4212_power_plan.dxf']:\n    doc = ezdxf.readfile(name)\n    print('#####', name)\n    for e in doc.modelspace():\n        if e.dxftype() in ('TEXT','MTEXT'):\n            print('   ', e.dxf.insert if
 08:42:17 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 << 'EOF'\nimport openpyxl\nwb = openpyxl.load_workbook('schedules/P-4210_equipment_schedule.xlsx')\nfor row in wb.worksheets[0].iter_rows(values_only=True):\n    print(' | '.join('' if v is None else str(v) for v in row))\nprint()\nwb = openpyxl.load_workbook('schedules/P-4210_motor_schedule.xlsx')\nfor ws in wb.work
+08:43:29 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/^3-6.3        Conductors./,/^3-6.4/p' ._criteria_UFC_3-520-01_Interior_Electrical_Systems_2025-01-16.txt | head -120"}
+08:43:56 [work] CALLS bash: {"command": "cat /tmp/txt/._vendor_Cascadia_Wire_engineering_data_2026.txt"}
+08:44:07 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/3.4 Project standardisation/,/5. Ampacity/p' ._owner_NSA-WR_EDS-26_electrical_design_standard_rev4.txt | head -60; echo \"=========== SECTION 6\"; sed -n '/^6. Raceways and duct banks/,$p' ._owner_NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
+08:45:45 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"6\\.\\|Raceway\\|raceway\\|duct bank\\|Duct bank\\|tray\\|Tray\" ._owner_NSA-WR_EDS-26_electrical_design_standard_rev4.txt | sed -n '1,80p'"}
+08:45:58 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '160,410p' ._owner_NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
+08:46:42 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1,160p' ._owner_NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
+08:46:44 [work] CALLS bash: {"command": "cd /tmp/txt && ls | head -40; echo ===; grep -n \"3-2.7\" ._criteria_UFC_3-501-01_Electrical_Engineering_2025*.txt | head"}
+08:46:53 [work] CALLS bash: {"command": "cd /tmp/txt && ls -la; echo; ls /filesystem/electrical__lv_cable_sizing__blind/project/criteria /filesystem/electrical__lv_cable_sizing__blind/project/site /filesystem/electrical__lv_cable_sizing__blind/project/procurement"}
+08:47:02 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '/3-2.7.*PERMITTED VOLTAGE/,/3-2.8/p' ._criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head -150"}
+08:47:15 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"voltage drop\" ._criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.txt | head -30"}
+08:47:19 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1433,1620p' ._criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+08:47:29 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1620,1720p' ._criteria_UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}

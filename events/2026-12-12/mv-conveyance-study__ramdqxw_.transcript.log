@@ -43,3 +43,26 @@
 08:42:34 [work] CALLS bash: {"command": "sed -n '1222,1240p' /tmp/txt/ep7.txt; echo ====; sed -n '/^2-1 /,+30p' /tmp/txt/ep7.txt | head -40; grep -n \"Table 2-1\\.\" /tmp/txt/ep7.txt | head"}
 08:42:40 [work] CALLS bash: {"command": "sed -n '3382,3420p' /tmp/txt/ep7.txt | awk 'NF'"}
 08:42:58 [work] CALLS bash: {"command": "sed -n '4665,4700p' /tmp/txt/ep7.txt | awk 'NF'; echo ======; sed -n '3325,3382p' /tmp/txt/ep7.txt | awk 'NF'"}
+08:43:18 [work] CALLS bash: {"command": "grep -n -i \"APPENDIX E\\|FOG Factor\" /tmp/txt/ep7.txt | head -20; sed -n '2139,2160p' /tmp/txt/ep7.txt"}
+08:43:20 [work] CALLS bash: {"command": "sed -n '2960,3080p' /tmp/txt/ep7.txt | awk 'NF' | head -50"}
+08:43:30 [work] CALLS bash: {"command": "grep -n \"APPENDIX D\" /tmp/txt/ep7.txt | head; grep -n \"FOG\" /tmp/txt/ep7.txt | sed -n '1,40p'"}
+08:43:38 [work] CALLS bash: {"command": "sed -n '82377,82480p' /tmp/txt/ep7.txt | awk 'NF' | head -50"}
+08:43:50 [work] CALLS bash: {"command": "sed -n '82377,83548p' /tmp/txt/ep7.txt | awk 'NF' | grep -n -E \"^C10|^C80|^H25|^L50|^P50|^T30|^C10 |^C80 |^H25 |^L50 |^P50 |^T30 \" | head -30"}
+08:43:56 [work] CALLS bash: {"command": "sed -n '82377,83548p' /tmp/txt/ep7.txt | awk 'NF' | sed -n '560,680p'"}
+08:44:08 [work] CALLS bash: {"command": "sed -n '82377,83961p' /tmp/txt/ep7.txt | awk 'NF' > /tmp/appD.txt; grep -n \"^C80\\|^H25\\|^L50\\|^P50\\|^T30\\|^C10\" /tmp/appD.txt | head -40"}
+08:44:16 [work] CALLS bash: {"command": "awk 'NF' /tmp/txt/ep7.txt | sed -n '83961,84362p' > /tmp/appD2.txt; cat /tmp/appD.txt /tmp/appD2.txt > /tmp/appDall.txt; grep -n \"^C80\\|^H25\\|^L50\\|^P50\\|^T30\\|^C10\\|^C25\\|^T30\" /tmp/appDall.txt | head -40"}
+08:44:23 [work] CALLS bash: {"command": "sed -n '870,1040p' /tmp/appDall.txt"}
+08:44:41 [work] CALLS bash: {"command": "grep -n \"^H25\\|^L50\\|^P50\\|^T30\\|^C10\\|^C25\" /tmp/appDall.txt; wc -l /tmp/appDall.txt"}
+08:44:42 [work] CALLS bash: {"command": "awk 'NF' /tmp/txt/ep7.txt | sed -n '84362,85600p' > /tmp/appD3.txt; cat /tmp/appDall.txt /tmp/appD3.txt > /tmp/appDall.txt; grep -n \"^H25\\|^L50\\|^P50\\|^T30\\|^C10\\|^C25\\|^T20\\|^T25\" /tmp/appDall.txt | head -30"}
+08:44:57 [work] CALLS bash: {"command": "awk '/^[A-Z][0-9][0-9]$/{print NR\": \"$0}' /tmp/appDall.txt | head -60; wc -l /tmp/appDall.txt"}
+08:45:00 [work] CALLS bash: {"command": "awk 'NF' /tmp/txt/ep7.txt | grep -n \"^APPENDIX D$\" | head; awk 'NF' /tmp/txt/ep7.txt | sed -n '82000,82380p' | grep -n \"APPENDIX D\""}
+08:45:09 [work] CALLS bash: {"command": "awk 'NF' /tmp/txt/ep7.txt | grep -c . ; awk 'NF' /tmp/txt/ep7.txt | sed -n '82000,82380p' | head -5; grep -n \"EQUIPMENT HOURLY CALCULATION FACTORS\" /tmp/txt/ep7.txt | head"}
+08:45:19 [work] CALLS bash: {"command": "awk 'NF' /tmp/txt/ep7.txt | sed -n '82377,94074p' > /tmp/appDall.txt; grep -n \"^H25\\|^L50\\|^P50\\|^T30\\|^C10\\|^C25\" /tmp/appDall.txt | head -20; wc -l /tmp/appDall.txt"}
+08:45:27 [work] CALLS bash: {"command": "grep -n \"^H25\\|^L50\\|^P50\\|^T30\\|^C10\\|^C25\" /tmp/appDall.txt | awk -F: '$1<11600' | head -30"}
+08:45:39 [work] CALLS bash: {"command": "grep -n \"HYDRAULIC EXCAVATORS\\|LOADERS /\\|PUMPS, WATER\\|TRENCHERS, CHAIN\\|COMPACTORS, WALK\" /tmp/appDall.txt | head -20"}
+08:45:46 [work] CALLS bash: {"command": "sed -n '85000,87000p' /tmp/appDall.txt | grep -n \"HYDRAULIC EXCAVATORS\\|LOADERS /\\|PUMPS, WATER\\|TRENCHERS, CHAIN\\|COMPACTORS, WALK\" | head; grep -n \"EXCAVATORS, CRAWLER\\|0.04$\\|BACKHOE, WHEEL TYPE\" /tmp/appDall.txt | awk -F: '$1<11000' | head"}
+08:46:01 [work] CALLS bash: {"command": "grep -n \"HYDRAULIC EXCAVATORS, CRAWLER MOUNTED\" /tmp/txt/ep7.txt | head; grep -n \"LOADERS / BACKHOE, WHEEL TYPE\" /tmp/txt/ep7.txt | head; grep -n \"PUMPS, WATER, CENTRIFUGAL, TRASH\" /tmp/txt/ep7.txt | head"}
+08:46:03 [work] CALLS bash: {"command": "sed -n '84932,85010p' /tmp/txt/ep7.txt | awk 'NF'; echo ===L50===; sed -n '85992,86070p' /tmp/txt/ep7.txt | awk 'NF'"}
+08:46:13 [work] CALLS bash: {"command": "sed -n '86824,86890p' /tmp/txt/ep7.txt | awk 'NF'; echo ===T30===; grep -n \"TRENCHERS, CHAIN TYPE CUTTER\" /tmp/txt/ep7.txt | head"}
+08:46:21 [work] CALLS bash: {"command": "sed -n '88138,88200p' /tmp/txt/ep7.txt | awk 'NF'"}
+08:48:08 [work] CALLS bash: {"command": "grep -n -A3 -B3 \"C0[1-7]\" /tmp/txt/00_admin__RFP_FA4610-26-R-0031_Sec01_11_00_Conveyance_Study_Amd0002.pdf.txt | head -80"}
