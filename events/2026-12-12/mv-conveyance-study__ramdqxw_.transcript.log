@@ -172,3 +172,4 @@
 09:44:06 [work] CALLS bash: {"command": "cd /tmp && wc -l data.py && grep -n \"^DUCTBANK\\|^SINGLE\\|^DIRECT\\|^DEPTH\\|^AMBIENT\\|^AIR\\|^ACSR\\|^CABLE\\|^LU\\|^CREWS\\|^EQUIP\\|^MAT\\|^CONDUIT\\|^PPI\\|^ESC\\|^esc\" data.py | head -40"}
 09:44:07 [work] CALLS bash: {"command": "cd /tmp && sed -n '155,256p' data.py"}
 09:44:17 [work] CALLS bash: {"command": "cd /tmp && sed -n '1,154p' data.py"}
+09:45:38 [work] SAYS: Recovering verified data. Now rewriting `data.py` completely with the corrected values from my notes: || CALLS write_file: {"path": "/tmp/data.py", "content": "# Static cost + engineering data for PCSFA conveyance study (transcribed from project documents)\nimport math\n\n# ---------------- Labor unit database (PCEC 2026) ----------------\n# code: (unit, MH_per_unit, crew)   P-405 based units x0.8375; mechanical puller x0.85 (PULL-MV*, DBC-LAY);\n# bucket truck x0.85 (XARM, GUY, STRING); STRING >#0000 x1.414  (multipl
