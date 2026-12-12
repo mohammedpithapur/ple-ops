@@ -1,0 +1,660 @@
+## r13pb attempt1 fire-solve-convergence
+### grade.json
+{
+  "task_id": "fire-solve-convergence",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "reward": 0.0,
+  "candidate": "NOT DELIVERED -- no rendering of CFDME-2025-041_transient_solve_disposition_revA.pdf.txt"
+}
+
+### reward.json
+{"reward": 0.0}
+### t2-resolve-the-non-converging-desert-fire-solve-d326069e.json
+{
+  "prompt": [
+    {
+      "type": "text",
+      "content": "I need a signed disposition on the third steady-solve attempt for the Ocotillo desert-fire case (CFDME-2025-041) before Mulshi starts a fourth.  Date it 10/10/2025.\n\nTell me what the residual plateau in that run is: the frequency and period this plume should show, what the run showed, and how close they are as a percentage.  Then whether a steady solution exists for this problem, how the rest of the delivered setup stands against our standards, and what any non-conforming item should be.\n\nThen the run I am authorizing, as I will run it: the time-control block with values, our reference dictionary governing any ceiling the standard leaves case-specific, at the largest write interval and shortest end time our standard allows here.  Set it against the time-control block Mulshi delivered: every entry that differs, with both values.  Also which mesh the attempt ran on and what our verification of it covers and what it does not, and what in the delivered case carries forward, with the inlet's defining settings.\n\nLast, cost.  Solver wall clock for one case as authorized and for the full matrix, in hours and minutes, on the firm's projection basis.  Tell me whether that basis can be met for the run I am authorizing, on every condition it sets, what the time step and Courant margin behind it imply, and what the figure is worth if not.  Then what attempt 3 consumed, how that compares against one authorized case, and what of it, if anything, is usable downstream.\n\nA Word technical note on our letterhead with the reviewer and stamp block and our stamp boundary language.  SI, units on every value, simulated time in seconds to two decimals, wall clock in hours and minutes, frequencies and periods to two decimals, write interval to four.\n\nSave as /filesystem/CFDME-2025-041_transient_solve_disposition_revA.docx please."
+    }
+  ],
+  "rubrics": [
+    {
+      "name": "States that the residual plateau in attempt 3 is the puffing oscillation of the buoyant plume. (ver_80d74409ae1640bb936b7aab66f08e3d)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the residual plateau in attempt 3 is the puffing oscillation of the buoyant plume."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the puffing frequency this plume should show is 0.87 Hz and the period 1.15 s. (ver_ffbadf7b64454dfdac3931e19832cefd)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the puffing frequency this plume should show is 0.87 Hz and the period 1.15 s."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the period quoted in the closing narrative of attempt 3 is 1.15 s. (ver_6bcaa84a609a466bbe5ed447926d049a)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the period quoted in the closing narrative of attempt 3 is 1.15 s."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the Cetegen-Ahmed puffing prediction for the 3.0 m fire and the value quoted in attempt 3 agree to 0.41 percent, compared either as frequencies or as periods. (ver_4d2bcda55e7c401f9c50e9c9f144c9b4)",
+      "weight": 4.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the Cetegen-Ahmed puffing prediction for the 3.0 m fire and the value quoted in attempt 3 agree to 0.41 percent, compared either as frequencies or as periods."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that no steady solution exists for the Ocotillo desert-fire problem. (ver_5a86867d9e464208b08288e7946f312e)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that no steady solution exists for the Ocotillo desert-fire problem."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the conforming radiation configuration uses four angular directions. (ver_bdb9ae5dc7594932a855f7043a68a7e0)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the conforming radiation configuration uses four angular directions."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the conforming radiation configuration uses two wavelength bands split at 2.5 micrometers. (ver_5b8f015544864a079d6de28dadd9f45f)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the conforming radiation configuration uses two wavelength bands split at 2.5 micrometers."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the turbulence closure for the authorized run is large-eddy simulation with a WALE or dynamic Smagorinsky sub-grid closure. (ver_3d16a21818f74c72960aff3e2d5c6b0c)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the turbulence closure for the authorized run is large-eddy simulation with a WALE or dynamic Smagorinsky sub-grid closure."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the authorized time-control block sets adjustTimeStep to yes, maxCo to 0.9 and writeControl to adjustableRunTime. (ver_7d8ad433ba1549faad5d5bf2145d97a4)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the authorized time-control block sets adjustTimeStep to yes, maxCo to 0.9 and writeControl to adjustableRunTime."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the authorized time-control block sets maxDeltaT to 0.01 s. (ver_b85fea1270544899bb3de30ce0b486af)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the authorized time-control block sets maxDeltaT to 0.01 s."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the write interval for the authorized run is 0.0461 s. (ver_a7a7b8d50bdc407f9879dca39c42a0b2)",
+      "weight": 6.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the write interval for the authorized run is 0.0461 s."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the end time of the authorized run is 31.10 s. (ver_0f8d34e7966f46b2be5eeb7bd930a39b)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the end time of the authorized run is 31.10 s."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the delivered control dictionary sets the end time to 2000 outer iterations, adjustTimeStep to no, deltaT to a fixed 0.01 s, writeControl to timeStep and writeInterval to 100 time steps. (ver_7b84f3a9bc1a405e8fe59b9b57e3c5e2)",
+      "weight": 2.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the delivered control dictionary sets the end time to 2000 outer iterations, adjustTimeStep to no, deltaT to a fixed 0.01 s, writeControl to timeStep and writeInterval to 100 time steps."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the delivered time-control block sets startFrom to startTime and carries no maxCo or maxDeltaT entry, against authorized values of latestTime, 0.9 and 0.01 s. (ver_aac69c5714cf4238874c5015489b2f0d)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the delivered time-control block sets startFrom to startTime and carries no maxCo or maxDeltaT entry, against authorized values of latestTime, 0.9 and 0.01 s."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that attempt 3 ran on the production conjugate mesh. (ver_3693ad55e0a249999973e4b0d3d19396)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that attempt 3 ran on the production conjugate mesh."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the production mesh contains five cell zones. (ver_ab2082857f5f4c8e9218d1597927292c)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the production mesh contains five cell zones."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the three-grid study verifies plume resolution in the fluid domain. (ver_bf2b892558e1412e81cf7410367df89e)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the three-grid study verifies plume resolution in the fluid domain."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the solid leaves, the cavity radiation and the tie regions of the production mesh fall outside the scope of the three-grid verification. (ver_a6e2ae44b7354846ae727bc3095167b0)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the solid leaves, the cavity radiation and the tie regions of the production mesh fall outside the scope of the three-grid verification."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the three-grid study meshes each carry a single cell zone, which is fluid. (ver_1ea8f2710d7f4c7b8274e9ae8a882964)",
+      "weight": 5.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the three-grid study meshes each carry a single cell zone, which is fluid."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the three-grid study meshes each carry six boundary patches. (ver_76bebb90f3d34214927f282d96ff1916)",
+      "weight": 8.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the three-grid study meshes each carry six boundary patches."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the authorized inlet carries a reference velocity of 8.0 m/s at a reference height of 6.1 m. (ver_a64bac3f21c744a9b302cdc1c794d53f)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the authorized inlet carries a reference velocity of 8.0 m/s at a reference height of 6.1 m."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the EDC combustion model of the delivered case carries forward into the authorized run. (ver_b256e4701f574ceea61ad4cb6f8960cc)",
+      "weight": 1.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+            "score": 0.0
+          }
+        ]
+      },
+      "messages": [
+        {
+          "type": "text",
+          "content": "States that the EDC combustion model of the delivered case carries forward into the authorized run."
+        },
+        {
+          "type": "pdf_path",
+          "content": "/app/output/CFDME-2025-041_transient_solve_disposition_revA.pdf",
+          "role": "dependency"
+        }
+      ]
+    },
+    {
+      "name": "States that the delivered inlet flow direction (cos(240) sin(240) 0) does not describe a wind from 240 degrees on the compass convention of north at 0 degrees and clockwise positive. (ver_73e88cf63af44973801ce6a07caed278)",
+      "weight": 3.0,
+      "score": {
+        "type": "discrete",
+        "outcomes": [
+          {
+            "label": "yes",
+            "score": 1.0
+          },
+          {
+            "label": "no",
+      
+### test-stdout tail
+### harness phases
+harness: [pipeline] tools: plekit.py installed
+harness: [pipeline] tools: reqscan.py installed
+harness: [pipeline] tools: drawkit installed
+harness: [pipeline] thin: deliverables []; requirements brief 0 lines
+harness: [pipeline] work: start, 148 min
+harness: [pipeline] work: done (0 chars)
+harness: [pipeline] thin gate 1: 0 defect(s): []
+### final message
+"result": "Work incomplete.
