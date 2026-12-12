@@ -1,0 +1,47 @@
+# /etc/systemd/system/ple-batchq.service
+[Unit]
+Description=PLE run queue (independent of the ops job runner)
+After=docker.service network-online.target
+[Service]
+User=ple
+WorkingDirectory=/home/ple
+Environment=HOME=/home/ple
+ExecStart=/bin/bash /home/ple/batchq.sh
+Restart=always
+RestartSec=30
+KillMode=mixed
+[Install]
+WantedBy=multi-user.target
+#!/usr/bin/env bash
+log() { echo "$(date -u +%FT%TZ) $*" >> ~/plan.log; }
+cleanup() {
+  for c in $(docker ps -aq --filter "name=__"); do docker logs --tail 400 $c > ~/queue/leftover-logs/$(date -u +%m%d%H%M)-$(docker inspect -f '{{.Name}}' $c | tr -d /).log 2>&1; done
+  docker ps -aq --filter "name=__" | xargs -r docker rm -f >/dev/null 2>&1
+  docker container prune -f >/dev/null 2>&1
+  docker network prune -f >/dev/null 2>&1
+  bash ~/cleanup_images.sh
+  docker image prune -f >/dev/null 2>&1
+  timeout 900 docker builder prune -f --filter until=6h >/dev/null 2>&1
+  sync; sudo -n sh -c 'echo 3 > /proc/sys/vm/drop_caches' 2>/dev/null
+  log "cleanup: disk $(df -h / | awk 'NR==2{print $5" used, "$4" free"}'), mem $(free -g | awk '/Mem:/{print $7" G available"}'), containers $(docker ps -q | wc -l), networks $(docker network ls -q | wc -l)"
+  pct=$(df / | awk 'NR==2{gsub("%","",$5); print $5}')
+  if [ "$pct" -ge 88 ]; then log "cleanup: disk ${pct}% still high, pruning unused images older than 48h"; docker image prune -af --filter until=48h >/dev/null 2>&1; fi
+}
+while true; do
+  while pgrep -f "eval/run.py" >/dev/null; do sleep 60; done
+  next=$(ls ~/queue/*.sh 2>/dev/null | sort | head -1)
+  if [ -z "$next" ]; then sleep 120; continue; fi
+  cleanup
+  name=$(basename $next .sh); log "queue: start $name"; bash "$next" >> ~/queue/$name.log 2>&1
+  log "queue: done $name exit $?"; mv "$next" ~/queue/done/
+  run=$(grep -o -E 'runs/[A-Za-z0-9_-]+' ~/queue/done/$name.sh | head -1 | cut -d/ -f2)
+  [ -n "$run" ] && bash ~/evidence_pack.sh $run >> ~/plan.log 2>&1
+done
+0110-r10-checkers.sh
+0120-r11-paired.sh
+0130-r12-checkers-paired.sh
+0135-speclist-smoke.sh
+0137-speclist-smoke2.sh
+0140-r13-speclist-paired.sh
+0150-r14-speclist-replicate.sh
+0160-r15-6h.sh
