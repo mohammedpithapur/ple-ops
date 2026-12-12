@@ -1,0 +1,5 @@
+3:# KEYGUARD: abort the round if the model endpoint refuses a single request
+11:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=9 bash ~/ple-r14/dev/make_dev_entry.sh ~/ple-dev-r14p $M pipeline 10800 >> ~/plan.log 2>&1
+12:EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0 PLE_SPECLIST=1 PLE_BINDER=1" MIN_INTERVAL=9 bash ~/ple-r14/dev/make_dev_entry.sh ~/ple-dev-r14t $M pipeline 10800
+0170-r13-speclist-paired.sh
+0190-r14-binder-paired.sh
