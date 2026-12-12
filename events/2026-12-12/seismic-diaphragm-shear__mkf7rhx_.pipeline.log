@@ -1,8 +1,0 @@
-11:49:11 tools: plekit.py installed
-11:49:16 tools: reqscan.py installed
-11:49:22 tools: drawkit installed
-11:49:23 thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 0 lines
-11:49:24 work: start, 148 min
-14:17:38 work: done (0 chars)
-14:17:42 thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip', '[CHECK] register /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
-14:17:42 work-gate+1: same conversation, 27 min
