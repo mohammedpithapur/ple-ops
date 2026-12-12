@@ -1,0 +1,34 @@
+2026-12-11T16:08:03Z r14 stopped by hand: all NVIDIA keys 429 since 06:38Z
+2026-12-12T08:23:45Z cleanup: disk 66% used, 170G free, mem 30 G available, containers 0, networks 3
+2026-12-12T08:23:45Z queue: start 0170-r13-speclist-paired
+2026-12-12T08:23:46Z r13 paired start code 9570a67 PLE_SPECLIST: reader writes its 
+DEV-ENTRY-READY at /home/ple/ple-dev-r13p (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+DEV-ENTRY-READY at /home/ple/ple-dev-r13t (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+== foundation-strategy__9myyxrt__ 08:31:39 work: start, 121 min|08:31:40 spec: start, 29 min, in parallel with the work step|08:56:14 spec: 37 requirement(s) {'min': 9, 'max': 6, 'required_text': 4, 'forbidden_text': 6, 'equals': 9, 'range': 2, 'choice': 1}|09:01:39 spec: note sent (37 lines)|
+== cooling-water-flush-plan__wzwy 08:31:40 work: start, 121 min|08:31:41 spec: start, 29 min, in parallel with the work step|08:58:34 spec: no list at the deadline, asking for it now (8 min)|08:59:32 spec: 23 requirement(s) {'max': 7, 'range': 5, 'min': 4, 'choice': 4, 'equals': 3}|09:02:31 spec: note sent (23 lines)|
+== mv-conveyance-study__ovjdqxh__ 08:31:38 work: start, 121 min|08:31:39 spec: start, 29 min, in parallel with the work step|08:56:28 spec: 34 requirement(s) {'choice': 7, 'required_text': 19, 'equals': 3, 'range': 2, 'forbidden_text': 3}|08:57:00 spec: note sent (34 lines)|
+== heat-rejection-life-cycle-cost 08:31:36 work: start, 121 min|08:31:36 spec: start, 29 min, in parallel with the work step|08:53:07 spec: 30 requirement(s) {'choice': 5, 'required_text': 11, 'equals': 2, 'min': 3, 'range': 2, 'forbidden_text': 1, 'max': 6}|08:53:27 spec: note sent (30 lines)|
+== frame-extension-method__cusyun 08:31:36 work: start, 121 min|08:31:37 spec: start, 29 min, in parallel with the work step|08:53:27 spec: 26 requirement(s) {'max': 13, 'choice': 5, 'equals': 2, 'min': 4, 'range': 2}|08:54:38 spec: note sent (26 lines)|
+== lv-cable-sizing__w76zwtw__env- 08:31:33 work: start, 121 min|08:31:34 spec: start, 29 min, in parallel with the work step|08:40:58 spec: 35 requirement(s) {'max': 2, 'range': 5, 'equals': 6, 'choice': 3, 'required_text': 17, 'min': 1, 'forbidden_text': 1}|08:42:44 spec: note sent (35 lines)|
+== frame-extension-method__ru5br8 08:28:55 work: start, 148 min|
+== foundation-strategy__rmazvcw__ 08:28:55 work: start, 148 min|
+== lv-cable-sizing__xe2ubz6__env- 08:28:53 work: start, 148 min|
+== mv-conveyance-study__ramdqxw__ 08:28:44 work: start, 148 min|
+== heat-rejection-life-cycle-cost 08:28:43 work: start, 148 min|
+== cooling-water-flush-plan__xlgd 08:28:02 work: start, 148 min|
+r13pb/emergency-spil 429=81
+r13pb/fire-test-vali 429=81
+r13pb/seismic-diaphr 429=88
+r13tb/emergency-spil 429=108
+plebench-serve-bc2e201be 429=0 ok=0
+plebench-serve-08923d8ef 429=0 ok=0
+plebench-serve-d7f14ca59 429=0 ok=0
+plebench-serve-930a35102 429=0 ok=0
+plebench-serve-c0b0fe3d1 429=0 ok=0
+plebench-serve-1e514b334 429=0 ok=0
+plebench-serve-b8e874feb 429=0 ok=0
+plebench-serve-39e7499f7 429=0 ok=0
+plebench-serve-d514ce0ae 429=0 ok=0
+plebench-serve-d33da7ee1 429=0 ok=0
+plebench-serve-5bacd52c6 429=0 ok=0
+plebench-serve-4e1071ca2 429=0 ok=0
