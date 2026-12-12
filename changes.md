@@ -115,3 +115,7 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - r15ta (6 h, PLE_SPECLIST, ~20-30 429s per task): cooling .222, frame .324, others 0. Also mostly void.
 - My failure: I did not check the r13 start (scheduled check at 07:50Z was cut short mid-diagnosis), so the VM ran ~9 h with no model access. Rule from now: every round starts with a one-request key check and aborts if it fails.
 - The spec readers in r13 "failed" for the same reason (no calls), not a code bug.
+
+## Dec 12 14:55 IST: r13 rerun started (08:23Z), readers work
+- NVIDIA keys answered again at 08:12Z (block lasted ~16-26 h). r13 rerun with key-check guard and one call per 9 s per container.
+- Spec reader, all 6 B-arm tasks: lists of 37 (foundation), 23 (cooling, via the late-list request), 34 (mv), 30 (heat), 26 (frame), 35 (lv) requirements in 9-27 min; note delivered to the builder each time. The late-list fix (9570a67) rescued cooling.
