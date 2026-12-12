@@ -50,3 +50,16 @@
 08:46:54 [work] CALLS bash: {"command": "sed -n '11460,11560p' /tmp/gec13.txt"}
 08:47:06 [work] CALLS bash: {"command": "grep -n -B4 -A4 \"somewhat higher\" /tmp/gec13.txt; grep -n \"4.2.1\\|4.2.2\\|4.2.3\\|4.2.4\" /tmp/gec13.txt | head -20"}
 08:47:13 [work] CALLS bash: {"command": "sed -n '11080,11160p' /tmp/gec13.txt"}
+08:49:33 [work] CALLS bash: {"command": "grep -n -i \"groundwater\\|water table\\|submerg\" /tmp/1905.txt | head -25"}
+08:49:35 [work] CALLS bash: {"command": "sed -n '680,712p' /tmp/1905.txt"}
+08:49:55 [work] CALLS bash: {"command": "sed -n '11560,11660p' /tmp/gec13.txt"}
+08:50:54 [work] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/structural/load_combinations.md; echo ===; ls /filesystem/dc_structural__foundation_strategy__blind/project/structural/; echo ===; head -50 /filesystem/dc_structural__foundation_strategy__blind/project/criteria/*.md 2>/dev/null | head -80"}
+08:51:02 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nfrom docx import Document\nd = Document('/filesystem/dc_structural__foundation_strategy__blind/project/structural/AV-CR-2604_load_combination_memo.docx')\nprint(\"=== PARAGRAPHS ===\")\nfor p in d.paragraphs:\n    if p.text.strip(): print(p.text)\nprint(\"=== TABLES ===\")\nfor ti,t in enumerate(d.tables):\n    print(f\"--- table {ti} ---\")\n    for r in
+08:51:13 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && ls criteria/ references/ geotech/ geotech/regional/ structural/ civil/ cost/ owner/ 2>/dev/null"}
+08:51:32 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech && ls logs lab && python3 - <<'EOF'\nimport PyPDF2, re\nr = PyPDF2.PdfReader('AV-CR-2604_Geotechnical_Data_Report_Rev2.pdf')\ntxt = \"\\n\".join((p.extract_text() or '') for p in r.pages)\nprint(len(r.pages), \"pages\")\n# print tables-ish sections\ni = txt.find('TABLE')\nprint(txt[:3000])\nEOF"}
+08:51:36 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech && pdftotext -layout AV-CR-2604_Geotechnical_Data_Report_Rev2.pdf /tmp/gdr.txt && wc -l /tmp/gdr.txt && sed -n '1,120p' /tmp/gdr.txt"}
+08:51:54 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/logs && pdftotext -layout BORING_LOG_B-102A.pdf - | head -60"}
+08:51:58 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/civil && pdftotext -layout AV-CR-2604_grading_and_groundwater_record.pdf - | head -100"}
+08:52:17 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/cost && pdftotext -layout Kettleridge_Ground_Systems_budget_proposal.pdf - | head -120"}
+08:53:02 [work] CALLS bash: {"command": "grep -n \"lower zone\\|Lower Zone\\|lower-zone\" /tmp/gec13.txt | head; echo ---; awk 'NR>=11330 && NR<=11480' /tmp/gec13.txt | grep -n \"\" | sed -n '1,150p'"}
+08:53:03 [work] CALLS bash: {"command": "sed -n '11476,11560p' /tmp/gec13.txt"}

@@ -4,3 +4,4 @@
 08:31:35 thin: deliverables ['/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip']; requirements brief 0 lines
 08:31:36 work: start, 121 min
 08:31:36 spec: start, 29 min, in parallel with the work step
+08:53:07 spec: 30 requirement(s) {'choice': 5, 'required_text': 11, 'equals': 2, 'min': 3, 'range': 2, 'forbidden_text': 1, 'max': 6}
