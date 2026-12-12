@@ -173,3 +173,8 @@
 09:07:15 [work] CALLS bash: {"command": "wc -l /tmp/dc02.txt; sed -n 260,340p /tmp/dc02.txt"}
 09:07:38 [work] CALLS bash: {"command": "sed -n 60,110p /tmp/dc02.txt"}
 09:08:00 [work] CALLS bash: {"command": "sed -n 110,199p /tmp/dc02.txt"}
+09:09:50 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && ls; "}
+09:09:52 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && grep -n \"Version\\|Curve:Biquadratic\\|Curve:Quadratic\\|Chiller:Electric:EIR\\|Name,\\|Coefficients\" EnergyPlus_datasets_Chillers.idf | head -40"}
+09:10:01 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && sed -n 187,270p EnergyPlus_datasets_Chillers.idf"}
+09:10:17 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && python3 - <<'EOF'\nimport re, json\ntxt=open('EnergyPlus_datasets_Chillers.idf').read()\n# split into objects\nobjs=re.findall(r'(Chiller:Electric:EIR|Curve:Biquadratic|Curve:Quadratic)\\s*,(.*?);', txt, re.S)\nres={'ch':{}, 'cu':{}}\nfor typ,body in objs:\n    fields=[f.strip() for f in body.split('!')[0]
+09:13:30 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/vendor_data && python3 - <<'EOF'\nimport re, json\ntxt=open('EnergyPlus_datasets_Chillers.idf').read()\nobjs=re.findall(r'(Chiller:Electric:EIR|Curve:Biquadratic|Curve:Quadratic)\\s*,(.*?);', txt, re.S)\nres={'ch':{}, 'cu':{}}\nnb={'Chiller:Electric:EIR':17,'Curve:Biquadratic':10,'Curve:Quadratic':5}\nfor typ,body in obj

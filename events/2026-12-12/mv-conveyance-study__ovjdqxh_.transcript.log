@@ -257,3 +257,11 @@
 09:08:09 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind; python3 - <<'EOF'\nimport json\nout=json.load(open('/tmp/c101.json'))\nfor o in out:\n    if o[0] in ('PAVEMENT','BLDG','UTIL-WATER','UTIL-SEWER','UTIL-GAS','UTIL-STORM','UTIL-TELECOM','TREES') :\n        print(o)\nEOF"}
 09:08:32 [work] CALLS bash: {"command": "cat /tmp/ieds3.txt | sed -n '/4 UNDERGROUND/,/4.9/p' | head -70"}
 09:08:40 [work] CALLS bash: {"command": "cat /tmp/ieds3.txt | sed -n '55,80p'"}
+09:10:25 [work] CALLS bash: {"command": "cat /tmp/ieds3.txt | sed -n '35,55p'"}
+09:10:46 [work] CALLS bash: {"command": "cat /tmp/ieds3.txt | sed -n '84,132p'"}
+09:10:53 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind; python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('40_electrical_data/cable/TD-15AL-133_Ampacity_Tables.xlsx')\nfor ws in wb:\n    print('=== SHEET',ws.title, ws.max_row)\n    for row in ws.iter_rows(values_only=True):\n        print(row)\nEOF"}
+09:11:04 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind; python3 - <<'EOF' 2>/dev/null\nimport pdfplumber\nwith pdfplumber.open('10_criteria/dod/UFC_3-550-01_2017_C2.pdf') as pdf:\n    print('pages',len(pdf.pages))\nEOF\nls 10_criteria/dod/"}
+09:11:08 [work] CALLS bash: {"command": "cat /tmp/550.txt | sed -n '/3-11.2        DIRECT BURIED/,/3-11.4/p' | head -90"}
+09:11:17 [work] CALLS bash: {"command": "cat /tmp/550.txt | sed -n '1160,1300p'"}
+09:11:26 [work] CALLS bash: {"command": "cat /tmp/550.txt | sed -n '1063,1160p'"}
+09:13:14 [work] CALLS bash: {"command": "cat /tmp/550.txt | sed -n '1300,1420p'"}
