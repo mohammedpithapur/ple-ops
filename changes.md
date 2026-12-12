@@ -126,3 +126,8 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - So r13 tests "spec list note" more than "closure". The note alone: no clear gain.
 - #31 PLE_BINDER: a fresh read-only agent (12 min) writes the bindings from the spec list and the deliverables; code checks them; the builder gets only the failures (and rows not found), in its own conversation. Test added (128 pass).
 - r14 queued after r13 (0190): A = plain start + end gate, B = A + SPECLIST + BINDER, same 12 tasks, key guard, 9 s pacing. Ends ~04:00 IST Dec 13.
+
+## Dec 12 21:10 IST: r13 wave 2 void again (429), r14 aborted by its key guard
+- r13 wave 2 (6 tasks x 2 arms): every task ERR_NO_SUBMISSION, ~80 HTTP 429 per task; all 3 keys refuse single requests at 15:25Z. Same pattern as Dec 11: the free GLM quota runs out partway through the second 12-container wave of the day.
+- Working limit: about one 12-container 3 h wave per day. r13 therefore has 6 valid paired tasks (wave 1 only).
+- r14's key guard worked: aborted in 1 s instead of burning 7 VM-hours. Re-queued as 0200, wave 1 only (A vs A + SPECLIST + BINDER), to run on the next boot after its key check.
