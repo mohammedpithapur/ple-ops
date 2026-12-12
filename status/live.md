@@ -1,97 +1,97 @@
-# Live tasks — 2026-12-12T12:19Z
+# Live tasks — 2026-12-12T12:24Z
 
 12 task container(s) running. Finished since watcher start: frame-extension-method__ru5br8e_ @09:39, frame-extension-method__cusyune_ @09:50, foundation-strategy__9myyxrt_ @11:32, cooling-water-flush-plan__wzwyt7s_ @11:32, mv-conveyance-study__ovjdqxh_ @11:32, heat-rejection-life-cycle-cost__s8mvxoc_ @11:32, lv-cable-sizing__w76zwtw_ @11:32, foundation-strategy__rmazvcw_ @11:32, lv-cable-sizing__xe2ubz6_ @11:32, mv-conveyance-study__ramdqxw_ @11:32, heat-rejection-life-cycle-cost__lua49cp_ @11:32, cooling-water-flush-plan__xlgdavv_ @11:32
 
-### emergency-spillway-check__ap6by4s_  (2 minutes ago)
+### emergency-spillway-check__ap6by4s_  (7 minutes ago)
 - phase: 12:18:01 spec: start, 29 min, in parallel with the work step
 - turns 0, calls {}, first write at turn None, reads since write 0
 - outputs: none
 - recent errors:
 - last turns:
 
-### emergency-spillway-check__wkkfmig_  (2 minutes ago)
+### emergency-spillway-check__wkkfmig_  (7 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
 - outputs: none
 - recent errors:
 - last turns:
 
-### fire-solve-convergence__wrripdb_  (28 minutes ago)
+### fire-solve-convergence__wrripdb_  (33 minutes ago)
 - phase: 11:52:34 spec: start, 29 min, in parallel with the work step
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: none
 - recent errors:
 - last turns:
 
-### division-26-specifications__wfzuhz9_  (28 minutes ago)
+### division-26-specifications__wfzuhz9_  (33 minutes ago)
 - phase: 11:51:24 spec: start, 29 min, in parallel with the work step
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: 0 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/.keep
 - recent errors:
 - last turns:
 
-### wind-diaphragm-shear__yj5idtl_  (28 minutes ago)
+### wind-diaphragm-shear__yj5idtl_  (33 minutes ago)
 - phase: 11:51:23 spec: start, 29 min, in parallel with the work step
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep
 - recent errors:
 - last turns:
 
-### seismic-diaphragm-shear__bgglfmm_  (28 minutes ago)
+### seismic-diaphragm-shear__bgglfmm_  (33 minutes ago)
 - phase: 11:51:24 spec: start, 29 min, in parallel with the work step
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: 0 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/.keep
 - recent errors:
 - last turns:
 
-### fire-test-validation-memo__xexrwtn_  (28 minutes ago)
+### fire-test-validation-memo__xexrwtn_  (33 minutes ago)
 - phase: 11:51:19 spec: start, 29 min, in parallel with the work step
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: none
 - recent errors:
 - last turns:
 
-### fire-solve-convergence__ovywwpv_  (30 minutes ago)
+### fire-solve-convergence__ovywwpv_  (35 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: none
 - recent errors:
 - last turns:
 
-### division-26-specifications__2j9s4oi_  (30 minutes ago)
+### division-26-specifications__2j9s4oi_  (35 minutes ago)
 - phase: 11:49:24 thin: deliverables ['/filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip']; requirements brief 0 lines
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: 0 /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/.keep
 - recent errors:
 - last turns:
 
-### wind-diaphragm-shear__e69svgx_  (30 minutes ago)
+### wind-diaphragm-shear__e69svgx_  (35 minutes ago)
 - phase: 11:49:23 thin: deliverables ['/filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/submission.zip']; requirements brief 0 lines
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: 0 /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/.keep
 - recent errors:
 - last turns:
 
-### seismic-diaphragm-shear__mkf7rhx_  (30 minutes ago)
+### seismic-diaphragm-shear__mkf7rhx_  (35 minutes ago)
 - phase: 11:49:23 thin: deliverables ['/filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/submission.zip']; requirements brief 0 lines
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: 0 /filesystem/final_batch4__structural_task6_seismic_diaphragm_shear__blind/output/.keep
 - recent errors:
 - last turns:
 
-### fire-test-validation-memo__anzgxl5_  (30 minutes ago)
+### fire-test-validation-memo__anzgxl5_  (35 minutes ago)
 - phase: ?
 - turns 0, calls {}, first write at turn None, reads since write 0
-- **FLAG** STALL: no new turn for 25 min
+- **FLAG** STALL: no new turn for 30 min
 - outputs: none
 - recent errors:
 - last turns:
