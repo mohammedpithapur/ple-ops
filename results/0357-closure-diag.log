@@ -1,0 +1,13 @@
+=== lv-cable-sizing
+799:exec {"command": "cat /tmp/ple_work/closure_bindings.json 2>/dev/null", "timeout_sec": 30} -> 'exit_code=1\n' (0.2s)
+928:exec {"command": "cat /tmp/ple_work/closure_bindings.json 2>/dev/null", "timeout_sec": 30} -> 'exit_code=1\n' (0.2s)
+939:exec {"command": "cat /tmp/ple_work/closure_bindings.json 2>/dev/null", "timeout_sec": 30} -> 'exit_code=1\n' (0.2s)
+=== heat-rejection
+1273:exec {"command": "cat /tmp/ple_work/closure_bindings.json 2>/dev/null", "timeout_sec": 30} -> 'exit_code=1\n' (0.2s)
+1321:exec {"command": "cat /tmp/ple_work/closure_bindings.json 2>/dev/null", "timeout_sec": 30} -> 'exit_code=1\n' (0.2s)
+1332:exec {"command": "cat /tmp/ple_work/closure_bindings.json 2>/dev/null", "timeout_sec": 30} -> 'exit_code=1\n' (0.2s)
+harness: [pipeline] work: done (50 chars)
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '10:56:35 work: done (50 chars)' >> /tmp/ple_work/pipeline.log", "timeout_sec": 30} -> 'exit_code=0\n' (0.2s)
+harness: [pipeline] thin gate 1: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /files
+exec {"command": "mkdir -p /tmp/ple_work && printf '%s\\n' '10:56:37 thin gate 1: 2 defect(s): ['\"'\"'[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc_
+harness: [pipeline] thin gate 2: 2 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip', '[CHECK] register /files
