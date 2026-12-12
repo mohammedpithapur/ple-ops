@@ -1,0 +1,6 @@
+13:W1=heat-rejection-life-cycle-cost,mv-conveyance-study,lv-cable-sizing,foundation-strategy,frame-extension-method,cooling-water-flush-plan
+14:W2=seismic-diaphragm-shear,wind-diaphragm-shear,division-26-specifications,fire-test-validation-memo,fire-solve-convergence,emergency-spillway-check
+16:  uv run python eval/run.py $DEV --env-file ~/secrets/local.env --trials 6 --out /home/ple/ple/runs/$OUT --tasks $T > ~/$OUT.log 2>&1
+18:run ~/ple-dev-r14p r14pa $W1 & sleep 300; run ~/ple-dev-r14t r14ta $W1 & wait
+19:run ~/ple-dev-r14p r14pb $W2 & sleep 300; run ~/ple-dev-r14t r14tb $W2 &
+20:wait; log "r14 paired done"
