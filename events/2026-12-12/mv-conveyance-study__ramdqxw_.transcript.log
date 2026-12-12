@@ -254,3 +254,4 @@
 10:25:51 [work] CALLS bash: {"command": "cd /tmp && unzip -l /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip; python3 - << 'PYEOF'\nimport zipfile, io\nz = zipfile.ZipFile('/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip')\nn = z.namelist()\nprint(n)\nx = z.read('conveyance_study.xlsx')\nimport re\ns = x.decode('latin-1')\nfor tok in ['openpy
 10:25:55 [work] CALLS bash: {"command": "cd /tmp && grep -n \"Register\\|Markups\\|LaborRates\\|Findings\\|REG\\b\\|reg_rows\\|markup\\|finding\" build.py | head -60; echo ====; grep -n \"REGISTER\\|REG_\" data.py | head -10; echo ====; wc -l build.py data.py"}
 10:26:01 [work] CALLS bash: {"command": "cd /tmp && sed -n 700,955p build.py"}
+10:27:54 [work] CALLS bash: {"command": "cd /tmp && ls txt/ && grep -n \"5\\.1\\|5\\.2\\|5\\.3\" txt/*ieds* 2>/dev/null | head -20"}

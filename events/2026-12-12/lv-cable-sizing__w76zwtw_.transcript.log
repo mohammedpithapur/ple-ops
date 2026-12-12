@@ -251,3 +251,7 @@
 10:25:14 [work] CALLS bash: {"command": "grep -n \"CT-\\|ladder\\|24 in\\|18 in\\|12 in\\|9 in\\|6 in\\|width\" /tmp/eds4.txt | head -25"}
 10:25:22 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && pdftotext -layout specs/26_05_33_raceways_and_boxes.pdf /tmp/spec_r.txt && grep -n -i \"tray\" /tmp/spec_r.txt | head -15"}
 10:26:13 [work] SAYS: Found it: **CT-R1 is an 18-inch usable width ladder tray** (spec 26_05_33 §2.3). But more importantly, I need to re-audit the tray ampacity: EDS-26 §5.4 says `k_t = 1 + 0.06(N-3)` with **N = current-carrying conductors in the tray** — all four tray circuits share CT-R1, so N is the tray total, not 3 per circuit. Let me check what my engine assumed: || CALLS bash: {"command": "sed -n 60,100p /tmp/circuits.py; echo =====DELIVER; sed -n 1,60p /tmp/deliver.py"}
+10:26:29 [work] CALLS bash: {"command": "cd /tmp && python3 -c \"\nimport json;s=json.load(open('sel.json'))\nfor c in ['F-04','F-08','F-12','F-13']: print(c, json.dumps(s[c]))\n\" 2>/dev/null || python3 - <<'EOF'\nimport json\ns=json.load(open('/tmp/sel.json'))\nfor c in ['F-04','F-08','F-12','F-13']: print(c, json.dumps(s[c])[:200])\nEOF\necho ====; grep -n \"def add\" -A 6 /tmp/circuits.py | head -20; echo ====; sed -n 60
+10:26:58 [work] CALLS bash: {"command": "sed -n 1,80p /tmp/optimize.py"}
+10:27:01 [work] CALLS bash: {"command": "sed -n 80,200p /tmp/optimize.py"}
+10:27:09 [work] CALLS bash: {"command": "sed -n 200,280p /tmp/optimize.py; echo ====; wc -l /tmp/optimize.py /tmp/deliver.py /tmp/reg.py"}

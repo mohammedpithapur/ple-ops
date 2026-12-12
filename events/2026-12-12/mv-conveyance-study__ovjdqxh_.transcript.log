@@ -359,3 +359,4 @@
 10:18:38 [work] CALLS bash: {"command": "grep -n \"conductor-feet\\|circuit-feet\\|PULL-MV\\|burden\" /tmp/rfp2.txt | head -20"}
 10:18:59 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind; python3 - <<'EOF'\nimport openpyxl\nwb=openpyxl.load_workbook('50_cost/Payroll_Burden_and_Insurance_2026.xlsx')\nfor ws in wb:\n    print('===',ws.title)\n    for r in ws.iter_rows(values_only=True):\n        if any(c is not None for c in r): print(r)\nEOF"}
 10:20:40 [work] CALLS bash: {"command": "sed -n '118,140p' /tmp/rfp2.txt"}
+10:30:24 [work] CALLS bash: {"command": "grep -n \"PULL-MV\\|FIRETAPE\\|FIREPROOF\" /tmp/cost_files.txt /tmp/quotes.txt | head -12; grep -n \"PULL-MV-L\" /tmp/lab.txt | head -3"}
