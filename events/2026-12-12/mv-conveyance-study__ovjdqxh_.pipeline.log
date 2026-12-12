@@ -4,3 +4,5 @@
 08:31:38 thin: deliverables ['/filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip']; requirements brief 0 lines
 08:31:38 work: start, 121 min
 08:31:39 spec: start, 29 min, in parallel with the work step
+08:56:28 spec: 34 requirement(s) {'choice': 7, 'required_text': 19, 'equals': 3, 'range': 2, 'forbidden_text': 3}
+08:57:00 spec: note sent (34 lines)
