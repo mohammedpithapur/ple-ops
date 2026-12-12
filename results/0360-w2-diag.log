@@ -1,0 +1,25 @@
+evidence pack r13pb pushed
+evidence pack r13tb pushed
+2026-12-12T15:18:58Z r13 paired done
+2026-12-12T15:18:58Z queue: done 0170-r13-speclist-paired exit 0
+2026-12-12T15:21:26Z cleanup: disk 70% used, 151G free, mem 29 G available, containers 0, networks 3
+2026-12-12T15:21:26Z queue: start 0190-r14-binder-paired
+2026-12-12T15:21:27Z r14 aborted: model endpoint refused the key check
+2026-12-12T15:21:27Z queue: done 0190-r14-binder-paired exit 0
+155 /home/ple/ple/runs/r13pb/attempt1/jobs/dev/seismic-diaphragm-shear__Mkf7rhX//agent/verify-gated-engineer.txt
+     68 harness: rate limited (429); again in 150s
+      5 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 5s
+      3 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 15s
+      2 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 60s
+      2 harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); again in 30s
+      1 harness: rate limited (429); again in 90s
+      1 harness: rate limited (429); again in 60s
+      1 harness: rate limited (429); again in 30s
+harness: model call failed (Error code: 429 - {'status': 429, 'title': 'Too Many Requests'}); no time left to wait 60s
+done after 53 request(s)
+serve status=completed
+serve stop condition: done
+{"type": "result", "result": "Work incomplete."}
+NVIDIA_API_KEY 429
+NVIDIA_API_KEY_2 429
+NVIDIA_API_KEY_3 429
