@@ -6,3 +6,7 @@
 11:51:24 spec: start, 29 min, in parallel with the work step
 12:20:18 spec: no list at the deadline, asking for it now (8 min)
 12:26:55 spec: 0 requirement(s) {}
+13:52:22 work: done (0 chars)
+13:52:23 closure: no spec requirements
+13:52:24 thin gate 1: 1 defect(s): ['[MISSING] deliverable not found or empty: /filesystem/final_batch4__electrical_task8_electrical_specs__blind/output/submission.zip']
+13:52:25 work-gate+1: same conversation, 54 min
