@@ -7,3 +7,6 @@
 08:58:34 spec: no list at the deadline, asking for it now (8 min)
 08:59:32 spec: 23 requirement(s) {'max': 7, 'range': 5, 'min': 4, 'choice': 4, 'equals': 3}
 09:02:31 spec: note sent (23 lines)
+10:22:47 work: done (2229 chars)
+10:22:48 closure 0: 23 spec rows, 0 bound, 0 pass, 0 defect(s): []
+10:22:48 work-closure+1: same conversation, 51 min
