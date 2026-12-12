@@ -155,3 +155,24 @@
 09:23:58 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"USC00444909\\|LINCOLN\" *return_periods* *DSI* | head -12; echo ===; sed -n '/USC00444909/,+6p' *return_periods* | head -30"}
 09:24:07 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11870,11900p' *return_periods*; echo ====; grep -n \"1951\\|1981-2010\\|100-yr\\|100-year\" *return_periods* | head -8"}
 09:24:16 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '11888,11905p' *return_periods*; echo ==== header; sed -n '1,40p' *return_periods*; echo ==== VA block; grep -n \"VIRGINIA\" *return_periods* | head -3"}
+09:24:37 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '22124,22300p' *return_periods* | grep -n -A12 \"^LINCOLN\" | head -40"}
+09:24:39 [work] CALLS bash: {"command": "cd /tmp/txt && awk 'NR>=22124 && NR<=22800' *return_periods* | grep -c . ; awk 'NR>=22124 && NR<=22800 {print NR\": \"$0}' *return_periods* | grep -i -B2 -A13 \"lincoln\" | head -40"}
+09:24:48 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"USC00444909\\|44909\" *DSI* *return_periods* 2>/dev/null | head; echo ===; grep -n -i \"lincoln\" *DSI* | head"}
+09:24:57 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '46800,46845p' *return_periods*; echo === header of that block; awk 'NR<46818' *return_periods* | grep -n \"^[A-Z ]\\{4,\\}$\" | tail -3"}
+09:25:09 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n \"556\\|1981\" *DSI* | head -12; echo ===; grep -n -i \"lincoln\\|444909\\|USC00\" *DSI* | head"}
+09:25:15 [work] CALLS bash: {"command": "cd /tmp/txt && head -50 *DSI*; echo ....; wc -l *DSI* *return_periods*"}
+09:25:27 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"1981\\|1951\\|product\\|100\" *DSI* | head -20"}
+09:25:34 [work] CALLS bash: {"command": "cd /tmp/txt && grep -rn \"556\" *grading* *Data_Report* 2>/dev/null | head; echo ===; grep -n -i \"freezing\\|frost\" *grading* | head -20"}
+09:25:43 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1,80p' *grading*"}
+09:25:51 [work] CALLS bash: {"command": "cd /tmp/txt && grep -rln \"2010\" . | head; echo ===; grep -rn \"556\" . | head -5; echo ===; grep -rn -i \"current NCEI\\|current product\" . | head"}
+09:26:03 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"1951\\|1981\\|STATISTICAL\\|RETURN PERIOD\\|TABLE\" *return_periods* | head -20; echo ===; sed -n '1,12p' *return_periods*; echo ...; sed -n '16260,16300p' *return_periods*"}
+09:26:10 [work] CALLS bash: {"command": "cd /tmp/txt && grep -n -i \"freez\\|frost\" *Data_Report* *logs*/*B-101A* 2>/dev/null | head -12"}
+09:26:18 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && ls -R | head -50; ls geotech/regional/"}
+09:26:39 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional && head -20 NOAA_NCEI_AFI_1981-2010_rtp_tavg_afzndx.txt; echo ===; grep -n -i \"lincoln\" NOAA_NCEI_AFI_1981-2010_rtp_tavg_afzndx.txt | head; "}
+09:26:41 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/geotech/regional && grep -n \"USC00444909\" NOAA_NCEI_AFI_1981-2010_rtp_tavg_afzndx.txt; echo ===; head -3 NOAA_NCEI_AFI_station_inventory.txt; grep -i \"44909\\|lincoln\" NOAA_NCEI_AFI_station_inventory.txt | head -5; echo === column docs; grep -n -i \"100\\|column\" NOAA_NCEI_AFI_station_inventory.txt | head"}
+09:27:10 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/owner && python3 -c \"\nfrom openpyxl import load_workbook\nfor f in ['AV-CR-2604_foundation_schedule_TEMPLATE.xlsx','constraint_register_template.xlsx']:\n    wb=load_workbook(f); print('##',f,wb.sheetnames)\n    for ws in wb:\n        print('sheet',ws.title,ws.dimensions)\n        for row in ws.iter_rows(values_only=Tr
+09:27:13 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project/owner && python3 -c \"\nfrom openpyxl import load_workbook\nfor f in ['AV-CR-2604_foundation_schedule_TEMPLATE.xlsx','constraint_register_template.xlsx']:\n    wb=load_workbook(f)\n    for ws in wb:\n        if ws.title!='instructions': continue\n        print('##',f)\n        for row in ws.iter_rows(values_only=True):\n
+09:27:25 [work] CALLS bash: {"command": "cd /tmp && grep -n \"^def \\|^PADS\\|^TAGS\\|^STA\\|^COL\\|^CONC\\|^REBAR\\|^EXC\\|^BACK\\|^PIER\\|^PLATFORM\\|^RIG\\|^MODTEST\\|^D_FT\\|^SIG_D\\|^NS\\|^ANG\" engine.py | head -40"}
+09:27:29 [work] CALLS bash: {"command": "cd /tmp && sed -n '52,70p;203,245p' engine.py"}
+09:27:40 [work] CALLS bash: {"command": "cd /tmp && sed -n '131,155p' engine.py; grep -n \"slid\\|overturn\\|uplift\\|w1_check\\|stab\" engine.py | head"}
+09:28:33 [work] CALLS bash: {"command": "cd /tmp && sed -n '154,202p' engine.py; sed -n '247,300p' engine.py"}

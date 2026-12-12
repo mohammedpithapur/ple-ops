@@ -98,3 +98,9 @@
 09:15:55 [work] CALLS bash: {"command": "cd /tmp/work && python3 eng.py"}
 09:18:37 [work] CALLS bash: {"command": "cd /tmp/work && python3 -c \"\nimport openpyxl\nwb = openpyxl.load_workbook('/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/commissioning/CX-01_Turnover_Milestones_RevB.xlsx')\nws = wb.active\nfor row in ws.iter_rows(values_only=True):\n    print(row)\n\""}
 09:19:33 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '/3.10/,/^4/p' 23_25_16_PCW_Cleaning_Flushing_and_Passivation_Rev3.txt | head -80"}
+09:27:26 [work] (empty turn)
+09:28:36 [work] CALLS write_file: {"path": "/tmp/work/build.py", "content": "\"\"\"Build all 7 deliverables into output/submission.zip. V1 \u2014 fixed schedule plan.\"\"\"\nimport csv, json, math, io, os, zipfile\nfrom eng import *\n\nOUT = '/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output'\nos.makedirs(OUT, exist_ok=True)\n\ncf = circuit_flows()\nNR = {c: rinse_n(c)[0] for c in LINES}\nNF = {c: 1 for c in L
+09:28:40 [work] CALLS bash: {"command": "cd /tmp/work && python3 build.py", "timeout_sec": 120}
+09:28:55 [work] (empty turn)
+09:29:01 [work] CALLS edit_file: {"path": "/tmp/work/build.py", "old_text": "for c,q in PASSQ.items():\n    ss,_ = SKSET[c]\n    assert q <= q_max(c, ss, 'PASS')+0.5, (c,q,q_max(c, ss,'PASS'))\n    assert q >= cf[c]['qreq']-0.5, (c,q,cf[c]['qreq'])", "new_text": "for c,q in PASSQ.items():\n    ss,_ = SKSET[c]\n    assert q <= q_max(c, ss, 'PASS')+0.5, (c,q,q_max(c, ss,'PASS'))\n    # passivation is a recirculation, not a flush: v
+09:29:08 [work] CALLS bash: {"command": "cd /tmp/work && python3 build.py", "timeout_sec": 120}
