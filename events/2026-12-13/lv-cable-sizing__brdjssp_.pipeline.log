@@ -4,3 +4,5 @@
 09:56:18 thin: deliverables ['/filesystem/electrical__lv_cable_sizing__blind/output/submission.zip']; requirements brief 0 lines
 09:56:18 work: start, 121 min
 09:56:19 spec: start, 29 min, in parallel with the work step
+10:21:41 spec: 24 requirement(s) {'equals': 10, 'range': 3, 'choice': 5, 'max': 5, 'min': 1}
+10:22:27 spec: note sent (24 lines)

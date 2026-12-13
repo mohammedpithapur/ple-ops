@@ -118,3 +118,6 @@
 10:17:01 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport csv\nrows = list(csv.DictReader(open('water/WQP_USGS-332255112182101_results.csv')))\nfrom collections import defaultdict\nbyvisit = defaultdict(list)\nfor r in rows:\n    byvisit[(r['ActivityIdentifier'], r['ActivityStartDate'], r['ActivityTypeCode'])].append(r)\nfor k in sorted(byvisit, key
 10:17:42 [work] CALLS bash: {"command": "sed -n 20,40p /tmp/txt/DC02_full.txt"}
 10:17:54 [work] CALLS bash: {"command": "sed -n 40,60p /tmp/txt/DC02_full.txt"}
+10:19:24 [work] CALLS bash: {"command": "sed -n 60,132p /tmp/txt/DC02_full.txt"}
+10:23:08 [work] CALLS bash: {"command": "cat /tmp/txt/VD-01.txt | sed -n 1,120p"}
+10:23:11 [work] CALLS bash: {"command": "sed -n 120,220p /tmp/txt/VD-01.txt"}
