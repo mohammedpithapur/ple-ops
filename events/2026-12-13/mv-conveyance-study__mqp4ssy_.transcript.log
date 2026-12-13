@@ -306,3 +306,7 @@
 11:50:57 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '215,265p' study_alts.py"}
 11:51:05 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '203,215p' study_alts.py && wc -l study_alts.py && grep -n \"STRUCT\\|EXTRA\" study_alts.py | head"}
 11:51:13 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '185,201p' study_alts.py"}
+11:52:04 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && grep -n \"pulls_for\\|def pulls_for\" build.py | head -3 && sed -n \"$(grep -n 'def pulls_for' build.py | cut -d: -f1),+30p\" build.py"}
+11:53:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n \"$(( $(grep -n 'def pulls_for' build.py | cut -d: -f1) + 31 )),$(( $(grep -n 'def pulls_for' build.py | cut -d: -f1) + 65 ))p\" build.py"}
+11:53:51 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && grep -n \"pavement_clearance_ft\\|_drect\\|PAVE_RECTS\\|FUEL_PTS\\|Structures\" build.py | head -15 && grep -n \"3-11.5.5\" build.py | head -3"}
+11:54:24 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '202,220p' build.py && sed -n '10,18p' build.py"}
