@@ -1,0 +1,3 @@
+2026-12-13T09:48:36Z r14 paired start code c254e4f PLE_BINDER: a fresh read-only ag
+DEV-ENTRY-READY at /home/ple/ple-dev-r14p (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
+DEV-ENTRY-READY at /home/ple/ple-dev-r14t (model z-ai/glm-5.3-flash, mode pipeline, budget 10800)
