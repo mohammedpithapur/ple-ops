@@ -6,3 +6,8 @@
 11:09:59 work: done (2398 chars)
 11:10:06 thin gate 1: 6 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', 'slope', 'box']", "[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'LaborRates' lacks column(s) ['equipment_id', 'description', 's
 11:10:06 work-gate+1: same conversation, 98 min
+12:45:39 work-gate+1: done (2847 chars)
+12:45:44 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx: 6 of 110 rows break the one-requirement-per-row rule or lack a source (5%; graders score register precision): row 3: lists several values (one requirement per row); row 26: lists several values (one requirement per row); row 37: lists several values (one re
+12:45:45 work-gate+2: same conversation, 2 min
+12:47:53 work-gate+2: done (31 chars)
+12:47:59 thin gate 3: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx: 6 of 110 rows break the one-requirement-per-row rule or lack a source (5%; graders score register precision): row 3: lists several values (one requirement per row); row 26: lists several values (one requirement per row); row 37: lists several values (one re

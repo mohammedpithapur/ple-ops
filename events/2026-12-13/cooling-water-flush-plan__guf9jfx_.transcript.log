@@ -308,3 +308,4 @@
 12:24:50 [work] CALLS bash: {"command": "cd /tmp && sed -n 490,500p build.py && grep -n \"reg('Spec 23 21 16\" build.py"}
 12:30:00 [work] CALLS bash: {"command": "cd /tmp && grep -n \"def head_req\\|def req_head\\|EPS\\|eps\\|fanning\\|colebrook\\|def head(\" build.py | head"}
 12:35:21 [work] CALLS bash: {"command": "cd /tmp && grep -n \"ROUGH = \\|ROUGH\\[\" /tmp/*.py 2>/dev/null | head -3; grep -n \"ROUGH\" build.py | head -5; grep -rn \"def colebrook\" -A12 build.py | head -30"}
+12:45:24 [work] CALLS bash: {"command": "cd /tmp && grep -n \"N/A\" build.py | head -12 && grep -n \"'SEWER' if\\|discharge_route=\\|'HAUL'\\|'NONE'\" build.py | head -12"}
