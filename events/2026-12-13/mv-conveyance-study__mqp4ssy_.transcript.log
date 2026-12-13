@@ -311,3 +311,4 @@
 11:53:51 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && grep -n \"pavement_clearance_ft\\|_drect\\|PAVE_RECTS\\|FUEL_PTS\\|Structures\" build.py | head -15 && grep -n \"3-11.5.5\" build.py | head -3"}
 11:54:24 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '202,220p' build.py && sed -n '10,18p' build.py"}
 12:02:07 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && grep -n \"EXTRA_STRUCT\\|from study_design\\|import study\\|STRUCT\\[\" build.py | head -10 && sed -n '1,9p' build.py && grep -n \"setdefault.*extend\\|for it,lst in EXTRA_STRUCT\" build.py"}
+12:07:25 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '18,24p' build.py && grep -n \"STRUCT=\" study_design.py && grep -n \"setdefault\" study_design.py"}
