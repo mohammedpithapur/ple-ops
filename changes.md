@@ -131,3 +131,10 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - r13 wave 2 (6 tasks x 2 arms): every task ERR_NO_SUBMISSION, ~80 HTTP 429 per task; all 3 keys refuse single requests at 15:25Z. Same pattern as Dec 11: the free GLM quota runs out partway through the second 12-container wave of the day.
 - Working limit: about one 12-container 3 h wave per day. r13 therefore has 6 valid paired tasks (wave 1 only).
 - r14's key guard worked: aborted in 1 s instead of burning 7 VM-hours. Re-queued as 0200, wave 1 only (A vs A + SPECLIST + BINDER), to run on the next boot after its key check.
+
+## Dec 13 19:15 IST: r14 (binder) result: drop SPECLIST + BINDER
+- r14 wave 1 (6 tasks, 3 h, no 429 trouble): A (plain start + end gate) .270 vs B (+ spec reader + binder + closure) .239. Equal on foundation/heat, B +.01 on cooling/frame, B worse on lv (.294 -> .175) and mv (.204 -> .114). Failed families per item: A 6.71, B 6.56 (no real change).
+- The mechanism now runs end to end: the binder bound 7-29 of 11-33 rows on 5/6 tasks (heat: 0 bound), and the builder's fixes raised code-check passes (frame 0 -> 13, lv 0 -> 12, mv 5 -> 7). But grader results did not follow. Our checks pass on requirements as the reader interpreted them, and those do not line up with the grader's hard families. Fix rounds also took time from the end gate.
+- Pre-set rule (keep only if failed families drop and no extra zeros) fails, so it stays off.
+- Writeup insight: an independent spec reader + code-checked closure is buildable and works mechanically. On a weak model it does not move the grader, because the reader's interpretation of a requirement, not the check, is the weak link.
+- Dec 20 configuration is now fixed: plain start + end gate + stall recovery + IFC network check (PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0, harness c254e4f with SPECLIST/BINDER off by default). Next: 29-task artifact run in 3 daily waves (12 + 12 + 5), Dec 14-16, each started after the free quota resets.
