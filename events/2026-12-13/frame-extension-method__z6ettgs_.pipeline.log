@@ -6,3 +6,6 @@
 09:56:24 spec: start, 29 min, in parallel with the work step
 10:03:56 spec: 25 requirement(s) {'max': 11, 'choice': 3, 'equals': 4, 'min': 4, 'range': 3}
 10:07:33 spec: note sent (25 lines)
+11:09:18 work: done (2361 chars)
+11:09:19 closure 0: 25 spec rows, 0 bound, 0 pass, 0 defect(s): []
+11:09:19 binder: start, 11 min

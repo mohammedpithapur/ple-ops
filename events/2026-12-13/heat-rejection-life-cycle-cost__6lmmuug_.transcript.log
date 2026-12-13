@@ -164,3 +164,5 @@
 11:04:08 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 547,600p vendor_data/EnergyPlus_src_Psychrometrics.cc"}
 11:04:17 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 505,545p vendor_data/EnergyPlus_src_Psychrometrics.cc"}
 11:04:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 5698,5760p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc; echo ====; sed -n 5820,5900p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
+11:07:00 [work] CALLS write_file: {"path": "/fs/psychro.py", "content": "\"\"\"Psychrometrics per EnergyPlus reference implementation (ASHRAE/Hyland-Wexler).\"\"\"\nimport math\n\nKELVIN = 273.15\n\n\ndef psat_fn_temp(T):\n    \"\"\"Saturation pressure (Pa) from temperature (C). Hyland & Wexler, ASHRAE Fundamentals.\"\"\"\n    Tk = T + KELVIN\n    if Tk < 173.15:\n        return 0.001405102123874164\n    if T < 0.0:\n        C1, C
+11:09:01 [work] CALLS bash: {"command": "cd /fs && python3 psychro.py"}
