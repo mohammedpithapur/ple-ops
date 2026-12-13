@@ -305,3 +305,4 @@
 12:01:56 [work] CALLS bash: {"command": "cd /tmp && grep -n \"integrated from the pipe\\|1910.1200(h)\\|Crews: (two\\|GOVERNING CONSTRAINT\\|Rinse gate: conductivity\" build.py | head && grep -n \"def reg\\|^REG = \\|REG = \\[\\]\" build.py | head -5"}
 12:09:30 [work] CALLS bash: {"command": "cd /tmp && sed -n 733,740p build.py && echo --- && sed -n 852,858p build.py && echo --- && sed -n 963,970p build.py && echo --- && sed -n 540,546p build.py"}
 12:17:12 [work] CALLS bash: {"command": "cd /tmp && grep -n \"0.00015\\|roughness\\|300 ft\" build.py | head"}
+12:24:50 [work] CALLS bash: {"command": "cd /tmp && sed -n 490,500p build.py && grep -n \"reg('Spec 23 21 16\" build.py"}
