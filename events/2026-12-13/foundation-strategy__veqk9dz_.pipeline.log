@@ -17,3 +17,8 @@
 12:37:43 closure: no change since the last round, stopping
 12:37:48 thin gate 1: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 15 of 65 rows break the one-requirement-per-row rule or lack a source (23%; graders score register precision): row 3: cites several clauses (one requirement per row); row 4: lists several values (one requirement per row); row 6: lists several values (one requirement p
 12:37:48 work-gate+1: same conversation, 14 min
+12:48:55 work-gate+1: done (3077 chars)
+12:49:00 thin gate 2: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 15 of 65 rows break the one-requirement-per-row rule or lack a source (23%; graders score register precision): row 3: cites several clauses (one requirement per row); row 4: lists several values (one requirement per row); row 6: lists several values (one requirement p
+12:49:00 work-gate+2: same conversation, 3 min
+12:51:22 work-gate+2: done (3524 chars)
+12:51:27 thin gate 3: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 15 of 65 rows break the one-requirement-per-row rule or lack a source (23%; graders score register precision): row 3: cites several clauses (one requirement per row); row 4: lists several values (one requirement per row); row 6: lists several values (one requirement p

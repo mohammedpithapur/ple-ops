@@ -18,3 +18,8 @@
 12:38:21 closure 3: 24 spec rows, 19 bound, 12 pass, 7 defect(s): ["[HARD] R4 fails: -1 == 1 is false at submission.zip::calc_book.xlsx front_sheet!B11 -- R4 | Voltage-drop calculation starts at the point of government ownership = T-1 secondary lugs | == 1 start | governs: vd_start_point, cumulative_vd_pct of all circuits | source: UFC 3-501-01 3-2.7; E-601 note 'point of government ownership at T-1 second
 12:38:24 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
 12:38:25 work-gate+1: same conversation, 13 min
+12:49:23 work-gate+1: done (3496 chars)
+12:49:27 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
+12:49:27 work-gate+2: same conversation, 2 min
+12:51:33 work-gate+2: done (2396 chars)
+12:51:37 thin gate 3: 1 defect(s): ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']
