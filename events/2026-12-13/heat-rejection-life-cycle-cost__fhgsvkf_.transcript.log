@@ -265,3 +265,4 @@
 11:51:28 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('constraint_register.csv')))\nfor i,r in enumerate(rows,1):\n    print(f\"--- {i} {r['id']} [{r['document']} | {r['clause']}] -> {r['items_bound']}\")\n    print(\"  REQ:\", r['requirement'][:300])\n    print(\"  VAL:\", r['value'][:200])\nEOF"}
 11:54:04 [work] CALLS bash: {"command": "cd /tmp/work/sim && grep -n \"REG\\|register\\|def \" docs.py | head -20 && wc -l docs.py"}
 11:59:07 [work] CALLS bash: {"command": "cd /tmp/work/sim && sed -n 1,60p docs.py"}
+12:06:51 [work] CALLS bash: {"command": "cd /tmp/work/sim && sed -n 190,210p docs.py && grep -n \"rows\" docs.py | sed -n 1,30p"}
