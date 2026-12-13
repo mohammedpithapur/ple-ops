@@ -11,3 +11,6 @@
 11:09:19 binder: start, 11 min
 11:17:03 closure 1: 25 spec rows, 22 bound, 0 pass, 22 defect(s): ["[HARD] R1: unreadable: [Errno 2] No such file or directory: 'output/submission.zip' at output/submission.zip::construction_sequence.csv L4-Z-G-S.SCST|finish_day -- R1 | Whole programme complete by day 250 from first working day (rev B's 310 is superseded) | <= 250 days | governs: last finish_day of construction_sequence.csv / completion da
 11:17:03 work-closure+2: same conversation, 81 min
+11:34:12 work-closure+2: done (2589 chars)
+11:34:14 closure 2: 25 spec rows, 22 bound, 12 pass, 10 defect(s): ["[HARD] R5 fails: 25 <= 0.25 is false at output/submission.zip::method_note.md keeping (25 %) of the zone's area -- R5 | Where reshored, reshoring occupies 25 percent of the zone's area in the yard until the slab reaches full-strength age (28 days) | <= 0.25 fraction of zone are | governs: yard stock between STRK and full-strength age | so
+11:34:14 work-closure+3: same conversation, 64 min
