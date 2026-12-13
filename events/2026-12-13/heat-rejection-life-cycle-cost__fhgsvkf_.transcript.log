@@ -267,3 +267,4 @@
 11:59:07 [work] CALLS bash: {"command": "cd /tmp/work/sim && sed -n 1,60p docs.py"}
 12:06:51 [work] CALLS bash: {"command": "cd /tmp/work/sim && sed -n 190,210p docs.py && grep -n \"rows\" docs.py | sed -n 1,30p"}
 12:12:01 [work] CALLS bash: {"command": "cd /tmp/work/sim && python3 - <<'EOF'\nimport pickle\nR=pickle.load(open('results.pkl','rb'))\nprint(list(R.keys()))\nfor p in ['CUP']:\n    d=R[p]\n    for k,v in d.items():\n        if isinstance(v,dict): print(' ',k,list(v.keys())[:12])\n        else: print(' ',k, str(v)[:90])\nimport engine as E\nprint({k:{kk:vv for kk,vv in v.items() if kk in ('gpm_total','nch','ncells','block','
+12:21:23 [work] CALLS bash: {"command": "cd /tmp/work/sim && python3 - <<'EOF'\nimport pickle, engine as E\nimport json\nfor p,v in E.PLANTS.items(): print(p, sorted(v.keys()))\nprint()\nprint(E.PLANTS['CUP'])\nEOF"}
