@@ -160,3 +160,7 @@
 10:58:00 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '12,30p' build4.py"}
 10:58:53 [work] CALLS bash: {"command": "cd /tmp/work && sed -i '23d' build4.py && python3 build4.py"}
 10:59:55 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '1,13p' build4.py | cat -A | sed -n '10,13p' | cut -c1-120"}
+11:00:58 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '14p' build4.py | cat -A | cut -c1-200"}
+11:01:37 [work] CALLS bash: {"command": "cd /tmp/work && sed -i 's/pass=(/pasv=(/g; s/t\\['\"'\"'pass'\"'\"'\\]/t[\"pasv\"]/g; s/\"PASSIVATE\"/\"PASSIVATE\"/g' build4.py && grep -n \"pasv\" build4.py | head -5 && python3 build4.py"}
+11:01:39 [work] CALLS bash: {"command": "cd /tmp/work && grep -n \"^HYD\\|'CREW-2'}\" build4.py | head -3; sed -i \"s/^CREW=.*$/&\\nHYD={'C3','C5','C6','C7'}/\" build4.py && python3 build4.py"}
+11:05:11 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\ns=open('build.py').read()\ns=s.replace(\"NR={'C1':3,'C2':3,'C3':3,'C4':6,'C5':5,'C6':6,'C7':6,'C8':3}\",\"NR={'C1':6,'C2':6,'C3':6,'C4':8,'C5':8,'C6':8,'C7':8,'C8':6}\")\ns=s.replace(\"src='CASCADE_FROM:C1' if c=='C2' else 'MAKEUP'; don=1000 if c=='C2' else 0\",\"src='MAKEUP'; don=0\")\ns=s.replace(\"'HAUL' if c in('C4','C5','C6','C7','C8') else 'SEW
