@@ -4,3 +4,5 @@
 09:56:18 thin: deliverables ['/filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip']; requirements brief 0 lines
 09:56:19 work: start, 121 min
 09:56:20 spec: start, 29 min, in parallel with the work step
+10:09:40 spec: 33 requirement(s) {'required_text': 12, 'max': 7, 'min': 3, 'forbidden_text': 5, 'choice': 3, 'equals': 3}
+10:09:56 spec: note sent (33 lines)

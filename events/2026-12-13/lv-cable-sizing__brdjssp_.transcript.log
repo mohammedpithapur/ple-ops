@@ -128,3 +128,31 @@
 10:08:30 [work] CALLS bash: {"command": "sed -n '270,416p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
 10:08:39 [work] CALLS bash: {"command": "cat /tmp/txt/GEO-4210-T_thermal_resistivity_report.txt; echo \"=== WRPU ===\"; cat /tmp/txt/WRPU_service_availability_letter.txt; echo \"=== MEMO M-501-C ===\"; cat /tmp/txt/M-501-C_ambient_temperature_coordination_memo.txt"}
 10:08:48 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/drawings && python3 /tmp/dumptxt.py E-619_duct_bank_sections.dxf"}
+10:08:56 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && nl -ba NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | sed -n '55,220p' | grep -n -A4 -B2 -i \"floor\\|3-6.3.2\\|5.2\\b\" | head -60"}
+10:09:00 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/drawings && python3 /tmp/dumptxt.py E-613_roof_power_plan.dxf; echo \"=== routes E-613/E-616/E-615 ===\"; for f in E-613_roof_power_plan E-616_building_4212_power_plan E-615_site_electrical_plan; do echo \"-- $f\"; python3 /tmp/routes2.py $f.dxf; done"}
+10:09:08 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && nl -ba NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | sed -n '55,220p' | sed -n '94,160p'"}
+10:09:09 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/drawings && python3 -c \"\nimport ezdxf\nd=ezdxf.readfile('E-618_riser_diagram.dxf')\nfor e in d.modelspace():\n    if e.dxftype() in ('TEXT','MTEXT'):\n        t=e.dxf.text if e.dxftype()=='TEXT' else e.text\n        print(f'{e.dxf.insert.x:8.1f} {e.dxf.insert.y:8.1f} | {t}')\n\" | sort -k2 -nr"}
+10:09:18 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project/drawings && for f in E-611_level_1_power_plan E-612_level_2_power_plan; do echo \"-- $f\"; python3 /tmp/routes2.py $f.dxf; done"}
+10:09:18 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && nl -ba NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | sed -n '55,140p'"}
+10:09:26 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && nl -ba NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | sed -n '213,302p'"}
+10:09:36 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && nl -ba NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | sed -n '35,56p'; grep -n \"4.2\" NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | head"}
+10:09:44 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && nl -ba NSA-WR_EDS-26_electrical_design_standard_rev4.pdf.txt | sed -n '1,35p'"}
+10:09:48 [work] CALLS bash: {"command": "sed -n '/^3-2.7.4.3 /,/^3-2.7.4.4/p' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+10:09:52 [work] CALLS bash: {"command": "sed -n '1433,1520p' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+10:09:54 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && python3 -c \"\nimport pymupdf\nd=pymupdf.open('/filesystem/electrical__lv_cable_sizing__blind/project/site/M-501-C_ambient_temperature_coordination_memo.pdf')\nfor p in d: print(p.get_text())\n\""}
+10:10:01 [work] CALLS bash: {"command": "sed -n '/^3-2.7.4.1/,/^3-2.7.4.3.1/p' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+10:10:02 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && sed -n '1,45p' riser_duct.txt"}
+10:10:29 [work] CALLS bash: {"command": "cd /filesystem/electrical__lv_cable_sizing__blind/project && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('schedules/P-4210_connected_load_schedule.xlsx')\nws=wb['Connected loads']\nrows=list(ws.iter_rows(values_only=True))\nhdr=rows[0]\nfor r in rows[1:]:\n    d=dict(zip(hdr,r))\n    print(f\\\"{d['circuit']:5s}|{str(d['description'])[:44]:45s}|{str(d['from']):6s}->{str(
+10:11:36 [work] CALLS bash: {"command": "sed -n '1010,1146p' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+10:11:38 [work] CALLS bash: {"command": "sed -n '1146,1200p' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+10:11:59 [work] CALLS bash: {"command": "sed -n '1,60p' /tmp/txt/Cascadia_Wire_engineering_data_2026.txt"}
+10:12:01 [work] CALLS bash: {"command": "sed -n '60,120p' /tmp/txt/Cascadia_Wire_engineering_data_2026.txt"}
+10:12:11 [work] CALLS bash: {"command": "sed -n '120,201p' /tmp/txt/Cascadia_Wire_engineering_data_2026.txt"}
+10:12:20 [work] CALLS bash: {"command": "cat /tmp/txt/26_05_19_low_voltage_conductors.txt"}
+10:12:29 [work] CALLS bash: {"command": "sed -n '161,270p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
+10:12:29 [spec] CALLS bash: {"command": "cd /tmp/ple_work/spec && python3 -c \"\nimport ezdxf\ndoc=ezdxf.readfile('/filesystem/electrical__lv_cable_sizing__blind/project/drawings/G-001_code_of_record_and_general_notes.dxf')\ntxts=[]\nfor e in doc.modelspace():\n    t=e.dxftype()\n    if t in ('TEXT','MTEXT'):\n        txts.append((round(e.dxf.insert.y,1), round(e.dxf.insert.x,1), e.plain_text() if t=='MTEXT' else e.dxf.text)
+10:12:38 [work] CALLS bash: {"command": "sed -n '135,162p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt; echo \"=== 6 and 7 ===\"; sed -n '/^ 6. Raceways/,$p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
+10:12:49 [work] CALLS bash: {"command": "sed -n '125,140p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt; echo \"...\"; grep -n \"4.6.1\\|4.6.2\\|4.6.3\\|4.5\\|4.3\\|4.4\\|3.4.3\\|2.1\\|2.2\" /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt | head"}
+10:13:05 [work] CALLS bash: {"command": "sed -n '43,92p' /tmp/txt/NSA-WR_EDS-26_electrical_design_standard_rev4.txt"}
+10:13:42 [work] CALLS bash: {"command": "awk 'NR>=1433 && NR<=1475' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
+10:13:44 [work] CALLS bash: {"command": "sed -n '/^3-2.7.4.1/,/^3-2.7.4.3/p' /tmp/txt/UFC_3-501-01_Electrical_Engineering_2024-11-27.txt"}
