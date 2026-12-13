@@ -11,3 +11,6 @@
 11:22:42 binder: start, 11 min
 11:28:19 closure 1: 11 spec rows, 7 bound, 5 pass, 3 defect(s): ['[HARD] R8 fails: 48 >= 50 is false at /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx Segments!E26 -- R8 | Rail spur RR-SPUR-2 crossing: jacked rigid galvanized steel conduit if crossing length <=50 ft, jack-and-sleeve otherwise; top of conduit >=50 in below top of rail (rail 8 in above grade)
 11:28:19 work-closure+2: same conversation, 70 min
+11:42:28 work-closure+2: done (2064 chars)
+11:42:31 closure 2: 11 spec rows, 7 bound, 7 pass, 1 defect(s): ['[HARD] R12 has no binding: R12 | Manholes not in pavement; >=50 ft from edge of paving, 50 ft from hydrant lateral control pit, 200 ft from fueling point | >= 50 ft | governs: Structures MH positions | source: UFC 3-550-01 3-11.5.5 (Air Force) ']
+11:42:31 work-closure+3: same conversation, 56 min
