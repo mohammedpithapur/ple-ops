@@ -6,3 +6,4 @@
 09:56:21 spec: start, 29 min, in parallel with the work step
 10:23:18 spec: no list at the deadline, asking for it now (8 min)
 10:24:07 spec: 25 requirement(s) {'min': 10, 'choice': 5, 'max': 4, 'range': 3, 'equals': 3}
+10:25:33 spec: note sent (25 lines)

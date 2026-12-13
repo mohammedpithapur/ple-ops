@@ -121,3 +121,22 @@
 10:19:24 [work] CALLS bash: {"command": "sed -n 60,132p /tmp/txt/DC02_full.txt"}
 10:23:08 [work] CALLS bash: {"command": "cat /tmp/txt/VD-01.txt | sed -n 1,120p"}
 10:23:11 [work] CALLS bash: {"command": "sed -n 120,220p /tmp/txt/VD-01.txt"}
+10:24:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"CalcVariableSpeedTower\\|calculateVariableSpeedTower\\|CalcTowerOutletTemp\\|Approach\\|minAirFlowRatio\\|MaxAirFlowRatio\\|DesTowerLoad\" vendor_data/EnergyPlus_src_CondenserLoopTowers.cc | sed -n 1,60p"}
+10:24:32 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 4900,5300p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc > /tmp/vstower.txt; wc -l /tmp/vstower.txt; sed -n 1,120p /tmp/vstower.txt"}
+10:24:41 [work] CALLS bash: {"command": "sed -n 120,401p /tmp/vstower.txt"}
+10:25:16 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"CAPFT\\|EIRFT\\|EIRFPLR\\|PartLoadRatio\\|ChillerPartLoadCapacity\\|CalcChillerCapacity\\|ChillerElectricInput\\|FullLoadPowerRate\" vendor_data/EnergyPlus_src_ChillerElectricEIR.cc | head -50"}
+10:25:18 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 1980,2120p vendor_data/EnergyPlus_src_ChillerElectricEIR.cc"}
+10:25:40 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF' > /tmp/curves.txt\nimport re\nsrc = open('vendor_data/EnergyPlus_datasets_Chillers.idf', errors='replace').read()\nblocks = re.findall(r'^\\s*([\\w:]+)\\s*,(.*?);', src, re.S|re.M)\ntargets = ['ElectricEIRChiller York YT 1758kW/6.28COP/Vanes',\n           'ElectricEIRChiller Trane CVHE 1758kW/5.96COP
+10:25:42 [work] CALLS bash: {"command": "sed -n 1,60p /tmp/curves.txt"}
+10:25:54 [work] CALLS bash: {"command": "sed -n 60,160p /tmp/curves.txt"}
+10:26:00 [work] CALLS bash: {"command": "sed -n 160,297p /tmp/curves.txt"}
+10:26:11 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF' > /tmp/yorkcalc.txt\nimport re\nfor fn in ['vendor_data/EnergyPlus_datasets_Chillers.idf','vendor_data/EnergyPlus_datasets_PerfCurves.idf']:\n    src = open(fn, errors='replace').read()\n    blocks = re.findall(r'^\\s*([\\w:]+)\\s*,(.*?);', src, re.S|re.M)\n    for typ, body in blocks:\n        if 'Y
+10:26:18 [work] CALLS bash: {"command": "sed -n 60,100p /tmp/yorkcalc.txt"}
+10:26:29 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 5330,5560p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
+10:26:36 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"Real64 CoolingTower::calculateVariableSpeedApproach\\|Real64 CoolingTower::calculateVariableTowerOutletTemp\\|void CoolingTower::checkModelBounds\" vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
+10:26:45 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 5615,5860p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
+10:26:54 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 5860,5960p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
+10:27:13 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"checkModelBounds\\|MaxLG\\|MinWaterFlowRateRatio\\|MaxWaterFlowRateRatio\\|WaterFlowRateRatioCapped\\|TwbCapped\" vendor_data/EnergyPlus_src_CondenserLoopTowers.cc | head -40"}
+10:27:15 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && sed -n 4990,5150p vendor_data/EnergyPlus_src_CondenserLoopTowers.cc"}
+10:27:36 [work] CALLS bash: {"command": "sed -n 40,60p /tmp/txt/DC02_full.txt; echo ====; grep -n \"0.97\\|VFD\" /tmp/txt/DC02_full.txt | head"}
+10:29:22 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && grep -n \"WaterUse\\|EvapRate\\|DriftRate\\|BlowdownRate\\|MakeUpRate\\|CalcTowerWaterUse\\|Saturated\" vendor_data/EnergyPlus_src_CondenserLoopTowers.cc | head -40"}

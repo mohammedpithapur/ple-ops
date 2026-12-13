@@ -98,3 +98,6 @@
 10:19:19 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '560,640p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
 10:19:32 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '703,780p' UFC_3-220-01_Geotechnical_Engineering_2012_c3.txt"}
 10:20:38 [work] CALLS bash: {"command": "cd /tmp/txt && sed -n '1,120p' AV-CR-2604_Geotechnical_Data_Report_Rev2.txt"}
+10:27:50 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/project && find . -type f | sort; echo ====BID====; python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('cost/AV-CR-2604_bid_schedule_Rev1.xlsx')\nfor ws in wb:\n    for row in ws.iter_rows(values_only=True):\n        if any(v is not None for v in row): print(' | '.join('' if v is None else str(v) for v in row))\n\""}
+10:28:33 [work] CALLS bash: {"command": "cat /tmp/txt/AV-CR-2604_grading_and_groundwater_record.txt; echo ====; cd /filesystem/dc_structural__foundation_strategy__blind/project && python3 - <<'EOF'\nimport openpyxl\nfor p in [\"owner/AV-CR-2604_foundation_schedule_TEMPLATE.xlsx\",\"owner/constraint_register_template.xlsx\"]:\n    wb=openpyxl.load_workbook(p)\n    print(\"#####\",p,wb.sheetnames)\n    for ws in wb:\n        p
+10:28:45 [work] CALLS bash: {"command": "cat /filesystem/dc_structural__foundation_strategy__blind/project/owner/AV-CR-2604_BIM_parameter_standard.md"}
