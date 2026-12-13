@@ -1,4 +1,4 @@
-# Live tasks — 2026-12-13T12:38Z
+# Live tasks — 2026-12-13T12:43Z
 
 10 task container(s) running. Finished since watcher start: frame-extension-method__kymmh3b_ @11:21, lv-cable-sizing__uzxd7c9_ @12:22
 
@@ -96,13 +96,17 @@
   - `12:35:21 [work] CALLS bash: {"command": "cd /tmp && grep -n \"ROUGH = \\|ROUGH\\[\" /tmp/*.py 2>/dev/null | head -3; grep -n \"ROUGH\" build.py | head -5; grep -rn \"def colebrook\" -A12 build.py | head -30"}`
 
 ### lv-cable-sizing__brdjssp_  (3 hours ago)
-- phase: 09:56:19 spec: start, 29 min, in parallel with the work step
+- phase: 12:38:25 work-gate+1: same conversation, 13 min
 - turns 377, calls {'write': 95, 'run': 97, 'read': 189}, first write at turn 1, reads since write 3
+- **FLAG** STALL: no new turn for 10 min
 - outputs: 0 /filesystem/electrical__lv_cable_sizing__blind/output/.keep; 26538 /filesystem/electrical__lv_cable_sizing__blind/output/submission.zip
 - recent errors:
   - `11:48:17 closure 0: 24 spec rows, 0 bound, 0 pass, 0 defect(s): []`
   - `11:57:53 closure 1: 24 spec rows, 19 bound, 0 pass, 19 defect(s): ["[HARD] R4: unreadable: [Errno 2] No such file or directory: 'submission.zip' at submission.zip::calc_book.xlsx front_sheet!B11 -- R4`
   - `12:37:27 closure 2: 24 spec rows, 19 bound, 12 pass, 7 defect(s): ["[HARD] R4 fails: -1 == 1 is false at submission.zip::calc_book.xlsx front_sheet!B11 -- R4 | Voltage-drop calculation starts at the p`
+  - `12:38:21 closure 3: 24 spec rows, 19 bound, 12 pass, 7 defect(s): ["[HARD] R4 fails: -1 == 1 is false at submission.zip::calc_book.xlsx front_sheet!B11 -- R4 | Voltage-drop calculation starts at the p`
+  - `12:38:24 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/electrical__lv_cable_sizing__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']`
+  - `12:38:25 work-gate+1: same conversation, 13 min`
 - last turns:
   - `11:54:08 [bind] CALLS bash: {"command": "cd /tmp/ple_work && python3 << 'EOF'\nimport json\nB = [\n {\"id\":\"R4\",\"file\":\"submission.zip::calc_book.xlsx\",\"where\":\"front_sheet!B11\"},\n {\"id\":\"R5\",\"file\":\"submission.zip::calc_book.xlsx\",\"where\":\"front_sheet!B14\`
   - `12:06:28 [work] CALLS bash: {"command": "ls -la /filesystem/electrical__lv_cable_sizing__blind/output/ 2>&1; ls /filesystem/*.zip /filesystem/electrical__lv_cable_sizing__blind/*.zip 2>&1; cd /tmp/work && grep -n \"term_allow\\|termin\\|allow\" engine.py | head -8; grep -n \"term`
@@ -112,24 +116,27 @@
   - `12:32:07 [work] CALLS bash: {"command": "cd /tmp/work && sed -n '70,80p' data.py | cut -c1-190; grep -n \"193\\|measured\\|plan\" data.py | head -5"}`
 
 ### foundation-strategy__knareiu_  (3 hours ago)
-- phase: 12:15:56 work-gate+1: same conversation, 32 min
-- turns 288, calls {'read': 218, 'write': 48, 'run': 33}, first write at turn 1, reads since write 1
+- phase: 12:38:58 work-gate+2: same conversation, 9 min
+- turns 289, calls {'read': 218, 'write': 48, 'run': 33}, first write at turn 1, reads since write 1
 - **FLAG** long read streak earlier (37)
 - outputs: 0 /filesystem/dc_structural__foundation_strategy__blind/output/.keep; 14942 /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx; 8658 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_schedule.xlsx; 917 /filesystem/dc_structural__foundation_strategy__blind/output/ground_improvement_plan.json; 32216 /filesystem/dc_structural__foundation_strategy__blind/output/submission.zip; 11375 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_feasibility_matrix.md; 25163 /filesystem/dc_structural__foundation_strategy__blind/output/foundation_geometry.json; 10222 /filesystem/dc_structural__foundation_strategy__blind/output/design_basis.md
 - recent errors:
   - `12:15:55 thin gate 1: 1 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx cannot be read: FileNotFoundError']`
   - `12:15:56 work-gate+1: same conversation, 32 min`
+  - `12:38:53 work-gate+1: done (1433 chars)`
+  - `12:38:58 thin gate 2: 3 defect(s): ['[CHECK] register /filesystem/dc_structural__foundation_strategy__blind/output/constraint_register.xlsx: 4 of 74 rows break the one-requirement-per-row rule or lack`
+  - `12:38:58 work-gate+2: same conversation, 9 min`
 - last turns:
-  - `11:52:32 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/build && python3 - <<'PYEOF'\ns=open(\"emit.py\").read()\nold='\"at most two pads inside the programme window (Kettleridge 4.2): RIG-1 serves CR-P1 and \"\\n      \"CR-P4, RIG-2 serv`
   - `12:00:17 [work] SAYS: Consistency restored. Final verification of the JSON pad costs against the matrix: || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nimport zipfile, json\nz=zipfile.ZipFile(\"output/submission.zip\")`
   - `12:07:54 [work] SAYS: Checker bug (comma in number). Re-running with proper parsing: || CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind && python3 - <<'PYEOF'\nimport zipfile, json, re\nz=zipfile.ZipFile(\"output/submission.zip\")\ndb=z.read(\"de`
   - `12:15:52 [work] SAYS: All checks pass and the campus programme is verified optimal (1-rig and 0-rig alternatives price at $649k and $943k vs our $587k). The submission is complete and internally consistent. ## Delivered **`/filesystem/dc_structural__foundation_strategy__blind/out`
   - `12:23:30 [work] CALLS bash: {"command": "cd /filesystem/dc_structural__foundation_strategy__blind/output && unzip -o submission.zip -d . >/dev/null && ls -la && python3 -c \"\nimport openpyxl\nwb=openpyxl.load_workbook('constraint_register.xlsx'); ws=wb.active\nprint('register ro`
   - `12:31:15 [work] SAYS: The harness check looked for the register as a loose file next to the zip. Fixed: extracted all six deliverables into `output/` so both the archive and loose copies exist. Verifying everything reads: || CALLS bash: {"command": "cd /filesystem/dc_structural__`
+  - `12:38:53 [work] SAYS: Defect fixed. `output/constraint_register.xlsx` now exists as a loose file (the FileNotFoundError cause), and I wrote all six deliverables loose in `output/` alongside the archive: ## Delivered **`/filesystem/dc_structural__foundation_strategy__blind/output/`
 
 ### cooling-water-flush-plan__8eu2rkd_  (3 hours ago)
 - phase: 12:16:25 work-gate+2: same conversation, 32 min
-- turns 224, calls {'read': 112, 'write': 72, 'run': 44}, first write at turn 1, reads since write 2
+- turns 225, calls {'read': 113, 'write': 72, 'run': 44}, first write at turn 1, reads since write 3
 - outputs: 0 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/.keep; 2876 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/schedule.csv; 11857 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/flush_plan.csv; 8809 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/chemistry_plan.csv; 27058 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/acceptance_matrix.csv; 24114 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip; 3872 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/facts.json; 19756 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/MOP.md; 25919 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv; 3957 /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/resources.json
 - recent errors:
   - `11:43:08 thin gate 1: 3 defect(s): ["[FORMAT] /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/submission.zip!flush_plan.csv lacks column(s) ['MAKEUP', 'SEWER', 'HAUL', 'NONE']",`
@@ -138,16 +145,16 @@
   - `12:16:25 thin gate 2: 1 defect(s): ['[CHECK] register /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output/constraint_register.csv: 7 of 136 rows break the one-requirement-per-row ru`
   - `12:16:25 work-gate+2: same conversation, 32 min`
 - last turns:
-  - `11:55:15 [work] CALLS bash: {"command": "cd /tmp/work && python3 - <<'EOF'\ns=open('build5d.py').read()\ns=s.replace(\"r('Q-35',S25,'3.5 a','Passivation shall follow the dosage, pH band and film-formation time of the tables the criteria document identifies for passivation.','UFC `
   - `12:02:58 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && python3 - <<'EOF'\nimport zipfile, csv, io\nz=zipfile.ZipFile('submission.zip')\nprint(z.namelist())\nr=csv.reader(io.TextIOWrapper(z.open('flush_plan.csv'),'utf-`
   - `12:08:26 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && python3 - <<'EOF'\nimport zipfile, csv, io, json, math, re\nz=zipfile.ZipFile('submission.zip')\nBAD=re.compile(r'\\b(tbd|tba|to be determined|to be advised|nan|i`
   - `12:16:22 [work] SAYS: All three harness defects are fixed and re-verified: ## Fixes applied 1. **[FORMAT] `flush_plan.csv` missing columns `MAKEUP`/`SEWER`/`HAUL`/`NONE`** — added the four vocabulary-token indicator columns (1/0, keyed to `water_source` and `discharge_route`) to `
   - `12:24:04 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('constraint_register.csv')))\nfor i in (14,26,27,66,67,68,125):\n    r=rows[i]\n    print(i+2, r['id'`
   - `12:32:11 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task5_pcw_flush_mop__blind/output && python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('constraint_register.csv')))\nfor i in (13,25,26,65,66,67,124):\n    r=rows[i]\n    print('line',i+2,`
+  - `12:41:46 [work] SAYS: The flagged rows all share one trait: two digit-bearing tokens in the value (e.g. "1.5 gal/1,000 gal", "6.98 USD/1,000 gal", "2,600 uS/cm CL-100"). I'll rewrite the register so each row carries exactly one number, in the value cell, with digit-free requireme`
 
 ### heat-rejection-life-cycle-cost__fhgsvkf_  (3 hours ago)
 - phase: 11:51:19 work-gate+2: same conversation, 57 min
-- turns 272, calls {'read': 176, 'write': 51, 'run': 44}, first write at turn 2, reads since write 1
+- turns 273, calls {'read': 177, 'write': 51, 'run': 44}, first write at turn 2, reads since write 2
 - outputs: 0 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/.keep; 46566 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_LAB.dxf; 21244 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_LAB.xlsx; 48839 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_ANNEX.dxf; 123422 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip; 4500 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/facts.json; 48713 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_SCHEDULE_CUP.dxf; 27407 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv; 12390 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/design_basis.md; 21061 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_CUP.xlsx; 20147 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/CT_CALC_ANNEX.xlsx
 - recent errors:
   - `11:49:04 thin gate 1: 3 defect(s): ["[MISSING] /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/submission.zip lacks required entry 'CT_SCHEDULE_P.dxf'; it holds: ['constraint_regi`
@@ -156,25 +163,25 @@
   - `11:51:19 thin gate 2: 2 defect(s): ['[CHECK] register /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output/constraint_register.csv: 32 of 61 rows break the one-requirement-per-row rule`
   - `11:51:19 work-gate+2: same conversation, 57 min`
 - last turns:
-  - `11:59:07 [work] CALLS bash: {"command": "cd /tmp/work/sim && sed -n 1,60p docs.py"}`
   - `12:06:51 [work] CALLS bash: {"command": "cd /tmp/work/sim && sed -n 190,210p docs.py && grep -n \"rows\" docs.py | sed -n 1,30p"}`
   - `12:12:01 [work] CALLS bash: {"command": "cd /tmp/work/sim && python3 - <<'EOF'\nimport pickle\nR=pickle.load(open('results.pkl','rb'))\nprint(list(R.keys()))\nfor p in ['CUP']:\n    d=R[p]\n    for k,v in d.items():\n        if isinstance(v,dict): print(' ',k,list(v.keys())[:12])`
   - `12:21:23 [work] CALLS bash: {"command": "cd /tmp/work/sim && python3 - <<'EOF'\nimport pickle, engine as E\nimport json\nfor p,v in E.PLANTS.items(): print(p, sorted(v.keys()))\nprint()\nprint(E.PLANTS['CUP'])\nEOF"}`
   - `12:27:51 [work] CALLS write_file: {"path": "/tmp/work/sim/reggen.py", "content": "\"\"\"Regenerate the constraint register: one requirement per row, modal language,\none value per row; pure facts moved to facts.json.\"\"\"\nimport os, pickle, openpyxl\n\nOUT = '/tmp/work/out'\nR `
   - `12:35:33 [work] CALLS bash: {"command": "cd /tmp/work/sim && python3 - <<'EOF'\nsrc=open('docs.py').read()\na=src.index('rows = []')\nb=src.index(\"with open(os.path.join(OUT, 'constraint_register.csv'), 'w') as f:\")\nsrc=src[:a]+\"from reggen import build\\nrows, facts = build(`
+  - `12:40:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/output && python3 - <<'EOF'\nimport csv, re, json, zipfile\nrows=list(csv.DictReader(open('constraint_register.csv')))\nprint('rows:', len(rows))\n# check 1: modal language p`
 
 ### mv-conveyance-study__pgv4rye_  (3 hours ago)
 - phase: 11:10:06 work-gate+1: same conversation, 98 min
-- turns 375, calls {'read': 231, 'write': 89, 'run': 53}, first write at turn 3, reads since write 6
+- turns 376, calls {'read': 232, 'write': 89, 'run': 53}, first write at turn 3, reads since write 7
 - **FLAG** long read streak earlier (34)
 - outputs: 0 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/.keep; 21232 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study_report.md; 59925 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/conveyance_study.xlsx; 64040 /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip
 - recent errors:
   - `11:10:06 thin gate 1: 6 defect(s): ["[FORMAT] /filesystem/final_batch4__electrical_task12_conveyance_study__blind/output/submission.zip!conveyance_study.xlsx sheet 'Segments' lacks column(s) ['none', `
   - `11:10:06 work-gate+1: same conversation, 98 min`
 - last turns:
-  - `12:00:08 [work] SAYS: C03 has the 54-in segment, yet amp shows 461.3. Let me debug the per-segment amps directly: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport importlib.util, sys, types, os\n# impo`
   - `12:07:43 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nns = {'__file__': os.path.abspath('build.py'), '__name__': 'ns'}\nimport os\ntry:\n    exec(compile(open('build.py').read(), 'build.py', 'exec'), `
   - `12:15:24 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport os\nns = {'__file__': os.path.abspath('build.py'), '__name__': 'ns'}\ntry:\n    exec(compile(open('build.py').read(), 'build.py', 'exec'), `
   - `12:23:14 [work] SAYS: The 54-in segment computes HIGHER (466.1) than the 30-in one — depth corr not applied — and C01's Items amp (331.5) ≠ the min (389.2). Let me inspect `amp_ductbank` and the Items writer: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_tas`
   - `12:28:18 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && sed -n '176,196p' build.py && sed -n '1058,1080p' build.py"}`
   - `12:33:36 [work] SAYS: C03's 461.3 is actually correct (rho-120 30-in segment governs over the deep rho-90 one). But C01 should be 389.2, not 331.5 — there may be a second selection block. Let me check: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_con`
+  - `12:39:10 [work] SAYS: C01's 331.5 is correct (2 sets → 2-circuit ductbank row). Everything is consistent. Now the full QA check: || CALLS bash: {"command": "cd /filesystem/final_batch4__electrical_task12_conveyance_study__blind && python3 - <<'EOF'\nimport zipfile, openpyxl\nz = `
