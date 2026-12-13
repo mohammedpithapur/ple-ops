@@ -4,3 +4,5 @@
 09:56:22 thin: deliverables ['/filesystem/field_eng__constructability_4d__blind/output/submission.zip']; requirements brief 0 lines
 09:56:23 work: start, 121 min
 09:56:24 spec: start, 29 min, in parallel with the work step
+10:03:56 spec: 25 requirement(s) {'max': 11, 'choice': 3, 'equals': 4, 'min': 4, 'range': 3}
+10:07:33 spec: note sent (25 lines)

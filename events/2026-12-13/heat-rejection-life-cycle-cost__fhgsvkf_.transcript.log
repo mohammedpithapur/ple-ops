@@ -57,3 +57,25 @@
 10:02:41 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && awk '/\u00a7 436.14/,/\u00a7 436.16/' /tmp/work/cfr436.txt | head -160"}
 10:02:50 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && awk '/equal to\u2014/,/\u00a7 436.16/' /tmp/work/cfr436.txt | head -80"}
 10:03:00 [work] CALLS bash: {"command": "cat /tmp/work/EC-01.txt"}
+10:04:00 [work] CALLS bash: {"command": "sed -n '/^6.9 Freeze/,/^6.10/p' /tmp/work/DC-02.txt; echo \"=========7\"; sed -n '/^7. Water balance/,/^8. Deliverables/p' /tmp/work/DC-02.txt"}
+10:04:05 [work] CALLS bash: {"command": "grep -n \"^[0-9]\\+\\.\\|^6\\.\\|^[0-9]\\.[0-9]\" /tmp/work/DC-02.txt | head -60"}
+10:04:12 [work] CALLS bash: {"command": "sed -n '66,133p' /tmp/work/DC-02.txt"}
+10:04:22 [work] CALLS bash: {"command": "sed -n '59,66p' /tmp/work/DC-02.txt; echo \"=========== 9\"; sed -n '133,200p' /tmp/work/DC-02.txt"}
+10:04:33 [work] CALLS bash: {"command": "cat -A /tmp/work/WT-01_Water_Treatment_Program_Memo.txt | sed 's/\\$$//' | head -5 >/dev/null; fold -w 200 /tmp/work/WT-01_Water_Treatment_Program_Memo.txt | head -80"}
+10:04:46 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport fitz\ndoc = fitz.open(\"water/UFM_3-230-13_Industrial_Water_Treatment_2026.pdf\")\ntxt = \"\\n\".join(p.get_text() for p in doc)\nopen(\"/tmp/work/ufm2026.txt\",\"w\").write(txt)\nprint(\"pages\",doc.page_count,\"chars\",len(txt))\nEOF\ngrep -n -i \"Puckorius\\|Practical\\|silica\\|cycles of 
+10:04:50 [work] CALLS bash: {"command": "grep -n -i \"cooling tower\" /tmp/work/ufm2026.txt | head -40"}
+10:05:30 [work] CALLS bash: {"command": "sed -n '/COOLING TOWER WATER CALCULATIONS/,+40p' /tmp/work/ufm2026.txt | head -60; echo \"....\"; grep -n \"5-4.1\\|5-4.2\\|5-4.3\\|5-4.4\\|5-4.5\" /tmp/work/ufm2026.txt | head -20"}
+10:05:32 [work] CALLS bash: {"command": "sed -n '/^5-3.3 \\s*$/,/^5-4 /p' /tmp/work/ufm2026.txt | head -120"}
+10:05:42 [work] CALLS bash: {"command": "sed -n '/APPENDIX B CALCULATING/,+80p' /tmp/work/ufm2026.txt | head -140"}
+10:05:50 [work] CALLS bash: {"command": "grep -n \"APPENDIX B\" /tmp/work/ufm2026.txt | head; grep -n \"Appendix B\" /tmp/work/ufm2026.txt | head"}
+10:06:01 [work] CALLS bash: {"command": "grep -n \"PRACTICAL (PUCKORIUS)\" /tmp/work/ufm2026.txt; sed -n \"$(grep -n 'PRACTICAL (PUCKORIUS)' /tmp/work/ufm2026.txt | tail -1 | cut -d: -f1),+120p\" /tmp/work/ufm2026.txt"}
+10:06:08 [work] CALLS bash: {"command": "sed -n \"$(grep -n 'PRACTICAL (PUCKORIUS)' /tmp/work/ufm2026.txt | tail -1 | cut -d: -f1),+330p\" /tmp/work/ufm2026.txt | sed -n '120,340p'"}
+10:07:28 [work] CALLS bash: {"command": "sed -n \"$(grep -n 'PRACTICAL (PUCKORIUS)' /tmp/work/ufm2026.txt | tail -1 | cut -d: -f1),+520p\" /tmp/work/ufm2026.txt | sed -n '340,540p'"}
+10:07:42 [work] CALLS bash: {"command": "sed -n \"$(grep -n 'PRACTICAL (PUCKORIUS)' /tmp/work/ufm2026.txt | tail -1 | cut -d: -f1),+900p\" /tmp/work/ufm2026.txt | sed -n '540,900p'"}
+10:07:48 [work] CALLS bash: {"command": "sed -n \"$(grep -n 'PRACTICAL (PUCKORIUS)' /tmp/work/ufm2026.txt | tail -1 | cut -d: -f1),+1100p\" /tmp/work/ufm2026.txt | sed -n '900,1120p'"}
+10:07:58 [work] CALLS bash: {"command": "cat /tmp/work/DC-02.txt"}
+10:08:06 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && find . -type f | sort | head -80 && echo ---- && ls -la /tmp/work/"}
+10:08:13 [work] CALLS bash: {"command": "cd /tmp/work && cat VD-01.txt VD-03.txt VD-04.txt"}
+10:08:30 [work] CALLS bash: {"command": "cd /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind && python3 - <<'EOF'\nimport openpyxl\nfor f in [\"vendor_data/VD-02_Tower_Fan_and_Motor_Data.xlsx\",\"vendor_data/VD-05_Budgetary_Pricing_and_Service_Life.xlsx\"]:\n    wb = openpyxl.load_workbook(f, data_only=True)\n    print(\"=\"*20, f, wb.sheetnames)\n    for ws in wb.worksheets:\n        print(\"--- sheet:\", ws.ti
+10:08:33 [work] CALLS bash: {"command": "cd /tmp/work && cat UT-01_Electric_Service_Rate_Confirmation.txt PW-LTR-014_Reclaimed_Water_Allocation.txt PW-LTR-019_Amendment_1_ANNEX_Allocation.txt RFI-031_Response_Weather_Basis_and_Setpoints.txt RFI-034_Response_Retained_Loads_MCC.txt"}
+10:08:46 [work] CALLS bash: {"command": "cd /tmp/work && cat EC-01.txt"}
