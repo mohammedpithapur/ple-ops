@@ -179,3 +179,14 @@
 11:08:36 [work] CALLS bash: {"command": "cd /tmp && python3 build.py"}
 11:08:52 [work] CALLS edit_file: {"path": "/tmp/build.py", "old_text": "    w = d['Vf']*(2 + d['n_r']) + (d['Vs']-d['Vf']) + (d['Vf'] if HYDRO_OWED[cid] else 0.0)\n    sew = d['Vf']*(1+1+(d['n_r']-1)) + (d['Vf'] if HYDRO_OWED[cid] else 0.0)\n    haul = (d['Vf'] + (d['n_r']-1)*d['Vf']) if HAUL_CCT[cid] else 0.0", "new_text": "    w = d['Vf']*(2 + d['n_r']) + (d['Vs']-d['Vf']) + (d['Vf'] if HYDRO_OWED[cid] else 0.0)\n    hyd = d['V
 11:10:18 [work] CALLS bash: {"command": "cd /tmp && python3 build.py"}
+11:13:02 [work] (empty turn)
+11:13:07 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\nimport re\ns = open('build.py').read()\ns = s.replace(\"\"\"    if dur > 0 or draw > 0:\n        crew = CREWS[crew_i % 2]; crew_i += 1\n        for s in range(shift_of(start), shift_of(start+dur-1e-9)+1): crew_shifts[crew].add(s)\n    else:\n        crew = ''\"\"\",\n\"\"\"    if dur > 0 or draw > 0:\n        crew = 'A' if shift_of(start) % 2 == 0 else 'B
+11:14:01 [work] CALLS bash: {"command": "cd /tmp && grep -n \"order_by_day\" build.py | head; grep -n \"def main\\|cost\\s*=\\|W.write\\|json.dump\" build.py | tail -20"}
+11:14:15 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\ns = open('build.py').read()\n# refine order_by_day: arrive 1 day before first use\ns = s.replace(\"    o['order_by_day'] = -int(o['lead_days'])\",\n\"\"\"    first_use = min((sh[3] for sh in SCHED if sh[2] in use_st and sh[1] in use_cc and (sh[1],sh[2]) in chem_stage_products.get(pid,[])) , default=None) if False else None\n    o['order_by_day'] = None\"\
+11:14:19 [work] CALLS bash: {"command": "cd /tmp && grep -n \"SCHED.append\\|SCHED = \\|chem_rows.append\" build.py | head; sed -n 145,160p build.py"}
+11:14:31 [work] CALLS bash: {"command": "cd /tmp && grep -n \"sched_rows.append\\|sched_rows = \\|def place\" build.py | head -5; sed -n \"$(grep -n 'sched_rows.append' build.py | head -1 | cut -d: -f1),+3p\" build.py"}
+11:14:36 [work] CALLS bash: {"command": "cd /tmp && sed -n 195,235p build.py"}
+11:14:49 [work] CALLS bash: {"command": "cd /tmp && python3 - <<'EOF'\ns = open('build.py').read()\ns = s.replace(\"\"\"for o in orders:\n    first_use = min((sh[3] for sh in SCHED if sh[2] in use_st and sh[1] in use_cc and (sh[1],sh[2]) in chem_stage_products.get(pid,[])) , default=None) if False else None\n    o['order_by_day'] = None\"\"\",\n\"\"\"first_use_day = {}\nfor r in chem_rows:\n    for a in ACT:\n        if a['c
+11:14:55 [work] CALLS bash: {"command": "cd /tmp && sed -n 539,600p build.py && ls /tmp/out 2>/dev/null | head"}
+11:15:05 [work] CALLS bash: {"command": "cd /tmp && grep -n \"CIRCUIT DUTY / RINSE SUMMARY\" -B 30 build.py | sed -n 1,40p"}
+11:15:13 [work] CALLS bash: {"command": "cd /tmp && sed -n 616,660p build.py; echo ---; grep -n \"CCT\\[\" build.py | head -20; grep -n \"^CCT\\|CCT = \" build.py"}
