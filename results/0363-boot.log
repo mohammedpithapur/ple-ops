@@ -1,0 +1,6 @@
+2026-12-12T15:21:27Z queue: done 0190-r14-binder-paired exit 0
+2026-12-12T15:33:28Z cleanup: disk 70% used, 151G free, mem 29 G available, containers 0, networks 3
+2026-12-12T15:33:28Z queue: start 0200-r14-binder-w1
+2026-12-12T15:33:28Z r14 aborted: model endpoint refused the key check
+2026-12-12T15:33:28Z queue: done 0200-r14-binder-w1 exit 0
+0
