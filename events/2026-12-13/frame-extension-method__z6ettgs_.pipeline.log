@@ -14,3 +14,7 @@
 11:34:12 work-closure+2: done (2589 chars)
 11:34:14 closure 2: 25 spec rows, 22 bound, 12 pass, 10 defect(s): ["[HARD] R5 fails: 25 <= 0.25 is false at output/submission.zip::method_note.md keeping (25 %) of the zone's area -- R5 | Where reshored, reshoring occupies 25 percent of the zone's area in the yard until the slab reaches full-strength age (28 days) | <= 0.25 fraction of zone are | governs: yard stock between STRK and full-strength age | so
 11:34:14 work-closure+3: same conversation, 64 min
+12:37:57 work-closure+3: done (2138 chars)
+12:37:58 closure 3: 25 spec rows, 22 bound, 13 pass, 9 defect(s): ["[HARD] R5 fails: 25 <= 0.25 is false at output/submission.zip::method_note.md keeping (25 %) of the zone's area -- R5 | Where reshored, reshoring occupies 25 percent of the zone's area in the yard until the slab reaches full-strength age (28 days) | <= 0.25 fraction of zone are | governs: yard stock between STRK and full-strength age | sou
+12:38:01 thin gate 1: 2 defect(s): ['[CHECK] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 1 of 107 rows break the one-requirement-per-row rule or lack a source (1%; graders score register precision): row 19: lists several values (one requirement per row)', '[HARD] register /filesystem/field_eng__constructability_4d__blind/output/constraint_register.csv: 75 of 1
+12:38:01 work-gate+1: same conversation, 14 min

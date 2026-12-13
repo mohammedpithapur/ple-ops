@@ -11,3 +11,6 @@
 11:48:17 binder: start, 11 min
 11:57:53 closure 1: 24 spec rows, 19 bound, 0 pass, 19 defect(s): ["[HARD] R4: unreadable: [Errno 2] No such file or directory: 'submission.zip' at submission.zip::calc_book.xlsx front_sheet!B11 -- R4 | Voltage-drop calculation starts at the point of government ownership = T-1 secondary lugs | == 1 start | governs: vd_start_point, cumulative_vd_pct of all circuits | source: UFC 3-501-01 3-2.7; E-601 note '
 11:57:53 work-closure+2: same conversation, 40 min
+12:37:25 work-closure+2: done (2396 chars)
+12:37:27 closure 2: 24 spec rows, 19 bound, 12 pass, 7 defect(s): ["[HARD] R4 fails: -1 == 1 is false at submission.zip::calc_book.xlsx front_sheet!B11 -- R4 | Voltage-drop calculation starts at the point of government ownership = T-1 secondary lugs | == 1 start | governs: vd_start_point, cumulative_vd_pct of all circuits | source: UFC 3-501-01 3-2.7; E-601 note 'point of government ownership at T-1 second
+12:37:27 work-closure+3: same conversation, 0 min
