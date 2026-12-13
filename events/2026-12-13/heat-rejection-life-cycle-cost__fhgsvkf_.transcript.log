@@ -155,3 +155,20 @@
 10:34:08 [work] CALLS bash: {"command": "grep -n -i \"evaporation\\|evaporative\" /tmp/work/p100.txt | head; echo ===; grep -n \"0.4 percent\\|0.4%\" /tmp/work/p100.txt | head"}
 10:34:21 [work] CALLS bash: {"command": "sed -n '12778,12800p' /tmp/work/p100.txt"}
 10:34:31 [work] CALLS bash: {"command": "cat /tmp/work/WT-01.txt /tmp/work/WT-01_Water_Treatment_Program_Memo.txt 2>/dev/null | head -120"}
+10:34:37 [work] CALLS bash: {"command": "grep -n -i \"silica\\|siO2\\|150\\|evaporat\\|rule of thumb\\|loss factor\\|percent of the\\|cooling tower\" /tmp/work/ufm2026.txt | head -60"}
+10:34:44 [work] CALLS bash: {"command": "grep -n -i \"evaporation loss\\|loss of water\\|1 percent\\|evaporation rate\\|percent of the circulating\\|16\\|deg F above\\|cooling tower water calculations\" /tmp/work/ufm2026.txt | sed -n '1,40p'; echo ====; awk 'NR>1 && /COOLING TOWER WATER CALCULATIONS/{print NR\": \"$0}' /tmp/work/ufm2026.txt | head"}
+10:34:51 [work] CALLS bash: {"command": "sed -n '6079,6200p' /tmp/work/ufm2026.txt"}
+10:35:00 [work] CALLS bash: {"command": "sed -n '6200,6330p' /tmp/work/ufm2026.txt | grep -n -A4 -B4 -i \"evaporation\\|silica\" | head -80"}
+10:35:15 [work] CALLS bash: {"command": "sed -n '6330,6520p' /tmp/work/ufm2026.txt | grep -n -B3 -A8 -i \"silica\\|puckorius\\|practical\\|pHs\\|langelier\\|saturation index\\|equilibrium pH\\|1.485\\|9.3\" | head -90"}
+10:37:34 [work] CALLS bash: {"command": "sed -n '/5-3.4.2/,/5-3.5/p' /tmp/work/ufm2026.txt | head -120"}
+10:37:43 [work] CALLS bash: {"command": "sed -n '/5-3.4.1/,/5-3.4.3/p' /tmp/work/ufm2026.txt | head -140"}
+10:37:53 [work] CALLS bash: {"command": "grep -n \"APPENDIX B\" /tmp/work/ufm2026.txt; sed -n \"$(grep -n 'APPENDIX B' /tmp/work/ufm2026.txt | tail -1 | cut -d: -f1),+150p\" /tmp/work/ufm2026.txt | grep -v \"^ *$\" | head -130"}
+10:38:02 [work] CALLS bash: {"command": "grep -n \"9.30\\|9.3 \\|CaCO3, ppm\\|factor A\\|Factor A\\|pHs\\|Saturation Index\\|scaling tendency\\|APPENDIX A\" /tmp/work/ufm2026.txt | head -30"}
+10:38:09 [work] CALLS bash: {"command": "sed -n '11267,11440p' /tmp/work/ufm2026.txt | grep -v \"^ *$\" | head -150"}
+10:38:22 [work] CALLS bash: {"command": "sed -n '11440,11500p' /tmp/work/ufm2026.txt | grep -v \"^ *$\"; echo ===pHeq===; sed -n '12260,12300p' /tmp/work/ufm2026.txt | grep -v \"^ *$\""}
+10:38:30 [work] CALLS bash: {"command": "ls /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/water/; head -5 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/water/*.csv 2>/dev/null | head -30"}
+10:38:41 [work] CALLS bash: {"command": "python3 - <<'EOF'\nimport csv\nrows=list(csv.DictReader(open('/filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/water/WQP_USGS-332255112182101_results.csv')))\nprint(len(rows),\"results\")\nfrom collections import defaultdict\ndates=defaultdict(dict)\ncodes={'00400':'pH','00095':'SpCond','70300':'TDS_residue','70301':'TDS_calc','00410':'Alkalinity_total','00445':'Alk_HCO3'
+10:38:59 [work] CALLS bash: {"command": "head -1 /filesystem/final_batch4__mechanical_task3_ct_heat_lcc__blind/climate/LCD_72278023183_PHOENIX_AIRPORT_AZ_2022.csv | tr ',' '\\n' | cat -n | head -60"}
+10:39:03 [work] CALLS bash: {"command": "sed -n '/5.1 Station/,/5.2 Design/p' /tmp/work/DC-02.txt | grep -v '^ *$' | head -25"}
+10:39:11 [work] CALLS bash: {"command": "grep -n \"FM-15\\|FM-16\\|5.1 \\|5.2 \\|5.3 \" /tmp/work/DC-02.txt | head; echo ===; sed -n \"$(grep -n '5.1' /tmp/work/DC-02.txt | head -1 | cut -d: -f1),+30p\" /tmp/work/DC-02.txt | grep -v '^ *$'"}
+10:39:33 [work] CALLS bash: {"command": "mkdir -p /tmp/work/sim && cat > /tmp/work/sim/bins.py <<'EOF'\nimport csv, math, json\nfrom collections import defaultdict\n\ndef fnum(s):\n    s=(s or '').strip().replace('*','').replace('s','')\n    if s in ('','M'): return None\n    try: return float(s)\n    except: return None\n\ndef c2f(c): return c*9/5+32.0\n\nobs=[]  # (db_f, wb_f, press_pa)\nfor yr in (2022,2023,2024):\n    fn
