@@ -9,3 +9,5 @@
 11:48:16 work: done (2396 chars)
 11:48:17 closure 0: 24 spec rows, 0 bound, 0 pass, 0 defect(s): []
 11:48:17 binder: start, 11 min
+11:57:53 closure 1: 24 spec rows, 19 bound, 0 pass, 19 defect(s): ["[HARD] R4: unreadable: [Errno 2] No such file or directory: 'submission.zip' at submission.zip::calc_book.xlsx front_sheet!B11 -- R4 | Voltage-drop calculation starts at the point of government ownership = T-1 secondary lugs | == 1 start | governs: vd_start_point, cumulative_vd_pct of all circuits | source: UFC 3-501-01 3-2.7; E-601 note '
+11:57:53 work-closure+2: same conversation, 40 min
