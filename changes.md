@@ -138,3 +138,8 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - Pre-set rule (keep only if failed families drop and no extra zeros) fails, so it stays off.
 - Writeup insight: an independent spec reader + code-checked closure is buildable and works mechanically. On a weak model it does not move the grader, because the reader's interpretation of a requirement, not the check, is the weak link.
 - Dec 20 configuration is now fixed: plain start + end gate + stall recovery + IFC network check (PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0, harness c254e4f with SPECLIST/BINDER off by default). Next: 29-task artifact run in 3 daily waves (12 + 12 + 5), Dec 14-16, each started after the free quota resets.
+
+## Dec 15 01:20 IST: missed day, submission run queued
+- I told the user on Dec 13 that the Dec 14 batch would run by itself on boot, but I had not queued it. The VM was not started on Dec 14 either; no run happened. One day lost.
+- Now queued (job 0368 -> ~/queue/0220-sub-batch.sh): frozen harness c254e4f (plain start + end gate + stall recovery + IFC check), GLM-5.3-Flash, 3 h per task, 12 at a time, one call per 9 s; batch i = tasks 12i+1..12i+12 of the 29; waits up to 6 h for the free quota, then runs; state in ~/sub/next. Each later day: copy it back from ~/queue/done.
+- New schedule: Dec 15 batch 0, Dec 16 batch 1, Dec 17 batch 2 (5 tasks); Dec 18-19 spare + kit checks; Dec 20 submit.
