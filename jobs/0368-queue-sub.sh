@@ -7,7 +7,7 @@ ls $TD > ~/sub/tasks.txt; wc -l < ~/sub/tasks.txt
 [ -f ~/sub/next ] || echo 0 > ~/sub/next
 cat > ~/queue/0220-sub-batch.sh <<'SH'
 #!/usr/bin/env bash
-# one submission batch per boot; re-queues itself until all 3 batches are done
+# one submission batch per run; ~/sub/next says which. Re-queue by copying from ~/queue/done for the next day.
 log() { echo "$(date -u +%FT%TZ) $*" >> ~/plan.log; }
 cd ~/ple && source ~/.local/bin/env
 i=$(cat ~/sub/next); [ "$i" -ge 3 ] && { log "sub: all batches done"; exit 0; }
@@ -15,7 +15,7 @@ if [ ! -d ~/ple-sub ]; then git clone -q https://github.com/mohammedpithapur/ple
   EXTRA_ENV="PLE_THIN=1 PLE_PLAINSTART=1 PLE_REGFLOOD=0" MIN_INTERVAL=9 bash ~/ple-sub/dev/make_dev_entry.sh ~/ple-dev-sub z-ai/glm-5.3-flash pipeline 10800 >> ~/plan.log 2>&1; fi
 set -a; . ~/secrets/local.env; set +a
 for n in $(seq 1 36); do c=$(curl -s -o /dev/null -w '%{http_code}' https://integrate.api.nvidia.com/v1/chat/completions -H "Authorization: Bearer $NVIDIA_API_KEY" -H 'Content-Type: application/json' -d '{"model":"z-ai/glm-5.3-flash","messages":[{"role":"user","content":"ok"}],"max_tokens":5}')
-  [ "$c" = 200 ] && break; [ $n = 36 ] && { log "sub batch $i: keys refused for 6 h"; cp ~/queue/done/0220-sub-batch.sh ~/queue/0221-sub-batch.sh 2>/dev/null; exit 0; }; sleep 600; done
+  [ "$c" = 200 ] && break; [ $n = 36 ] && { log "sub batch $i: keys refused for 6 h"; exit 0; }; sleep 600; done
 T=$(sed -n "$((i*12+1)),$((i*12+12))p" ~/sub/tasks.txt | paste -sd, -); OUT=sub29b$i
 log "sub batch $i start code $(git -C ~/ple-sub log --oneline -1 | cut -c1-12) tasks $(echo $T | tr ',' '\n' | wc -l)"
 rm -rf /home/ple/ple/runs/$OUT
