@@ -143,3 +143,15 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - I told the user on Dec 13 that the Dec 14 batch would run by itself on boot, but I had not queued it. The VM was not started on Dec 14 either; no run happened. One day lost.
 - Now queued (job 0368 -> ~/queue/0220-sub-batch.sh): frozen harness c254e4f (plain start + end gate + stall recovery + IFC check), GLM-5.3-Flash, 3 h per task, 12 at a time, one call per 9 s; batch i = tasks 12i+1..12i+12 of the 29; waits up to 6 h for the free quota, then runs; state in ~/sub/next. Each later day: copy it back from ~/queue/done.
 - New schedule: Dec 15 batch 0, Dec 16 batch 1, Dec 17 batch 2 (5 tasks); Dec 18-19 spare + kit checks; Dec 20 submit.
+
+## Dec 22: status check, corrections, batch script rewritten
+- None of the 29-task batches had run (VM last seen Dec 13). No figures or new draft existed either, although I had said on Dec 20 that I was making them.
+- VM: ple-autostop deallocates it after 20 idle min; waiting for keys counted as idle. That is the likely reason it went down on Dec 13 at 06:02Z. Batch script now sets KEEP_AWAKE_UNTIL, resumes on boot, runs 12+5 then 12, and voids a batch on the provider's 429 count only (marker "rate limited (429)", checked against job 0360).
+- submission.yaml shipped WITHOUT the tested switches (PLE_THIN, PLE_PLAINSTART, PLE_REGFLOOD=0 are not defaults): it would have run the old phased pipeline. Fixed.
+- Declared model: gemini-4-neon, not 3.8 Flash. Prizes = top 3 by mean Stage 2 score on the cost frontier. ple-bench.com: Neon .507, Opus .483, 3.8 Flash .275. Neon is also cheaper than Opus ($3/$15 vs $4/$20). The Dec 9 "declare Flash" advice misread the rule. Neon is untested with our harness.
+- Artifacts from GLM are allowed: Kaggle page governs (kit docs/rules.md, Dec 21) + staff ruling 761330. The writeup must name the dev model, the judge and the declared model.
+- Google Cloud trial signup was already DECLINED (STATE line 170); I kept recommending it. Dropped.
+- CORRECTION, end gate: it does not prevent missing submissions. Gate-only arms 2/40 no-submission, plain arms 2/29. "0/12 vs 2/12" was r11 alone.
+- CORRECTION, r12 wave 2: checkers arm mean .272 (not .232; a score was missed). Direction unchanged.
+- Paired differences, B minus A, 95% interval: thin vs plain (r9, n=12) -.036 +-.055; gate vs plain (r11, n=17) +.025 +-.040; checkers (r12, n=12) -.018 +-.071; spec list (r13, n=6) -.027 +-.046; spec list+binder (r14, n=6) -.031 +-.046. None is distinguishable from zero.
+- Score rule is 0.4p + 0.6 G O' (linear p), per docs/rules.md and grade.json. Earlier notes and HANDOFF_PROMPT.md say p^2: wrong.
