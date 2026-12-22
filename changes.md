@@ -155,3 +155,9 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - CORRECTION, r12 wave 2: checkers arm mean .272 (not .232; a score was missed). Direction unchanged.
 - Paired differences, B minus A, 95% interval: thin vs plain (r9, n=12) -.036 +-.055; gate vs plain (r11, n=17) +.025 +-.040; checkers (r12, n=12) -.018 +-.071; spec list (r13, n=6) -.027 +-.046; spec list+binder (r14, n=6) -.031 +-.046. None is distinguishable from zero.
 - Score rule is 0.4p + 0.6 G O' (linear p), per docs/rules.md and grade.json. Earlier notes and HANDOFF_PROMPT.md say p^2: wrong.
+
+## Dec 22 17:55 IST: Azure disabled (credit used up); run moves to GitHub Actions
+- Azure for Students subscription disabled, VM unreachable. My "about Rs 1,500 left" was an unchecked estimate. On the VM only: API keys, raw trial folders. Code, scores, figures, draft are on GitHub.
+- New runner: branch `devrun` of ple-harness (.github/workflows/devrun.yml + .github/devrun/run_task.sh), one job per task, tasks listed in tasks.txt, starts on push. Harness pinned at 0462be1 with only the model endpoint and 9 s pacing changed. Public repo, so logs are silent and outputs are CMS-encrypted; private key in this workspace only (/root/.devrun/key.pem). Status + results go to branch `devrun-results` (temporary; delete both branches after import).
+- Probe (no keys) passed: 4 CPU, 15 GB RAM, 123 GB free disk after cleanup, harbor + kit + entry build ok. 123 GB should also hold the 17-32 GB task images.
+- Needs repo secrets NVIDIA_KEYS and HF_TOKEN from the user. Plan: 12 tasks, then 5, then 12.
