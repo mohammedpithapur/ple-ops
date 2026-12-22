@@ -1,0 +1,34 @@
+{
+  "submission": "verify-gated-engineer",
+  "model": "openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "score": 0.083333,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "date": "2026-12-22T20:18:29Z",
+  "submission_dir": "/home/runner/work/entry",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "cooling-water-flush-plan",
+      "score": 0.083333,
+      "reward": 0.083333,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 10557,
+      "trial": "attempt1/jobs/dev/cooling-water-flush-plan__BBeb2iM",
+      "tokens": {
+        "input": 11828347,
+        "cache": 6131104,
+        "output": 521553
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

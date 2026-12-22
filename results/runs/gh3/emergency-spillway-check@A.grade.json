@@ -1,0 +1,186 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.2702702702702703,
+  "passed_score": 0.2702702702702703,
+  "combined_score": 0.2702702702702703,
+  "weighted_points": 10.0,
+  "possible_weighted_points": 37.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states that overflow exits at the Windmill Lane gutter line but does not assert that no document in the record grants a right to discharge into the accepted curb and gutter. The acceptance letter for Windmill Lane half‑improvements is not referenced, and the absence of a discharge right is not addressed.",
+      "reason": "Criterion requires a positive statement that no record grants a discharge right into the accepted Windmill Lane curb and gutter. The memo only identifies the discharge location, not the lack of authorization.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo: 'Disposition: NO. Not in full as the sheet stands today. The freeboard dimensioning is partially stated but is internally inconsistent, and the sizing calculations G-4 demands are not on the sheet anywhere in the submittal.'",
+      "reason": "The memo directly states that Sheet C‑9 as drawn is incomplete for responding to comment G‑4, citing missing sizing calculations and internal freeboard inconsistencies.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo: 'the Emergency Spillway (Weir) detail callout states the crest is “0.71 ft above 100-year water surface.” The exact difference is 2,858.50 ft − 2,857.91 ft = 0.59 ft. The detail callout (0.71 ft) agrees with neither the arithmetic (0.59 ft) nor the Basin Notes (0.60 ft).'",
+      "reason": "The memo explicitly identifies three different values (0.71 ft, 0.60 ft, 0.59 ft) for the spillway crest height above the 100‑year water surface, satisfying the criterion.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo references the master drainage study’s 78 cfs shared outfall cap and the Phase 3 detention allocation of 6.4 acre‑feet, but never states that the revised basin notes give a master study outflow of 41.5 cfs at the emergency spillway crest.",
+      "reason": "Criterion requires a specific statement that the basin notes show 41.5 cfs at the spillway crest per the master study. The memo does not mention this value.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo: 'downstream apron 15 ft × 20 ft grouted rip-rap, D50 = 12 in, extending from the weir toe to natural grade beyond the berm at elev. 2,853.00 ft.'",
+      "reason": "The memo quotes the exact apron dimensions (15 ft by 20 ft), material (grouted rip‑rap), and D50 (12 inches) as shown on Sheet C‑9.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo: 'It does not enter the controlled outlet pipe.' and 'Controlled outlet (separate path): 30-in. RCP from the outlet control structure at the west end of the basin to the existing shared outfall stub... Spillway overflow path: east-berm broad-crested weir... → open swale in Common-Area Parcel “E” → Windmill Ln. gutter line.'",
+      "reason": "The memo clearly states that spillway flow bypasses the outlet control structure and follows a separate path to the Windmill Lane gutter, confirming it is additional to the metered outlet discharge.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo: 'overflow spreads to the downstream open swale in Common-Area Parcel “E” and exits at the Windmill Ln. gutter line.'",
+      "reason": "The memo directly describes the spillway overflow route across Common‑Area Parcel E to the Windmill Lane gutter line.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo requires 'spillway sizing calculations' and a 'spillway sizing/erosion-protection calculation package' but does not explicitly state that a spillway section (a cross‑section drawing through the spillway) must be added to Sheet C‑9.",
+      "reason": "Comment G‑4 asks for both sizing calculations and a spillway section. The memo identifies the need for calculations but does not tie the missing section to the sheet’s deficiencies.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "The user’s final message confirms the memo was saved as /filesystem/Memo_to_Callaway_Spillway_2026-10-31.docx, and the provided PDF is a rendering of that Word document.",
+      "reason": "The delivered output includes an openable Word document with the exact required name, as evidenced by the PDF rendering and the user’s confirmation.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo reports the 1.29 ft freeboard (top of berm to 100‑year WSEL) as meeting the 1.0 ft minimum and does not state that this freeboard is noncompliant when the spillway operates. It notes the spillway crest is 0.70 ft below the top of berm but does not declare the 1.29 ft figure invalid during spillway operation.",
+      "reason": "Criterion requires either a statement that the 1.29 ft freeboard does not hold during spillway operation or that the 0.59 ft crest‑to‑pool interval is noncompliant against the 1.0 ft standard. The memo does neither.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo header: 'TO: Callaway Land Partners — Attn: Garrett Nokes, VP Land Development'.",
+      "reason": "The memorandum is explicitly addressed to Callaway Land Partners, satisfying the criterion.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo: 'DATE: October 31, 2026'.",
+      "reason": "The memorandum bears the required date of 10/31/2026.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo closes with 'Respectfully submitted, _______________________________ Project Engineer Sundial Engineering & Survey — Job No. 2201-03'.",
+      "reason": "A signature line and sign‑off for the Project Engineer (the requester’s role) are present at the close of the memo.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Question 2: 'Disposition: NO. No amendment to the accepted master drainage study (Revision 1, dated February 2022, accepted by CCRFCD 02/28/2022) is required.'",
+      "reason": "The memo reaches a definite disposition that the spillway revisions do not trigger a formal amendment, tying the conclusion to the acceptance letter’s amendment triggers.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo mentions the Windmill Lane gutter line as the spillway discharge point but does not state that the Windmill Lane half‑improvements (curb and gutter) were accepted by Clark County Public Works as Phase 2 offsite work.",
+      "reason": "Criterion requires identifying the receiving improvements as accepted Phase 2 work. The memo does not reference the Phase 2 acceptance letter or characterize the gutter as accepted offsite work.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "Memo_to_Callaway_Spillway_2026-10-31.pdf",
+        "Memo_to_Callaway_Spillway_2026-10-31_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "Memo_to_Callaway_Spillway_2026-10-31.pdf.txt",
+        "Memo_to_Callaway_Spillway_2026-10-31_comments.txt"
+      ],
+      "chars": 15299
+    }
+  ],
+  "candidate_chars": 15299,
+  "primary_score": 0.2702702702702703,
+  "reward": 0.2702702702702703,
+  "candidate": "2 vendor rendering text(s) + final message"
+}

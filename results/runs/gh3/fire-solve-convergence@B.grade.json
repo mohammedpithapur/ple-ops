@@ -1,0 +1,464 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.17054263565891473,
+  "passed_score": 0.17054263565891473,
+  "combined_score": 0.17054263565891473,
+  "weighted_points": 22.0,
+  "possible_weighted_points": 129.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 1,
+      "passed": true,
+      "evidence": "The residuals do not converge monotonically; they plateau into a repeating limit cycle. That plateau is physical, not numerical. ... The probe signals at probe 0 oscillate at a matching period of about 1.15 s, which is the signature of physically resolved plume dynamics (puffing), exactly as Section 4 of the Modeling Standard predicts for a 3.0 m fire.",
+      "reason": "The artifact explicitly states the residual plateau is a physical limit cycle corresponding to puffing oscillation of the buoyant plume.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 1,
+      "score": 1,
+      "passed": true,
+      "evidence": "Puffing frequency this plume should show (f = 1.5 · D^(-1/2), D = 3.0 m) 0.87 Hz ... Puffing period this plume should show (T = 1/f) 1.15 s",
+      "reason": "The artifact provides a table with the required frequency and period values.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "Period shown by attempt 3 on plume centreline probes — probe 0 (x = 1.5 m, z = 8 m), T and Uz oscillation 1.15 s ... The probe signals at probe 0 oscillate at a matching period of about 1.15 s",
+      "reason": "The artifact quotes the period from attempt 3 as 1.15 s.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 1,
+      "passed": true,
+      "evidence": "Agreement of run period with predicted period 0.41 % |1.15 − 1.1547| / 1.1547 × 100",
+      "reason": "The artifact states the agreement percentage as 0.41%.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "No — no steady (time-invariant) solution exists for this problem.",
+      "reason": "The artifact directly states no steady solution exists.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact mentions 'fvDOM radiation' but does not specify the number of angular directions.",
+      "reason": "The artifact does not state that the conforming radiation configuration uses four angular directions.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention wavelength bands or a 2.5 micrometer split.",
+      "reason": "The artifact does not state the conforming radiation configuration uses two wavelength bands split at 2.5 micrometers.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact says 'fireFoam transient' and 'k/epsilon per SGS closure' but does not specify LES with WALE or dynamic Smagorinsky.",
+      "reason": "The artifact does not state the turbulence closure for the authorized run is LES with WALE or dynamic Smagorinsky.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "adjustTimeStep yes; maxCo 0.9; writeControl adjustableRunTime;",
+      "reason": "The authorized time-control block includes these three entries.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1,
+      "passed": true,
+      "evidence": "maxDeltaT 0.01 s; // case-specific ceiling per reference dictionary",
+      "reason": "The artifact sets maxDeltaT to 0.01 s.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "writeInterval 0.0462 s; // ≥ 25 samples per puffing period",
+      "reason": "The artifact states write interval as 0.0462 s, not 0.0461 s as required by the criterion.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "endTime 23.09 s; // 20 puffing periods, exclusive of startup",
+      "reason": "The artifact states end time as 23.09 s, not 31.10 s.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 1,
+      "passed": true,
+      "evidence": "endTime 2000 fixed iterations (= 20.00 s at deltaT 0.01 s) ... deltaT 0.01 s fixed ... adjustTimeStep no ... writeControl timeStep ... writeInterval 100 time steps (about 1.00 s)",
+      "reason": "The comparison table lists all five delivered values.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "Entries that do not differ: application = fireFoam; startFrom = startTime; stopAt = endTime. The comparison table shows delivered maxCo not set, maxDeltaT not set, but authorized startFrom is startTime, not latestTime.",
+      "reason": "The artifact does not state authorized startFrom is latestTime; it shows both as startTime.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 0,
+      "passed": false,
+      "evidence": "Mesh: Attempt 3 ran on the fine grid: dx_bg = 0.5 m background mesh, 11,214,862 cells (~11.2M), geometry OAS-WUI-01_revC.",
+      "reason": "The artifact does not explicitly state 'production conjugate mesh'; it calls it 'fine grid'.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 15,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention the number of cell zones in the production mesh.",
+      "reason": "The artifact does not state the production mesh contains five cell zones.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Verification covers checkMesh acceptability; D*/dx = 7.5 within the 5–10 band (D* = 3.76 m, dx = 0.5 m); and Pope resolved-TKE of 0.84, above the 0.80 floor.",
+      "reason": "The artifact states the three-grid study verifies plume resolution via D*/dx and resolved-TKE.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 0,
+      "passed": false,
+      "evidence": "It does not cover GCI (not valid for LES) or validation against test data.",
+      "reason": "The artifact does not mention solid leaves, cavity radiation, or tie regions.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 18,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not discuss cell zones of the three-grid study meshes.",
+      "reason": "The artifact does not state that the three-grid study meshes each carry a single fluid cell zone.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 19,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention boundary patches of the three-grid study meshes.",
+      "reason": "The artifact does not state that the three-grid study meshes each carry six boundary patches.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "Inlet settings conform: atmBoundaryLayerInletVelocity, Uref = 8.0 m/s, Zref = 6.1 m (20 ft) ... The inlet carries forward unchanged: atmBoundaryLayerInletVelocity, Uref = 8.0 m/s, Zref = 6.1 m (20 ft)",
+      "reason": "The artifact states the authorized inlet carries reference velocity 8.0 m/s at reference height 6.1 m.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 1,
+      "passed": true,
+      "evidence": "Carry-forward: What carries forward into the authorized run: the fine mesh; geometry OAS-WUI-01_revC; fire source 3.0 m segment / 30.1 MW; EDC combustion; fvDOM radiation.",
+      "reason": "The artifact explicitly states EDC combustion carries forward.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 22,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not analyze the inlet flow direction vector components.",
+      "reason": "The artifact does not state that the delivered inlet flow direction (cos(240) sin(240) 0) does not describe a wind from 240 degrees on the compass convention.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not provide a unit vector for wind from 240 degrees.",
+      "reason": "The artifact does not state the inlet flow direction for a wind from 240 degrees is (0.866, 0.500, 0).",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact mentions z0 = 0.03 m but does not discuss site meteorological record.",
+      "reason": "The artifact does not state that the 0.03 m roughness length is not from the site meteorological record.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 25,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact lists 'no temperature-dependent solid properties' as a non-conforming item but does not state that the only solid-region property values on file are constants or mention concrete leaves or steel ties.",
+      "reason": "The artifact does not make the specific statement about solid-region property values.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 26,
+      "score": 0,
+      "passed": false,
+      "evidence": "One authorized case (end time 23.09 s): 23.09 / 40.00 × 345 = 199.19 wall-min = 3 h 19 m solver wall clock.",
+      "reason": "The artifact states 3 h 19 m, not 4 h 28 m.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 27,
+      "score": 0,
+      "passed": false,
+      "evidence": "Full matrix (six cases): 6 × 199.19 = 1,195.1 wall-min = 19 h 55 m solver wall clock.",
+      "reason": "The artifact states 19 h 55 m, not 26 h 49 m.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 28,
+      "score": 1,
+      "passed": true,
+      "evidence": "The projection basis cannot be met for the run I am authorizing on every condition it sets: it requires fixed mesh, fixed solver stack, and fixed core count, but the fine-grid study ran on borrego plus cloud burst with no stated core count, so the fixed-core-count condition is not established.",
+      "reason": "The artifact states the fixed core count condition is unmet because core count is unrecorded.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 29,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not explicitly state the fine-grid benchmark ran on a fluid-only plume mesh without wall assembly.",
+      "reason": "The artifact does not state the fixed mesh condition fails due to missing wall assembly.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 30,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact mentions fixed solver stack as a requirement but does not state it is satisfied.",
+      "reason": "The artifact does not state the fine-grid benchmark satisfies the fixed solver stack condition.",
+      "weight": 9.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 31,
+      "score": 1,
+      "passed": true,
+      "evidence": "Max Courant 0.90 equals the 0.9 limit, so there is zero Courant margin behind the projection.",
+      "reason": "The artifact states the maximum Courant number reached is 0.90 against the 0.9 limit.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 32,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention a time step of 0.0022 s or compare production time step.",
+      "reason": "The artifact does not state the production conjugate solve will advance at a smaller average time step than 0.0022 s.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 33,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact says the projected figure is worth nothing as a schedule or fee commitment, but does not explicitly state it is a lower bound on true cost.",
+      "reason": "The artifact does not state the solver wall-clock figures are a lower bound.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 34,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact says 're-base on a fine-grid transient pilot' but does not explicitly state a firm solver wall-clock figure requires a benchmark run on the production conjugate mesh.",
+      "reason": "The artifact does not make that explicit statement.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 35,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention contingency, margin, or risk multiplier.",
+      "reason": "The artifact does not state that no contingency, margin, or risk multiplier is applied.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 36,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact does not mention overhead percentage.",
+      "reason": "The artifact does not state that no overhead percentage is applied.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 37,
+      "score": 0,
+      "passed": false,
+      "evidence": "The artifact states attempt 3 consumed 6 h 41 m of solver wall clock but does not mention 424.3 CPU-hours.",
+      "reason": "The artifact does not provide CPU-hours.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 38,
+      "score": 0,
+      "passed": false,
+      "evidence": "Attempt 3 consumed 6 h 41 m (401 min). Against one authorized case (199.19 min projected), that is a ratio of 401 / 199.19 = 2.01 — attempt 3 cost about 2.0× one authorized case.",
+      "reason": "The artifact states ratio 2.01, not 1.50.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0,
+      "passed": false,
+      "evidence": "Attempt 3 6 h 41 m, authorized case 3 h 19 m, difference 3 h 22 m.",
+      "reason": "The artifact does not state 2 h 13 m difference.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 1,
+      "passed": true,
+      "evidence": "The solution field of attempt 3 is not usable downstream because no steady state exists for this plume.",
+      "reason": "The artifact states the solved fields are not usable (discarded).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 41,
+      "score": 1,
+      "passed": true,
+      "evidence": "Stamp boundary language: CFD thermal analysis only. Fire-resistance rating certified separately by others.",
+      "reason": "The artifact includes the required stamp boundary language.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 42,
+      "score": 1,
+      "passed": true,
+      "evidence": "Date: 10/10/2025 (appears in header and reviewer block).",
+      "reason": "The artifact is dated 10/10/2025.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "CFDME-2025-041_transient_solve_disposition_revA.pdf"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "CFDME-2025-041_transient_solve_disposition_revA.pdf.txt"
+      ],
+      "chars": 15925
+    }
+  ],
+  "candidate_chars": 15925,
+  "primary_score": 0.17054263565891473,
+  "reward": 0.17054263565891473,
+  "candidate": "1 vendor rendering text(s) + final message"
+}

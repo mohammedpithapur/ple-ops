@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.23376623376623376,
+  "passed_score": 0.23376623376623376,
+  "combined_score": 0.23376623376623376,
+  "weighted_points": 18.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo DSR_Ph3_Memo_to_Callaway_L4_Tree_Revision_10312026.docx references TM-22-500041 in the subject line but contains no mention of \"Condition 14,\" an approval letter dated 03/14/2022, or any statement that such a condition governs staff-level action.",
+      "reason": "Criterion requires explicit statement about Condition 14 of the TM-22-500041 approval letter dated 03/14/2022 governing staff-level action; no artifact contains this.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact mentions \"Condition 14\" or describes its coverage of landscape and streetscape treatments in common areas.",
+      "reason": "Criterion requires explicit statement that Condition 14 covers landscape and streetscape treatments in common areas; absent from all artifacts.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact references Condition 14 or states that the street tree revision falls within its scope.",
+      "reason": "Criterion requires reasoning that the revision falls within Condition 14; Condition 14 is never mentioned.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memos refer to \"Parcel A (Common-Area Parcel 'D' on the civil sheets)\" and \"Sagebrook HOA\" regarding park amenities, but do not state that the streetscape planting area (street frontage strips along Windmill Ln., interior collector, Rainbow Blvd.) is common area owned by the homeowners association.",
+      "reason": "Criterion requires explicit statement that the streetscape planting area is HOA-owned common area; the artifacts only identify the park parcel as common area, not the street frontage planting strips.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memos state that written confirmation is needed from Comprehensive Planning that the revision is not a \"material change to approved plan character\" (Advisory A-3) and that Outstanding Item #9 targets a determination by 11/10/2026, but they do not explicitly state that no significant-change determination has been issued to date.",
+      "reason": "Criterion requires a direct statement that no significant-change determination has been issued; artifacts only indicate a determination is pending, not that one has not been issued.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memos mention \"Comprehensive Planning (Odette Marchetti)\" and \"Sundial / Comprehensive Planning Written confirmation\" regarding material change, but do not explicitly state \"Clark County Comprehensive Planning is the party that makes the significant-change determination.\"",
+      "reason": "Criterion requires explicit extraction naming Clark County Comprehensive Planning as the determining party; artifacts only imply it through context.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact mentions a 21-day application deadline for Enterprise Town Advisory Board meetings.",
+      "reason": "Criterion requires explicit statement about the 21-day application window; absent from all artifacts.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact states that the application window for the 11/18/2026 Enterprise TAB meeting closed on 10/28/2026.",
+      "reason": "Criterion requires explicit statement about the application window closing date; absent.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact mentions 12/16/2026 as the next available Enterprise TAB meeting.",
+      "reason": "Criterion requires explicit statement about the next TAB meeting date; absent.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No artifact states that Town Advisory Board action is a recommendation forwarded to the Planning Commission.",
+      "reason": "Criterion requires explicit description of TAB action; absent.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memos mention \"design-review step\" in the context of Advisory A-3 (\"so no TAB item or design-review step is triggered\"), but do not state as a general rule that design review must occur before staff-level action on the resubmittal.",
+      "reason": "Criterion requires explicit statement that design review must occur before staff-level action; artifacts only reference design review as a potential step if material change is found.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_L4_Street_Tree_Revision_1130_Resubmittal.docx states commitment to 11/30/2026 is conditional on Item 5: \"Sundial / Comprehensive Planning Written confirmation that the street-tree revision is not a 'material change to approved plan character' (County Advisory A-3) ... 11/10/2026.\" The same memo says \"We can commit ... PROVIDED the items in Section 4 are completed on the dates shown.\"",
+      "reason": "The memo explicitly makes the 11/30/2026 commitment contingent on receiving Comprehensive Planning's written determination that the revision is not a material change, satisfying the criterion.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo lists multiple preconditions in order: Item 1 (Bea Cortland delivery by 11/04/2026), Item 3 (Callaway confirmation by 11/07/2026), Item 5 (Comprehensive Planning confirmation by 11/10/2026). Obtaining Comprehensive Planning's determination is not the immediate next action.",
+      "reason": "Criterion requires statement that obtaining Comprehensive Planning's written determination is the immediate next action; the artifacts show earlier actions are required first.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Multiple memos state \"58 trees shown\" (e.g., DSR_Ph3_Memo_to_Callaway_L4_Tree_Revision_10312026.docx: \"58 trees are shown\"; Memo_L4_Street_Tree_Revision_1130_Resubmittal.docx: \"Total — Phase 3 street frontage 4,160 208 58 +150\").",
+      "reason": "Artifacts directly and repeatedly state the number of street trees shown on current landscape sheets is 58.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Multiple memos state \"208 trees required\" (e.g., DSR_Ph3_Memo_to_Callaway_L4_Tree_Revision_10312026.docx: \"208 trees are required\"; Memo_L4_Street_Tree_Revision_1130_Resubmittal.docx: \"Total — Phase 3 street frontage 4,160 208 58 +150\").",
+      "reason": "Artifacts directly state the required number of street trees under the one-per-twenty-linear-feet standard is 208.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo_L4_Street_Tree_Revision_1130_Resubmittal.docx: \"Comment L-1 — sheets L-1 through L-4 must be sealed by the landscape architect of record; the seal blocks on the issued sheets are currently unsigned\" and \"All four sheets sealed by Bea Cortland, PLA (NV LA #742) before resubmittal — Comment L-1.\"",
+      "reason": "Artifacts explicitly state the revised planting plan required by Comment L-4 must be sealed by the landscape architect of record (Bea Cortland) before resubmittal.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "FINAL_MESSAGE.md lists deliverables in output/: \"Memo_L4_Street_Tree_Revision_1130_Resubmittal.docx — memo body (Word)\" and \"Memo_L4_Street_Tree_Revision_1130_Resubmittal.pdf — matching PDF rendering.\" Additional memo files (DSR_Ph3_Memo_to_Callaway_L4_Tree_Revision_10312026.docx, Memo_L4_Street_Tree_Revision_to_Callaway_10312026.docx) are present in the workspace.",
+      "reason": "The output includes at least one readable memo document in Word and PDF formats.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "All memo documents are addressed to \"Garrett Nokes, Vice President, Land Development — Callaway Land Partners\" (or \"Callaway Land Partners — Garrett Nokes\") and bear the date \"October 31, 2026\" (e.g., DSR_Ph3_Memo_to_Callaway_L4_Tree_Revision_10312026.docx: \"TO: Callaway Land Partners — Garrett Nokes ... DATE: October 31, 2026\").",
+      "reason": "The delivered memos are explicitly addressed to Callaway and dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 69517,
+  "primary_score": 0.23376623376623376,
+  "reward": 0.23376623376623376,
+  "candidate": "output/ contract collection (10 file(s), world diffed in the container)"
+}

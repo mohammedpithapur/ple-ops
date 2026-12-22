@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.1038961038961039,
+  "passed_score": 0.1038961038961039,
+  "combined_score": 0.1038961038961039,
+  "weighted_points": 8.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of Condition 14 of TM-22-500041 approval letter dated 03/14/2022 in the memo (DSR_Ph3_L4_Revision_1130_Resubmittal_Memo_10312026.docx/pdf) or final message.",
+      "reason": "The artifact does not state that Condition 14 governs whether the revision may proceed to staff-level action.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of Condition 14 covering landscape and streetscape treatments in common areas in any artifact.",
+      "reason": "The artifact does not state that Condition 14 covers landscape and streetscape treatments in common areas.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of Condition 14 or that the street tree revision falls within its scope.",
+      "reason": "The artifact does not state that the street tree revision falls within the scope of Condition 14.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo refers to 'common-area park turf permitted' (Parcel A park) but does not state that the streetscape planting area is common area owned by the homeowners association.",
+      "reason": "The artifact does not explicitly state that the streetscape planting area is common area owned by the HOA.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of a significant-change determination being issued or not issued for this revision.",
+      "reason": "The artifact does not state that no significant-change determination has been issued for this revision.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of Clark County Comprehensive Planning as the party that makes the significant-change determination.",
+      "reason": "The artifact does not state that Clark County Comprehensive Planning makes the significant-change determination.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of application deadlines for Enterprise Town Advisory Board meetings.",
+      "reason": "The artifact does not state that applications for an Enterprise Town Advisory Board meeting are due 21 days before the meeting.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo mentions 'TAB meets 11/18/2026 (agenda posting 11/08/2026)' but does not state that the application window closed on 10/28/2026.",
+      "reason": "The artifact does not state that the application window for the 11/18/2026 meeting closed on 10/28/2026.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of 12/16/2026 as the next available Enterprise Town Advisory Board meeting.",
+      "reason": "The artifact does not state that 12/16/2026 is the next available meeting.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention that Town Advisory Board action is a recommendation forwarded to the Planning Commission.",
+      "reason": "The artifact does not state that TAB action is a recommendation forwarded to the Planning Commission.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not state that design review must occur before staff-level action on the resubmittal.",
+      "reason": "The artifact does not state that design review must occur before staff-level action on the resubmittal.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states the 11/30/2026 resubmittal is conditionally achievable based on internal milestone 11/22/2026, but does not link commitment to Comprehensive Planning issuing a significant-change determination.",
+      "reason": "The artifact does not state that the 11/30/2026 resubmittal date cannot be committed until Comprehensive Planning issues the significant-change determination.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo lists 'Written Callaway confirmation' as the first immediate action, not obtaining Comprehensive Planning's written determination.",
+      "reason": "The artifact does not state that obtaining Comprehensive Planning's written determination is the immediate next action.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 2: 'The sheets show 58 street trees (L-1 schedule: Desert Willow 18, Palo Verde 22, Mesquite 18; L-2 frontage summary agrees: 58).' Also final message: '58 shown (L-1 plant schedule: Desert Willow 18 + Palo Verde 22 + Mesquite 18; L-2 frontage summary agrees)'",
+      "reason": "The artifact explicitly states the number of street trees shown on current landscape sheets equals 58.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 2: 'Based on 4,160 linear feet of dedicated street frontage, the Title 30 standard requires one tree per 20 linear feet = 208 trees.' Also tree-count math table shows 'Trees required 208'.",
+      "reason": "The artifact explicitly states the required number of street trees per the one-per-twenty-linear-feet standard equals 208.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 4 item 7: 'Bea Cortland seals L-1 through L-4 as landscape architect of record (comment L-1); revision triangles and revision blocks updated; red-lined and clean sets prepared.'",
+      "reason": "The artifact states that the revised planting plan (sheets L-1 through L-4) must be sealed by the landscape architect of record.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Final message lists deliverables: 'DSR_Ph3_L4_Revision_1130_Resubmittal_Memo_10312026.pdf — signable memorandum (primary deliverable, 4 pages) ... DSR_Ph3_L4_Revision_1130_Resubmittal_Memo_10312026.docx — editable Word source of the same memorandum.' Both files exist in output.",
+      "reason": "The artifacts include a readable memo document (both PDF and DOCX).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo header: 'TO: Garrett Nokes, Vice President — Land Development, Callaway Land Partners' and 'DATE: October 31, 2026'.",
+      "reason": "The delivered memo is addressed to Callaway and dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 39941,
+  "primary_score": 0.1038961038961039,
+  "reward": 0.1038961038961039,
+  "candidate": "output/ contract collection (4 file(s), world diffed in the container)"
+}

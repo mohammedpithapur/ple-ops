@@ -168,3 +168,15 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - #32 PLE_BASIS (harness 2a29948, off by default). Evidence: r14 cooling, one misread system volume (2,461 vs 8,553 gal) failed >= 6 families per item. A question writer names up to 24 starting quantities/decisions; two solvers answer blind (different lenses); code compares (2 %); the builder gets both derivations mid-run; after the work step a reader extracts what the deliverables use and only conflicts with values both solvers agree on go back, once. 134 tests pass.
 - Defect found: resume_in_context wrapped every late message in "still missing ... Do not survey again". Checker and closure rounds (r12-r14) asked the builder to re-check sources under that frame, so those results may understate the ideas. New step sends raw text. State this in the writeup.
 - Running: devrun #3, paired, 6 tasks x 2 arms (cooling, lv, frame, spillway, fire-solve, landscape), 3 h budget, one call per 5 s. Keep B only if it adds no failures and mean >= A; n = 6 cannot prove a small gain.
+
+## Dec 23 03:10 IST: PLE_BASIS result (dropped), real causes found, three-way test started
+- devrun #3 (Nemotron 3.5 Super VL, 6 tasks, 3 h; A = submitted settings, B = A + PLE_BASIS), no 429s:
+  cooling .083/.067, lv .099/.058, frame .289/.270, spillway .270/.270, fire-solve .240/.171, landscape .104/.234. Mean A .181, B .178. No gain.
+- The test was also flawed: helpers wrote questions.json/answers.json into the task's OUTPUT folder (read_only does not stop shell writes), so the solvers could read each other: 34/34 "independent" answers agreed. Full path ran on 2/6 tasks. PLE_BASIS stays off.
+- What the traces show:
+  1. COMPACT_AT_TOKENS=40000 since the first commit (kit reference 150000; the model takes 1M). lv: 111 result cuts, 16 rewrites, 836 steps, one text file reopened 26 times, first output write at command 328/361.
+  2. Four of six tasks stop after 12-46 of 180 min. frame passed 26/29 families with O = .80; 3 systematic hard misses (reshore count, platform capacity 4000 vs 4500, platform width) plus register recall .22.
+  3. Column parser took allowed values (`SEWER`, `HAUL`) for column names: false gate defect on every cooling run, cost up to 3 rounds each. Fixed, applies to all arms.
+- #33 PLE_LOOKAGAIN: after the work step, up to two passes in the builder's conversation (tables: clause-by-clause walk, per-item audit script; then objective + consistency. prose: record walk, explicit statements, opposite-conclusion test). Wording is general; no task facts.
+- #34 PLE_DRAFTBY: one reminder at 35 % of the time if a required file is missing.
+- devrun #4: harness 7572737, 6 tasks x 3 arms: A (40k), C (200k), D (200k + #33 + #34), one call per 6 s. Pre-set rule: take C's memory if mean C >= A and no new zeros; take D's additions if mean D > C and no new zeros. n = 6 per arm, so then confirm on 6 other tasks.
