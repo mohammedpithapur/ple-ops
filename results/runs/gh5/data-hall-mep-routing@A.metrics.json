@@ -1,0 +1,15 @@
+{
+  "combined_score": 0.0,
+  "valid": 1.0,
+  "script_seconds": 1.6,
+  "recovery_confusion": {},
+  "semantics": {},
+  "violation_rate": null,
+  "clash_count": null,
+  "routed_length": {},
+  "objective": null,
+  "gates": {},
+  "secondary": {},
+  "exec_status": "ERR_VALIDATE",
+  "reason": "1 schema/EXPRESS violations, first: Attribute not optional"
+}

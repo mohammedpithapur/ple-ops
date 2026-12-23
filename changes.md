@@ -190,3 +190,16 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - This is an offline measurement of recall, not a reward gain. In these runs frame still fails other hard families (post count, names not in the catalogue, platform width), so G stays 0 until those pass too.
 - #35 PLE_CITEFIX (harness 1469a68, off by default): code rewrites only the document and clause cells of the register, one row per citation; design, values and requirement text are not touched. One sentence on citations added to the look-again pass. 140 tests pass.
 - devrun #5: 9 tasks not used in #3/#4 x 2 arms. A = submitted settings; E = 200k + #33 + #34 + #35. Pre-set rule: adopt E if mean E > mean A and E has no more zeros than A; report the paired interval whatever it shows. Then the 29-task artifact run with the winner.
+
+## Dec 23 10:45 IST: devrun #5 (A vs E, 9 other tasks), #36 fixes, 29-task run started
+- A / E: foundation .000/.169, heat .000/.186, mv .102/.147, wind .000/.137, seismic .168/.205, data-hall-mep .000/.000, division-26 .000/.106, fire-test .322/.346, pre-application .897/not finished yet (3 h 50 min; A took 31 min).
+- On the 8 complete pairs: mean A .074, E .162; E higher in 7, equal in 1, lower in 0. Zeros A 5, E 1.
+- Why: with the 40k memory the model loses what it has read, re-reads (50-218 cuts, 12-23 rewrites per run) and in 4 of 9 tasks had no submission.zip at the 3 h limit. With 200k: 1-11 cuts, 0-2 rewrites. Tokens in 11.8M (A) vs 35.6M (E) per task, but ~94 % of E's are cached vs ~50 %.
+- Deviation from the pre-set rule: the rule needs all 9 pairs. The 29-task run was started before pair 9 was in; if pair 9 changes the verdict this must be said and the settings reconsidered.
+- #36, from reading E's traces (all general, no task facts):
+  1. Time was the limit on heavy tasks: foundation and heat wrote their first submission.zip only in the final check round. Budget 3 h -> 4 h 40 min (limit is 6 h).
+  2. One reminder at 36 % was ignored for ~400 commands. Now at 35, 50 and 65 %, naming the missing files.
+  3. False defects removed: allowed values and prose read as sheet columns (mv, 3 rounds of ~50 min), `task.md` read as a deliverable (seismic), and "outside the room (z 0..10 mm)" for every overhead run in the building model.
+  4. Building-model check lists all different schema errors, and a file that is missing or does not open is fixed before the review passes (data-hall-mep scored 0 on 7 one-line errors).
+  5. Register CSV rows broken by an unquoted comma are rejoined; rows whose clause is a topic and not a number go back to the author.
+- devrun #6: all 29 dev tasks, one run each, submission.yaml as committed. 15 of them can be compared with #3-#5 (different settings and days, so weaker evidence than a pair).

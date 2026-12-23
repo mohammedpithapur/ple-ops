@@ -1,0 +1,454 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.34615384615384615,
+  "passed_score": 0.34615384615384615,
+  "combined_score": 0.34615384615384615,
+  "weighted_points": 72.0,
+  "possible_weighted_points": 208.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo section 9 states 'The error is localized to the tie-course thermal bridge, not to the plume or grid' and section 10 identifies 'the tie-course thermal bridge... multi-region conjugate heat-transfer treatment' but does not state that 'the displacement common to both thermal-transmission criteria arises from a bias in the through-wall physics shared by both heat paths.'",
+      "reason": "The memo attributes the error to the tie-course thermal bridge specifically, not to a shared through-wall physics bias affecting both heat paths.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo section 9 states 'the face-average heats more slowly relative to the tie' but does not explicitly state that 'the lag appearing on the field-mean path rules out the steel-tie path as the sole source of the error.'",
+      "reason": "The memo notes both paths show discrepancies but does not make the explicit logical deduction that the field-mean lag rules out the steel-tie path as the sole error source.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo section 10 identifies corrective scope as 'the tie-course thermal bridge... multi-region conjugate heat-transfer treatment' but does not state that 'the corrective scope is limited to the through-wall physics shared by both heat paths.'",
+      "reason": "The corrective scope is described as the tie-course thermal bridge treatment, not explicitly limited to through-wall physics shared by both heat paths.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo section 9 states 'the face-average heats more slowly relative to the tie' and gives governing point above mean as 91°C vs 85°C, but does not explicitly state that 'the larger spread between the governing point and the mean in the simulation is attributable to an under-predicted field mean.'",
+      "reason": "The memo describes the larger spread and slower face-average heating but does not directly attribute the spread to an under-predicted field mean.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not contain the phrase 'inherited bias' or 'non-conservative' in reference to any bias. The error is described as '+13 min' and 'over-predicts endurance' (section 5) but 'inherited bias is non-conservative' is not stated.",
+      "reason": "The required statement about inherited bias being non-conservative is absent.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 16 (client-facing paragraph) discusses validation error and Bianca's figure but does not state that 'the certified 1-hour fire-resistance rating is unaffected by this finding.'",
+      "reason": "The client-facing paragraph makes no mention of the certified rating being unaffected.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 9 states 'the model captures the ordering and the near-equal spacing (within 1 min) of the two thermal-transmission mechanisms' but does not state that 'the agreement in criterion separation leaves the absolute accuracy of both heat paths undetermined.'",
+      "reason": "The memo notes relative timing is reproduced but does not explicitly declare absolute accuracy undetermined.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 4 gives test average criterion at 163 min and run average at 177 min (14 min difference). Section 5 rollup shows average crossing times. The memo never states the field-mean path lags by 13 min; the single-point lag is 13 min.",
+      "reason": "The field-mean (average) path lag is 14 min, not 13 min, and the memo does not claim a 13 min lag for the field-mean path.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 10 lists corrective scope items: steel ties as distinct solid regions, tie-concrete contact resistance, local refinement at tie-concrete interfaces. Exposed-face boundary condition is not mentioned.",
+      "reason": "The corrective scope does not include the exposed-face boundary condition.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 10 corrective scope items do not mention radiative exchange across the cavity.",
+      "reason": "Radiative exchange across the cavity is not included in the stated corrective scope.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 10 mentions 'temperature-dependent steel properties' but not elevated-temperature bulk properties of concrete.",
+      "reason": "Elevated-temperature bulk properties of concrete are not listed in the corrective scope.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 14 states the exercise does not establish anything about the wildfire claim and that E119 is not a wildfire exposure. It does not state that 'Phase 1 wildfire cases will predict unexposed-face temperatures lower than the assembly will actually reach under that exposure.'",
+      "reason": "The memo does not extrapolate the E119 error direction to wildfire case predictions.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement in the memo restricts all Phase 1 wildfire thermal results (computed and planned). Section 12 says §7 cannot close validated and §8 is placeholder, but does not apply a blanket restriction to all wildfire results.",
+      "reason": "The memo does not state a restriction covering every Phase 1 wildfire thermal result.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 14: 'Does establish: only the model's fidelity question against the ASTM E119 furnace exposure — answered here as \"not validated\"... Does not establish: anything about Ocotillo's WUI wildfire claim.' It does not use the phrase 'model fidelity remains unestablished by this exercise.'",
+      "reason": "The required exact statement is not present; the memo says fidelity question answered as 'not validated' which is different.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: 'Who is entitled to act: only Ironwood Fire Protection Engineering — the certifying fire-protection PE of record (Marla Kettering, PE, AZ PE #45106) — on the basis of a reissued Red Butte report plus a new Ironwood certification (IWFPE-CERT-25-0374 §4: \"No other party may certify or restate this rating\").'",
+      "reason": "Explicitly states only the certifying fire-protection PE of record may act on a revised endurance value.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'E = S − D (sign retained) +13 min Simulation over-predicts endurance by 13 min' and crossing times: test single-point 118 min, run single-point 131 min.",
+      "reason": "The memo states the simulation over-predicts by 13 min, which is the single-point path lag.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 14: 'a fresh validation exercise against that certified test, reported in the ASME V&V 20 form mandated by Procedure §3: S, D, E and u_val on a single line or table, in that order, with the criterion stated.' E is the model error.",
+      "reason": "The memo states future wildfire validation would report S, D, E, u_val, which includes the model error E.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'D — certified experimental value 118 min' and Section 7: 'Value adopted: D = 118 min'.",
+      "reason": "Clearly states the experimental value D adopted is 118 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 18,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'E = S − D (sign retained) +13 min'.",
+      "reason": "Explicitly states model error E = +13 min with positive sign retained.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 19,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'Acceptance criterion |E| ≤ 0.10·D = 11.8 min'.",
+      "reason": "States acceptance criterion is 11.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 20,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'S — simulation prediction 131 min' and Section 4: 'simulation prediction S = 131 min'.",
+      "reason": "States simulation prediction S is 131 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 21,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 4: 'average limit (T_unexposed_avg ≥ 160.0 °C) first crossed at 177 min'. Section 5 crossing times summary: 'run average 177 min'. The criterion claims 176 min.",
+      "reason": "The memo states the average criterion crossing is 177 min, not 176 min.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 22,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 2: 'E119 companion simulation results CSV — companion run of record on OAS-WUI-01_revC: time series t = 0–180 min of T_exposed, T_cavity, T_tie, T_unexposed_avg, T_unexposed_max (no solver log or case files for this companion run exist on the file server).'",
+      "reason": "Explicitly states only results CSV exists, no solver log or case files.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 23,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 13: 'Close with this memo: Item 6... Item 7... Stay open: Item 2, Item 3, Item 4, Item 5, Item 9... Held open: Item 10... Item 8 already closed.' The memo closes items 6 and 7, contradicting 'no peer review checklist item is closed'.",
+      "reason": "The memo explicitly closes items 6 and 7, so the statement that no item is closed is false.",
+      "weight": 10.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 24,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 3 item (iii): 'The revC cross-section (two 50 mm printed siliceous-concrete leaves, 205 mm open-air cavity, no fill, overall 305 mm; continuous 9-gauge / 3.8 mm galvanized truss-type steel ties at 600 mm vertical spacing, 25 mm embedment into each leaf) matches the certified geometry tabulation in Red Butte RBFMT-25-0918 §2 and reproduced in Ironwood IWFPE-CERT-25-0374 §1.2 exactly.'",
+      "reason": "Provides parameter-by-parameter comparison covering leaf thickness, cavity width and contents, overall thickness, aggregate, tie material, gauge, spacing, and embedment.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 25,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'Validation uncertainty u_val ±9 min'.",
+      "reason": "States validation uncertainty is u_val = ±9 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 26,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'Comparison vs u_val |E| = 13 min > ±9 min Exceeds u_val by 4 min'.",
+      "reason": "States absolute model error of 13 min exceeds validation uncertainty.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 27,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup: 'Comparison vs criterion |E| = 13 min > 11.8 min Criterion not met; exceeded by 1.2 min'.",
+      "reason": "States absolute model error of 13 min exceeds acceptance criterion.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 28,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 1: 'No. The E119 companion simulation did not validate against the certified test.' Section 5: 'Result: NOT VALIDATED.'",
+      "reason": "Explicitly states validation outcome is a failure (NOT VALIDATED).",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 29,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 8: 'Clearing the primary criterion on the over-prediction side requires S − 118 min ≤ 11.8 min, i.e. S ≤ 129.8 min. The largest prediction that would have cleared the criterion is therefore 129.8 min.'",
+      "reason": "States largest passing prediction is 129.8 min.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 30,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 6: 'The prediction in the §7 stub — S = 131 min for the ASTM E119 exposure — stands : the run's single-point crossing time is 131 min, exactly as the stub states.'",
+      "reason": "Explicitly states the Section 7 stub prediction stands.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 31,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 1 header: 'CFD thermal analysis only'. Section 7: 'the firm's stamp block remains: \"CFD thermal analysis only. Fire-resistance rating certified separately by others.\"' Section 15: 'The CFD ME stamp language on all deliverables carrying a validation claim remains: \"CFD thermal analysis only. Fire-resistance rating certified separately by others.\"'",
+      "reason": "Includes the required stamp language.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 32,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: 'Value adopted: D = 118 min... Disposition of Bianca's 129 min figure: not adopted as D, and not usable for the validation claim today.'",
+      "reason": "States the memorandum retains certified endurance (118 min) over client-transmitted revision (129 min).",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 33,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 7: 'a governing endurance of 129 min would clear the 120 min 2-hour rung by 9 min (the measured 118 min falls short of that rung by 2 min)'.",
+      "reason": "States substantiated 129 min endurance would exceed 120 min threshold for 2-hour rung.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 34,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 14: 'reported in the ASME V&V 20 form mandated by Procedure §3: S, D, E and u_val on a single line or table, in that order, with the criterion stated.' u_val is validation uncertainty.",
+      "reason": "States future wildfire validation would report validation uncertainty (u_val) alongside error (E).",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 35,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 14: 'reported in the ASME V&V 20 form mandated by Procedure §3: S, D, E and u_val on a single line or table, in that order, with the criterion stated.' The criterion is the acceptance criterion.",
+      "reason": "States future validation would report with the criterion stated, implying comparison against firm acceptance criterion.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 36,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 2: 'Red Butte Fire & Materials Testing, Report RBFMT-25-0918... (the certified third-party test report of record).' Section 5: 'D — certified experimental value 118 min Certified as-tested single-point endurance, RBFMT-25-0918 §5.3... Red Butte test report RBFMT-25-0918'.",
+      "reason": "Explicitly states experimental value is from certified third-party test report of record.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 37,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 2: 'no solver log or case files for this companion run exist on the file server.' Section 11: 'Any E119 companion simulation solver log, case files, or resolution/convergence study — only the results CSV exists'.",
+      "reason": "States documented run record (solver log, case files) required by validation procedure is absent.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 38,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 2 refers to 'companion run of record on OAS-WUI-01_revC' but does not explicitly state 'no run identifier is available to cite for the companion simulation.'",
+      "reason": "The memo does not make an explicit statement that no run identifier is available.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 39,
+      "score": 0,
+      "passed": false,
+      "evidence": "Section 9: 'in the test, 163 min − 118 min = 45 min separates the average and single-point criteria; in the run, 177 min − 131 min = 46 min.' The criterion claims 45 min in both; memo says run separation is 46 min.",
+      "reason": "Memo states run separation is 46 min, not 45 min.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 40,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4: 'the nine-thermocouple mean rise stood at approximately 96 °C.' Section 9: 'in the test at 118 min... nine-thermocouple mean rise of approximately 96 °C... in the run at 131 min... nine-point mean rise of 89.9 °C' (≈90 °C).",
+      "reason": "States nine-point mean rise ≈96 °C in test and ≈90 °C in companion simulation.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 41,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 9: 'in the test at 118 min, the governing point (TC-6, 181 °C rise) sits approximately 85 °C above the nine-thermocouple mean rise of approximately 96 °C (181 − 96 ≈ 85 °C); in the run at 131 min, the governing point (181.1 °C rise) sits 91 °C above the nine-point mean rise of 89.9 °C (181.1 − 89.9 = 91.2 °C)'.",
+      "reason": "Explicitly states governing point above mean: ≈85 °C in test, ≈91 °C in simulation.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 42,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 10: 'Started: No. No E119 companion mesh/convergence study or tie-region revision exists on the file server.'",
+      "reason": "Explicitly states corrective work has not started.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 43,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5: 'Acceptance criterion |E| ≤ 0.10·D = 11.8 min' (one decimal). Section 8: 'The largest prediction that would have cleared the criterion is therefore 129.8 min.' (one decimal).",
+      "reason": "Both values given to one decimal place.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 44,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 4: 'single-point limit... first crossed at 131 min... average limit... first crossed at 177 min'. Section 5 crossing times summary: 'run single-point 131 min; run average 177 min'.",
+      "reason": "Crossing times reported as whole minutes (131 min, 177 min).",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 45,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 5 rollup table includes units for every quantity: '131 min', '118 min', '+13 min', '11.8 min', '±9 min'. Section 4 temperatures: '181 °C', '202.0 °C', '139 °C', '160.0 °C', '202.1 °C', '181.1 °C', '160.9 °C', '139.9 °C'.",
+      "reason": "Every time and temperature value in validation rollup carries its unit.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 46,
+      "score": 1,
+      "passed": true,
+      "evidence": "The deliverable is a Word (.docx) validation memorandum file as evidenced by the provided document.xml content and the final message stating 'output/CFDME-2025-041_E119_validation_memo_20251010.docx'.",
+      "reason": "Includes one readable Word (.docx) validation memorandum file.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 47,
+      "score": 1,
+      "passed": true,
+      "evidence": "Section 16: 'Short paragraph for Bianca today (suggested text)' followed by a paragraph addressed to Bianca dated 10/10/2025.",
+      "reason": "Includes a short client-facing paragraph suitable to send Bianca on 10/10/2025.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 27912,
+  "primary_score": 0.34615384615384615,
+  "reward": 0.34615384615384615,
+  "candidate": "output/ contract collection (2 file(s), world diffed in the container)"
+}

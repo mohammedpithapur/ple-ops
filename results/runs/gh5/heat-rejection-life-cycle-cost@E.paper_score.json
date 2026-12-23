@@ -1,0 +1,8 @@
+{
+  "scoring": "final scoring rule: 0.4 p + 0.6 [h=1] O'",
+  "reward": 0.185714,
+  "grader_reward": 0.117283,
+  "grader_rule_rebuilt": 0.117283,
+  "items": 2,
+  "note": "plants=[('ANNEX', 1, 0.464, 0.4, 0.0), ('LAB', 1, 0.464, 0.467, 1.0)] package_ok=False forfeit_ids=['R04', 'R05', 'R09', 'R11', 'R12', 'R14', 'R20', 'R25', 'R26'] uncounted=['H04_flow_limits', 'H06_max_cycles', 'H07_water_allocation', 'H09_fan_power', 'H10_siting', 'H12_setpoint_floor', 'H13_motor_efficiency']"
+}

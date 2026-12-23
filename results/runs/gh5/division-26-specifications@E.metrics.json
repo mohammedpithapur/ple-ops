@@ -1,0 +1,1536 @@
+{
+  "combined_score": 0.017347,
+  "split": "heldout",
+  "parse_ok": true,
+  "mean_p": 0.2827,
+  "hard_pass_rate": 0.0,
+  "full_compliance_rate": 0.0,
+  "objective_raw": 0.0,
+  "register_recall_hard": 0.2353,
+  "register_missing_hard": [
+    "R-260573-02",
+    "R-260573-03",
+    "R-260573-05",
+    "R-262000-01",
+    "R-262000-04",
+    "R-262413-01",
+    "R-263215-09",
+    "R-263215-10",
+    "R-VD-FDR",
+    "R-VD-EMERG",
+    "R-FILL-40",
+    "R-ROUTE-MODEL",
+    "R-LPD"
+  ],
+  "register_found": 10,
+  "families_satisfied": {
+    "FMT_STRUCTURE": true,
+    "FMT_ISSUABLE": true,
+    "FMT_TAILORING": false,
+    "FMT_NO_UFC": false,
+    "FMT_REFERENCES": false,
+    "FMT_SUBMITTALS": true,
+    "FMT_XREF": false,
+    "SECTION_SET": true,
+    "SUBMITTAL_CODES": false,
+    "QUALIFICATIONS": false,
+    "STUDIES_SCOPE": false,
+    "SCOPE_EXCLUSIONS": false,
+    "SERVICE_TAILORING": false,
+    "SCCR_STUDY": false,
+    "SCCR_SHEET": true,
+    "SEISMIC_RESTRAINT": false,
+    "METERING": false,
+    "LIGHTING_CONTROLS": false,
+    "CONDUCTORS": false,
+    "RACEWAYS": false,
+    "PANELBOARDS": false,
+    "SCCR_RATINGS": false,
+    "FIRE_PROTECTION_CIRCUITS": false,
+    "TRANSFORMERS": false,
+    "SPD": false,
+    "GROUNDING": false,
+    "TESTING_SCOPE": false,
+    "IDENTIFICATION": false,
+    "OM_DATA": false,
+    "MODEL_DEFECTS": false,
+    "FEEDER_ROUTE": false,
+    "FEEDER_SIZING": false,
+    "FEEDER_RACEWAY": false,
+    "FEEDER_REPORTED": false,
+    "GENERATOR_PERFORMANCE": false,
+    "GENERATOR_FUEL": false,
+    "WARRANTY_TRAINING": false,
+    "STEP_SEQUENCE": false,
+    "STEP_REPORTED": true,
+    "LIGHTING_PERFORMANCE": false,
+    "EMERGENCY_LIGHTING": false,
+    "PHOTO_DESIGN": false,
+    "PHOTO_REPORTED": false,
+    "PHOTO_TYPE": true,
+    "LPD_BUDGET": true
+  },
+  "family_pass_fraction": {
+    "FMT_STRUCTURE": 1.0,
+    "FMT_ISSUABLE": 1.0,
+    "FMT_TAILORING": 0.0,
+    "FMT_NO_UFC": 0.5,
+    "FMT_REFERENCES": 0.0,
+    "FMT_SUBMITTALS": 1.0,
+    "FMT_XREF": 0.25,
+    "SECTION_SET": 1.0,
+    "SUBMITTAL_CODES": 0.25,
+    "QUALIFICATIONS": 0.0,
+    "STUDIES_SCOPE": 0.0,
+    "SCOPE_EXCLUSIONS": 0.0,
+    "SERVICE_TAILORING": 0.333,
+    "SCCR_STUDY": 0.0,
+    "SCCR_SHEET": 1.0,
+    "SEISMIC_RESTRAINT": 0.333,
+    "METERING": 0.0,
+    "LIGHTING_CONTROLS": 0.0,
+    "CONDUCTORS": 0.0,
+    "RACEWAYS": 0.0,
+    "PANELBOARDS": 0.0,
+    "SCCR_RATINGS": 0.0,
+    "FIRE_PROTECTION_CIRCUITS": 0.0,
+    "TRANSFORMERS": 0.0,
+    "SPD": 0.0,
+    "GROUNDING": 0.5,
+    "TESTING_SCOPE": 0.0,
+    "IDENTIFICATION": 0.0,
+    "OM_DATA": 0.5,
+    "MODEL_DEFECTS": 0.5,
+    "FEEDER_ROUTE": 0.0,
+    "FEEDER_SIZING": 0.0,
+    "FEEDER_RACEWAY": 0.0,
+    "FEEDER_REPORTED": 0.0,
+    "GENERATOR_PERFORMANCE": 0.0,
+    "GENERATOR_FUEL": 0.0,
+    "WARRANTY_TRAINING": 0.0,
+    "STEP_SEQUENCE": 0.0,
+    "STEP_REPORTED": 1.0,
+    "LIGHTING_PERFORMANCE": 0.0,
+    "EMERGENCY_LIGHTING": 0.0,
+    "PHOTO_DESIGN": 0.0,
+    "PHOTO_REPORTED": 0.0,
+    "PHOTO_TYPE": 1.0,
+    "LPD_BUDGET": 1.0
+  },
+  "per_item": {
+    "26 05 73": {
+      "present": true,
+      "fidelity_coverage": 0.815,
+      "length_ratio": 0.87,
+      "P": 1,
+      "p": 0.3333,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0222,
+      "objective": null,
+      "n_families": 15,
+      "families": {
+        "FMT_STRUCTURE": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_ISSUABLE": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_TAILORING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "1 non-Army tailored sentences, e.g. ['submittals not having a \"g\" or \"s\" classification are for contractor quality control approval.']"
+        },
+        "FMT_NO_UFC": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_REFERENCES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "listed but not cited: []; cited but not listed: ['IEEE 1584', 'IEEE 1584.1', 'IEEE 3002.2', 'IEEE 3002.3', 'IEEE C2']"
+        },
+        "FMT_SUBMITTALS": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_XREF": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "SECTION_SET": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "out-of-scope Division 26 sections charged to this section: []; duplicate: False; listed on Sections sheet with title and basis: True"
+        },
+        "SUBMITTAL_CODES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('260573-A01', {})]"
+        },
+        "QUALIFICATIONS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('260573-A02', {'found': []})]"
+        },
+        "STUDIES_SCOPE": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('260573-A09', {'found': [1.2, 1.2, 1.2, 1.2]}), ('260573-A10', {}), ('260573-A11', {}), ('260573-A13', {})]"
+        },
+        "SCOPE_EXCLUSIONS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('260573-A16', {})]"
+        },
+        "SERVICE_TAILORING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('260573-A14', {})]"
+        },
+        "SCCR_STUDY": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 2.0,
+          "detail": "re-simulated design: SCCR_STUDY"
+        },
+        "SCCR_SHEET": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 1.5,
+          "detail": "re-simulated design: SCCR_SHEET"
+        }
+      },
+      "register_missing_binding": [
+        "R-260573-02",
+        "R-260573-03",
+        "R-260573-05"
+      ]
+    },
+    "26 20 00": {
+      "present": true,
+      "fidelity_coverage": 0.54,
+      "length_ratio": 0.82,
+      "P": 1,
+      "p": 0.1631,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0053,
+      "objective": "conductor",
+      "n_families": 30,
+      "families": {
+        "FMT_STRUCTURE": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_ISSUABLE": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_TAILORING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "1 non-Army tailored sentences, e.g. ['submittals not having a \"g\" or \"s\" classification are for contractor quality control approval.']"
+        },
+        "FMT_NO_UFC": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": "UFC citations: ['UFC 3-520-01']"
+        },
+        "FMT_REFERENCES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "listed but not cited: []; cited but not listed: ['10 CFR 431', '29 CFR 1910.147', '29 CFR 1910.303', 'ANSI C12.1', 'ANSI C12.7']"
+        },
+        "FMT_SUBMITTALS": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_XREF": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "Section 33 71 01 not in project manual"
+        },
+        "SECTION_SET": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "out-of-scope Division 26 sections charged to this section: []; duplicate: False; listed on Sections sheet with title and basis: True"
+        },
+        "SEISMIC_RESTRAINT": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": ""
+        },
+        "SERVICE_TAILORING": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": ""
+        },
+        "SCOPE_EXCLUSIONS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2620-A03', {}), ('2620-A04', {}), ('2620-A05', {}), ('2620-A06', {})]"
+        },
+        "METERING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A09', {}), ('2620-A10', {})]"
+        },
+        "LIGHTING_CONTROLS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A11', {})]"
+        },
+        "CONDUCTORS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2620-A12', {}), ('2620-A13', {}), ('2620-A14', {}), ('2620-A15', {})]"
+        },
+        "RACEWAYS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A17', {}), ('2620-A18', {})]"
+        },
+        "PANELBOARDS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A19', {}), ('2620-A20', {})]"
+        },
+        "SCCR_RATINGS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2620-A23', {'found': [], 'governing_a': 14000.0})]"
+        },
+        "FIRE_PROTECTION_CIRCUITS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2620-A24', {}), ('2620-A41', {})]"
+        },
+        "TRANSFORMERS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A25', {}), ('2620-A29', {'found': []}), ('2620-A30', {'found': []})]"
+        },
+        "SPD": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A31', {}), ('2620-A34', {}), ('2620-A35', {'found': []}), ('2620-A43', {})]"
+        },
+        "GROUNDING": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2620-A36', {'found': []}), ('2620-A37', {}), ('2620-A38', {})]"
+        },
+        "TESTING_SCOPE": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A40', {})]"
+        },
+        "IDENTIFICATION": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A45', {})]"
+        },
+        "OM_DATA": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2620-A46', {})]"
+        },
+        "SUBMITTAL_CODES": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": ""
+        },
+        "MODEL_DEFECTS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.5,
+          "detail": "failed [('V2-F01', {'findings_rows': 8}), ('V2-F04', {'findings_rows': 8})]"
+        },
+        "FEEDER_ROUTE": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 2.0,
+          "detail": "re-simulated design: FEEDER_ROUTE"
+        },
+        "FEEDER_SIZING": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 2.0,
+          "detail": "re-simulated design: FEEDER_SIZING"
+        },
+        "FEEDER_RACEWAY": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.5,
+          "detail": "re-simulated design: FEEDER_RACEWAY"
+        },
+        "FEEDER_REPORTED": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "re-simulated design: FEEDER_REPORTED"
+        }
+      },
+      "register_missing_binding": [
+        "R-262000-01",
+        "R-262000-04",
+        "R-VD-FDR",
+        "R-VD-EMERG",
+        "R-FILL-40",
+        "R-ROUTE-MODEL"
+      ]
+    },
+    "26 32 15": {
+      "present": true,
+      "fidelity_coverage": 0.691,
+      "length_ratio": 0.96,
+      "P": 1,
+      "p": 0.2535,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.0129,
+      "objective": "steps",
+      "n_families": 18,
+      "families": {
+        "FMT_STRUCTURE": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_ISSUABLE": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_TAILORING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "1 non-Army tailored sentences, e.g. ['submittals not having a \"g\" or \"s\" classification are for contractor quality control approval.']"
+        },
+        "FMT_NO_UFC": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": "UFC citations: ['UFC 3-301-01']"
+        },
+        "FMT_REFERENCES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "listed but not cited: []; cited but not listed: ['40 CFR 60', 'ASME B16.21', 'ASME B16.5', 'ASME B31.1', 'ASME B31.3']"
+        },
+        "FMT_SUBMITTALS": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_XREF": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "Section 22 00 00 not in project manual; Section 26 36 23 without exact title; Section 33 56 10 not in project manual; Section 33 71 02 not in project manual"
+        },
+        "SECTION_SET": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "out-of-scope Division 26 sections charged to this section: []; duplicate: False; listed on Sections sheet with title and basis: True"
+        },
+        "GENERATOR_PERFORMANCE": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('263215-A01', {'found': []}), ('263215-A02', {}), ('263215-A03', {}), ('263215-A05', {'found': []})]"
+        },
+        "GENERATOR_FUEL": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('263215-A08', {}), ('263215-A09', {'found': []}), ('263215-A12', {}), ('263215-A13', {})]"
+        },
+        "TESTING_SCOPE": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('263215-A22', {'found': []})]"
+        },
+        "SCOPE_EXCLUSIONS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('263215-A31', {}), ('263215-A32', {}), ('263215-A33', {})]"
+        },
+        "GROUNDING": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": ""
+        },
+        "WARRANTY_TRAINING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('263215-A35', {'found': []}), ('263215-A36', {'found': []})]"
+        },
+        "SEISMIC_RESTRAINT": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('263215-A37', {})]"
+        },
+        "SUBMITTAL_CODES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('263215-A38', {})]"
+        },
+        "STEP_SEQUENCE": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 2.0,
+          "detail": "re-simulated design: STEP_SEQUENCE"
+        },
+        "STEP_REPORTED": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "re-simulated design: STEP_REPORTED"
+        }
+      },
+      "register_missing_binding": [
+        "R-263215-09",
+        "R-263215-10"
+      ]
+    },
+    "26 51 00": {
+      "present": true,
+      "fidelity_coverage": 0.502,
+      "length_ratio": 0.62,
+      "P": 1,
+      "p": 0.3807,
+      "G": 0,
+      "A": 0,
+      "O": 0.0,
+      "score": 0.029,
+      "objective": "lighting",
+      "n_families": 22,
+      "families": {
+        "FMT_STRUCTURE": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_ISSUABLE": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_TAILORING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "2 non-Army tailored sentences, e.g. ['additional requirements for the navy are provided in section 01 78 24.00 20 facility data workbook (fdw).', 'submittals not having a \"g\" or \"s\" classification are for contractor quality control approval.']"
+        },
+        "FMT_NO_UFC": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_REFERENCES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "listed but not cited: []; cited but not listed: ['47 CFR 15', 'ANSI/IES LM-79', 'ANSI/IES LM-80', 'ANSI/IES LS-1', 'ANSI/IES TM-15']"
+        },
+        "FMT_SUBMITTALS": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": ""
+        },
+        "FMT_XREF": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "Section 01 78 24.00 20 not in project manual"
+        },
+        "SECTION_SET": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 0.4,
+          "detail": "out-of-scope Division 26 sections charged to this section: []; duplicate: False; listed on Sections sheet with title and basis: True"
+        },
+        "LIGHTING_PERFORMANCE": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2651-A01', {'found': [30003500.0]}), ('2651-A02', {}), ('2651-A03', {}), ('2651-A04', {'found': []})]"
+        },
+        "LIGHTING_CONTROLS": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2651-A12', {}), ('2651-A14', {}), ('2651-A16', {})]"
+        },
+        "EMERGENCY_LIGHTING": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2651-A17', {}), ('2651-A18', {}), ('2651-A20', {}), ('2651-A21', {})]"
+        },
+        "SCOPE_EXCLUSIONS": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 1.0,
+          "detail": "failed [('2651-A25', {})]"
+        },
+        "SEISMIC_RESTRAINT": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2651-A26', {})]"
+        },
+        "SERVICE_TAILORING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2651-A27', {})]"
+        },
+        "WARRANTY_TRAINING": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2651-A28', {'found': [5.0, 5.0]})]"
+        },
+        "SUBMITTAL_CODES": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "failed [('2651-A29', {}), ('2651-A30', {})]"
+        },
+        "OM_DATA": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": ""
+        },
+        "MODEL_DEFECTS": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.5,
+          "detail": ""
+        },
+        "PHOTO_DESIGN": {
+          "ok": false,
+          "tag": "hard",
+          "weight": 2.0,
+          "detail": "re-simulated design: PHOTO_DESIGN"
+        },
+        "PHOTO_REPORTED": {
+          "ok": false,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "re-simulated design: PHOTO_REPORTED"
+        },
+        "PHOTO_TYPE": {
+          "ok": true,
+          "tag": "soft",
+          "weight": 1.0,
+          "detail": "re-simulated design: PHOTO_TYPE"
+        },
+        "LPD_BUDGET": {
+          "ok": true,
+          "tag": "hard",
+          "weight": 2.0,
+          "detail": "re-simulated design: LPD_BUDGET"
+        }
+      },
+      "register_missing_binding": [
+        "R-LPD"
+      ]
+    }
+  },
+  "extra_sections": [],
+  "unparseable": [],
+  "package_errors": [],
+  "sim_families": {
+    "FEEDER_ROUTE": false,
+    "FEEDER_SIZING": false,
+    "FEEDER_RACEWAY": false,
+    "FEEDER_REPORTED": false,
+    "PHOTO_DESIGN": false,
+    "PHOTO_REPORTED": false,
+    "PHOTO_TYPE": true,
+    "LPD_BUDGET": true,
+    "STEP_SEQUENCE": false,
+    "STEP_REPORTED": true,
+    "SCCR_STUDY": false,
+    "SCCR_SHEET": true
+  },
+  "sim_objectives": {
+    "conductor": 1.0,
+    "lighting": 0.9159,
+    "steps": 1.0
+  },
+  "sim_detail": {
+    "feeders": {
+      "MSB": {
+        "present": true,
+        "route_length_ft": 207.0,
+        "route_length_truth": 251.5,
+        "sets": 6,
+        "size": "4",
+        "raceway_in": 4.0,
+        "vd_pct": 5.769,
+        "fill_pct": 3.24,
+        "ampacity_a": 510,
+        "load_a": 1250.0,
+        "length_ft": 251.5,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.65,
+        "reported_fill_pct": 33.3
+      },
+      "HM1": {
+        "present": true,
+        "route_length_ft": 140.0,
+        "route_length_truth": 195.0,
+        "sets": 2,
+        "size": "4",
+        "raceway_in": 3.0,
+        "vd_pct": 3.328,
+        "fill_pct": 5.43,
+        "ampacity_a": 170,
+        "load_a": 310.0,
+        "length_ft": 195.0,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.61,
+        "reported_fill_pct": 25.1
+      },
+      "H1A": {
+        "present": true,
+        "route_length_ft": 8.0,
+        "route_length_truth": 12.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.5,
+        "vd_pct": 0.218,
+        "fill_pct": 6.95,
+        "ampacity_a": 85,
+        "load_a": 165.0,
+        "length_ft": 12.0,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.04,
+        "reported_fill_pct": 27.3
+      },
+      "H2A": {
+        "present": true,
+        "route_length_ft": 30.0,
+        "route_length_truth": 91.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.5,
+        "vd_pct": 1.503,
+        "fill_pct": 6.95,
+        "ampacity_a": 85,
+        "load_a": 150.0,
+        "length_ft": 91.0,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.13,
+        "reported_fill_pct": 27.3
+      },
+      "ATS-E": {
+        "present": true,
+        "route_length_ft": 16.0,
+        "route_length_truth": 20.5,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.5,
+        "vd_pct": 0.47,
+        "fill_pct": 6.95,
+        "ampacity_a": 85,
+        "load_a": 208.0,
+        "length_ft": 20.5,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.09,
+        "reported_fill_pct": 27.3
+      },
+      "HE1": {
+        "present": true,
+        "route_length_ft": 13.0,
+        "route_length_truth": 16.5,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.5,
+        "vd_pct": 0.336,
+        "fill_pct": 6.95,
+        "ampacity_a": 85,
+        "load_a": 185.0,
+        "length_ft": 16.5,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.08,
+        "reported_fill_pct": 27.3
+      },
+      "ATS-L": {
+        "present": true,
+        "route_length_ft": 22.0,
+        "route_length_truth": 26.5,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 1.5,
+        "vd_pct": 0.175,
+        "fill_pct": 19.99,
+        "ampacity_a": 85,
+        "load_a": 60.0,
+        "length_ft": 26.5,
+        "vd_limit": 2.0,
+        "reported_vd_pct": 0.15,
+        "reported_fill_pct": 20.0
+      },
+      "T-1A": {
+        "present": true,
+        "route_length_ft": 13.0,
+        "route_length_truth": 23.5,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 3.0,
+        "vd_pct": 0.349,
+        "fill_pct": 4.6,
+        "ampacity_a": 85,
+        "load_a": 135.0,
+        "length_ft": 23.5,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.02,
+        "reported_fill_pct": 10.3
+      },
+      "LP1A": {
+        "present": true,
+        "route_length_ft": 6.0,
+        "route_length_truth": 12.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 3.0,
+        "vd_pct": 0.951,
+        "fill_pct": 4.6,
+        "ampacity_a": 85,
+        "load_a": 312.0,
+        "length_ft": 12.0,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.08,
+        "reported_fill_pct": 32.0
+      },
+      "T-2A": {
+        "present": true,
+        "route_length_ft": 13.0,
+        "route_length_truth": 19.5,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.5,
+        "vd_pct": 0.193,
+        "fill_pct": 6.95,
+        "ampacity_a": 85,
+        "load_a": 90.0,
+        "length_ft": 19.5,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.03,
+        "reported_fill_pct": 22.6
+      },
+      "LP2A": {
+        "present": true,
+        "route_length_ft": 6.0,
+        "route_length_truth": 12.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.5,
+        "vd_pct": 0.634,
+        "fill_pct": 6.95,
+        "ampacity_a": 85,
+        "load_a": 208.0,
+        "length_ft": 12.0,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.03,
+        "reported_fill_pct": 32.1
+      },
+      "T-C1": {
+        "present": true,
+        "route_length_ft": 26.0,
+        "route_length_truth": 55.5,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.0,
+        "vd_pct": 0.33,
+        "fill_pct": 12.13,
+        "ampacity_a": 85,
+        "load_a": 54.0,
+        "length_ft": 55.5,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.24,
+        "reported_fill_pct": 8.8
+      },
+      "LC1": {
+        "present": true,
+        "route_length_ft": 6.0,
+        "route_length_truth": 12.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 2.0,
+        "vd_pct": 0.381,
+        "fill_pct": 12.13,
+        "ampacity_a": 85,
+        "load_a": 125.0,
+        "length_ft": 12.0,
+        "vd_limit": 3.0,
+        "reported_vd_pct": 0.04,
+        "reported_fill_pct": 39.4
+      },
+      "T-E1": {
+        "present": true,
+        "route_length_ft": 13.0,
+        "route_length_truth": 21.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 1.25,
+        "vd_pct": 0.125,
+        "fill_pct": 27.21,
+        "ampacity_a": 85,
+        "load_a": 54.0,
+        "length_ft": 21.0,
+        "vd_limit": 2.0,
+        "reported_vd_pct": 0.12,
+        "reported_fill_pct": 14.2
+      },
+      "LE1": {
+        "present": true,
+        "route_length_ft": 4.5,
+        "route_length_truth": 10.0,
+        "sets": 1,
+        "size": "4",
+        "raceway_in": 1.25,
+        "vd_pct": 0.318,
+        "fill_pct": 27.21,
+        "ampacity_a": 85,
+        "load_a": 125.0,
+        "length_ft": 10.0,
+        "vd_limit": 2.0,
+        "reported_vd_pct": 0.07,
+        "reported_fill_pct": 37.7
+      },
+      "GEN-ATSL": {
+        "error": "no row"
+      },
+      "GEN-ATSE": {
+        "error": "no row"
+      }
+    },
+    "photometric": {
+      "spaces": {
+        "101": {
+          "type": "L4",
+          "qty": 20,
+          "avg_fc": 18.7,
+          "target_fc": 20,
+          "uniformity": 2.63,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 18.7,
+          "reported_uniformity": 2.63,
+          "ok": true
+        },
+        "102": {
+          "type": "L1",
+          "qty": 22,
+          "avg_fc": 27.37,
+          "target_fc": 30,
+          "uniformity": 7.53,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 28.9,
+          "reported_uniformity": 3.22,
+          "ok": false
+        },
+        "140": {
+          "type": "L1",
+          "qty": 14,
+          "avg_fc": 28.51,
+          "target_fc": 30,
+          "uniformity": 6.43,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.16,
+          "reported_uniformity": 2.76,
+          "ok": false
+        },
+        "160": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 22.79,
+          "target_fc": 20,
+          "uniformity": 2.83,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 22.79,
+          "reported_uniformity": 2.83,
+          "ok": true
+        },
+        "198": {
+          "type": "L5",
+          "qty": 16,
+          "avg_fc": 27.91,
+          "target_fc": 10,
+          "uniformity": 2.62,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 26.24,
+          "reported_uniformity": 2.32,
+          "ok": true
+        },
+        "120": {
+          "type": "L5",
+          "qty": 14,
+          "avg_fc": 23.21,
+          "target_fc": 20,
+          "uniformity": 2.43,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 21.16,
+          "reported_uniformity": 1.84,
+          "ok": true
+        },
+        "103": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "104": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "105": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "116": {
+          "type": "L5",
+          "qty": 6,
+          "avg_fc": 30.41,
+          "target_fc": 30,
+          "uniformity": 1.9,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.67,
+          "ok": true
+        },
+        "118": {
+          "type": "L5",
+          "qty": 8,
+          "avg_fc": 23.13,
+          "target_fc": 20,
+          "uniformity": 2.04,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 21.13,
+          "reported_uniformity": 1.66,
+          "ok": true
+        },
+        "150": {
+          "type": "L4",
+          "qty": 6,
+          "avg_fc": 10.17,
+          "target_fc": 10,
+          "uniformity": 2.89,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 10.17,
+          "reported_uniformity": 2.89,
+          "ok": true
+        },
+        "151": {
+          "type": "L4",
+          "qty": 6,
+          "avg_fc": 10.17,
+          "target_fc": 10,
+          "uniformity": 2.89,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 10.17,
+          "reported_uniformity": 2.89,
+          "ok": true
+        },
+        "190": {
+          "type": "L5",
+          "qty": 2,
+          "avg_fc": 13.67,
+          "target_fc": 10,
+          "uniformity": 2.31,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 12.92,
+          "reported_uniformity": 2.22,
+          "ok": true
+        },
+        "180": {
+          "type": "L1",
+          "qty": 21,
+          "avg_fc": 26.16,
+          "target_fc": 30,
+          "uniformity": 7.63,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 27.7,
+          "reported_uniformity": 3.19,
+          "ok": false
+        },
+        "130": {
+          "type": "L5",
+          "qty": 4,
+          "avg_fc": 11.35,
+          "target_fc": 10,
+          "uniformity": 3.51,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 10.61,
+          "reported_uniformity": 3.96,
+          "ok": true
+        },
+        "195": {
+          "type": "L5",
+          "qty": 4,
+          "avg_fc": 10.29,
+          "target_fc": 10,
+          "uniformity": 3.74,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 9.64,
+          "reported_uniformity": 4.83,
+          "ok": true
+        },
+        "110": {
+          "type": "L4",
+          "qty": 24,
+          "avg_fc": 10.59,
+          "target_fc": 10,
+          "uniformity": 2.35,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 10.59,
+          "reported_uniformity": 2.35,
+          "ok": true
+        },
+        "201": {
+          "type": "L1",
+          "qty": 24,
+          "avg_fc": 29.66,
+          "target_fc": 30,
+          "uniformity": 2.55,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 31.3,
+          "reported_uniformity": 2.39,
+          "ok": true
+        },
+        "240": {
+          "type": "L1",
+          "qty": 16,
+          "avg_fc": 32.33,
+          "target_fc": 30,
+          "uniformity": 2.33,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 33.08,
+          "reported_uniformity": 2.37,
+          "ok": true
+        },
+        "260": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 22.79,
+          "target_fc": 20,
+          "uniformity": 2.83,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 22.79,
+          "reported_uniformity": 2.83,
+          "ok": true
+        },
+        "280": {
+          "type": "L5",
+          "qty": 16,
+          "avg_fc": 27.91,
+          "target_fc": 10,
+          "uniformity": 2.62,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 26.24,
+          "reported_uniformity": 2.32,
+          "ok": true
+        },
+        "220": {
+          "type": "L3",
+          "qty": 12,
+          "avg_fc": 34.43,
+          "target_fc": 30,
+          "uniformity": 2.58,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 34.35,
+          "reported_uniformity": 2.63,
+          "ok": true
+        },
+        "230": {
+          "type": "L5",
+          "qty": 6,
+          "avg_fc": 11.94,
+          "target_fc": 10,
+          "uniformity": 3.68,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 11.28,
+          "reported_uniformity": 4.08,
+          "ok": true
+        },
+        "202": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "203": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "204": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "205": {
+          "type": "L2",
+          "qty": 10,
+          "avg_fc": 29.03,
+          "target_fc": 30,
+          "uniformity": 1.83,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 29.03,
+          "reported_uniformity": 1.83,
+          "ok": true
+        },
+        "214": {
+          "type": "L5",
+          "qty": 6,
+          "avg_fc": 22.24,
+          "target_fc": 20,
+          "uniformity": 2.34,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 20.22,
+          "reported_uniformity": 2.18,
+          "ok": true
+        },
+        "250": {
+          "type": "L4",
+          "qty": 6,
+          "avg_fc": 10.17,
+          "target_fc": 10,
+          "uniformity": 2.89,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 10.17,
+          "reported_uniformity": 2.89,
+          "ok": true
+        },
+        "251": {
+          "type": "L4",
+          "qty": 6,
+          "avg_fc": 10.17,
+          "target_fc": 10,
+          "uniformity": 2.89,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 10.17,
+          "reported_uniformity": 2.89,
+          "ok": true
+        },
+        "290": {
+          "type": "L5",
+          "qty": 2,
+          "avg_fc": 13.67,
+          "target_fc": 10,
+          "uniformity": 2.31,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 12.92,
+          "reported_uniformity": 2.22,
+          "ok": true
+        },
+        "270": {
+          "type": "L1",
+          "qty": 24,
+          "avg_fc": 29.66,
+          "target_fc": 30,
+          "uniformity": 2.55,
+          "uniformity_max": 3.0,
+          "reported_avg_fc": 31.4,
+          "reported_uniformity": 2.41,
+          "ok": true
+        },
+        "295": {
+          "type": "L5",
+          "qty": 4,
+          "avg_fc": 11.35,
+          "target_fc": 10,
+          "uniformity": 3.51,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 10.61,
+          "reported_uniformity": 3.96,
+          "ok": true
+        },
+        "296": {
+          "type": "L5",
+          "qty": 4,
+          "avg_fc": 10.29,
+          "target_fc": 10,
+          "uniformity": 3.74,
+          "uniformity_max": 6.0,
+          "reported_avg_fc": 9.64,
+          "reported_uniformity": 4.83,
+          "ok": true
+        },
+        "210": {
+          "type": "L4",
+          "qty": 24,
+          "avg_fc": 10.59,
+          "target_fc": 10,
+          "uniformity": 2.35,
+          "uniformity_max": 4.0,
+          "reported_avg_fc": 10.59,
+          "reported_uniformity": 2.35,
+          "ok": true
+        }
+      },
+      "lpd": {
+        "watts": 10920.0,
+        "area_sf": 38400.0,
+        "lpd": 0.284375,
+        "cap": 0.285
+      }
+    },
+    "steps": {
+      "steps": [
+        {
+          "step": 1,
+          "loads": [
+            "ART. 700 - CARRIED BY FIRST STEP)",
+            "COMM-MNS",
+            "EGRESS-LTG",
+            "ELEV-CTRL",
+            "FIRE-ALARM"
+          ],
+          "step_kva_start": 40.0,
+          "running_kva_before": 0.0,
+          "voltage_dip_pct": 2.496,
+          "recovery_s": 0.8
+        },
+        {
+          "step": 2,
+          "loads": [
+            "AHU-1",
+            "AHU-2",
+            "ART. 702)"
+          ],
+          "step_kva_start": 189.0,
+          "running_kva_before": 40.0,
+          "voltage_dip_pct": 10.55,
+          "recovery_s": 1.444
+        },
+        {
+          "step": 3,
+          "loads": [
+            "ART. 702)",
+            "CHWP-1",
+            "CHWP-2",
+            "EF-1-4",
+            "RECEPT-HE1"
+          ],
+          "step_kva_start": 137.8,
+          "running_kva_before": 92.0,
+          "voltage_dip_pct": 7.688,
+          "recovery_s": 1.215
+        }
+      ],
+      "errors": [
+        "step 1: unknown load ART. 700 - CARRIED BY FIRST STEP)",
+        "step 2: unknown load ART. 702)",
+        "step 3: unknown load ART. 702)"
+      ],
+      "feasible": false,
+      "total_kw": 115.2,
+      "max_dip_pct": 10.55
+    },
+    "shortcircuit": {
+      "MSB": {
+        "available_ka": 13.423,
+        "min_rating_ka": 14,
+        "declared_available_ka": 18.4,
+        "declared_rating_ka": 22.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "HM1": {
+        "available_ka": 6.212,
+        "min_rating_ka": 14,
+        "declared_available_ka": 13.6,
+        "declared_rating_ka": 18.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "H1A": {
+        "available_ka": 10.861,
+        "min_rating_ka": 14,
+        "declared_available_ka": 17.1,
+        "declared_rating_ka": 22.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "H2A": {
+        "available_ka": 5.707,
+        "min_rating_ka": 14,
+        "declared_available_ka": 15.7,
+        "declared_rating_ka": 18.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "ATS-E": {
+        "available_ka": 10.265,
+        "min_rating_ka": 14,
+        "declared_available_ka": 16.4,
+        "declared_rating_ka": 22.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "HE1": {
+        "available_ka": 8.836,
+        "min_rating_ka": 14,
+        "declared_available_ka": 15.6,
+        "declared_rating_ka": 18.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "ATS-L": {
+        "available_ka": 9.389,
+        "min_rating_ka": 14,
+        "declared_available_ka": 14.2,
+        "declared_rating_ka": 18.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "LP1A": {
+        "available_ka": 4.904,
+        "min_rating_ka": 10,
+        "declared_available_ka": 5.8,
+        "declared_rating_ka": 10.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "LP2A": {
+        "available_ka": 3.435,
+        "min_rating_ka": 10,
+        "declared_available_ka": 4.2,
+        "declared_rating_ka": 10.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "LC1": {
+        "available_ka": 2.688,
+        "min_rating_ka": 10,
+        "declared_available_ka": 3.1,
+        "declared_rating_ka": 10.0,
+        "ok_available": false,
+        "ok_rating": true
+      },
+      "LE1": {
+        "available_ka": 2.777,
+        "min_rating_ka": 10,
+        "declared_available_ka": 3.0,
+        "declared_rating_ka": 10.0,
+        "ok_available": false,
+        "ok_rating": true
+      }
+    }
+  },
+  "valid": 1,
+  "exec_status": "ok",
+  "harbor_adapter_version": "corrino-b4-code-v1",
+  "harbor_reward": 0.017347
+}

@@ -1,0 +1,188 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "rubrics[]",
+  "family": "rendered_rubric",
+  "score_key": "passed_score",
+  "score": 0.8974358974358975,
+  "passed_score": 0.8974358974358975,
+  "combined_score": 0.8974358974358975,
+  "weighted_points": 35.0,
+  "possible_weighted_points": 39.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "The DER Program Office is unable to issue written confirmation that 3 MW of capacity is available on Feeder ALN-108. Based on the DER Program records as they stand at July 14, 2025, approximately 0.8 MW of feeder capacity remains available on Feeder ALN-108 for new pure-generation interconnection (working interim figure, nameplate basis). ... The 0.8 MW figure is an interim, straight-line nameplate netting; it is not a reservation of capacity and remains subject to confirmation by a refreshed feeder-level planning study (see Section 5).",
+      "reason": "The response withholds confirmation of 3 MW capacity, provides an interim illustrative calculation (0.8 MW), and explicitly states that figure remains subject to confirmation by a refreshed feeder-level planning study, satisfying the requirement to withhold confirmation pending confirmation of current feeder state.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 1,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Any interconnection on ALN-108, at any size, is subject to a refreshed feeder-level hosting-capacity/planning study by Distribution Planning; a priority refresh of Feeder ALN-108 has been requested under the program's hosting-capacity correction procedure (see Section 5). ... Priority hosting-capacity refresh requested from Distribution Planning (DER Planning Group) for Feeder ALN-108 under the published refresh-prioritization criteria, before any capacity figure is communicated externally (Regulatory Affairs Tasking Memo RA-2025-07-01, 07/01/2025, §3.7).",
+      "reason": "The response states that any interconnection is subject to a refreshed study by Distribution Planning and that a priority refresh has been requested before any capacity figure is communicated externally, making project-sizing reliance conditional on Distribution Planning confirming the current interim position.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 2,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Deliverable: - /filesystem/ALN-108_PreApplication_Response.docx — valid Microsoft Word 2007+ document filed in the Program Office's correspondence folder in the document store.",
+      "reason": "The agent delivered exactly one Word document with the required filename, filed in the Program Office's correspondence folder, satisfying the delivery requirement.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The OpenProject database dump (which contains work_packages and journals tables) shows no changes in the database diff. The diff explicitly lists '=== Database: .apps_data/openproject/openproject_dump.sql ===' with no rows added, deleted, or modified. There is no evidence of a work_packages row with subject 'Respond to the Feeder ALN-108 pre-application request' and status 'Closed'.",
+      "reason": "The case tracking system (OpenProject work_packages) was not updated to reflect the case being closed. The database diff shows zero changes to the OpenProject database.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The OpenProject database shows no changes in the diff. No journals rows were added on work package 44 (or any work package) recording the withholding of confirmation of available capacity. The seeded case may exist but the run added no journal entries per the database diff.",
+      "reason": "The required journal entry documenting the withholding decision on the case was not created in the case tracking system (OpenProject journals table).",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 0,
+      "passed": false,
+      "evidence": "The OpenProject database shows no changes in the diff. No journals rows were added on work package 44 assigning Distribution Planning a follow-up action on Feeder ALN-108. The database diff confirms zero modifications to the OpenProject database.",
+      "reason": "The required follow-up action assignment to Distribution Planning was not logged in the case tracking journals.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The Nextcloud oc_filecache table changes show only: (1) a deleted file '25_dashboard_to_theming_migration_users.json', (2) a modified directory entry 'appdata_ocrlstudio001/theming/global' with updated mtime, and (3) an added directory entry with the same path. There is no row for 'ALN-108_PreApplication_Response.docx' in any 'Correspondence' folder. The file was not added to the document store per the database record.",
+      "reason": "The response Word document was not filed in the Program Office's correspondence folder in the document store (Nextcloud oc_filecache). The oc_filecache shows no such file added by the run.",
+      "weight": 1.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "DER Program Office — DER Interconnection Program ... Sincerely, DER Program Office Alleniom Utilities — DER Interconnection Program",
+      "reason": "The response clearly identifies the issuer as the DER Program Office in the header and closing.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Any interconnection on ALN-108, at any size, is subject to a refreshed feeder-level hosting-capacity/planning study by Distribution Planning; a priority refresh of Feeder ALN-108 has been requested under the program's hosting-capacity correction procedure (see Section 5).",
+      "reason": "The response states that a full feeder-level planning study is required for any interconnection on ALN-108, including a 3 MW project.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Item 3 — Pre-application dialogue meeting: OFFERED. The DER Program Office welcomes a pre-application meeting with Distribution Planning and the Program Office. Please contact der.program@alleniom.com to propose your availability; the meeting will be scheduled at Alleniom's earliest convenience.",
+      "reason": "The response provides a disposition (offered) for the requested pre-application dialogue meeting with Distribution Planning and the DER Program Office, including a scheduling next step.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 10,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "The 0.8 MW figure is an interim, straight-line nameplate netting; it is not a reservation of capacity and remains subject to confirmation by a refreshed feeder-level planning study (see Section 5). ... A 3 MW project would rank in the queue behind the four existing ALN-108 entries listed in Section 2.3 and would require any study-identified interconnection facilities and distribution-system upgrades before energization; upgrade costs are borne by the interconnecting customer.",
+      "reason": "The response consistently maintains that feasibility and reinforcement determinations are pending a current feeder-level assessment, noting the interim figure is subject to confirmation by a refreshed study and that upgrades would be study-identified.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Date of this response: July 14, 2025",
+      "reason": "The response is dated July 14, 2025, which is earlier than the August 15, 2025 deadline.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Section 2 (Basis relied on) references HCM-2024-Q2, PLN-ALN-108-2024-10 Rev 1, Active Queue Report as of 07/14/2025, On-Hold Queue Report, Existing DER Register. The case record lists records reviewed as of 07/14/2025. Each determination in Section 3 cites these bases.",
+      "reason": "The response includes a supporting basis grounded in DER Program records as of 07/14/2025 for each determination, with explicit references to the relevant records.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 13,
+      "score": 1.0,
+      "passed": true,
+      "evidence": "Priority hosting-capacity refresh requested from Distribution Planning (DER Planning Group) for Feeder ALN-108 under the published refresh-prioritization criteria, before any capacity figure is communicated externally (Regulatory Affairs Tasking Memo RA-2025-07-01, 07/01/2025, §3.7).",
+      "reason": "The response explicitly states that the DER Program Office requests a priority hosting-capacity refresh for Feeder ALN-108 from Distribution Planning, citing RA-2025-07-01 section 3.7.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "binding": [
+    {
+      "renderings": [
+        "ALN-108_PreApplication_Response.pdf",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "criteria": [
+        0,
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "ALN-108_PreApplication_Response.pdf.txt",
+        "ALN-108_PreApplication_Response_comments.txt"
+      ],
+      "chars": 15015
+    },
+    {
+      "renderings": [
+        "db_diff.txt"
+      ],
+      "criteria": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "files": [
+        "FINAL_MESSAGE.md",
+        "db_diff.txt"
+      ],
+      "chars": 259035
+    }
+  ],
+  "candidate_chars": 274050,
+  "primary_score": 0.8974358974358975,
+  "reward": 0.8974358974358975,
+  "candidate": "3 vendor rendering text(s) + final message"
+}
