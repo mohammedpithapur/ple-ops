@@ -211,3 +211,10 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - The harness did not know the output file of document tasks ("save it as /filesystem/X.docx" without backticks): no missing-file check, no reminder. Fixed.
 - The view_image tool has been OFF since it was written (PLE_VISION=0, waiting for a test because GLM had no image input). Both Nemotron 3.5 Super VL and Gemini 4 Neon take images, so our agent has never looked at a drawing. Probe today: NVIDIA answers 503 "content safety screening is temporarily unavailable" to every image. Left off; probe again later. The harness now drops images and goes on as text when an endpoint refuses them.
 - devrun #7: 10 document tasks, arm R (S + #37), against arm S of #6. Six of the ten were not read while #37 was built; report them separately. Pre-set rule: adopt if the mean over all ten is higher and the mean over the six unseen is not lower.
+
+## Dec 23 12:30 IST: #38 PLE_AUDIT for design packages, devrun #8 queued
+- devrun #6 so far (S): spillway .270, fill .102, engineers-estimate .087, backfeed .164, frame .320, fire-test .418, fire-solve .287, landscape .857, footing .306, les-mesh .134.
+- frame .320 is its best so far: register recall now passes (F25), 24 of 29 families pass, O = .64. Five hard families fail, each one rule read slightly wrong and repeated on all 31 items: strike day 6 instead of 7 after the pour, reshores out one day early, platform capacity 13,500 against 4,500, width no whole plank gives, yard stock. 50 of 280 min used. With those five right the same package would score about .4 + .6 x .64 = .78.
+- #38 PLE_AUDIT (off): two fresh auditors test the delivered files (limits and their edges; definitions, catalogue names and data), the builder verifies and repairs, at most two rounds. Unlike r12's checkers: raw message, 200k memory, both see the delivered files, repeated until clean.
+- devrun #8: 8 packages, arm U (S + #38) against arm S of #6. Adopt if the mean is higher and there are no more zeros.
+- pre-application@E (#5) still open at 06:41Z, past its own 318 min limit: treated as hung; the job limit ends it about 07:03Z.
