@@ -228,3 +228,12 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - devrun #9: seismic, both data-hall routing tasks and pre-application with all new switches (arm W: #37 + #38 + #39).
 - pre-application@E (#5) never reported back, and its machine is past the 358 min limit. Its result is lost, so the A/E verdict stays at 8 pairs. Runs now report progress every 45 min.
 - Image probe at 09:00Z: still 503 "content safety screening is temporarily unavailable". Vision stays off.
+
+## Dec 23 17:00 IST: helpers were doing the task instead of reporting; results lost on upload; all 29 with every switch
+- frame U .345 against S .320, audit 0 + 4 findings, then 0 + 0. Trace: the "limits" auditor got the bare task as its message, took it as its own, edited the builder's script, rebuilt the zip and reported []. A reader in the footing run also started its own memo. Likely the same defect in the earlier helper rounds (r12 checkers, spec list, PLE_BASIS), so their null results do not show that helpers do not help.
+  Fix (de95965): the message says the task belongs to a colleague; auditors test a copy; the delivered files are restored if one changes them. devrun #8 still runs the defective version: use it only to look for harm.
+- pre-application W .897 = A .897: no harm from the new switches there, 50 min, no hang.
+- Results of long runs were lost on upload, not hung: all jobs pushed to one 1.6 GB branch and gave up after 8 collisions. Each job now has its own branch, and the task's input files are left out of the package.
+- data-center-site-model S 0: the dev model used its whole 32k output on reasoning (15 empty turns) and never wrote the model. Same failure as GLM in r6. Not fixed.
+- devrun #6 (S), 26 of 29 in. Missing: permission-to-operate, pre-application, roof-deck.
+- devrun #10: all 29, arm W (#37 + #38 fixed + #39) at de95965. If it holds against S on the same tasks (higher mean, no more zeros), it becomes the submission and these are the artifacts.
