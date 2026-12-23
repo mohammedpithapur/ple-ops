@@ -203,3 +203,11 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
   4. Building-model check lists all different schema errors, and a file that is missing or does not open is fixed before the review passes (data-hall-mep scored 0 on 7 one-line errors).
   5. Register CSV rows broken by an unquoted comma are rejoined; rows whose clause is a topic and not a number go back to the author.
 - devrun #6: all 29 dev tasks, one run each, submission.yaml as committed. 15 of them can be compared with #3-#5 (different settings and days, so weaker evidence than a pair).
+
+## Dec 23 12:00 IST: document tasks (#37 PLE_READERS), image viewing found switched off
+- First three document tasks of devrun #6: spillway .270 (earlier .622, .622, .541 and .270, .270: big spread), backfeed .164, fill .102. All ended after 31-45 of 280 min.
+- What they miss (weights 7-10 each) is not detail but the point: an installed item in the site's own schedule that breaks the adopted code (backfeed), a lab reference that belongs to another borrow source, so the limits are undetermined (fill), no document gives a right to discharge into the accepted gutter (spillway), the direction and reach of a model error (fire-test).
+- #37 PLE_READERS (off): two readers work beside the builder without seeing it, one on faults in the thing itself, one on whether the evidence supports the conclusion. The builder checks their findings in its review pass; a last pass makes every answer explicit. Wording is general; no task facts.
+- The harness did not know the output file of document tasks ("save it as /filesystem/X.docx" without backticks): no missing-file check, no reminder. Fixed.
+- The view_image tool has been OFF since it was written (PLE_VISION=0, waiting for a test because GLM had no image input). Both Nemotron 3.5 Super VL and Gemini 4 Neon take images, so our agent has never looked at a drawing. Probe today: NVIDIA answers 503 "content safety screening is temporarily unavailable" to every image. Left off; probe again later. The harness now drops images and goes on as text when an endpoint refuses them.
+- devrun #7: 10 document tasks, arm R (S + #37), against arm S of #6. Six of the ten were not read while #37 was built; report them separately. Pre-set rule: adopt if the mean over all ten is higher and the mean over the six unseen is not lower.
