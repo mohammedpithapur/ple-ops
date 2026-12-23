@@ -180,3 +180,13 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - #33 PLE_LOOKAGAIN: after the work step, up to two passes in the builder's conversation (tables: clause-by-clause walk, per-item audit script; then objective + consistency. prose: record walk, explicit statements, opposite-conclusion test). Wording is general; no task facts.
 - #34 PLE_DRAFTBY: one reminder at 35 % of the time if a required file is missing.
 - devrun #4: harness 7572737, 6 tasks x 3 arms: A (40k), C (200k), D (200k + #33 + #34), one call per 6 s. Pre-set rule: take C's memory if mean C >= A and no new zeros; take D's additions if mean D > C and no new zeros. n = 6 per arm, so then confirm on 6 other tasks.
+
+## Dec 23 06:45 IST: devrun #4 result, #35 citation cleaner, confirmation test started
+- devrun #4 (Nemotron 3.5 Super VL, 6 tasks x 3 arms, 3 h), rewards A / C / D:
+  cooling .178/.156/.153, spillway .622/.622/.541, fire-solve .233/.209/.271, frame .293/.299/.307, landscape .494/.104/.649, lv .000/.111/.186. Mean A .303, C .250, D .351.
+- Pre-set rule: C (200k memory alone) fails (mean below A); D passes (mean above A, no new zero). D is kept only as a bundle. The noise is large: landscape arm A was .104 in #3 and .494 in #4, so +.05 is not proof.
+- Tokens per task: A 6.4M in, C 8.3M, D 15.6M; about 90 % of C/D input is cached against 40 % for A.
+- Cause found: citation form. frame's register held the right rules but wrote `451(a)(1)`, put two documents in one cell, or filed a project clause against the standard. Offline re-score of the same five registers with only the citation rewritten by the cleaner: recall .217->.433, .317->.317, .217->.217, .250->.533, .217->.517; missing hard requirements 10->3, 9->9, 11->11, 9->2, 10->3; no wrong rows added. lv and cooling registers mostly cite correctly already, so the gain there is about zero.
+- This is an offline measurement of recall, not a reward gain. In these runs frame still fails other hard families (post count, names not in the catalogue, platform width), so G stays 0 until those pass too.
+- #35 PLE_CITEFIX (harness 1469a68, off by default): code rewrites only the document and clause cells of the register, one row per citation; design, values and requirement text are not touched. One sentence on citations added to the look-again pass. 140 tests pass.
+- devrun #5: 9 tasks not used in #3/#4 x 2 arms. A = submitted settings; E = 200k + #33 + #34 + #35. Pre-set rule: adopt E if mean E > mean A and E has no more zeros than A; report the paired interval whatever it shows. Then the 29-task artifact run with the winner.

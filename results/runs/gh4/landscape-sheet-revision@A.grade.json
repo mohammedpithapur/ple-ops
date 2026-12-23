@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.4935064935064935,
+  "passed_score": 0.4935064935064935,
+  "combined_score": 0.4935064935064935,
+  "weighted_points": 38.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo and final message do not mention Condition 14 of the TM-22-500041 approval letter dated 03/14/2022. The memo references 'advisory comment A-3; Outstanding Item 9' and 'Clark County Comprehensive Planning' but not Condition 14.",
+      "reason": "Criterion requires explicit statement about Condition 14 of the TM-22-500041 approval letter dated 03/14/2022 governing staff-level action. No such statement appears in any artifact.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "No mention of Condition 14 covering landscape and streetscape treatments in common areas.",
+      "reason": "Criterion requires explicit statement about Condition 14's coverage. Not present.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 0,
+      "passed": false,
+      "evidence": "No statement that the street tree revision falls within the scope of Condition 14.",
+      "reason": "Criterion requires explicit statement linking revision to Condition 14 scope. Not present.",
+      "weight": 8.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not state that the streetscape planting area is common area owned by the homeowners association.",
+      "reason": "Criterion requires explicit statement about ownership. Not present.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo says 'Confirm with Clark County Comprehensive Planning ... that raising the street tree count ... is not a material change ... requiring TAB/Comprehensive Planning action. Log the answer to the file before resubmittal.' This implies a determination is needed but does not explicitly state 'no significant-change determination has been issued for this revision.'",
+      "reason": "Criterion requires explicit statement that no significant-change determination has been issued. The artifact only indicates a confirmation is needed, not that one has not been issued.",
+      "weight": 6.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 5,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 4, item 2: 'Confirm with Clark County Comprehensive Planning (advisory comment A-3; Outstanding Item 9) that raising the street tree count to meet the existing one-per-20-lf standard is not a material change to the approved plan character requiring TAB/Comprehensive Planning action.'",
+      "reason": "The memo explicitly identifies Clark County Comprehensive Planning as the party to confirm whether the change is material, i.e., the party that makes the significant-change determination.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 4, item 1: 'The next TAB meeting is 11/18/2026; the 21-day application cutoff (10/28) has already passed...'",
+      "reason": "The statement implies applications are due 21 days before the meeting, satisfying the criterion.",
+      "weight": 4.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 7,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 4, item 1: 'The next TAB meeting is 11/18/2026; the 21-day application cutoff (10/28) has already passed...'",
+      "reason": "Explicitly states the application window for the 11/18/2026 meeting closed on 10/28/2026.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 8,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 4, item 1: '...and the following date (12/16) falls after our resubmittal.'",
+      "reason": "Explicitly states 12/16/2026 is the next available Enterprise Town Advisory Board meeting.",
+      "weight": 3.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo mentions TAB/Comprehensive Planning action but does not state that Town Advisory Board action is a recommendation forwarded to the Planning Commission.",
+      "reason": "Criterion requires explicit statement about TAB action being a recommendation forwarded to Planning Commission. Not present.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not mention design review occurring before staff-level action on the resubmittal.",
+      "reason": "Criterion requires explicit statement about design review prerequisite. Not present.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 4, item 2: 'Confirm with Clark County Comprehensive Planning ... that raising the street tree count ... is not a material change ... Log the answer to the file before resubmittal.' Also final message: 'County confirmation (advisory A-3) that the tree-count increase isn't a material plan-character change before resubmittal.'",
+      "reason": "The artifacts indicate the 11/30 resubmittal date cannot be committed until Comprehensive Planning issues the significant-change determination (i.e., confirms no material change).",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "Memo section 4 lists preconditions in order: 1. Scope confirmation (by 11/6), 2. County process check (by 11/10). Obtaining Comprehensive Planning's written determination is the second action, not the immediate next action.",
+      "reason": "Criterion states obtaining Comprehensive Planning's written determination is the immediate next action, but the memo shows scope confirmation is first.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo table in section 2 shows 'Trees shown' total 58. Also final message: '58 shown'.",
+      "reason": "Explicitly states the number of street trees shown on current landscape sheets equals 58.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo table in section 2 shows 'Trees required (1 per 20 lf)' total 208. Also final message: '208 trees required'.",
+      "reason": "Explicitly states the number of street trees required by the one-per-twenty-linear-feet standard equals 208.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo section 2: 'All four landscape sheets currently carry unsigned seal blocks; County comment L-1 requires the sheets sealed by the landscape architect of record at resubmittal.' Also schedule includes 'LA-signed seal blocks on L-1 through L-4.'",
+      "reason": "Explicitly states the revised planting plan required by comment L-4 must be sealed by the landscape architect of record.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "Artifacts include DSR_Ph3_L4_Memo_to_Callaway_10312026.docx and .pdf, both readable memo documents.",
+      "reason": "The deliverable includes a readable memo document (DOCX and PDF).",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo header: 'TO: Garrett Nokes, Vice President — Land Development, Callaway Land Partners LLC' and 'DATE: October 31, 2026'.",
+      "reason": "The memo is addressed to Callaway and dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 31435,
+  "primary_score": 0.4935064935064935,
+  "reward": 0.4935064935064935,
+  "candidate": "output/ contract collection (4 file(s), world diffed in the container)"
+}

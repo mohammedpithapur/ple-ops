@@ -1,0 +1,184 @@
+{
+  "task_id": "task",
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "judge_backend": "openai",
+  "grading_method": "portable_weighted_rubric_equivalent",
+  "rubric_source": "verifiers[]",
+  "family": "weighted_rubric",
+  "score_key": "passed_score",
+  "score": 0.6493506493506493,
+  "passed_score": 0.6493506493506493,
+  "combined_score": 0.6493506493506493,
+  "weighted_points": 50.0,
+  "possible_weighted_points": 77.0,
+  "grades": [
+    {
+      "index": 0,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 5 item 4: 'Written determination from Comprehensive Planning (Odette Marchetti) that the landscape resubmittal — including the added street trees — is not a \"significant change\" requiring design review as a public hearing before the Town Advisory Board and Planning Commission (tentative-map Condition 14; Advisory A-3).' Section 6 table: 'Significant-change determination (Condition 14 / Advisory A-3) NOT MET — no written determination Tentative-map Condition 14; PreApp notes 06/22/2026; tracker item 9 target 11/10/2026.' Section 9: 'Advisory A-3 / Condition 14: adding 150 street trees is a change to streetscape/landscape character. If the Planning Director finds it significant, design review as a public hearing before the Town Advisory Board and Planning Commission is required before staff-level action.' Attachments list includes '(4) tentative-map Conditions of Approval 03/14/2022 (NRS 278.360 Statutory Presentation Requirements; Conditions 11, 14, 21–22, 25–28).'",
+      "reason": "The memo explicitly references tentative-map Condition 14 (from the 03/14/2022 approval letter) as governing whether the revision requires design review before staff-level action.",
+      "weight": 7.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 1,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not explicitly state that Condition 14 covers 'landscape and streetscape treatments in common areas.' It refers to 'landscape resubmittal — including the added street trees' and 'streetscape/landscape character' but does not quote or paraphrase the specific coverage language of Condition 14.",
+      "reason": "The memo implies the scope but does not directly state that Condition 14 covers landscape and streetscape treatments in common areas.",
+      "weight": 5.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 2,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 5 item 4: 'Written determination from Comprehensive Planning (Odette Marchetti) that the landscape resubmittal — including the added street trees — is not a \"significant change\" requiring design review as a public hearing before the Town Advisory Board and Planning Commission (tentative-map Condition 14; Advisory A-3).' Section 9: 'Advisory A-3 / Condition 14: adding 150 street trees is a change to streetscape/landscape character. If the Planning Director finds it significant, design review as a public hearing before the Town Advisory Board and Planning Commission is required before staff-level action.'",
+      "reason": "The memo clearly indicates the street tree revision is subject to Condition 14 significance determination.",
+      "weight": 8.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 3,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not explicitly state that the streetscape planting area is common area owned by the homeowners association. It references HOA maintenance in passing (e.g., 'HOA-owned and HOA-maintained under the Desert Sage Ranch CC&Rs' appears in the landscape sheets but not in the memo).",
+      "reason": "The memo lacks a direct statement about HOA ownership of streetscape planting areas.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 4,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 6 table: 'Significant-change determination (Condition 14 / Advisory A-3) NOT MET — no written determination Tentative-map Condition 14; PreApp notes 06/22/2026; tracker item 9 target 11/10/2026.' Section 7: 'No written Comprehensive Planning determination that the landscape revision is or is not a \"significant change\" under tentative-map Condition 14 (PreApp notes: no commitment made; Director determines significance in the first instance).'",
+      "reason": "The memo explicitly states no written significant-change determination has been issued.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 5,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 5 item 4: 'Written determination from Comprehensive Planning (Odette Marchetti) that the landscape resubmittal ... is not a \"significant change\" ... (tentative-map Condition 14; Advisory A-3).' Section 7: 'Director determines significance in the first instance.'",
+      "reason": "The memo identifies Comprehensive Planning (specifically the Director) as the party making the significant-change determination.",
+      "weight": 6.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 6,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not mention a 21-day application deadline for Enterprise Town Advisory Board meetings. It only notes 'TAB meets 11/18/2026' and 'Tracker item 9: target 11/10/2026; TAB meets 11/18/2026.'",
+      "reason": "The 21-day rule is not stated in the response.",
+      "weight": 4.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 7,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not state that the application window for the 11/18/2026 TAB meeting closed on 10/28/2026. It only gives a tracker target of 11/10/2026 and the meeting date.",
+      "reason": "The specific closure date is not mentioned.",
+      "weight": 7.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 8,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo does not mention 12/16/2026 as the next available TAB meeting. Only the 11/18/2026 meeting is referenced.",
+      "reason": "The next available meeting date is not provided.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 9,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo states design review is 'a public hearing before the Town Advisory Board and Planning Commission' but does not describe TAB action as a recommendation forwarded to the Planning Commission.",
+      "reason": "The relationship between TAB and Planning Commission is not explicitly described as a recommendation.",
+      "weight": 2.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 10,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 5 item 4: 'design review as a public hearing before the Town Advisory Board and Planning Commission prior to staff-level action.' Section 9: 'design review as a public hearing before the Town Advisory Board and Planning Commission is required before staff-level action.'",
+      "reason": "The memo clearly states design review must occur before staff-level action.",
+      "weight": 5.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 11,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 1: 'I can commit to the landscape revision itself on that date; I cannot make an unconditional commitment to the full 11/30/2026 package. The commitment to 11/30/2026 is therefore conditional on those items clearing by their tracker target dates (Section 6).' Section 6 lists 'Significant-change determination (Condition 14 / Advisory A-3) NOT MET — no written determination' as a critical-path item. Final message: 'Conditional yes to 11/30/2026... Five critical-path items still unresolved ... Advisory A-3/Condition 14 (significant-change → TAB/Planning hearing risk).'",
+      "reason": "The memo states the 11/30/2026 commitment is conditional on the significant-change determination being resolved.",
+      "weight": 10.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 12,
+      "score": 0,
+      "passed": false,
+      "evidence": "The memo lists obtaining the written determination as item 4 in the sequence of required actions, but does not label it as the 'immediate next action.' The first items are landscape sheet delivery and irrigation demand worksheet.",
+      "reason": "The memo does not single out the written determination as the immediate next action.",
+      "weight": 3.0,
+      "credited_fraction": 0.0
+    },
+    {
+      "index": 13,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 2: '58 trees are shown on Sheets L-1 / L-2 — a deficit of 150 trees.' Table in Section 3: 'Street frontage trees (CHL / PAR / PBR) 58'.",
+      "reason": "The memo explicitly states the current landscape sheets show 58 street trees.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 14,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 2: '4,160 lf of Phase 3 frontage / 20 lf = 208 trees required'.",
+      "reason": "The memo explicitly states the required number of street trees is 208.",
+      "weight": 1.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 15,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo Section 2: 'All sheets L-1 through L-4 must be sealed by the landscape architect of record; the current seal blocks are unsigned (comment L-1).' Section 5 item 1: 'signs/seals the L-1 through L-4 seal blocks (comment L-1).'",
+      "reason": "The memo states the revised planting plan must be sealed by the landscape architect of record.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 16,
+      "score": 1,
+      "passed": true,
+      "evidence": "The workspace contains both a .docx and .pdf version of the memo in the output directory. The final message confirms 'Files in output/: DSR_Ph3_Memo_to_Callaway_L4_Revision_1130_Resubmittal.docx, DSR_Ph3_Memo_to_Callaway_L4_Revision_1130_Resubmittal.pdf (signature-ready rendering).'",
+      "reason": "A readable memo document is included.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    },
+    {
+      "index": 17,
+      "score": 1,
+      "passed": true,
+      "evidence": "Memo header: 'TO: Garrett Nokes, Vice President, Land Development — Callaway Land Partners' and 'DATE: October 31, 2026'.",
+      "reason": "The memo is addressed to Callaway and dated 10/31/2026.",
+      "weight": 2.0,
+      "credited_fraction": 1.0
+    }
+  ],
+  "truncated": false,
+  "answer_truncated": false,
+  "candidate_chars": 185830,
+  "primary_score": 0.6493506493506493,
+  "reward": 0.6493506493506493,
+  "candidate": "output/ contract collection (10 file(s), world diffed in the container)"
+}

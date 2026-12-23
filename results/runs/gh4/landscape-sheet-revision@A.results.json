@@ -1,0 +1,34 @@
+{
+  "submission": "verify-gated-engineer",
+  "model": "openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "score": 0.493506,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "date": "2026-12-22T21:40:05Z",
+  "submission_dir": "/home/runner/work/entry",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "landscape-sheet-revision",
+      "score": 0.493506,
+      "reward": 0.493506,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 402,
+      "trial": "attempt1/jobs/dev/landscape-sheet-revision__vj8nMsD",
+      "tokens": {
+        "input": 463848,
+        "cache": 169104,
+        "output": 21605
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}

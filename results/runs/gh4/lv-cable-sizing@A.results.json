@@ -1,0 +1,34 @@
+{
+  "submission": "verify-gated-engineer",
+  "model": "openai-compatible/nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "score": 0.0,
+  "complete": true,
+  "unmeasured": [],
+  "judge_model": "nvidia/nemotron-3-ultra-550b-a55b",
+  "date": "2026-12-23T00:24:02Z",
+  "submission_dir": "/home/runner/work/entry",
+  "model_base_url": null,
+  "no_export": false,
+  "tasks_repo": "google/physical-engineerings-last-exam",
+  "tasks_revision": "a10b6d1b56534e2b029615b9df903e13d0a20ad7",
+  "tasks": [
+    {
+      "id": "lv-cable-sizing",
+      "score": 0.0,
+      "reward": 0.0,
+      "measured": true,
+      "status": "ok",
+      "kind": "ok",
+      "seconds": 10532,
+      "trial": "attempt1/jobs/dev/lv-cable-sizing__QqFQkJJ",
+      "tokens": {
+        "input": 16613195,
+        "cache": 6105088,
+        "output": 632882
+      },
+      "graded_by": "",
+      "artifact": "",
+      "claimed": null
+    }
+  ]
+}
