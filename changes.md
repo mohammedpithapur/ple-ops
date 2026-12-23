@@ -237,3 +237,13 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - data-center-site-model S 0: the dev model used its whole 32k output on reasoning (15 empty turns) and never wrote the model. Same failure as GLM in r6. Not fixed.
 - devrun #6 (S), 26 of 29 in. Missing: permission-to-operate, pre-application, roof-deck.
 - devrun #10: all 29, arm W (#37 + #38 fixed + #39) at de95965. If it holds against S on the same tasks (higher mean, no more zeros), it becomes the submission and these are the artifacts.
+
+## Dec 23 21:15 IST: #8 audit gives nothing measurable; readers vary; unit defect in the site model
+- devrun #8 (U = S + #38, defective helper framing) against #6 (S): frame .345/.320, cooling .125/.100, lv .078/.215, mv .119/.122, wind .097/.133, seismic .150/.000, heat .164/.271, data-hall-mep 0/0. Mean U .135, S .145: pre-set rule not met. With the fixed framing (#10 W) so far: frame .321, wind .140 (audit skipped, no time), seismic .129 (skipped), data-hall-mep 0, site model 0: no gain visible either. Decide #38 on the full #10.
+- Readers in #10 W: spillway .541 (R .973, S .270), backfeed .148 (S .164), engineers .087 (R .109, S .087). The first R numbers were partly luck.
+- What stays out of reach on these: backfeed needs three code violations nobody names in the record (27 of 58 weight points); engineers-estimate needs quantities counted on plan sheets, which needs images.
+- data-hall-mep moved from "invalid file" to valid models that fail connectivity (one of 22 consumers unreached in #9; three services not fed in #10).
+- data-center-site-model W 0: hand-written IFC whose unit assignment no reader can resolve. The gate reported 0 defects because that task's container has no ifcopenshell and the check skipped in silence. Fix: the check now runs in the harness container (ifcopenshell 0.8.4 and pytest in requirements.txt, about 260 MB). Reproduces the grader's message on the delivered file.
+- permission-to-operate: the judge timed out (840 s, three gradings), so it has no score yet. All jobs used the first NVIDIA key for judging; now spread over the four keys.
+- Image probe 15:10Z: still 503.
+- devrun #11: site model, both data-hall routing tasks, permission memo, arm W at the new commit.
