@@ -1,0 +1,430 @@
+{
+ "10": {
+  "W": {
+   "backfeed-energization-reply": {
+    "reward": 0.147541
+   },
+   "cooling-water-flush-plan": {
+    "reward": 0.2
+   },
+   "data-center-site-model": {
+    "reward": 0.0
+   },
+   "data-hall-device-takeoff": {
+    "reward": 0.0
+   },
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "data-hall-mep-routing-offset": {
+    "reward": 0.0
+   },
+   "division-26-specifications": {
+    "reward": 0.060658
+   },
+   "emergency-spillway-check": {
+    "reward": 0.540541
+   },
+   "engineers-estimate-check": {
+    "reward": 0.086957
+   },
+   "fill-compaction-acceptance": {
+    "reward": null
+   },
+   "fire-test-validation-memo": {
+    "reward": null
+   },
+   "footing-settlement-verification": {
+    "reward": null
+   },
+   "foundation-strategy": {
+    "reward": null
+   },
+   "frame-extension-method": {
+    "reward": 0.3209
+   },
+   "heat-rejection-life-cycle-cost": {
+    "reward": 0.25
+   },
+   "landscape-sheet-revision": {
+    "reward": null
+   },
+   "les-mesh-resolution": {
+    "reward": null
+   },
+   "mv-conveyance-study": {
+    "reward": 0.124714
+   },
+   "permission-to-operate-memo": {
+    "reward": null
+   },
+   "pre-application-capacity-response": {
+    "reward": null
+   },
+   "roof-deck-design": {
+    "reward": 0.2
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.129412
+   },
+   "shoring-design-verification": {
+    "reward": null
+   },
+   "solar-supplemental-review": {
+    "reward": null
+   },
+   "solar-witness-test-package": {
+    "reward": null
+   },
+   "wind-diaphragm-shear": {
+    "reward": 0.139683
+   }
+  }
+ },
+ "11": {
+  "W": {
+   "data-center-site-model": {
+    "reward": 0.0
+   },
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "data-hall-mep-routing-offset": {
+    "reward": 0.074188
+   },
+   "permission-to-operate-memo": {
+    "reward": null
+   }
+  }
+ },
+ "12": {
+  "F": {
+   "frame-extension-method": {
+    "reward": 0.326
+   }
+  },
+  "N": {
+   "mv-conveyance-study": {
+    "reward": 0.144221
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.245378
+   }
+  }
+ },
+ "3": {
+  "A": {
+   "cooling-water-flush-plan": {
+    "reward": 0.083333
+   },
+   "emergency-spillway-check": {
+    "reward": 0.27027
+   },
+   "fire-solve-convergence": {
+    "reward": 0.24031
+   },
+   "frame-extension-method": {
+    "reward": 0.2886
+   },
+   "landscape-sheet-revision": {
+    "reward": 0.103896
+   },
+   "lv-cable-sizing": {
+    "reward": 0.098701
+   }
+  },
+  "B": {
+   "cooling-water-flush-plan": {
+    "reward": 0.066667
+   },
+   "emergency-spillway-check": {
+    "reward": 0.27027
+   },
+   "fire-solve-convergence": {
+    "reward": 0.170543
+   },
+   "frame-extension-method": {
+    "reward": 0.2701
+   },
+   "landscape-sheet-revision": {
+    "reward": 0.233766
+   },
+   "lv-cable-sizing": {
+    "reward": 0.057662
+   }
+  }
+ },
+ "4": {
+  "A": {
+   "cooling-water-flush-plan": {
+    "reward": 0.177778
+   },
+   "emergency-spillway-check": {
+    "reward": 0.621622
+   },
+   "fire-solve-convergence": {
+    "reward": 0.232558
+   },
+   "frame-extension-method": {
+    "reward": 0.2933
+   },
+   "landscape-sheet-revision": {
+    "reward": 0.493506
+   },
+   "lv-cable-sizing": {
+    "reward": 0.0
+   }
+  },
+  "C": {
+   "cooling-water-flush-plan": {
+    "reward": 0.155556
+   },
+   "emergency-spillway-check": {
+    "reward": 0.621622
+   },
+   "fire-solve-convergence": {
+    "reward": 0.209302
+   },
+   "frame-extension-method": {
+    "reward": 0.2993
+   },
+   "landscape-sheet-revision": {
+    "reward": 0.103896
+   },
+   "lv-cable-sizing": {
+    "reward": 0.111169
+   }
+  },
+  "D": {
+   "cooling-water-flush-plan": {
+    "reward": 0.152778
+   },
+   "emergency-spillway-check": {
+    "reward": 0.540541
+   },
+   "fire-solve-convergence": {
+    "reward": 0.271318
+   },
+   "frame-extension-method": {
+    "reward": 0.3067
+   },
+   "landscape-sheet-revision": {
+    "reward": 0.649351
+   },
+   "lv-cable-sizing": {
+    "reward": 0.185974
+   }
+  }
+ },
+ "5": {
+  "A": {
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "division-26-specifications": {
+    "reward": 0.0
+   },
+   "fire-test-validation-memo": {
+    "reward": 0.322115
+   },
+   "foundation-strategy": {
+    "reward": 0.0
+   },
+   "heat-rejection-life-cycle-cost": {
+    "reward": 0.0
+   },
+   "mv-conveyance-study": {
+    "reward": 0.101811
+   },
+   "pre-application-capacity-response": {
+    "reward": 0.897436
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.168067
+   },
+   "wind-diaphragm-shear": {
+    "reward": 0.0
+   }
+  },
+  "E": {
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "division-26-specifications": {
+    "reward": 0.106378
+   },
+   "fire-test-validation-memo": {
+    "reward": 0.346154
+   },
+   "foundation-strategy": {
+    "reward": 0.16875
+   },
+   "heat-rejection-life-cycle-cost": {
+    "reward": 0.185714
+   },
+   "mv-conveyance-study": {
+    "reward": 0.1472
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.205042
+   },
+   "wind-diaphragm-shear": {
+    "reward": 0.136508
+   }
+  }
+ },
+ "6": {
+  "S": {
+   "backfeed-energization-reply": {
+    "reward": 0.163934
+   },
+   "cooling-water-flush-plan": {
+    "reward": 0.1
+   },
+   "data-center-site-model": {
+    "reward": 0.0
+   },
+   "data-hall-device-takeoff": {
+    "reward": 0.191304
+   },
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "data-hall-mep-routing-offset": {
+    "reward": 0.0
+   },
+   "division-26-specifications": {
+    "reward": 0.146715
+   },
+   "emergency-spillway-check": {
+    "reward": 0.27027
+   },
+   "engineers-estimate-check": {
+    "reward": 0.086957
+   },
+   "eor-review-corrections": {
+    "reward": 0.183529
+   },
+   "fill-compaction-acceptance": {
+    "reward": 0.101852
+   },
+   "fire-solve-convergence": {
+    "reward": 0.286822
+   },
+   "fire-test-validation-memo": {
+    "reward": 0.418269
+   },
+   "footing-settlement-verification": {
+    "reward": 0.306452
+   },
+   "foundation-strategy": {
+    "reward": 0.278125
+   },
+   "frame-extension-method": {
+    "reward": 0.32
+   },
+   "heat-rejection-life-cycle-cost": {
+    "reward": 0.271429
+   },
+   "landscape-sheet-revision": {
+    "reward": 0.857143
+   },
+   "les-mesh-resolution": {
+    "reward": 0.134146
+   },
+   "lv-cable-sizing": {
+    "reward": 0.215065
+   },
+   "mv-conveyance-study": {
+    "reward": 0.122471
+   },
+   "roof-deck-design": {
+    "reward": 0.085714
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.0
+   },
+   "shoring-design-verification": {
+    "reward": 0.229508
+   },
+   "solar-supplemental-review": {
+    "reward": 0.818182
+   },
+   "solar-witness-test-package": {
+    "reward": 0.373134
+   },
+   "wind-diaphragm-shear": {
+    "reward": 0.133333
+   }
+  }
+ },
+ "7": {
+  "R": {
+   "emergency-spillway-check": {
+    "reward": 0.972973
+   },
+   "engineers-estimate-check": {
+    "reward": 0.108696
+   },
+   "eor-review-corrections": {
+    "reward": 0.215686
+   },
+   "fill-compaction-acceptance": {
+    "reward": 0.675926
+   },
+   "fire-test-validation-memo": {
+    "reward": 0.475962
+   },
+   "footing-settlement-verification": {
+    "reward": 0.387097
+   },
+   "shoring-design-verification": {
+    "reward": 0.45082
+   }
+  }
+ },
+ "8": {
+  "U": {
+   "cooling-water-flush-plan": {
+    "reward": 0.125
+   },
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "frame-extension-method": {
+    "reward": 0.3449
+   },
+   "heat-rejection-life-cycle-cost": {
+    "reward": 0.164286
+   },
+   "lv-cable-sizing": {
+    "reward": 0.078442
+   },
+   "mv-conveyance-study": {
+    "reward": 0.119295
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.14958
+   },
+   "wind-diaphragm-shear": {
+    "reward": 0.096825
+   }
+  }
+ },
+ "9": {
+  "W": {
+   "data-hall-mep-routing": {
+    "reward": 0.0
+   },
+   "data-hall-mep-routing-offset": {
+    "reward": 0.0
+   },
+   "pre-application-capacity-response": {
+    "reward": 0.897436
+   },
+   "seismic-diaphragm-shear": {
+    "reward": 0.166387
+   }
+  }
+ }
+}

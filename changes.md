@@ -257,3 +257,7 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - #40 PLE_REGISTRAR: from the start two readers list every requirement of every document with its printed clause (one for rules, one for project documents); after the work step the builder checks each missing row against the document, corrects the design if it does not meet it, and adds the row.
 - devrun #12: all 29 tasks x 2 arms at 2707814. F = submission.yaml as committed (shape checks, registrar on packages, readers on documents); N = the same without registrar and readers. Pre-set rule: registrar stays if the package mean of F is higher and it has no more zeros; readers stay if the document mean of F is higher. F's runs are the artifacts if both stay.
 - Image probe: still 503.
+
+## Dec 24 10:35 IST: first devrun #12 results; writeup draft v11
+- #12 after 2 h 20 min: seismic N .245 (152 rows, hard recall .70, mean p .61; #10 W with the faulty check: 30 rows, .20, .32), mv N .144 (21 rows, hard recall .21), frame F .326. No full pair yet. One run each.
+- Writeup draft v11 (1,446 words): new main finding (our own checks caused failures), Nemotron as dev model and judge, tables and figures 1-4 rebuilt from results/runs/devrun_scores.json; intervals now use the t distribution (wider than in v10). Open slots: #12 results, 29-task breakdown, score-vs-cost figure, cover, SHA. The three-plugin pass comes after the final numbers.
