@@ -247,3 +247,13 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 - permission-to-operate: the judge timed out (840 s, three gradings), so it has no score yet. All jobs used the first NVIDIA key for judging; now spread over the four keys.
 - Image probe 15:10Z: still 503.
 - devrun #11: site model, both data-hall routing tasks, permission memo, arm W at the new commit.
+
+## Dec 24 08:15 IST: our own check was deleting good register rows (#40 PLE_REGISTRAR); the judge model is gone
+- devrun #10 (W, all switches): 15 of 29 scored. On those 15: S .126, W .147, difference +.021 +- .055, zeros 4 and 4. Not proof of anything. 13 tasks have no score because the judge stopped answering during the night, 1 was cut off; fire-solve never reported.
+- Audit (#38): only ran in part of the packages (no time in the others); where it ran: device-takeoff .191->.000, division-26 .147->.061, mv and frame equal. With #8 (.135 against .145): not adopted.
+- The judge: nvidia/nemotron-3-ultra-550b-a55b now answers 404 for our account (probe Dec 24 02:00Z). kimi-k3.1-pro times out after 170 s. Only nemotron-3.5-super-vl answers, so from #12 on the judge is the same model as the dev model. Must be disclosed. Judge scores from before are not comparable with later ones.
+- Main finding: in the packages a family earns credit only when it is satisfied AND its requirement is in the register. Satisfied but not registered: wind 14 of 36 families in one scenario, seismic 11+ (hard recall .20), roof 8 of 28, mv recall .36. Our gate had a [HARD] defect "rows read as inputs, assumptions or notes, not requirements ... move them to facts.json and keep only requirements". It fired in wind, seismic, mv, lv and cooling, and the model deleted the rows: wind 78 -> 40, seismic 50 -> 30. The task texts say extra genuine rows are neutral. The check was wrong and was mine; it was on in every earlier round, thin and full.
+  Removed in the gate and in plekit.
+- #40 PLE_REGISTRAR: from the start two readers list every requirement of every document with its printed clause (one for rules, one for project documents); after the work step the builder checks each missing row against the document, corrects the design if it does not meet it, and adds the row.
+- devrun #12: all 29 tasks x 2 arms at 2707814. F = submission.yaml as committed (shape checks, registrar on packages, readers on documents); N = the same without registrar and readers. Pre-set rule: registrar stays if the package mean of F is higher and it has no more zeros; readers stay if the document mean of F is higher. F's runs are the artifacts if both stay.
+- Image probe: still 503.
