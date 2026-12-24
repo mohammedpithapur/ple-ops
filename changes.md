@@ -261,3 +261,11 @@ One row per harness change: what, why (evidence), commit, first round it ran in,
 ## Dec 24 10:35 IST: first devrun #12 results; writeup draft v11
 - #12 after 2 h 20 min: seismic N .245 (152 rows, hard recall .70, mean p .61; #10 W with the faulty check: 30 rows, .20, .32), mv N .144 (21 rows, hard recall .21), frame F .326. No full pair yet. One run each.
 - Writeup draft v11 (1,446 words): new main finding (our own checks caused failures), Nemotron as dev model and judge, tables and figures 1-4 rebuilt from results/runs/devrun_scores.json; intervals now use the t distribution (wider than in v10). Open slots: #12 results, 29-task breakdown, score-vs-cost figure, cover, SHA. The three-plugin pass comes after the final numbers.
+
+## Dec 24 13:15 IST: devrun #12 at half way; time is the next limit (#41 PLE_DELIVER)
+- 8 pairs in (all packages): F .205, N .141. F ahead in 5 (foundation .328/0, heat .257/0, roof .248/.200, cooling .164/.128, frame .326/.320), behind in 3 (seismic .198/.245, mv .105/.144, wind .011/.089). Most of the difference is two N runs that delivered nothing, so it is not evidence for the requirement lists yet. Register recall is about equal in the pairs where it is reported (roof .74/.74, seismic .60/.70, mv .21/.21).
+- The lists are long (130-290 rows each), but the pass that uses them was skipped in wind and mv for lack of time.
+- division-26 F 0: the model wrote the sections from scratch, which the task text says voids them. N of the same task was refused by the endpoint at the start (429).
+- Cause of the worst runs: the builder is still reading at 233 of 280 min. heat N ignored reminders at 41, 50 and 65 % and delivered nothing. wind F and mv F wrote their first files in the final check round.
+- #41 PLE_DELIVER: at half time, when a required file is missing, the reading step is ended and a new message in the same conversation asks only for the missing files, and names the requirement lists. In submission.yaml as a candidate. Opus finishes these tasks in 60-100 min in the paper, so this may never fire on a strong model.
+- devrun #13: heat, wind, mv, foundation, lv, division-26 with #41 (arm G, 1 run each).
